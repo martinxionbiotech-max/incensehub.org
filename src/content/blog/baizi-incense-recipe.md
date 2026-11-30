@@ -6,7 +6,7 @@ search_intent: "informational"
 pillar: "P9 — Chinese Incense Recipes (香方)"
 content_type: "recipe"
 cluster_role: "recipe"
-last_reviewed: "2026-09-11"
+last_reviewed: "2026-12-01"
 brand: "IncenseHub"
 author: "IncenseHub Editorial Team"
 ---
@@ -107,7 +107,38 @@ The single rule linking the rows: **a kernel that is already brown, split, or ho
 
 ---
 
-## The Author's View
+## A Batch You Can Actually Compare
+
+**Direct answer:** A one-material formula is the easiest place in this craft to run a controlled comparison, because there is only one aroma variable to taste and only three process variables worth changing.
+
+The seed is the constant. Take one lot of green, closed kernels and divide it into equal weighed portions. Then change one thing at a time:
+
+| Trial | Variable | What it tests |
+|---|---|---|
+| A | Blanch 10 seconds | Whether the husk opens enough for the soak |
+| B | Blanch 60 seconds | Whether longer heat drives off the green edge or cooks the kernel |
+| C | Wine soak vs. water soak | How much of the final note is the wine |
+| D | Honey 2 days vs. 7 days | Whether the sweet, roasted note needs time or only contact |
+
+Everything else stays fixed: the same seed lot, the same soak volume, the same drying room, the same burn method. That last one matters more than beginners expect. A seed burned over charcoal and the same seed burned on an electric heater do not produce the same smell, because the heat curve is different. Compare like with like, or the trial measures the heater.
+
+The outcomes are judged on four axes, in this order: does it light and keep going; is the smoke sharp or round; does the roasted note arrive at the start or the end; and does anything remain after the seed is spent. A trial that wins on aroma but fails to stay lit is not a win. It is a different formula.
+
+One caution: the source gives no weight, so the trials cannot be compared to a canonical batch. They can only be compared to each other. That is enough to learn the direction of each variable, which is more than a recipe with a fixed gram count would teach. The method is the information.
+
+## Reading a Burn: Repeatable or Lucky
+
+**Direct answer:** A good batch of 柏子香 is not the one with the strongest aroma. It is the one that behaves the same way twice.
+
+The burn has three readable stages. At the start, the seed should give a dry, slightly resinous warmth — not a green or hay-like smell. If the green edge is still there, the blanch was too short or the seed was not fully closed. In the middle, the honey and wine should show as a soft sweetness under the roast; if the sweetness disappears immediately, the coating was too thin or the drying was too hot. At the tail, the aroma should fade rather than turn ashy. A sharp, acrid finish usually means the kernel was over-roasted or the honey was allowed to scorch.
+
+The ash is a second record. A pale, loose ash suggests a clean burn with little mineral load. A dark, clumped ash can mean incomplete combustion, excess moisture, or a dirty seed lot. Neither result identifies the cause on its own, but the ash is cheap to observe and worth writing down beside the batch code.
+
+The difference between a repeatable batch and a lucky one is the record. A lucky batch smells wonderful once and cannot be explained. A repeatable batch has a seed lot, a blanch time, a soak liquid, a honey duration, a drying condition, and a burn note. If the next batch follows the record and lands in the same place, the maker has a process. If it does not, the record is the first place to look — not the tree.
+
+---
+
+## The Author's Take
 
 **Position:** 柏子香 is the most instructive formula in this cluster for a reader today, because it demonstrates that the tradition was a *practice* a poor scholar could afford — not a luxury reserved for the court.
 
@@ -115,7 +146,7 @@ The single rule linking the rows: **a kernel that is already brown, split, or ho
 
 The boundary condition, though, runs the other way too: **the simplicity that makes 柏子香 approachable is the same simplicity that leaves anyone chasing a "complex" scent unsatisfied.** It does not layer, it barely shifts as it burns, and it will not impress a collector hunting for depth. Its virtue is honesty, not richness — and that is precisely where its worth lies. It does not mean the recipe is inferior; it means it answers a different question.
 
-*The author's reading, stated plainly — a judgment call, not a documented claim.*
+**Disclosure:** This is an editorial judgment about the formula's value and audience, not a documented claim about its history, chemistry, or performance.
 
 ---
 
@@ -163,6 +194,9 @@ Yes, in principle. Blanch green, closed seeds, steep them in wine, honey-seal fo
 
 ## Related Resources
 
+- [Craft & 合香](/hexiang-craft/) — the pillar: processing, roles, forming, drying, and cure.
+- [From 香方 to batch](/blog/scaling-incense-formulas-production/) — what changes when a kitchen formula becomes a production run.
+- [How incense is dried and cured](/blog/how-incense-is-dried-and-cured/) — the moisture gradient behind the shade-dry step.
 - [Chinese Incense Recipes (香方)](/blog/chinese-incense-recipes/)
 - [Plant Sources of Incense Scents](/blog/plant-sources-of-incense-scents/)
 - [The 合香 Blending System](/blog/hexiang-blending-system/)

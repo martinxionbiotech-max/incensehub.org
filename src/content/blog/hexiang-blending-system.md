@@ -335,6 +335,8 @@ Closer cousins than either trade admits, and not the same. An accord is composed
 
 ## Related Resources
 
+- [Craft & 合香](/hexiang-craft/) — the pillar: processing, forming, drying, and batch control.
+- [From 香方 to batch](/blog/scaling-incense-formulas-production/) — how the four-role formula survives a production run.
 - [Chinese Incense Recipes (香方)](/blog/chinese-incense-recipes/) — surviving proportions.
 - [The Incense Manuals (香谱)](/blog/xiangpu-incense-manuals/) — the primary texts, and the work of reading them untranslated.
 - [Incense Ingredients Glossary](/blog/incense-ingredients-glossary/) — every material above, with its Chinese name.

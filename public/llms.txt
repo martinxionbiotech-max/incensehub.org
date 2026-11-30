@@ -11,6 +11,7 @@
 
 - [Agarwood & Sandalwood](/agarwood-sandalwood/): the two aromatic heartwoods, their grades and their differences.
 - [Incense Materials](/incense-materials/): identity, form, grade, treatment, and the tests behind a material claim.
+- [Craft & 合香](/hexiang-craft/): processing, 君臣佐使 roles, binders, forming, drying, and batch control.
 - [Ingredients](/ingredients/): the full botanical ingredient reference.
 - [Privacy policy](/privacy-policy/): personal-information handling for the site and data subdomain.
 - [Cookies](/cookies/): cookie and tracking statement.
@@ -199,6 +200,7 @@
 - [Factory Vetting Guide: Auditing a Manufacturer](/blog/factory-vetting-guide/)
 - [Frankincense Incense (乳香): A Focusing Resin](/blog/frankincense-incense/)
 - [Frankincense vs Myrrh: The Two Resins Compared](/blog/frankincense-vs-myrrh/)
+- [From 香方 to Batch: Scaling a Classical Incense Formula](/blog/scaling-incense-formulas-production/)
 - [Hand-Rolled vs Machine-Made Incense](/blog/hand-rolled-vs-machine-made/)
 - [History of Chinese Incense: Shang to Revival](/blog/history-of-chinese-incense/)
 - [How Agarwood Forms: Wound, Microbes, and 21 Aquilaria Species](/blog/agarwood-formation-and-species/)
