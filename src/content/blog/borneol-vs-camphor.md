@@ -24,7 +24,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## The Chemistry That Sets Them One Step Apart
+## The chemistry that sets them one step apart
 
 **Direct answer:** These are not two plants wearing one molecule — they are two different molecules separated by a single oxygen arrangement, and that small gap drives the smell, the melting behaviour, and the cold sensation.
 
@@ -34,7 +34,7 @@ This is the foundation every later distinction rests on. A buyer who grasps "alc
 
 ---
 
-## Where Each One Comes From
+## Where each one comes from
 
 **Direct answer:** Camphor belongs to a single tree — *Cinnamomum camphora*, the camphor laurel of southern China, Taiwan, Japan and Vietnam — while borneol comes from at least two unrelated plants and often from no plant at all.
 
@@ -63,7 +63,7 @@ The modern consequence is concrete: natural d-borneol remains a genuinely scarce
 
 ---
 
-## Why One Plant Makes Both, and Why Old Borneol Turns
+## Why one plant makes both, and why old borneol turns
 
 **Direct answer:** Two separate processes explain the blur — the laurel's own biochemistry builds borneol on the way to camphor, and stored borneol later oxidises back toward camphor — so biology and time both push the two names together.
 
@@ -73,7 +73,7 @@ The storage chain runs in the opposite direction, after harvest: borneol (a seco
 
 ---
 
-## The Scent at Close Range
+## The scent at close range
 
 **Direct answer:** Borneol reads minty, cooling and lightly woody; camphor reads sharper, more pungent, more medicinal. Both are bright top notes that slice through heavy woods and resins, but camphor is the one that takes over a room.
 
@@ -105,7 +105,7 @@ The table does the work of a definition. All four bind TRPM8, so all four feel c
 
 ---
 
-## The Safety Boundary
+## The safety boundary
 
 **Direct answer:** Both crystals are concentrated and neither is meant to be swallowed, but the stakes differ in a way a buyer should know — concentrated camphor must be kept away from children and pets, and borneol, milder on the nose, is still not a food.
 
@@ -129,7 +129,7 @@ The enantiomer point deserves a plain statement. Enantiomers are mirror-image mo
 
 ---
 
-## What a Certificate of Analysis Covers, and What It Cannot
+## What a certificate of analysis covers, and what it cannot
 
 **Direct answer:** A certificate of analysis describes the sample in the vial — identity, purity, isomer ratio, physical constants — and says nothing about where the material came from or how it was stored.
 
@@ -141,7 +141,7 @@ So read the two together and keep them separate in your head. The certificate an
 
 ---
 
-## A Grading Table for What the Tin Actually Holds
+## A grading table for what the tin actually holds
 
 **Direct answer:** Each name covers several distinct products, and sorting them by origin, nose and price is faster than any single sniff test.
 
@@ -157,7 +157,7 @@ The table's message is that "borneol" and "camphor" are umbrellas, not single pr
 
 ---
 
-## The Substitution Trap, in Plain Terms
+## The substitution trap, in plain terms
 
 **Direct answer:** The swap people actually fall for is not borneol-for-camphor — it is synthetic-for-natural inside each name, and it is the swap a label is least likely to admit.
 
@@ -188,7 +188,7 @@ The trade vocabulary adds a second layer. "Borneo camphor" and "Barus camphor" a
 
 ---
 
-## What Good Camphor Timber Looks Like
+## What good camphor timber looks like
 
 **Direct answer:** 樟木 is a wood purchase rather than a chemical one, and the qualities that matter are the ones that decide how much oil the board holds and how slowly it gives it up: heartwood over sapwood, tight grain, and thorough seasoning.
 
@@ -200,7 +200,7 @@ That gives a counter-intuitive boundary worth stating plainly: the board that sm
 
 ---
 
-## Reading a Crystal Before You Spend
+## Reading a crystal before you spend
 
 **Direct answer:** Four checks — colour, clarity, the nose at rest, and crush behaviour — separate a clean, well-made crystal from a swapped or degraded lot.
 
@@ -213,7 +213,7 @@ None of these checks costs anything, and together they catch most common swaps b
 
 ---
 
-## Five Questions Worth Asking a Supplier
+## Five questions worth asking a supplier
 
 **Direct answer:** Five questions — species and plant part, natural or synthetic, enantiomer, lot traceability, storage history — separate a supplier who knows the material from one who is repeating a label.
 
@@ -259,7 +259,7 @@ The two are not interchangeable hardware to hardware. Camphor's volatility and l
 
 ---
 
-## What the Burn Reveals That the Jar Does Not
+## What the burn reveals that the jar does not
 
 **Direct answer:** A cold sniff and a lit stick measure different things — camphor volatilises ahead of the ember and over-represents itself in the opening minute, while borneol arrives with the coal — so a blend that reads balanced in the jar can turn harsh or hollow once it burns.
 
@@ -291,7 +291,7 @@ In a stick or a 合香 paste the total aromatic load is spread across many ingre
 
 ---
 
-## How They Behave Beside Other Materials
+## How they behave beside other materials
 
 **Direct answer:** In a formula the two do different architectural work — borneol raises the brightness of the whole without occupying the foreground, while camphor inserts a hard edge that either cuts through a heavy base or fights it, depending on the dose.
 
@@ -305,7 +305,7 @@ That framing also explains why "opening" is not a mystical quality. It is the co
 
 ---
 
-## Traditional Use and Context
+## Traditional use and context
 
 **Direct answer:** Borneol is the classic cool top note of Chinese blended incense (合香) and appears in materia medica as 冰片; camphor is a fresh, cooling accent used sparingly, with a long-running non-incense job as an insect deterrent. Both are accents, not bases.
 
@@ -316,7 +316,7 @@ The documentary record separates the two more cleanly than the modern market doe
 
 ---
 
-## Modern Perfumery and the Cooling Trade
+## Modern perfumery and the cooling trade
 
 **Direct answer:** Both crystals feed a modern fragrance trade that prizes them as cooling agents, but camphor's loud medicinal profile limits it to trace roles while borneol, softer and woodier, gets dosed more generously.
 

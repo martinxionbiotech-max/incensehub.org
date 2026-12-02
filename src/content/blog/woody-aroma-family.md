@@ -30,7 +30,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## How the Family Holds Together
+## How the family holds together
 
 **Direct answer:** Timber hangs together not through a shared ingredient but through a shared *feel* — dry warmth with a crisp finish — and the nine constituents sit at different points along that feel.
 
@@ -56,7 +56,7 @@ Timber is the *foundation* family because its botanicals are long-lasting founda
 
 ---
 
-## The Three Bands, Explained
+## The three bands, explained
 
 **Direct answer:** The timber group is not one flat smell — it splits into milky, rich, and crisp bands, and knowing which band a botanical occupies predicts where it belongs in a mixture.
 
@@ -106,7 +106,7 @@ Cedar's crisp band hides its trap in the name: "cedar" spans at least two unrela
 
 ---
 
-## The Wider Timber Set
+## The wider timber set
 
 Beyond the three flagships, the rest of the group fills in around the edges:
 
@@ -134,7 +134,7 @@ The value of the band view is that it corrects a common assumption: a botanical'
 
 ---
 
-## How Timber Behaves on Heat
+## How timber behaves on heat
 
 **Direct answer:** Timber botanicals are built for slow release — the heavier ones smoulder long and quiet, while the cleaner ones brighten quickly and fade — so heat level, not just botanical choice, decides what you actually smell.
 
@@ -148,7 +148,7 @@ This is the practical payoff of the band model: a botanical's band predicts its 
 
 ---
 
-## Timber Through the Life of a Burn
+## Timber through the life of a burn
 
 **Direct answer:** The same timber smells different at the start, middle, and end of a session, because the light aromatics go first and the heavy ones linger — so "a timber scent" is really three scents in sequence.
 
@@ -160,7 +160,7 @@ The practical consequence for a collector: do not judge a timber on the first th
 
 ---
 
-## Picking a Timber Material for a Blend
+## Picking a timber material for a blend
 
 **Direct answer:** Choose a woody material by asking one question first — do you need it to lead, to support, or to bridge — because each band answers a different question and using the wrong band for the job is the most common blending error.
 
@@ -174,7 +174,7 @@ The error to avoid is reaching for the flagship when the blend only needs a floo
 
 ---
 
-## The Cedar Naming Trap
+## The cedar naming trap
 
 **Direct answer:** "Cedar" is the group's most slippery label — it points to at least two botanically unrelated groups — so two products both sold as cedar can sit far apart in scent, and price is no guide to which one you have.
 
@@ -186,7 +186,7 @@ For a buyer, the lesson is to ask what the label means, not just what it says. A
 
 ---
 
-## Timber in the Wider Family Map
+## Timber in the wider family map
 
 **Direct answer:** Timber is the foundation the other aroma families stand on — floral and citrus sit above it, resinous sits beside it — so understanding woody is the prerequisite for reading the rest of the ten-family map.
 
@@ -198,7 +198,7 @@ A practical rule falls out: you can omit a floral and still have a recognizable 
 
 ---
 
-## Buying and Storing Timber Materials
+## Buying and storing timber materials
 
 **Direct answer:** Timber botanicals reward the buyer who buys whole pieces rather than fine dust, and who stores them dry and dark — because both choices protect the slow, heavy aromatics that give the group its value.
 
@@ -219,7 +219,7 @@ Storage is simpler than most people fear: cool, dry, away from light and strong 
 
 ---
 
-## Timber in Classical Culture
+## Timber in classical culture
 
 **Direct answer:** Woods are not just a base in a formula — they are the moral and ritual centre of classical incense, valued for a slow, composed burn that the brighter families were never asked to provide.
 
@@ -231,7 +231,7 @@ For a modern reader, the practical takeaway is that the cultural weight of timbe
 
 ---
 
-## Choosing a Timber Material by Heat Source
+## Choosing a timber material by heat source
 
 **Direct answer:** Your heating method — open flame, charcoal, or electric — filters which woody materials will show their best side, so the same timber can read as ordinary or excellent depending on the setup.
 
@@ -245,7 +245,7 @@ The rule is simple: the more you paid for the material, the gentler the heat you
 
 ---
 
-## Why Timber Anchors a Mixture
+## Why timber anchors a mixture
 
 **Direct answer:** Timber botanicals are foundations — long-lasting, mild, and grounding — so they anchor a mixture and let clearer top accents (florals, citrus, spices) sit on top without clashing, which is why timbers are the foundation of classical Chinese incense.
 
@@ -261,7 +261,7 @@ The mechanism can be stated as a chain: a mixture needs an accent that evaporate
 
 ---
 
-## The Data Layer
+## The data layer
 
 **Direct answer:** The timber group is a `DefinedTerm` in [aroma.json](https://data.incensehub.org/datasets/aroma.json), with nine `memberIngredients`; each constituent's `aroma` frontmatter field carries the woody tag alongside its other families.
 
@@ -269,7 +269,7 @@ The canonical membership and the per-entry tags agree: the woody tag appears on 
 
 ---
 
-## Reading a Timber by What It Leaves Behind
+## Reading a timber by what it leaves behind
 
 **Direct answer:** Two timbers that smell alike on first light can separate sharply in the room's after-state — the ash, the lingering note, and how long the surfaces hold the scent — and those traces are a slower but more reliable fingerprint than the opening.
 
@@ -295,7 +295,7 @@ The matrix is a judgment aid, not a recipe. Its message is that substitution wor
 
 *Editorial judgment, not a verified fact.*
 
-## Matching a Timber to a Delivery Method
+## Matching a timber to a delivery method
 
 **Direct answer:** The way you heat a timber — stick, cone, charcoal, or electric — is not a neutral choice, because each method lands on a different part of the three-band spectrum and can flatter one botanical while burying another.
 
@@ -305,7 +305,7 @@ The practical rule that falls out: choose the heat source for the band you actua
 
 *Editorial judgment, not a verified fact.*
 
-## Why a Timber Smells Different on the Second Day
+## Why a timber smells different on the second day
 
 **Direct answer:** The same timber is not a stable object — it changes between the day you light it and the day after, because the lightest volatiles have already left the stick and only the heavier ones remain.
 
@@ -315,7 +315,7 @@ The practical read is a caution against false conclusions. If your cedar stopped
 
 *Editorial judgment, not a verified fact.*
 
-## Why a Timber Smells Different on the Second Day
+## Why a timber smells different on the second day
 
 **Direct answer:** The same timber is not a stable object — it changes between the day you light it and the day after, because the lightest volatiles have already left the stick and only the heavier ones remain.
 
@@ -325,7 +325,7 @@ The practical read is a caution against false conclusions. If your cedar stopped
 
 *Editorial judgment, not a verified fact.*
 
-## Reading Smoke Character as a Timber Clue
+## Reading smoke character as a timber clue
 
 **Direct answer:** The way a timber smokes — thin and fine versus thick and oily — is a secondary signal about its resin load, and a careful nose can read it as a rough map of where a material sits on the three bands.
 

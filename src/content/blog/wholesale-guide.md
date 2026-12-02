@@ -30,7 +30,7 @@ The scope here is the resale path — purchasing a maker's catalogue product in 
 
 ---
 
-## The Sequence, and Why It Is the Whole Method
+## The sequence, and why it is the whole method
 
 **Direct answer:** Each stage in this sequence produces the input the next stage needs. Skip one and the later stages run on assumptions — which is how buyers end up comparing quotes for products that are not the same product.
 
@@ -187,7 +187,7 @@ This is also where a certificate is least useful. A certificate describes a mome
 
 ---
 
-## What Survives a Second Order
+## What survives a second order
 
 **Direct answer:** Catalogues, booths, and market lists generate shortlists. What decides a reorder is narrower: the seller can name the species or resin in the carton, can explain how run-to-run variation is held inside a margin, and hands over a piece that meets the written brief.
 
@@ -195,7 +195,7 @@ Each of the three fails in a recognisable way. A seller who cannot name a specie
 
 ---
 
-## The Paperwork That Makes a Claim Enforceable
+## The paperwork that makes a claim enforceable
 
 **Direct answer:** An agreement is only as strong as the documents that record it. The purchase order, the commercial invoice, the packing list, the transport document, and the inspection standard each fix one thing that a conversation cannot.
 
@@ -217,7 +217,7 @@ One further clause earns its space: what happens when production is interrupted 
 
 ---
 
-## The Retail Arithmetic Behind a Bulk Decision
+## The retail arithmetic behind a bulk decision
 
 **Direct answer:** A wholesale order is a bet on how fast the stock will sell. Landed cost per unit and sell-through rate together decide whether the bet pays, and neither appears on a quotation.
 
@@ -229,7 +229,7 @@ There is a practical consequence for the specification. If a supplier can ship s
 
 ---
 
-## Writing Tolerances You Can Measure
+## Writing tolerances you can measure
 
 **Direct answer:** A specification becomes enforceable the moment each attribute is expressed as a number with a range. "Good quality" cannot be inspected; "diameter within a stated band, burn rate within a stated band" can.
 
@@ -261,7 +261,7 @@ Two limits are worth knowing in advance. First, an inspector samples a lot; they
 
 ---
 
-## Splitting an Order Across Two Suppliers
+## Splitting an order across two suppliers
 
 **Direct answer:** For any recurring line, qualify a second source before you need one. A single-supplier position is a single point of failure, and the cost of qualifying a backup is paid once while the cost of having none is paid in a panic.
 
@@ -278,7 +278,7 @@ What follows from this is a discipline about disclosure. Telling a supplier they
 
 ---
 
-## Red Flags in the Paperwork
+## Red flags in the paperwork
 
 **Direct answer:** Fraud and sloppiness leave traces in documents long before they show up in goods. A handful of inconsistencies are worth checking on every order, because each one is cheap to spot now and expensive to discover later.
 
@@ -295,7 +295,7 @@ None of these proves bad intent on its own. A trader may legitimately invoice th
 
 ---
 
-## Terms You Will Meet in a Chinese Supply Conversation
+## Terms you will meet in a Chinese supply conversation
 
 **Direct answer:** Most negotiation happens in a working vocabulary that never appears on an English quotation. Recognising the terms keeps you inside the conversation instead of waiting for a translation of it.
 
@@ -333,7 +333,7 @@ Inspection is not an insult to the supplier. A supplier who resists a pre-shipme
 
 ---
 
-## What the Quote Does Not Say
+## What the quote does not say
 
 **Direct answer:** A quotation describes a price and a product; it is silent on rejection rates, substitution risk, and the supplier's capacity when their other customers order at the same time.
 
@@ -346,7 +346,7 @@ Neither gap is dishonest by itself. They sit outside the scope of a price, and a
 
 ---
 
-## Two Beliefs Worth Retiring, and One Boundary
+## Two beliefs worth retiring, and one boundary
 
 **Direct answer:** Buyers lose money on two ideas more than on any freight charge: that a low number is a saving, and that paper substitutes for observation. A third idea is worth keeping in view — natural stock is the least predictable input in the process, so steadiness has to be produced, not assumed.
 

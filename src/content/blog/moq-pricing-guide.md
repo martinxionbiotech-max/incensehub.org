@@ -26,7 +26,7 @@ This page explains why the quotation model exists, what a well-built quote conta
 - Two quotes cannot be compared until they are normalized to the same delivery term, the same packaging, and the same validity window.
 - "On request" is honest when the inputs really do move the number. It becomes evasion only when the supplier will not name the drivers after a real brief.
 
-## Why the Industry Quotes Per Inquiry
+## Why the industry quotes per inquiry
 
 **Direct answer:** In contract manufacturing the object being sold usually comes into existence after the buyer specifies it, so there is no single configuration for a published number to describe.
 
@@ -36,7 +36,7 @@ The chain is short enough to state in one line: brief → specification → mate
 
 There is a second reason, less flattering to the industry. Botanical materials move. A resin that was available last quarter may be short this quarter, and a price printed six months ago would be a promise the supplier cannot keep. Quotation lets the number track the market instead of drifting away from it.
 
-## What a Quote Should Contain
+## What a quote should contain
 
 **Direct answer:** A usable quote reads like a short specification with prices attached, not like a single figure on a line; if a section is absent, that absence is a question to ask before you compare anything.
 
@@ -69,7 +69,7 @@ Ten lines is not bureaucracy. Each one corresponds to a cost that has to land so
 
 The table is a diagnostic, not a rule. Its value is that it forces a specific answer to "why is this figure what it is," and that answer is worth more than any number you might memorize. *Editorial judgment, not a verified fact.*
 
-## Backing the Setup Cost Out of Two Quotes
+## Backing the setup cost out of two quotes
 
 **Direct answer:** If a supplier will price the same specification at two different quantities, the pair of numbers reveals how much of the cost is fixed and how much scales — which is the single most useful thing a buyer can learn before negotiating.
 
@@ -79,7 +79,7 @@ What you do with that reading depends on which component dominates. If the fixed
 
 Two cautions keep this honest. The comparison only holds if both quotes describe the same specification; a "larger quantity" quote that quietly drops a grade is not a data point. And many suppliers price in steps tied to how they buy material — a full roll, a full drum, a full pallet — so the curve is a staircase rather than a smooth line. The staircase itself is information: it tells you which lot sizes the factory actually buys in.
 
-## Three Different Floors Under an Order
+## Three different floors under an order
 
 **Direct answer:** MOQ, practical minimum, and freight minimum are separate thresholds, and the highest of the three is the real entry point for a buyer.
 
@@ -89,7 +89,7 @@ Put them in sequence and the consequence is plain: a factory quoting a low MOQ �
 
 A related trap sits on the other side. A supplier may hold a low MOQ per scent while requiring a much larger total order across the shipment. Per-SKU minimum and per-order minimum are different commitments, and they are worth separating in writing.
 
-## Comparing Quotes Written on Different Terms
+## Comparing quotes written on different terms
 
 **Direct answer:** An EXW quote is not cheaper than a DDP quote; it is a smaller quote, and the missing legs have to be added before the two can be placed side by side.
 
@@ -104,7 +104,7 @@ Each Incoterm hands a different set of obligations to a different party. Start f
 
 The practical move is dull and effective: convert every quote to the same term before comparing, using the freight and duty estimates your forwarder gives you. A quote that cannot be converted because the supplier will not name the place is not a quote you can rank.
 
-## Where Quotes Break Down
+## Where quotes break down
 
 **Direct answer:** Most pricing disputes are not disagreements about money; they are specifications that were never pinned down, surfacing later as a change order.
 
@@ -118,7 +118,7 @@ The fourth is expiry. A number quoted against last season's material market is a
 
 The fifth is currency and payment structure. A price quoted in one currency and settled in another carries a conversion exposure that neither party controls, and a deposit-heavy schedule shifts financing cost onto the buyer. Both change the effective price without changing the quoted one.
 
-## Briefing a Supplier So the Number Is Real
+## Briefing a supplier so the number is real
 
 **Direct answer:** Supply five things — product, quantity, packaging, destination, and any hard specification — and the reply becomes a quote rather than an opening bid.
 
@@ -130,7 +130,7 @@ The fifth is currency and payment structure. A price quoted in one currency and 
 
 The [quote request](/request-a-quote/) page carries the full field list. A brief that answers those five questions in three sentences will out-perform a page of prose every time.
 
-## The Author's Position
+## The author's position
 
 **Position:** "What is your price?" is the weakest opening in this trade, and a buyer who leads with it advertises that they have not yet decided what they are buying.
 

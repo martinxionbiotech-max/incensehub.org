@@ -18,7 +18,7 @@ author: "IncenseHub Editorial Team"
 
 The trait that defines a 宣德炉 is its patina, not its ornament. Period examples survive in tiny numbers and are mostly held in museums; nearly everything sold under the name is a later copy — some Qing, some modern — and a slice of those copies are themselves old enough to interest collectors.
 
-## Why the Form Turned Heads
+## Why the form turned heads
 
 **Direct answer:** The Xuande censer moved Chinese incense hardware away from sculptural, theatrical burners toward a restrained ideal built on proportion, metal quality, and surface — the yardstick every later censer was measured against.
 
@@ -30,7 +30,7 @@ Set the 宣德炉 beside the earlier 博山炉 (Boshan censer) and the contrast 
 
 皮壳 translates loosely as "skin" or "shell," and the image is exact. Fresh bronze is bright and metallic; given years of air, handling, and occasionally incense smoke, the surface darkens and drifts through a range of named colours. Collectors read that skin the way a reader reads a page: it records where the piece has lived and how it has been kept. Two censers cast from the same design become distinct objects the moment their patinas take different paths.
 
-## How a Patina Builds Up
+## How a patina builds up
 
 **Direct answer:** A patina is grown, not painted on — bare bronze meets air and moisture → a thin, patchy oxidation layer appears → handling and smoke add further change → the colour deepens unevenly across the piece → that layered unevenness becomes the signature of real age.
 
@@ -75,7 +75,7 @@ The table makes one point: value is not a two-way switch between "real" and "fak
 
 To get a uniform fake patina, a forger works in one pass: chemical bath or wax applied → the coating sits on the surface without biting in → raised and recessed areas read the same flat tone → no layered depth develops → the sameness gives the fake away rather than hiding it.
 
-## Reading Wear, Not Just Colour
+## Reading wear, not just colour
 
 **Direct answer:** The distribution of wear is as revealing as the patina's hue — genuine handling rubs the places a hand actually touches, and that selective polish is something a chemical bath cannot reproduce.
 
@@ -87,7 +87,7 @@ A forger can fake a colour with a single dip, but faking the pattern of human co
 
 The paradox of this object is that its most prized feature, the patina, is built by ordinary use. Burning incense in it — with a proper ash bed and ventilation — and handling it naturally over years adds exactly the kind of uneven surface change that collectors read as honest age. A piece locked in a display case and polished to a shine is, in a real sense, being prevented from becoming what it is supposed to be. Treat a genuine old censer with care, but treat it as a censer. This is a judgment call about stewardship, not a proven provenance fact.
 
-## The Author's View
+## The author's view
 
 **Direct answer:** The Xuande censer teaches the same discipline as 奇楠 agarwood — once an object becomes a legendary collectible, the market fills with copies, and the honest move is to judge what is in front of you rather than the name.
 

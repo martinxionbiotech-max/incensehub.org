@@ -73,7 +73,7 @@ On the fifth line I take the firmest position on the page: "never leave it unatt
 
 ---
 
-## When the Same Stick Becomes a Different Risk
+## When the same stick becomes a different risk
 
 **Direct answer:** A stick that is harmless in a large aired living room becomes a real exposure in a small sealed bedroom or an hours-long session — the room and the duration are the multipliers, not the incense.
 
@@ -98,7 +98,7 @@ The lesson sits in the middle two rows being identical. The difference between a
 
 ---
 
-## Reading a Holder Before You Trust It
+## Reading a holder before you trust it
 
 **Direct answer:** Three visible checks — the mass and material of the holder, the fit of the stick socket or dish, and the size of the ash catcher — expose most fire risks before a single match is struck.
 

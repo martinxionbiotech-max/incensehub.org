@@ -27,7 +27,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## The Notes That Hold a Practice Together
+## The notes that hold a practice together
 
 **Direct answer:** Three materials do the job for almost everyone — sandalwood, frankincense, and cedar — because all three stay out of the way. A practice does not need an interesting scent; it needs an unremarkable one that does not change.
 
@@ -41,7 +41,7 @@ The full range, including the materials worth avoiding in a still room, is mappe
 
 ---
 
-## Matching Scent to Practice Style
+## Matching scent to practice style
 
 **Direct answer:** Pace decides the pair. Slow, held postures tolerate a warmer and slightly heavier note; faster movement and deliberate breathing want something lighter and much lower in smoke.
 
@@ -79,7 +79,7 @@ Follow the sequence: dense material smoulders → smoke and fine particles enter
 
 ---
 
-## Where to Put It in a Room With a Mat
+## Where to put it in a room with a mat
 
 **Direct answer:** Placement is geometry, not decoration. The stick belongs off to one side, slightly behind the line of sight, at a height where the plume rises past you rather than through the space you are breathing.
 
@@ -89,7 +89,7 @@ A floor-level holder looks elegant in photographs and behaves badly in practice:
 
 ---
 
-## A Small Kit for a Home Practice
+## A small kit for a home practice
 
 **Direct answer:** Four items are enough: a holder that cannot tip, a way to put the stick out, a heatproof surface under it, and a supply small enough to stay fresh.
 
@@ -99,7 +99,7 @@ What the kit should not include is anything that needs arranging. A practice tha
 
 ---
 
-## When the Room Already Smells of Something Else
+## When the room already smells of something else
 
 **Direct answer:** Incense does not replace an existing smell; it layers on top of one. A practice room that still carries last night's cooking will read as two smells fighting, and the fix is air, not a stronger stick.
 
@@ -109,7 +109,7 @@ The same logic applies to the things stored in the room. Mats, blankets, and cus
 
 ---
 
-## How Air Flow Changes the Choice
+## How air flow changes the choice
 
 **Direct answer:** The amount of air moving through the room should shape both the note and the format more than the practice style does.
 
@@ -117,7 +117,7 @@ A sealed room and an open-window room are effectively two different setups, and 
 
 ---
 
-## A Decision Table for the Practice Room
+## A decision table for the practice room
 
 **Direct answer:** Choosing a practice incense is a three-way decision — scent character, smoke level, and burn length — and the table lays out how the pieces fit.
 
@@ -166,7 +166,7 @@ The word gets borrowed a lot, and the borrowing is where the category overreache
 
 ---
 
-## The Author's Take
+## The author's take
 
 **Position:** In a room built for attention, "quiet and dependable" beats "interesting", and the category's real problem is overclaiming rather than dull material.
 
@@ -215,7 +215,7 @@ A few minutes before. Lighting early lets the first sharp flare pass and the roo
 
 Not a different material, but different priorities. A still practice can carry a slightly warmer, heavier wood because the room is not being actively breathed through. Once the breathing becomes deliberate, air quality moves to the top of the list → the same wood in a thinner format is the simplest fix. The general rule: the harder you breathe, the less you want burning.
 
-## How to Test a Practice Incense Before You Commit
+## How to test a practice incense before you commit
 
 **Direct answer:** Do not judge a practice scent from the open box — burn a single stick in the real room at the real time and watch three things before you buy more.
 
@@ -249,7 +249,7 @@ In practice, this is the same discipline as the earlier trade-off: treat note, s
 
 ---
 
-## A Quick Check on Note, Smoke, and Room
+## A quick check on note, smoke, and room
 
 **Direct answer:** Before you light anything, read the three variables in order — note, smoke, room — and the setup usually sorts itself out.
 

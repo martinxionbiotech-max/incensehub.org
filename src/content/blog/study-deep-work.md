@@ -35,7 +35,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## What the Stick Is Actually Doing in the Room
+## What the stick is actually doing in the room
 
 A stick of incense does three things at once, and only one of them is aromatic. It releases volatile molecules that the nose reads as a scent; it produces a visible thread of smoke that marks time; and it creates a small ritual frame around whatever you are doing. The first is chemistry, the second is a clock, the third is psychology of the ordinary kind — the same reason people sharpen pencils before writing.
 
@@ -58,7 +58,7 @@ People describe the first as "clear" and the second as "enveloping," and those w
 
 The practical shortlist that follows: citrus for the sharpest lift (see [citrus incense](/blog/citrus-incense/)), frankincense for a resinous middle ground that reads clean rather than sweet (see [frankincense](/blog/frankincense-incense/)), and cedar when you want a scent so quiet it barely counts as one. Deep agarwood and heavy white florals belong to the evening, not the desk.
 
-## Matching Scent to the Shape of the Task
+## Matching scent to the shape of the task
 
 Not every work block has the same shape. A sprint at a blank page is different from an afternoon of reading, and the scent should match the shape rather than the clock.
 
@@ -86,7 +86,7 @@ Two common formats make the arithmetic easy. A thin coreless stick usually runs 
 
 What the burn cannot do is tell you whether the block was any good. It closes a window; it does not grade what happened inside. Treating the extinction as proof of productive work is the first step back toward the claims this page refuses to make.
 
-## Three Ways the Ritual Fails
+## Three ways the ritual fails
 
 **It becomes a decoration.** If the stick is lit whenever the desk is occupied, it stops marking anything. The signal only works if it is reserved for work blocks and withheld from browsing.
 
@@ -107,7 +107,7 @@ A workable pattern:
 
 The low-smoke options — a heated resin piece, a covered burner, a well-cured stick with a clean binder — reduce the particle load without removing the ritual. For a desk in a shared space, that difference is often what makes the habit tolerable to the people around you.
 
-## What to Check on the Stick Itself
+## What to check on the stick itself
 
 The scent list is the easy part. The physical object decides whether the ritual is repeatable.
 
@@ -122,7 +122,7 @@ The scent list is the easy part. The physical object decides whether the ritual 
 
 None of these require laboratory equipment. A sample pack, a match, and ten minutes tell you most of what the label will not.
 
-## The Claim Boundary
+## The claim boundary
 
 The phrase "incense for focus" is a search term, not a finding. It describes a category of product people buy for a purpose, in the same way "running shoes" describes shoes. It does not describe a demonstrated effect on attention.
 

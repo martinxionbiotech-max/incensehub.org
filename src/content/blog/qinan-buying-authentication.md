@@ -28,7 +28,7 @@ author: "IncenseHub Editorial Team"
 - **Weak checks:** density, colour, and a loud cold smell can all be manufactured.
 - **Stronger path:** species-and-grade answers from an accountable seller, aroma under gentle heat, batch-linked papers, and lab work when the sum warrants it.
 
-## The Price Gap Explains the Fakes
+## The price gap explains the fakes
 
 **Direct answer:** Counterfeiting follows margin, and this grade offers one of the widest margins in the aromatic trade — a substitute that costs little, sold at a price reserved for the rarest grade.
 
@@ -36,13 +36,13 @@ The arithmetic is simple. A forger needs cheap wood, a treatment that imitates w
 
 The bands, roughly and in RMB per gram: herb-grade chips at 0.4–1.4; usable burning wood anywhere from tens to thousands depending on grade and origin; 奇楠 around 3,000–8,000; the top white material above 16,000. Directional figures drift with year and source, but the spacing between the bands is stable. A bead carrying the name at a herb-grade figure is not a find — it is a category mistake, and the mistake is the warning.
 
-## Three Questions, Asked in This Order
+## Three questions, asked in this order
 
 **Direct answer:** Ask the seller to name species, origin, and grade first; smell the piece warmed second; compare price to grade last — each step is cheaper than the one after it and filters cases the later steps would otherwise have to catch.
 
 Put the first question in plain words: which *Aquilaria* species is this, where did it come from, and is the seller calling it 沉水 or 奇楠? A merchant who cannot answer all three has failed the cheapest filter available, and the failure costs nothing to discover. Then comes the sensory question: how does it behave under gentle warmth, as opposed to flame? A flat, cosmetic, or charred answer points to a surface treatment, while a layered and shifting answer is at least consistent with the grade. The third is arithmetic, and it comes last because it only works as a backstop once the first two have narrowed the field.
 
-## Why the Familiar Tests Fail
+## Why the familiar tests fail
 
 **Direct answer:** The sink test, the colour check, and the cold-aroma check each measure something a forger can add to cheap wood, while none measures the resin distribution that makes the grade what it is.
 
@@ -52,7 +52,7 @@ Colour fails for a similar reason. Dye can place any of the traditional colour n
 
 Cold aroma is the subtlest failure. Genuine material can smell at room temperature because aromatic material sits throughout the fibre → the cold scent is soft, layered, and slow to open. A surface fragrance is already fully "on" when the jar is opened → it reads loud and one-note → strength, not quality, is what the buyer notices. The two can both be fragrant cold, so the check has to read the *shape* of the smell, not its volume.
 
-## The Limits of a Visual Check
+## The limits of a visual check
 
 **Direct answer:** A camera records surfaces. Species, resin load, and whether the aroma is natural are not surface properties, so no photograph or in-person glance can settle them.
 
@@ -60,7 +60,7 @@ The gap is categorical. Eyes receive colour, texture, and shape; the defining pr
 
 What follows is awkward for anyone who prefers to buy on appearance. At these prices, buying on appearance alone is structurally exposed, because every visible property can be imitated while the decisive ones stay invisible. A clean photograph is not evidence of authenticity; it is evidence that the seller owns a camera.
 
-## Documents That Attach to an Object
+## Documents that attach to an object
 
 **Direct answer:** Paper only helps when it is tied to the object in front of you: a written species claim, a test report that names the batch, and CITES-level paperwork for a genus whose trade is regulated.
 
@@ -68,7 +68,7 @@ Start with the species statement. A written *Aquilaria* claim converts a spoken 
 
 The hierarchy scales with value. The arithmetic belongs at the front of the queue because asking costs nothing. Documented seller accountability comes second because it converts claims into records. Laboratory testing comes last, where the sum at stake makes the cost rational. Each layer covers a failure the previous one leaves open.
 
-## The Budget Fork
+## The budget fork
 
 **Direct answer:** A limited budget presents two honest options — good 沉水-grade ordinary agarwood, or a "cheap 奇楠" that is almost certainly treated wood — and confusing them is the most expensive mistake in the market.
 
@@ -94,7 +94,7 @@ The conversation and the warm sniff therefore precede the arithmetic, not the ot
 
 *Editorial judgment, not a documented fact.*
 
-## A Field Sequence for the Seller's Table
+## A field sequence for the seller's table
 
 **Direct answer:** Run the checks in a fixed order — seller answers, gentle heat, structure, paperwork, price — and let each step decide whether the next one is worth doing.
 
@@ -102,7 +102,7 @@ Begin with the questions. Put three requests to the seller: a species name, a pl
 
 Then handle the material. Saturated wood is softer than ordinary agarwood, and a thin shaving may curl rather than snap; the grain should look fine and interwoven rather than open and uniform. These are consistency signals, not proof, because a surface treatment can soften and scent a cheap core. Ask for paperwork next, and check that the report names your batch. Finally, compare price to claim. A piece that clears every earlier step and then carries a bargain price has not passed; it has contradicted itself at the last gate.
 
-## The Colour Names, Held Loosely
+## The colour names, held loosely
 
 **Direct answer:** 奇楠 is traditionally described in five colours — white, green, purple, yellow, and black — and the names are useful for conversation but unreliable as a ranking, because sources disagree on whether some are separate grades or stages of one material.
 
@@ -116,7 +116,7 @@ Then handle the material. Saturated wood is softer than ordinary agarwood, and a
 
 This ladder is traditional belief, not a settled classification, and colour is the easiest property for a forger to add. Use the names to understand what a seller is claiming, then verify the claim through species, warmth, and paperwork. A colour name belongs to description, not to proof.
 
-## What a Lab Can and Cannot Decide
+## What a lab can and cannot decide
 
 **Direct answer:** A laboratory can identify the wood and measure its resin load, but "奇楠" is a market grade with sensory and traditional criteria, so a report supports a claim rather than awarding the title.
 
@@ -131,7 +131,7 @@ Sort the evidence by what it actually covers. Species identification — through
 
 That table is the reason a single document never settles a purchase. Each row covers one link; the chain is what carries weight. A laboratory report that names your batch and confirms species is strong evidence. A certificate that simply repeats the word 奇楠 is a description of a test someone once ran, not a verdict on the object in your hand.
 
-## Terms Worth Settling Before Payment
+## Terms worth settling before payment
 
 **Direct answer:** The most protective authentication step costs nothing and happens before money moves: put the species, grade, batch, and remedy in writing, so a later dispute has something to stand on.
 
@@ -139,7 +139,7 @@ Once a description is written down, it stops being a conversation and becomes a 
 
 Settle the remedy as well. If an independent test contradicts the stated species or grade, what happens? A return right, a refund, or a credit is worth more than any assurance offered verbally. Payment method matters for the same reason: a channel with recourse gives the terms teeth. None of this verifies the wood by itself; it changes the consequences of being wrong, which is often the difference between a recoverable mistake and a loss.
 
-## Samples, Seals, and the Substitution Problem
+## Samples, seals, and the substitution problem
 
 **Direct answer:** When the piece is too far away to handle, the sample is the only part of the transaction you can actually test — so it has to come from the lot you are buying and be preserved well enough to compare later.
 

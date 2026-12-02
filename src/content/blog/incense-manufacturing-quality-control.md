@@ -30,7 +30,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## The Real Subject Is Variance, Not the Average Stick
+## The real subject is variance, not the average stick
 
 **Direct answer:** A batch can post a respectable average burn time and still be unsellable, because the customer does not buy the average — they buy one stick at a time. Quality control exists to keep the spread narrow, not to make the mean look good.
 
@@ -134,7 +134,7 @@ The useful framing is a band, not a target: too loose fails by burning hot and f
 
 ---
 
-## Hand-Rolled and Extruded Batches Fail Differently
+## Hand-Rolled and extruded batches fail differently
 
 **Direct answer:** The two production routes concentrate their error in different places, so a control plan written for one is half-blind on the other. Hand-rolling fails through operator variation; extrusion fails through machine drift and die wear.
 
@@ -196,7 +196,7 @@ One more reading matters here: the shape of the burn, not just its duration. A s
 
 ---
 
-## Storage, Shipping, and the Second Life of a Batch
+## Storage, shipping, and the second life of a batch
 
 **Direct answer:** A batch that leaves the factory in specification can arrive out of specification, because incense keeps exchanging moisture with its surroundings long after the last inspection. Storage and shipping are part of the control system, not an afterthought to it.
 
@@ -217,7 +217,7 @@ What a reader can ask about:
 
 ---
 
-## Batch Records, Retention Samples, and Traceability
+## Batch records, retention samples, and traceability
 
 **Direct answer:** A batch record is the difference between a claim and a fact. It lets a maker trace a finished carton back to the material lots, the forming run, and the drying conditions that produced it — and it lets a reader see whether the maker thinks in batches at all.
 
@@ -284,7 +284,7 @@ The sequence is deliberately front-loaded with questions and back-loaded with te
 
 ---
 
-## What a Reader Can Measure Without a Laboratory
+## What a reader can measure without a laboratory
 
 **Direct answer:** Four checks need nothing more than a kitchen scale, a ruler, a lighter, and a clock: weight consistency, dimensional consistency, burn time, and ash behaviour. A fifth — a blind scent comparison — needs only a second person.
 
@@ -302,7 +302,7 @@ The sequence is deliberately front-loaded with questions and back-loaded with te
 
 ---
 
-## Reading a Specification Sheet Line by Line
+## Reading a specification sheet line by line
 
 **Direct answer:** A specification is only useful when each line carries a value, a test method, and a sampling rule. Most one-page specs carry values and nothing else, which makes them unenforceable.
 
@@ -321,7 +321,7 @@ Read the weak column and notice that none of it is dishonest. Each weak version 
 
 ---
 
-## Format Changes the Control Problem
+## Format changes the control problem
 
 **Direct answer:** Sticks, cones, coils, and loose powder fail in different ways, so a control plan copied from one format to another misses the defects that matter.
 
@@ -389,7 +389,7 @@ What the four have in common is that none of them is solved by asking "is this g
 
 ---
 
-## The Author's View
+## The author's view
 
 **Position:** In incense, consistency *is* the product. The reader who learns to distinguish "a good batch" from "a good maker" has understood the entire commercial problem.
 
@@ -436,7 +436,7 @@ Yes, within limits. A kitchen scale, a ruler, a lighter, and a clock let you com
 
 ---
 
-## Terms Used on This Page
+## Terms used on this page
 
 **Direct answer:** Six terms carry most of the technical weight in this discussion, and each has a precise meaning that is looser in everyday use.
 

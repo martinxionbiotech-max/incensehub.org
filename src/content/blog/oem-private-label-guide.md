@@ -30,7 +30,7 @@ The two labels name two separate contracts, not two grades of quality. The openi
 
 ---
 
-## Two Contracts, One Supply Chain
+## Two contracts, one supply chain
 
 The two terms get swapped so often that they blur into a single fuzzy idea of "having something manufactured." In reality they sit at opposite ends of a spectrum of *who does the inventing*.
 
@@ -44,7 +44,7 @@ The crisp dividing line: **if the product would still exist had you never appear
 
 ---
 
-## Matching the Route to the Gap You Carry
+## Matching the route to the gap you carry
 
 The route is not picked by taste. It is picked by the shape of the distance between what you hold and what you mean to sell.
 
@@ -79,7 +79,7 @@ The causal chain that powers the whole pipeline runs like this: **a loosely writ
 
 ---
 
-## The Difference Between a Sample and a Production Sample
+## The difference between a sample and a production sample
 
 **Direct answer:** A development sample proves the formula can work; a production sample proves the factory can repeat it at volume — and only the second one predicts the batch you will actually receive.
 
@@ -89,7 +89,7 @@ For the buyer, the lesson is a mechanism chain: **trusting the bench sample → 
 
 ---
 
-## Why a Vague Brief Produces a Vague Quote
+## Why a vague brief produces a vague quote
 
 **Direct answer:** A quotation is only ever as precise as the brief behind it, because each pricing input — material, format, quantity, packaging, and any required specification — is a variable the factory has to fill in when you leave it blank.
 
@@ -99,7 +99,7 @@ What follows: **your edge in OEM is precision, not the unit cost — describe th
 
 ---
 
-## What a Manufacturer Needs in the Brief
+## What a manufacturer needs in the brief
 
 **Direct answer:** A working brief names five items — scent direction, shape, order volume, boxing, and any specification — and a brief that omits any of them yields a guess instead of a plan.
 
@@ -111,7 +111,7 @@ What follows: **your edge in OEM is precision, not the unit cost — describe th
 
 ---
 
-## The Questions to Get in Writing
+## The questions to get in writing
 
 **Direct answer:** Before committing to a custom manufacturer, obtain written answers to five questions — recipe ownership, your product's MOQ and lead time, paperwork, the sampling process, and packaging-die ownership — because every one of them is a contract term, never a default.
 
@@ -163,7 +163,7 @@ The mechanism behind a "cheap" headline runs like this: **a low unit price → d
 
 ---
 
-## Red Flags That Should End a Conversation
+## Red flags that should end a conversation
 
 **Direct answer:** Certain answers, heard early, predict trouble downstream — an unwillingness to be identified, a refusal to break the quote into line items, and a formula-ownership clause the supplier will not put in writing.
 
@@ -182,7 +182,7 @@ The mechanism behind the last row is the most expensive one: **a formula held by
 
 ---
 
-## Scaling the Sample into a Real Order
+## Scaling the sample into a real order
 
 **Direct answer:** A sample you love is only the first checkpoint; the real test is whether the factory reproduces it across a full production run, and that gap is bridged by a trial order with a retained reference.
 
@@ -194,7 +194,7 @@ What this means in practice: a buyer who skips the trial order is betting the fu
 
 ---
 
-## The Author's Take
+## The author's take
 
 **Position:** In OEM the thing you really pay for is the brief, not the incense — write it badly and you purchase an education in iteration costs instead of a better product.
 
@@ -237,7 +237,7 @@ Get it in writing: who owns the packaging dies, plates, and moulds, and what hap
 
 ---
 
-## Running the Relationship After You Sign
+## Running the relationship after you sign
 
 **Direct answer:** Signing is the midpoint, not the finish — the project that stays on schedule is the one where the buyer and factory agree up front on a single point of contact, a change process, and a version number for the specification.
 

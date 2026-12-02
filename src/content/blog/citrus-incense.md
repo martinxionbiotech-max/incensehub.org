@@ -27,7 +27,7 @@ Citrus is a cluster of opening notes rather than one substance. 陈皮 (chénpí
 
 ---
 
-## The Family, Not the Fruit
+## The family, not the fruit
 
 **Direct answer:** "Citrus" on a scent list is a category, and its members differ enough that swapping one for another changes the entire opening of a blend.
 
@@ -46,7 +46,7 @@ The shared trait is brightness — a clean lift rather than a weight. That quali
 
 ---
 
-## The Volatility Clock
+## The volatility clock
 
 **Direct answer:** Citrus oil is built from small, lightly bound molecules — limonene above all — and small molecules leave a warm surface in a hurry, which puts a short clock on the note.
 
@@ -88,7 +88,7 @@ There is a useful physical tell. A real citrus oil fades in a curve — strong, 
 
 ---
 
-## Why the Base Does the Work
+## Why the base does the work
 
 **Direct answer:** Citrus supplies the opening; the base supplies the session. Sandalwood, cedar, frankincense, and other woods or resins carry the burn after the top has gone.
 
@@ -107,7 +107,7 @@ The pairing logic explains why citrus and frankincense sit near each other on th
 
 ---
 
-## Four Blend Scenarios, and What Each One Risks
+## Four blend scenarios, and what each one risks
 
 **Direct answer:** The same citrus material behaves differently depending on the job the blend is doing, and each job carries its own predictable failure.
 
@@ -122,7 +122,7 @@ The table is a diagnostic, not a recipe. When a citrus stick disappoints, the ca
 
 ---
 
-## What Citrus Cannot Do
+## What citrus cannot do
 
 **Direct answer:** Citrus cannot carry a long burn, cannot substitute for a resin, and cannot rescue a poor base — three limits that follow from the same volatility.
 
@@ -130,7 +130,7 @@ A citrus note has no staying power of its own, so a stick built mostly from citr
 
 Knowing the limits is useful in the other direction too. Because citrus cannot do those jobs, a blend that seems to achieve them is telling you something about its construction. Either the base is doing more work than the label admits, or a fixative is holding a note that would otherwise be gone.
 
-## Where Citrus Sits Against Its Neighbours
+## Where citrus sits against its neighbours
 
 **Direct answer:** Citrus occupies the bright, quick end of the scent map, and its closest neighbours are bright in different ways — which is what makes substitution between them risky.
 
@@ -156,7 +156,7 @@ The term also exposes a common muddle. Neroli comes from bitter-orange blossom, 
 
 ---
 
-## Reading a Burn, Start to Finish
+## Reading a burn, start to finish
 
 **Direct answer:** A citrus blend follows a predictable arc, and knowing the arc is how you tell a well-built stick from a masked one.
 
@@ -176,7 +176,7 @@ One more misreading is worth naming: 陈皮 is not simply "old orange peel" in t
 
 ---
 
-## The Author's Take
+## The author's take
 
 **Position (editorial):** Citrus is underrated precisely because it is short-lived. The brevity is the design constraint that makes a good citrus blend interesting.
 
@@ -188,7 +188,7 @@ One more misreading is worth naming: 陈皮 is not simply "old orange peel" in t
 
 ---
 
-## A Short Buying Checklist
+## A short buying checklist
 
 **Direct answer:** Four questions cover most of what a buyer can actually learn before lighting a stick.
 

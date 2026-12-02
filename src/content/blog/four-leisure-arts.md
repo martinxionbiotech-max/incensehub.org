@@ -42,7 +42,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## Four Practices, Four Senses
+## Four practices, four senses
 
 **Direct answer:** The four arts are organised by sense, and each one gives a different channel a disciplined outlet.
 
@@ -57,7 +57,7 @@ The mapping is the skeleton of the idea. Incense asks the nose to separate notes
 
 That is why the four are presented together rather than as four separate hobbies. A person who smells one stick carefully learns more about incense than a person who owns fifty and burns them in the background. The set makes the same wager four times: perception improves when it is practised on purpose.
 
-## The Line and Its Condition
+## The line and its condition
 
 **Direct answer:** The canonical sentence names the four arts and immediately sets a limit on them, and the limit is the part that carries the argument.
 
@@ -67,7 +67,7 @@ The pivot is 闲. English "leisure" suggests spare time or idleness; the Song wo
 
 This is where the modern pitch runs into trouble. Incense sold as a focus tool for work reverses the original frame: the stick becomes an instrument of productivity, while the Song line places it among things that exist for their own sake. A stick can do both jobs in one life, but the two claims point in opposite directions, and merging them quietly changes what the source said. *Editorial reading, not a verified fact.*
 
-## The Method That Makes the Argument Physical
+## The method that makes the argument physical
 
 **Direct answer:** 隔火焚香 — warming incense over buried heat — turns the set's argument about restraint into a procedure you can watch.
 
@@ -108,7 +108,7 @@ The structural difference explains the rest. An art that shares the load with th
 
 Incense belongs only to the first list. Smelling is not a contest you can win, and the four-arts frame treats that as a feature rather than a gap. The moment someone asks which grade of incense appreciation you have reached, the second list's logic has crept in.
 
-## What the Set Does Not Require
+## What the set does not require
 
 **Direct answer:** It does not require four complete kits, a syllabus, or a rank, and treating it that way produces exactly the burden the source warns against.
 
@@ -118,7 +118,7 @@ Each misreading shares a shape: it converts a practice of attention into a syste
 
 None of this means the arts were austere. The common misconception is that leisure must be either idleness or luxury; the source proposes a third thing, a disciplined pleasure cheap enough that it does not weigh on a household. In practice the practice can live in one room with one object, and the discipline sits in the noticing rather than in the kit.
 
-## A Modern Reading That Keeps the Point
+## A modern reading that keeps the point
 
 **Direct answer:** Pick one practice, keep the session short enough to notice, and let attention be the only output.
 

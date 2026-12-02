@@ -30,7 +30,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## Wood With Resin Inside, Versus Resin Alone
+## Wood with resin inside, versus resin alone
 
 **Direct answer:** Agarwood keeps its aroma inside a woody matrix that cannot be separated by hand; frankincense has no matrix at all — the whole droplet is aromatic material. That difference predicts the grading, the packaging, and the frauds.
 
@@ -70,7 +70,7 @@ Frankincense is more linear. A tear on heat gives lemon, resin, and a warm balsa
 
 ---
 
-## Why Neither Material Is Usually Burned
+## Why neither material is usually burned
 
 **Direct answer:** Flame destroys what you are trying to smell. Agarwood's aroma sits in wood that chars, and frankincense melts long before it would burn cleanly, so both are warmed rather than lit.
 
@@ -124,7 +124,7 @@ Two caveats belong here. Colour preference is partly cultural — some markets p
 
 ---
 
-## What a Label Can and Cannot Promise
+## What a label can and cannot promise
 
 **Direct answer:** Most labels assert a category, not a quality, and several of the words buyers trust most are the least informative. Reading a label well means knowing which claims are testable and which are decoration.
 
@@ -166,7 +166,7 @@ One further point about how the frauds are priced. A convincing fake is not chea
 
 ---
 
-## Conservation and Trade Rules
+## Conservation and trade rules
 
 **Direct answer:** *Aquilaria* trade is regulated because wild populations were stripped by demand, while *Boswellia* resin faces no permit regime — its pressure is ecological, from over-tapping.
 
@@ -183,7 +183,7 @@ For frankincense the pressure is ecological rather than regulatory. Tapping too 
 
 ---
 
-## A Verification Sequence That Works on Both
+## A verification sequence that works on both
 
 **Direct answer:** Look, weigh, heat, listen to the aroma, then escalate to a laboratory only if the money justifies it. The sequence runs cheapest test first, and each step eliminates a class of fraud rather than a single example.
 
@@ -226,7 +226,7 @@ A trial portion is usually the best-looking material the seller has, selected by
 
 ---
 
-## What Price Actually Tells You
+## What price actually tells you
 
 **Direct answer:** Price tracks scarcity and verification cost, not quality by itself. An expensive piece of agarwood can be a bad piece; an inexpensive frankincense can be excellent.
 
@@ -238,7 +238,7 @@ Frankincense prices by species, grade, and origin, with less room for theatre. T
 
 ---
 
-## Where Each Material Fails in Use
+## Where each material fails in use
 
 **Direct answer:** Agarwood fails by being over-heated, under-heated, or fake; frankincense fails by being scorched, stale, or the wrong species for the blend. Knowing the failure modes saves more money than any grading chart.
 
@@ -251,7 +251,7 @@ Frankincense prices by species, grade, and origin, with less room for theatre. T
 
 ---
 
-## A Decision Table for Buyers
+## A decision table for buyers
 
 **Direct answer:** Choose by what you intend to do, not by which material is more famous. The table below maps intent to material and to the verification effort each choice demands.
 
@@ -266,7 +266,7 @@ Frankincense prices by species, grade, and origin, with less room for theatre. T
 
 ---
 
-## How Plantation Agarwood Is Made
+## How plantation agarwood is made
 
 **Direct answer:** Plantation material is not a cheaper imitation of the wild product; it is the same biological response provoked deliberately, on a schedule, and documented. The difference shows up in aroma complexity and in provenance, not in whether the wood is "real".
 
@@ -286,7 +286,7 @@ The judgment to make is not "wild good, plantation bad". A well-formed plantatio
 
 ---
 
-## Distillation and the Oil Beside the Wood
+## Distillation and the oil beside the wood
 
 **Direct answer:** The same wood that is heated as chips can be distilled into oil. Distillation is a separate product line with its own economics, and it does not rescue material that was poor to begin with.
 
@@ -294,7 +294,7 @@ Chips or powder go into a still, steam passes through, and the condensate separa
 
 ---
 
-## Storage, Ageing, and a Nose That Gets Tired
+## Storage, ageing, and a nose that gets tired
 
 **Direct answer:** Wood keeps better than resin, both keep better than powder, and every material keeps badly next to something strongly scented. The other storage problem is the tester's own nose, which adapts within minutes and starts reporting a false decline.
 
@@ -302,7 +302,7 @@ Chips are the most forgiving form: dry, out of sunlight, away from anything vola
 
 ---
 
-## How the Material Reaches You
+## How the material reaches you
 
 **Direct answer:** Between a tree and a buyer there are usually several hands, and each hand-off is a place where material can be swapped, mixed, or relabelled. Knowing the path tells you where to ask for evidence.
 
@@ -310,7 +310,7 @@ The practical questions follow the path rather than the marketing: who aggregate
 
 ---
 
-## The Trade Words You Will Meet
+## The trade words you will meet
 
 **Direct answer:** Chinese trade vocabulary describes *how* a piece formed, not how good it is. Knowing the words prevents a formation name from being sold to you as a quality grade.
 
@@ -332,7 +332,7 @@ Only 奇楠 carries rank, and even there the word describes a behaviour — soft
 
 ---
 
-## A Note on Photographs
+## A note on photographs
 
 **Direct answer:** Neither material can be judged from a picture, and the reasons differ. Wood is photographed for grain; resin is photographed for translucency — and both qualities are easy to flatter with light.
 
@@ -340,7 +340,7 @@ A dark, oily-looking chip under warm light can be pale stock with a wiped surfac
 
 ---
 
-## A Vocabulary for Describing What You Smell
+## A vocabulary for describing what you smell
 
 **Direct answer:** Most buyers lack words, not noses. A working vocabulary turns a vague impression into something you can compare across purchases, and it makes a seller's description auditable rather than persuasive.
 
@@ -350,7 +350,7 @@ Heat two pieces in one sitting, describe each in three words from this list, and
 
 ---
 
-## Heating Without a Dedicated Setup
+## Heating without a dedicated setup
 
 **Direct answer:** You do not need a specialised censer to heat either material, but you do need a controllable, indirect source of warmth and a heatproof barrier. Improvising badly is how people scorch good chips and set trays alight.
 

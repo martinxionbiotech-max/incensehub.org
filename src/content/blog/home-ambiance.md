@@ -31,7 +31,7 @@ Ambiance is a fill problem, not an intensity problem. The right result is a scen
 
 ---
 
-## What Ambiance Actually Asks For
+## What ambiance actually asks for
 
 **Direct answer:** Ambiance is the scent a room carries when nobody is performing a ritual — the impression a guest gets in the first ten seconds, and the background a household stops registering after a minute.
 
@@ -63,7 +63,7 @@ The [scent guide](/blog/scent-guide/) covers the full aroma spectrum; the ladder
 
 ---
 
-## Why Heavy Notes Fill and Light Notes Vanish
+## Why heavy notes fill and light notes vanish
 
 **Direct answer:** A room's scent is a race between how fast a material evaporates and how fast the air in the room is replaced. Light molecules lose that race; heavy ones win it.
 
@@ -75,7 +75,7 @@ Air movement complicates this in a useful way. A still room lets scent pool near
 
 ---
 
-## Format, Occasion, and Duration
+## Format, occasion, and duration
 
 **Direct answer:** Choose the format by how long the occasion lasts and how much smoke the room can take, not by which format looks best on the shelf.
 
@@ -137,7 +137,7 @@ That is not a reason to abandon the ritual. It is a reason to describe it accura
 
 ---
 
-## Mistakes That Make Incense Read Cheap
+## Mistakes that make incense read cheap
 
 **Direct answer:** Most "cheap incense" impressions come from method rather than from price, and the fixes cost nothing.
 
@@ -166,7 +166,7 @@ The wrong move is to treat a "natural" product as a smoke exemption. Plant mater
 
 ---
 
-## Where the Line Sits
+## Where the line sits
 
 **Direct answer:** Ambiance is judged at the threshold in the first ten seconds, and under-burning is the better error.
 

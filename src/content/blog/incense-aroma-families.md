@@ -27,7 +27,7 @@ Membership lives in `aroma.json`, a Schema.org `Dataset` on `data.incensehub.org
 - Two families are deliberately tiny: smoky has one member, citrus has two.
 - A family says what a material smells like. It says nothing about species, grade, origin, or price.
 
-## The Map in One Table
+## The map in one table
 
 | Family | Chinese | Character | Count | Canonical members |
 |---|---|---|---|---|
@@ -44,7 +44,7 @@ Membership lives in `aroma.json`, a Schema.org `Dataset` on `data.incensehub.org
 
 Read the count column before the member column. Nine woody entries against one smoky entry tells you something about the tradition's centre of gravity: aromatic wood is where Chinese incense spent most of its attention. The short lists are not afterthoughts — they mark characters that one material carries so distinctly that adding a second would blur the tag.
 
-## What a Family Measures
+## What a family measures
 
 **Direct answer:** A family measures smell character, not botanical kinship — which is why a grass root can be woody and a gum can be citrus.
 
@@ -62,7 +62,7 @@ Family words are ordinary English words, which makes them easy to misread as cla
 
 Treat each tag as an adjective about smell, not a noun about origin. Once that clicks, the overlap between families stops looking like sloppy taxonomy and starts looking like accurate description.
 
-## The Ten, Grouped by What They Do in a Blend
+## The ten, grouped by what they do in a blend
 
 Ten definitions in a row read like a glossary. Grouped by function, they read like a toolkit.
 
@@ -98,7 +98,7 @@ Earthy holds six: frankincense, myrrh, patchouli, vetiver, calamus, ambergris. R
 
 Smoky holds exactly one: vetiver. Charred, burnt-wood, unmistakable. The single-member family is the map's sharpest editorial statement — this character is so specific that one material defines it, and no second member would add information.
 
-## Three Materials That Prove the Method
+## Three materials that prove the method
 
 The overlap is not a defect to be explained away. It is the method working.
 
@@ -111,7 +111,7 @@ The overlap is not a defect to be explained away. It is the method working.
 
 Take any of these four and try to place it in a single family. The exercise fails, and the failure is the lesson: blends are composed from characters, not from tags. A tag is a starting coordinate, not a box.
 
-## Which Families Share Members
+## Which families share members
 
 Overlap is not scattered at random. Count the shared names pairwise and the map's internal structure appears: the wood-and-sugar join is the densest in the dataset, and the two tiny families barely join anything at all.
 
@@ -138,7 +138,7 @@ First, absence from a list is not evidence of absence of character. A material m
 
 What the counts do reveal is emphasis. Nine woody members and fourteen sweet members against one smoky and two citrus tell you where the tradition invested its attention: in woods, resins, and the sweet materials that round them. The narrow families are narrow because the palette itself is narrow there, not because the reference ran out of room.
 
-## Family Is Not Grade
+## Family is not grade
 
 **Direct answer:** A tag locates a smell; it never certifies a material — grade, species, and authenticity sit outside this map.
 
@@ -154,7 +154,7 @@ The most expensive mistake a new buyer makes is treating a family tag as a quali
 
 A tag is a coordinate. Coordinates tell you where you are; they do not tell you whether the neighbourhood is any good. Buyers who conflate the two end up paying agarwood prices for a woody-smelling blend, or dismissing a modest sandalwood because it was not tagged resinous.
 
-## How the Tags Combine in a Blend
+## How the tags combine in a blend
 
 Classical Chinese compounding — 合香 (hexiang, blended incense) — is built on roles rather than on families, and the roles map onto the tags neatly enough to be useful.
 
@@ -166,7 +166,7 @@ Classical Chinese compounding — 合香 (hexiang, blended incense) — is built
 
 The map does not replace that system. It supplies the raw character information the system assumes you already have.
 
-## Reading a Label Through the Map
+## Reading a label through the map
 
 A label usually gives you a name, a family word, and a mood. The map lets you test all three against each other.
 
@@ -178,7 +178,7 @@ A label usually gives you a name, a family word, and a mood. The map lets you te
 
 That last step is the one people skip. The map is a hypothesis about what a material will smell like; the material is the test.
 
-## Substitution Within and Across Families
+## Substitution within and across families
 
 When a material runs out, the map shortens the search: look for a neighbour in the same family first, then a neighbour in an adjacent family, and accept that something will change.
 
@@ -209,7 +209,7 @@ Two materials, one idea: pair across the axis rather than within it. A heavy par
 
 None of these pairs is a formula. They are demonstrations of the map's logic: pick a character for the top, pick a character for the base, check that the tags do not fight.
 
-## The Data Layer Behind the Map
+## The data layer behind the map
 
 This page is a rendering of records, not a freehand essay. Knowing the shape of those records tells you what you can check and what you cannot.
 
@@ -231,7 +231,7 @@ Two imaginary labels show how the map earns its keep. Both are the kind of text 
 
 The comparison gives a rule that outranks any single tag: a stack of family adjectives tells you what a blend is trying to smell like, and only material nouns tell you what is in it. Buyers who read the first as if it were the second are the ones who end up disappointed by a product that smells exactly as described.
 
-## Where the Map Stops
+## Where the map stops
 
 **Direct answer:** The map is a curated canon with three hard limits: it is not a census, it does not grade, and it makes no therapeutic claim.
 
@@ -243,7 +243,7 @@ Three limits are worth stating plainly.
 
 **It does not grade.** Family membership says nothing about species, age, resin density, or authenticity. Those belong to separate references — the [knowledge map](/blog/incensehub-knowledge-map/) shows where.
 
-## The Chinese Names Beside Each Family
+## The Chinese names beside each family
 
 Each tag carries a Chinese gloss: 木香 for woody, 树脂香 for resinous, 甜香 for sweet, 草本香 for herbal, 辛香 for spicy, 花香 for floral, 柑橘香 for citrus, 土香 for earthy, 烟香 for smoky, 香脂香 for balsamic.
 

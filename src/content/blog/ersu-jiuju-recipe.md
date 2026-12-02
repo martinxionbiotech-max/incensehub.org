@@ -18,7 +18,7 @@ author: "IncenseHub Editorial Team"
 
 苏轼 and 苏辙, the Song brothers known as the "two Su" literati, supply the name — an evocative label rather than a historical record. What the formula teaches best is its 佐 (assistant) seat, filled by two materials that pull in opposite directions.
 
-## The Recipe, and the Boundary It Sets
+## The recipe, and the boundary it sets
 
 **Direct answer:** 二苏旧局 is a revival written in the 合香 idiom, so the honest first move is to state the boundary: a modern composition wearing a classical structure, not a 香谱 original.
 
@@ -31,7 +31,7 @@ The ingredient line reads 沉香、檀香、乳香、琥珀、蜂蜜、茉莉花
 | 佐 (assistant) | 乳香 frankincense + 琥珀 [amber](/ingredients/amber/) | One opens and lifts; the other settles and deepens |
 | 使 (guide) | 蜂蜜 honey + 茉莉花 jasmine | Honey holds the pill together; the coat writes the opening line |
 
-## Why the Split Assistant Is the Real Lesson
+## Why the split assistant is the real lesson
 
 **Direct answer:** The 佐 (assistant) role here is split across two materials pulling opposite ways — frankincense lifts while amber settles — which shows "assistant" is a function, not a count.
 
@@ -87,7 +87,7 @@ After the pills are rolled and coated, they rest in open air, and two things set
 
 This is the same even-drying logic as a coil or a stick: the surface sets first, the core last, and the tension between them is where defects open. A well-dried pill is the quiet proof that every earlier step was done right.
 
-## The Amber Question
+## The amber question
 
 **Direct answer:** 琥珀 here is the fossil resin — dense, slow, grounding — and its job is the opposite of frankincense's, which is exactly why the two share the assistant seat.
 
@@ -106,7 +106,7 @@ Amber is easy to misread as a wood or a gem. In the classical incense context it
 
 Nothing in the list is exotic; the novelty is the *arrangement* — the dicing, the split assistant, the surface coat. A formula's identity lives in its structure and processing at least as much as in its ingredients, and 二苏旧局 is the cleanest proof of that in the cluster.
 
-## Reading the Formula as a Template
+## Reading the formula as a template
 
 **Direct answer:** Strip the names away and 二苏旧局 is a reusable pattern — a slow wood body, a two-material assistant, a binder that also paces, and a surface layer that opens — and the pattern, not the ingredient list, is what a maker can carry to another blend.
 
@@ -122,7 +122,7 @@ The virtues are real and specific, and they carry matching limits. It teaches st
 
 The boundary: reach for 二苏旧局 when you want to learn how a blend is built, and reach for a weighed 香谱 original when you want to reproduce a period formula. Confusing the two jobs is how a reader ends up disappointed by exactly the qualities that make the recipe valuable. *The author's view, not a verified fact.*
 
-## What a Modern Revival Is Good For
+## What a modern revival is good for
 
 **Direct answer:** For a learner or a collector, a modern revival is not a substitute for a period piece but a different object — a window onto how the old idiom is read today.
 

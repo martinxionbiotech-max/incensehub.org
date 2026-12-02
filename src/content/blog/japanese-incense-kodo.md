@@ -32,7 +32,7 @@ Buddhist practice carried incense into Japan around the sixth century. The art w
 
 ---
 
-## How the Practice Grew Up
+## How the practice grew up
 
 Buddhist temples brought incense to Japan in the sixth century, and for generations it remained liturgical. Nara and Heian court life widened the audience that a connoisseurial art requires. The named rules, categories and games belong to the Muromachi era and the circle of Ashikaga Yoshimasa. Under the Edo shoguns, transmission hardened into schools and wood became merchandise. Today the practice is tiny, lineage-taught and costly.
 
@@ -60,7 +60,7 @@ The genius of the method is that heat is delivered indirectly. A stick of incens
 
 This is the same principle behind the Chinese 隔火焚香 method, and behind the modern electric heater used by people who want the aroma without managing charcoal.
 
-## Where the Session Goes Wrong
+## Where the session goes wrong
 
 Four failures account for most bad first sessions, and all four are heat problems rather than material problems.
 
@@ -112,13 +112,13 @@ Add those and the total is 52. That is exactly the number of named answer patter
 
 Seeing the arithmetic changes how the game reads. It is not a mystical exercise with an occult answer key; it is a discrimination test with a complete, finite answer space. The player is not guessing at hidden meanings but placing an observation into one of fifty-two possible groupings. That is a very Japanese kind of elegance — a formal constraint that makes an aesthetic judgment comparable between people — and it explains why the game survived as a teaching tool. A practice without a right answer cannot be taught; a practice with fifty-two right answers can be examined.
 
-## The Two Schools
+## The two schools
 
 Edo-period reform left two living branches. Oie-ryū grew out of aristocratic circles tied to the Sanjōnishi house; its manner is formal and its priority is decorum. Shino-ryū emerged from a warrior household and keeps a starker, less ornamented style.
 
 The pair explains a puzzle that catches beginners: no single procedure governs the art. How to hold the tools, when to bow, which gesture follows which are settled within a branch. Two instructional videos can therefore disagree, and each can be faithful to its own school.
 
-## Kōdō Against Its Neighbours
+## Kōdō against its neighbours
 
 Placing kōdō beside other incense traditions makes its choices visible. The point of comparison is not quality but intent.
 
@@ -134,7 +134,7 @@ Read the rows as three independent design choices: the material at the centre, t
 
 The [world incense traditions](/blog/world-incense-traditions/) page sets these side by side in more detail.
 
-## Scarcity, Fees, and What to Spend On
+## Scarcity, fees, and what to spend on
 
 Kōdō's minimalism is usually described as an aesthetic choice. It is also an economic fact, and the two are hard to separate.
 
@@ -144,7 +144,7 @@ Lessons add a second cost. Fees are set by the lineage rather than by a market, 
 
 For a reader outside Japan, the translation is simple. Spend on technique first — a modest censer, plenty of ash, a reliable charcoal, a mica plate — and spend on wood last. The kit is reusable; the wood is not. A person who learns the ash bed on sandalwood will handle kyara better than a person who owns kyara and has never built a bed.
 
-## Trying It Without a Lineage
+## Trying it without a lineage
 
 A reader outside Japan cannot join a school easily, but the physical practice can be approximated. What cannot be approximated is the correction — the teacher who adjusts your ash cone — so treat the following as an introduction to the mechanics rather than as kōdō proper.
 
@@ -168,7 +168,7 @@ The wood carries a smaller version of the same caution. Heated agarwood releases
 
 None of this is meant to frighten anyone away. A session that leaves the room fresher than it found it is one that can be repeated for years, and repetition is what the art is built on.
 
-## What the Nose Does During a Session
+## What the nose does during a session
 
 Part of what a session teaches is the behaviour of smell itself. The nose measures change, not quantity.
 
@@ -184,7 +184,7 @@ Three practical rules follow.
 
 The coffee-bean reset deserves a note, because it circulates as fact. Sniffing coffee between fragrances is a perfumery convention; it does not demonstrably reset olfactory receptors. What it does is give the nose a strong, familiar, contrasting signal, which interrupts attention and makes the next sample easier to notice. That is a useful trick and a different claim from a physiological reset.
 
-## Heat, Air, and the Room
+## Heat, air, and the room
 
 The same wood behaves differently in different weather, and the reason is physics rather than mood.
 
@@ -200,7 +200,7 @@ That chain explains the most common seasonal error. In winter, a practitioner ad
 
 The reverse error appears in summer. A wood that performed well in January turns cloying in July, and the practitioner blames the material rather than the temperature. A shorter session, a little more distance from the censer, and a lower coal solve it.
 
-## A Starter Kit Without a Specialist Shop
+## A starter kit without a specialist shop
 
 Kōdō equipment is sold as a set, and the set is expensive. Most of it can be assembled from ordinary sources, with two exceptions that should not be improvised. Each piece removes one variable: the ash sets distance, the plate sets contact, the tweezers set contamination.
 
@@ -217,7 +217,7 @@ Two rules are absolute. The plate must be mica or a purpose-made equivalent, bec
 
 Everything else is tolerant. A bowl is a bowl. Tweezers are tweezers. The parts that matter are the ones in contact with heat and aroma.
 
-## Judging a Wood You Cannot Smell
+## Judging a wood you cannot smell
 
 Most buyers now encounter agarwood through a listing rather than a censer, and the vocabulary of those listings is not neutral.
 
@@ -231,7 +231,7 @@ Most buyers now encounter agarwood through a listing rather than a censer, and t
 
 **Distrust the certificate.** A certificate of authenticity certifies a document, not a piece of wood. It is useful when the issuing body is identifiable and the sample is traceable to the piece in hand, and decorative otherwise.
 
-## Moving the Wood Across Borders
+## Moving the wood across borders
 
 Agarwood is not an ordinary commodity, and a buyer who plans to import it should understand why before ordering.
 
@@ -243,7 +243,7 @@ Three habits reduce friction. Ask for the species name rather than a trade name,
 
 None of this is specific to kōdō — the same rules apply to any agarwood buyer — but kōdō's material is exactly the kind of high-value, restricted wood that attracts scrutiny. A practitioner who buys a few grams at a time may never encounter a permit requirement; a collector shipping a hundred grams across a border will.
 
-## Kōdō and the Tea Room
+## Kōdō and the tea room
 
 Kōdō is usually grouped with tea and flowers as one of the three classical arts, and the grouping is not arbitrary: the three share a spatial and temporal grammar.
 
@@ -253,7 +253,7 @@ The differences are equally instructive. Tea has a host and guests, a served bow
 
 For a modern practitioner, the tea-room comparison offers a practical lesson about rooms. A space used for kōdō should be quiet, uncluttered, and free of competing smells — no scented candles, no air freshener, no cleaning products used an hour before. The room is part of the instrument. A great wood in a room that smells of detergent is a wasted session.
 
-## Storing Wood Between Sessions
+## Storing wood between sessions
 
 Agarwood changes in storage, and most of the change is avoidable.
 
@@ -267,7 +267,7 @@ Travel is the other risk. A piece carried in a coat pocket for a week absorbs wh
 
 A small collection kept this way will outlast the packaging it arrived in by decades. The wood is stable; the handling is what varies.
 
-## Reading a Piece in the Hand
+## Reading a piece in the hand
 
 Before a wood reaches the plate, it can be examined, and the examination is mostly about grain.
 
@@ -279,7 +279,7 @@ Weigh it against its size. Agarwood is denser than the parent species in proport
 
 Smell it at room temperature, but do not expect much. Most agarwood is quiet until warmed; a piece that fills the room while cold is either kyara-grade or perfumed. In a first purchase, the second explanation is more likely.
 
-## The Author's Position
+## The author's position
 
 **Position:** Say plainly that the technique is Chinese and the codification Japanese; both claims survive scrutiny, and neither needs defending at the other's expense.
 

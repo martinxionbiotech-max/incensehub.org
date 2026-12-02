@@ -33,7 +33,7 @@ Every page in this commercial cluster starts here. The three routes are set out 
 
 ---
 
-## Three Routes, Three Different Production Promises
+## Three routes, three different production promises
 
 **Direct answer:** Ask what the factory must physically do and the three paths stop blurring: take cartons off a rack, print new ones, or start from a written recipe.
 
@@ -51,7 +51,7 @@ Where to go deeper: [bulk buying](/blog/wholesale-guide/) covers volume ordering
 
 ---
 
-## Matching the Route to What You Already Have
+## Matching the route to what you already have
 
 **Direct answer:** What you already hold decides it — premises, a scent brief, or a name. Cheapness on a spreadsheet is a distant second.
 
@@ -115,7 +115,7 @@ The consequence is practical: **two quotes with matching unit prices can land at
 
 ---
 
-## The Sequence That Avoids Expensive Mistakes
+## The sequence that avoids expensive mistakes
 
 **Direct answer:** First purchases go best in one order: settle the brief, check the supplier, approve a sample, obtain the figure, run a trial, then scale. Each stage leans on the one before, and skipping is where money disappears.
 
@@ -127,7 +127,7 @@ There is a second reason to write the definition down: it becomes the document y
 
 ---
 
-## What a Sample Proves, and What It Cannot
+## What a sample proves, and what it cannot
 
 **Direct answer:** A sample confirms the formula, the finish and the burn. It does not confirm that the factory can reproduce those qualities at volume, on schedule, to the agreed specification.
 
@@ -137,7 +137,7 @@ That is why [the sampling page](/blog/samples-program/) treats sampling as one c
 
 ---
 
-## What a Trial Order Actually Tests
+## What a trial order actually tests
 
 **Direct answer:** A trial order tests four things at once — whether the recipe survives a production line, whether cartons and labels match the approved artwork, whether the export paperwork clears, and whether the promised date holds.
 
@@ -147,7 +147,7 @@ None of those answers can come from a sample, because a sample is never pushed t
 
 ---
 
-## Where the Three Routes Blur in Practice
+## Where the three routes blur in practice
 
 **Direct answer:** The three-way split describes clean cases. Actual orders drift between them — stock lines with bespoke cartons, a re-badged formula with one note altered — which is normal, not a defect in the framework.
 
@@ -157,7 +157,7 @@ Distance has a price. Each move away from the catalogue brings development weeks
 
 ---
 
-## Red Flags Worth Slowing Down For
+## Red flags worth slowing down for
 
 **Direct answer:** Pause on three things: a figure volunteered before anyone has described the goods, silence about the company behind the trading name, and pressure to move straight to a bulk order.
 
@@ -177,7 +177,7 @@ The [supplier vetting](/blog/factory-vetting-guide/) treats certifications as on
 
 ---
 
-## The Author's Take
+## The author's take
 
 **Position:** A new buyer gains more from one changed opening line than from any negotiation tactic. Lead with what you intend to check, not with what you hope to pay.
 

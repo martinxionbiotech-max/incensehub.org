@@ -195,7 +195,7 @@ If the three answers are consistent, the price is at least auditable. If they ar
 
 The condensed table is not a substitute for testing. It is a way to decide which test is worth buying — and, more often, which purchase is not worth pursuing.
 
-## The Author's Take
+## The author's take
 
 **Position:** I think the most useful thing a buyer can do with an incense label is stop reading it as a description and start reading it as a pricing argument — because almost every substitution trap is a claim that costs the seller nothing to make and costs the buyer everything to check.
 

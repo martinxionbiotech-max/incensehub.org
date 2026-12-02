@@ -38,7 +38,7 @@ What the English-language web tends to miss is the genre itself. Ask a search en
 
 ---
 
-## The Seven Formulas in This Cluster
+## The seven formulas in this cluster
 
 **Direct answer:** Seven recipes are translated here, spanning the full social range — an opulent court blend at one end, a roasted tree seed at the other — plus one contemporary revival written in the old idiom.
 
@@ -80,7 +80,7 @@ The logic compresses to one line: a page that smooths over uncertainty is tellin
 
 ---
 
-## Weights, Measures, and the Ratio Rule
+## Weights, measures, and the ratio rule
 
 **Direct answer:** Classical formulas weigh materials in historical Chinese units, and the only reliable reading is the proportion between ingredients, never a converted gram figure.
 
@@ -181,7 +181,7 @@ Put two versions side by side and the durable content separates from the noise. 
 
 ---
 
-## Why Study a Formula You Cannot Make
+## Why study a formula you cannot make
 
 **Direct answer:** Even when a 香方 cannot be reproduced — the musk unavailable, the agarwood grade unaffordable, the units uncertain — the structure it teaches transfers to any blend you can actually make.
 

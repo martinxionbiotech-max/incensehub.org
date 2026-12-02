@@ -117,7 +117,7 @@ A reader does not need to become a Sinologist to spot a weak history. Five quest
 
 **Does it admit the gaps?** The untranslated manuals, the thin archaeological record for household use, the lost Song texts — these are part of the history, not footnotes to be edited out.
 
-## The Author's Take
+## The author's take
 
 **Position:** I would rather a reader learn one technique properly than memorise a dynasty list — the history of Chinese incense is most useful when it explains why a small chip on a warm plate beat a bonfire, and least useful when it is reduced to a contest over which era smelled best.
 

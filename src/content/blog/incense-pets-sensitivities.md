@@ -33,7 +33,7 @@ The ranking on this page is a precautionary reading of respiratory anatomy, not 
 
 ---
 
-## The Sensitivity Ladder, and Why Birds Sit on Top
+## The sensitivity ladder, and why birds sit on top
 
 **Direct answer:** Birds carry the greatest risk because their respiratory plumbing moves air through the body in one direction rather than in tidal breaths, so every particle in the room meets more living tissue.
 
@@ -48,7 +48,7 @@ A mammal draws air in and pushes it back out along the same path. A bird drives 
 
 The ladder is not a ranking of product purity. It ranks how each animal processes the air it sits in. A particle a dog clears on the next exhale is one a bird has already carried across its exchange surface.
 
-## Five Rules, One Principle
+## Five rules, one principle
 
 **Direct answer:** Separate the animal from the smoke, separate the material from its mouth, and never leave fire unattended — the human rule set, tightened for a creature that cannot read a warning.
 
@@ -68,7 +68,7 @@ The chain matches the human side of the site exactly: dried plant material → c
 
 The label fails on the second risk too. A resin tear from a tree is still a foreign object in a dog's gut; being plant-derived does not make it food. Breathing and swallowing are separate problems with separate fixes, and neither fix changes because of a word on the carton.
 
-## Where the Animal Actually Breathes
+## Where the animal actually breathes
 
 **Direct answer:** Position decides exposure — a perch, a shelf, a rug and a water surface are four different airs — so the practical move changes with where the animal lives.
 
@@ -83,7 +83,7 @@ Body size sharpens it. A small animal moves more air per kilogram than a large o
 | Dog | Floor level | Sits where particles settle | Ventilate low; raise the holder |
 | Fish | Water surface | The air pump drags room air into the tank | Relocate the tank away from the burn |
 
-## The Ingestion Side, and Why It Is a Different Emergency
+## The ingestion side, and why it is a different emergency
 
 **Direct answer:** Smoke builds a problem slowly and yields to air and distance; swallowing resin or a fragranced cone is immediate and belongs to a veterinarian or poison service, not to patience.
 
@@ -99,7 +99,7 @@ The risk is not spread evenly across formats. Dense, aromatic items — resin te
 
 Treating an ingestion as though it were a smoke problem — wait, watch, hope — is the one mistake on this page that can turn a small incident into a serious one.
 
-## Ash, Bowls, and the Cleanup Angle
+## Ash, bowls, and the cleanup angle
 
 **Direct answer:** The overlooked part of pet safety is what falls: a hot fleck or a column of ash landing near a water dish, food bowl or litter tray turns a scent choice into a hygiene problem.
 
@@ -129,7 +129,7 @@ The factors stack in the wrong direction after dark. A room shut for warmth or q
 
 *An editorial position rather than a research result.*
 
-## Three Situations, Three First Moves
+## Three situations, three first moves
 
 **Direct answer:** Almost every decision collapses into three cases — a bird in the room, a curious animal near the holder, or an animal that has eaten something — and each has one correct opening move.
 

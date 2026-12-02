@@ -34,7 +34,7 @@ author: "IncenseHub Editorial Team"
 - *P. santalinus* is CITES-listed; species-level paperwork is part of the purchase.
 - The two are not interchangeable in a blend: one is structural, the other a seasoning.
 
-## One Character, Two Plants
+## One character, two plants
 
 **Direct answer:** The confusion begins in writing, not in the forest. A single character pulls two unrelated trees into the same English bucket.
 
@@ -48,7 +48,7 @@ The mistake is documented, not modern. 香乘 preserves 苏颂's line: 「檀香
 
 The English layer compounds the problem. "Red sandalwood" sounds like a variety, and the adjective invites a buyer to think in grades rather than species. A spec that says only "sandalwood" has not identified anything yet.
 
-## The Botany Behind the Names
+## The botany behind the names
 
 **Direct answer:** The two trees differ in family, habit, native range, harvested part, and economic purpose — a full set of differences, not a shade.
 
@@ -79,7 +79,7 @@ santalin-bearing tissue → grinding or soaking → pigment leaves the wood → 
 
 Sandalwood's value leaves as aroma under heat, never as colour. Colour-on-contact against scent-on-heat keeps the two in different aisles.
 
-## What Each Does in a Blend
+## What each does in a blend
 
 **Direct answer:** Sandalwood is a structural material that can carry a formula or stand alone; red sandalwood is a small seasoning that adds warmth and a faint spice.
 
@@ -101,7 +101,7 @@ A sandalwood trunk needs decades to load worthwhile oil. Harvest long outran reg
 
 Red sandalwood is constrained by a small wild range and slow growth, and it sits on CITES Appendix II: cross-border movement needs permits and species-level paperwork. The questions differ accordingly. For sandalwood, ask species, origin, and age. For red sandalwood, ask whether the shipment is permitted and whether the permit names the species.
 
-## Telling Them Apart at the Bench
+## Telling them apart at the bench
 
 **Direct answer:** Colour, weight, surface scent, and paperwork separate the two before any laboratory is involved.
 
@@ -125,7 +125,7 @@ Then scent. Sandalwood smells creamy and milky even cold, and rubbing deepens it
 
 The lesson is narrow and useful: a red colour plus a "sandalwood" name does not identify a plant. Three rows in this table are *Pterocarpus* species, and even those are not interchangeable. Only the first row matches the dye-and-incense profile described on this page.
 
-## What Belongs on a Specification
+## What belongs on a specification
 
 **Direct answer:** Four fields settle the identity of either wood: binomial, origin, form, and — for red sandalwood — permit documentation.
 
@@ -133,7 +133,7 @@ Put four things on the order: the Latin binomial, the harvest origin, the form, 
 
 The [sandalwood ingredient page](/ingredients/sandalwood/) and [red sandalwood ingredient page](/ingredients/red-sandalwood/) carry the material profiles; use them as the reference when a supplier's description drifts.
 
-## A Misconception and Two Bad Habits
+## A misconception and two bad habits
 
 **Direct answer:** Three familiar ideas cause most of the bad buying in this corner of the trade.
 

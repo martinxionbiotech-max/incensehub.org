@@ -43,7 +43,7 @@ Run the chain: water seeps into the material → it must turn to vapour before t
 
 ---
 
-## What Endures, and What Fades
+## What endures, and what fades
 
 **Direct answer:** Resins and wood chips last longest, often many years; hand-rolled sticks built on essential oils fade sooner, and dipped fragrance-oil sticks shed scent fastest once the package is open.
 
@@ -57,7 +57,7 @@ No expiry date is stamped on any of them. Decline is gradual and keyed to condit
 
 ---
 
-## Storage Habits That Actually Matter
+## Storage habits that actually matter
 
 **Direct answer:** Seal it, keep it cool and shaded, split strong scents apart, add a desiccant where the air is humid, and park it out of reach of children and animals.
 
@@ -71,7 +71,7 @@ The first rule pulls double duty. Sealing is as much about holding the incense *
 
 ---
 
-## The Same Lesson, at Commercial Scale
+## The same lesson, at commercial scale
 
 **Direct answer:** In bulk, storage becomes a quality problem rather than a household tip: the four forces turn into container- and warehouse-level decisions, and a batch stored badly for one season sheds exactly the aroma profile it was bought for.
 
@@ -79,7 +79,7 @@ The mechanism translates cleanly. Dampness at scale → moisture barriers and de
 
 ---
 
-## The Judgment Boundary
+## The judgment boundary
 
 **Direct answer:** Most "expiry" questions are storage questions in disguise — people ask *when* incense goes bad when they should ask *where* it has been sitting.
 
@@ -167,7 +167,7 @@ A mediocre tin in the best closet beats a perfect jar on the worst windowsill, b
 
 ---
 
-## Resins Do Not Improve Forever
+## Resins do not improve forever
 
 **Direct answer:** The romantic idea that resins and woods "age like wine" has a grain of truth and a hard limit — some deep notes round out for a while, then oxidation flattens the profile, so ageing is a window rather than an endless ascent.
 
@@ -175,7 +175,7 @@ The boundary: **ageing can mellow a sharp top note; it does not mean older is al
 
 ---
 
-## Reading a Stick's Condition From the Outside
+## Reading a stick's condition from the outside
 
 **Direct answer:** A stick telegraphs its storage history through its surface and its snap, and a thirty-second look beats a date stamp every time.
 

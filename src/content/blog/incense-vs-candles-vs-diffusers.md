@@ -42,7 +42,7 @@ A diffuser removes the fire from the sequence entirely. Fragrance leaves a liqui
 
 Read the last row first. It is the row that decides more purchases than the scent description does.
 
-## Start With What the Room Receives
+## Start with what the room receives
 
 **Direct answer:** Ask what byproduct the space can tolerate, and the three-way question collapses: a visible plume, an open flame with a thin soot tail, or nothing burning at all.
 
@@ -61,7 +61,7 @@ The question "do I want smoke?" is useful because it is the one axis on which th
 
 The second row deserves a note. An incense ember is not an open flame, but it is not "flameless" in the sense a diffuser is: it glows, it can reignite, and it drops ash. That distinction matters for rental agreements, insurance wording, and households with curious pets.
 
-## What Each One Leaves in the Air
+## What each one leaves in the air
 
 **Direct answer:** Combustion is the dividing line for airborne residue, and the three sit on it in a fixed order — diffuser adds none, candle adds a thin soot, incense adds a visible plume.
 
@@ -100,7 +100,7 @@ This does not mean a smaller piece is always the better choice — a cone's inte
 
 A still room concentrates. A drafty room dilutes, which cuts both ways: smoke clears faster, and a diffuser's output may never build to a noticeable level. Before choosing, notice whether air moves through the space — an open window, a door that is always ajar, a ceiling fan, an extractor. That single observation predicts satisfaction better than the scent pyramid on the box.
 
-## How Flameless Scent Actually Works
+## How flameless scent actually works
 
 **Direct answer:** Reeds and ultrasonic plates are two different machines with one shared property — fragrance reaches the air by evaporation or dispersion, never by burning.
 
@@ -129,7 +129,7 @@ Wick length is the throttle. An untrimmed wick mushrooms at the tip → the flam
 
 Read the flame as a report. Tall, flickering, and smoking means over-fuelled. Low and guttering in a deep pool means the wick is drowning. A steady medium flame with a clear pool edge means wax, wick, and fragrance are in balance.
 
-## The Scent Is Not the Same Scent
+## The scent is not the same scent
 
 **Direct answer:** The same fragrance name in three formats gives three different smells, because combustion, warm wax, and cold evaporation each reshape what reaches the nose.
 
@@ -139,7 +139,7 @@ The common misconception is that a fragrance is a fixed quantity poured into thr
 
 The practical rule: choose the delivery for the character it adds. The quietest error in this comparison is assuming a delivery method leaves a fragrance untouched.
 
-## Cost in Shape, Not Numbers
+## Cost in shape, not numbers
 
 **Direct answer:** The three differ less in sticker price than in how spending is distributed — per session, per hour of flame, or one device plus a slow consumable.
 
@@ -162,7 +162,7 @@ Two hidden costs are worth naming. Tunnelled wax is paid for and never burned. A
 
 Incense is an event with edges. That is its appeal for a meditation session, a bath, or a transition between work and evening: the stick ends, and the session ends with it. A candle is a stretch of hours, and it suits an evening that is already long. A diffuser is a background condition, and its weakness is that it has no climax — nothing marks the moment.
 
-## Failure Modes When Nobody Is Watching
+## Failure modes when nobody is watching
 
 **Direct answer:** Each format fails in its own way when left alone: an ember, a flame, or a reservoir of water beside electricity.
 
@@ -177,7 +177,7 @@ The safety rules are not interchangeable either. Burning incense needs a heatpro
 
 Removing the flame removes one hazard and leaves others. Fire risk falls to zero; spill, electrical, and hygiene questions take its place.
 
-## Two Scents, One Room
+## Two scents, one room
 
 **Direct answer:** Layering a candle and a stick, or a diffuser and a candle, rarely produces "the best of both" — it produces two delivery signatures and two residue sources in the same air.
 
@@ -185,7 +185,7 @@ Each format has a character that behaves like a filter: smoke, warmth, or cool m
 
 The air rule applies to all three. Anything that burns releases material into the room → a sealed room lets that material accumulate → concentration, not the source alone, is what people notice → moving air carries it away and keeps the level low. Open a window, run an extractor, or use a fan. A diffuser benefits too: still air lets mist settle instead of spreading.
 
-## What to Check Before Buying
+## What to check before buying
 
 **Direct answer:** Each format has a short list of specifications that predict satisfaction better than the fragrance description does.
 

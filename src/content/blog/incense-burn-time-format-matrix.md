@@ -23,7 +23,7 @@ Treat these figures as planning windows. Diameter, paste pressure, binder load, 
 
 ---
 
-## A Planning Table, Format by Format
+## A planning table, format by format
 
 **Direct answer:** The table below sets out seven common formats with their working windows, smoke output, the setting each suits and the stand it needs.
 
@@ -39,7 +39,7 @@ Treat these figures as planning windows. Diameter, paste pressure, binder load, 
 
 The rows are not a leaderboard. Each one trades something away: the coil buys hours with a long commitment, the cone buys intensity with a short window, and the electric heater buys clean air with a device on the table. A useful comparison reads the trade in each row rather than hunting for a "best" entry.
 
-## Two Variables Carry the Whole Table
+## Two variables carry the whole table
 
 **Direct answer:** Session length and smoke tolerance decide the format; holder, cleanup and ritual follow from those two choices rather than leading them.
 
@@ -47,7 +47,7 @@ Ask how long the session actually runs, then ask how much smoke the room can tak
 
 The two variables do not move together. A coil is long and moderate-smoke. A charcoal resin is short and high-smoke. An electric heater is long and near-zero-smoke. That independence is why "which incense is best" has no single answer, and why the same shelf can hold three formats that are each correct for a different evening.
 
-## What Actually Moves the Clock
+## What actually moves the clock
 
 **Direct answer:** Five variables set a burn time, and the one a ruler measures — length — is the weakest of them.
 
@@ -84,7 +84,7 @@ This is the misconception worth correcting. Buyers often read a range as a sign 
 
 *The author's view, not a verified fact.*
 
-## Reading the Clock as a Diagnostic
+## Reading the clock as a diagnostic
 
 **Direct answer:** A burn that misses its label is information about the batch, not just an inconvenience, and the kind of miss points to a different cause.
 
@@ -129,7 +129,7 @@ A glowing disc is the old way, and it is not subtle. Heat hits the resin immedia
 
 Powder refuses to have one burn time. Press it into a seal groove (篆香) and it walks a measured path; scatter it over charcoal and it flashes; fold it into a stick and it borrows the stick's clock. Ask what the powder is for before asking how long it lasts. The method is the answer.
 
-## Same Material, Different Clocks
+## Same material, different clocks
 
 **Direct answer:** Hold the aromatic material constant and change only the shape, and the session changes character — proof that format, not scent, sets the pace.
 
@@ -143,7 +143,7 @@ A sandalwood lover who wants a longer session does not need a different sandalwo
 
 Duration and intensity are separate knobs. A cone spends its material across a wide face in a short window → the room receives a dense burst. A coil spreads a similar load across hours → the scent stays present but softer at any given moment. The long format is the steadier one, the short format the louder one; buyers who assume longer means stronger have the trade backwards.
 
-## Choosing in Five Steps
+## Choosing in five steps
 
 **Direct answer:** The decision takes five steps, and doing them in order prevents the usual mismatch between a format and the evening it was bought for.
 
@@ -163,7 +163,7 @@ Every row in the matrix involves heat, and most involve open combustion. Keep th
 
 The coil deserves its own warning because its length invites misuse. A four-hour coil in an empty flat is not a long ritual; it is an unattended fire. If the session cannot be watched, choose a shorter format or skip the burn. The safety page has the fuller checklist: [incense safety](/safety/). Airflow and ventilation are covered in [incense, ventilation and indoor air](/blog/incense-ventilation-indoor-air/).
 
-## Measuring Your Own Burn Time
+## Measuring your own burn time
 
 **Direct answer:** A home burn test takes one holder, one timer and three sticks from the same batch, and it produces a number that applies to your room rather than the maker's.
 
@@ -175,7 +175,7 @@ One rule matters: do not time the flame. A stick can hold a visible flame for se
 
 What you do with the result is a planning decision. If your room shortens a nominally forty-minute stick to thirty, plan thirty-minute sessions around that stick or move the holder out of the draft. The label remains the maker's average; your three readings are the local figure. *The author's view, not a verified fact.*
 
-## What the Table Leaves Out
+## What the table leaves out
 
 **Direct answer:** A burn-time chart describes a piece of incense, not a room, and three omissions are worth naming before anyone treats the numbers as a complete buying guide.
 
@@ -187,7 +187,7 @@ The third omission is legal and practical. Some leases forbid open flame, some b
 
 Read the matrix as a shortlist; the room, the nose and the rules decide the rest.
 
-## Storage Changes the Clock
+## Storage changes the clock
 
 **Direct answer:** How the incense was kept before you bought it can move the burn further than the difference between two brands.
 

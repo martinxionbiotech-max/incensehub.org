@@ -99,7 +99,7 @@ The same pattern appears with frankincense and myrrh, which were associated with
 
 ---
 
-## What the Balsam Is, Chemically
+## What the balsam is, chemically
 
 **Direct answer:** Storax is a resinous balsam whose characteristic sweetness comes from cinnamyl esters, with a small vanillin fraction that readers often describe as vanilla. It is not a single compound, and its behaviour in a blend follows from that mixture.
 
@@ -168,7 +168,7 @@ That is the mechanism behind the classical preference, and it explains why the w
 
 ---
 
-## Tapping, Separation, and the Residue Trade
+## Tapping, separation, and the residue trade
 
 **Direct answer:** Storax is obtained by wounding the inner bark and collecting the balsam that exudes. The aromatic fraction is then separated from woody debris, and the quality of the finished material depends heavily on how cleanly that separation was done.
 
@@ -187,7 +187,7 @@ The wider handling of resins in incense is covered in [incense powder and resin]
 
 ---
 
-## What Good Storax Looks, Feels, and Burns Like
+## What good storax looks, feels, and burns like
 
 **Direct answer:** Good storax is a soft-to-firm balsam with a visible resin sheen, a sweet scent at room temperature, and a clean melt on charcoal. The tests are simple, and they are more informative than a certificate for a material at this scale.
 
@@ -262,7 +262,7 @@ For a maker, the storage question is really a batching question: buy in quantiti
 
 ---
 
-## Traditional Use, Historical Record, and the Limits of Claim
+## Traditional use, historical record, and the limits of claim
 
 **Direct answer:** Storax has a long record in classical Chinese materia medica, including the famous 苏合香丸 formula. That record is historical and traditional. It is not clinical evidence, and this page makes no medical claims.
 
@@ -291,7 +291,7 @@ No claim is made that storax smoke is safe to inhale, and no claim is made that 
 
 ---
 
-## Reading a Supplier's Claim
+## Reading a supplier's claim
 
 **Direct answer:** Four words do most of the selling in this material — pure, Turkish, oily, and wild — and each one means less than it appears to. The useful move is to translate each claim into a question about evidence.
 

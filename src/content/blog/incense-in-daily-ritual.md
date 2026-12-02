@@ -30,7 +30,7 @@ author: "IncenseHub Editorial Team"
 - **Setting:** the same room, seat, and hour bundle into the cue; ventilation changes comfort, not the association.
 - **Scope limit:** the practice marks time and attention; it is not a treatment for any condition.
 
-## What Turns a Sequence Into a Ritual
+## What turns a sequence into a ritual
 
 **Direct answer:** A ritual is a repeated sequence with a clear opening and a clear close; incense fits because a lit stick supplies both ends without any effort from the person watching it.
 
@@ -40,7 +40,7 @@ A habit has no frame. You brush your teeth without a beginning or an ending; the
 
 That distinction is the whole practical case for using scent this way. It is not that the smoke is sacred or that the material has powers. It is that a burning stick makes time visible, and a visible span is easier to treat as a practice.
 
-## The Short Path From Nose to Memory
+## The short path from nose to memory
 
 **Direct answer:** A smell reaches the brain's feeling and memory regions along a shorter route than either a picture or a sound, which gives a repeated odour unusual power as a trigger.
 
@@ -52,7 +52,7 @@ The practical consequence is that scent is a good carrier for a small, repeatabl
 
 *Editorial judgment, not a measured finding.*
 
-## Three Rituals That Work
+## Three rituals that work
 
 **Direct answer:** Most daily rituals reduce to three shapes — a quiet sit, a wind-down, and a block of focused work — and each has a scent character that suits it.
 
@@ -66,7 +66,7 @@ The table is a starting point, not a rule book. What matters is that one activit
 
 The third column matters as much as the second. A ritual that begins at a different hour every day gives the association a moving target. Pick a moment that already exists in the schedule — the first coffee, the last email, the closing of a laptop — and attach the scent to that moment rather than inventing a new one.
 
-## One Scent, One Job
+## One scent, one job
 
 **Direct answer:** Assign each ritual its own scent, because a smell that appears before several activities stops pointing at any one of them.
 
@@ -76,7 +76,7 @@ The rule has a boundary. If two rituals sit far apart in the day and feel differ
 
 *A working judgment rather than a verified claim.*
 
-## How Long the Link Takes to Set
+## How long the link takes to set
 
 **Direct answer:** No calendar can promise a date when a scent becomes a cue. The link sets over days and weeks of steady pairing, and more incense does not hurry it.
 
@@ -86,7 +86,7 @@ This is why a small ritual outperforms an elaborate one. A sequence that needs t
 
 A useful rule for the first month: change nothing except the presence of the scent. Same chair, same moment, same duration, same close. Novelty is the enemy of association, even when the novelty is pleasant.
 
-## Matching the Format to the Frame
+## Matching the format to the frame
 
 **Direct answer:** Choose a burn length that matches the activity, so the ritual closes when the incense finishes rather than trailing past it.
 
@@ -101,7 +101,7 @@ A cone lit for an hour-long sit will die halfway through and leave the ritual wi
 
 There is a safety dimension here as well. A long-burning format is not a licence to leave the room. Any open flame needs a heatproof surface, clearance from cloth and paper, and a person nearby. If the ritual is meant to run unattended, choose a heated resin device and still give it a safe base. The fuller checklist lives on the [safety page](/safety/), and the ventilation question is covered in [incense and indoor air](/blog/incense-ventilation-indoor-air/).
 
-## The Ending Needs a Gesture
+## The ending needs a gesture
 
 **Direct answer:** Something has to mark the finish. A stick left to die while you walk away leaves the sequence open, and an open sequence reads as an unfinished session rather than a practice.
 
@@ -109,7 +109,7 @@ The close can be tiny: a hand passed over the ember, a sentence said aloud, a be
 
 The same principle explains why a ritual feels different from a habit even when the actions are identical. The frame is the difference. A person who lights a stick at the start of work and snuffs it at the end has built a container around the work; a person who lights one and forgets it has only made the room smell pleasant.
 
-## What a Ritual Scent Can and Cannot Do
+## What a ritual scent can and cannot do
 
 **Direct answer:** A ritual scent can open a practice, mark its duration and close it; it cannot treat a condition, change a mood by chemistry, or replace a medical approach.
 
@@ -119,7 +119,7 @@ The claims to refuse are the ones that move from cue to cure. "This scent helps 
 
 
 
-## Mistakes That Break the Cue
+## Mistakes that break the cue
 
 **Direct answer:** Most failed rituals fail for one of five ordinary reasons, and none of them requires abandoning the idea.
 
@@ -131,7 +131,7 @@ The claims to refuse are the ones that move from cue to cure. "This scent helps 
 
 The list is deliberately unglamorous. The mechanism is unglamorous too: pairing, repetition, time. The good news is that the same plainness makes the practice cheap to start and hard to get wrong once the frame is set.
 
-## A First Week, Written Out
+## A first week, written out
 
 **Direct answer:** A workable first week uses one scent, one moment and one short burn, and repeats them without variation.
 
@@ -141,7 +141,7 @@ By the end of the week, the scent will not yet be a powerful cue. It will be a f
 
 If a day is missed, resume the next day without ceremony. One gap does not erase the pairing; a rotating cast of scents and times does. Consistency is the only ingredient that cannot be substituted.
 
-## When There Is No Open Flame
+## When there is no open flame
 
 **Direct answer:** A ritual does not require combustion; when a flame is impossible, another consistent signal can carry the same frame, and the association will form around it just as readily.
 
@@ -151,7 +151,7 @@ An electric incense warmer is the closest substitute to a flame ritual because i
 
 The judgment boundary is worth naming. A substitute signal weakens the ritual only if it is changed often. The same lamp at the same hour is not a lesser cue than a stick; it is a different carrier for the same association. The practice lives in the repetition, and the carrier is replaceable.
 
-## The Room Is Part of the Ritual
+## The room is part of the ritual
 
 **Direct answer:** Where the incense burns becomes part of the cue, so a ritual that moves from room to room every day gives the nose a weaker anchor than one that stays put.
 
@@ -161,7 +161,7 @@ Placement has a practical side too. A holder near a curtain or a stack of paper 
 
 Ventilation matters for comfort rather than for the cue. A small room with the door closed will hold smoke; a window or an extractor clears it. Neither changes the association, but both change whether the practice feels pleasant enough to repeat.
 
-## The People Around You
+## The people around you
 
 **Direct answer:** A private ritual still happens in shared air, so the practice works best when the household or colleague who shares the room has agreed to the scent.
 

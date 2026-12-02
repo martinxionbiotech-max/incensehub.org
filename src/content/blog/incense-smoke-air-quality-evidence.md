@@ -40,7 +40,7 @@ Read the right-hand column: a per-gram ratio cannot speak to duration, room size
 
 ---
 
-## What the Burn Puts Into the Air
+## What the burn puts into the air
 
 **Direct answer:** Everything in the plume is a combustion product, which is why a costlier or more "natural" plant changes the aroma and leaves the chemistry untouched.
 
@@ -74,7 +74,7 @@ Which is why a heavily emitting stick in a cross-ventilated room can sit below a
 
 ---
 
-## What the Observational Record Actually Shows
+## What the observational record actually shows
 
 **Direct answer:** The record shows consistent, dose-shaped associations between heavy burning and respiratory or cardiovascular outcomes, and it cannot show that incense caused any individual case.
 
@@ -104,7 +104,7 @@ The ladder is not a quality ranking. A charcoal session is a deliberate choice w
 
 ---
 
-## Matching the Mitigation to the Pollutant
+## Matching the mitigation to the pollutant
 
 **Direct answer:** No single step clears the whole plume, because solids and gases leave a room by different routes — a filter catches particles, while dilution or adsorption is the only answer to the gas fraction.
 
@@ -131,7 +131,7 @@ Equipment claims need the same discipline. A purifier lowers concentration after
 
 ---
 
-## Reading a Study Figure Before Trusting It
+## Reading a study figure before trusting it
 
 **Direct answer:** Four details decide whether a published PM figure applies to your room: volume, burn duration, airflow, and whether the number is a peak or a mean.
 
@@ -156,7 +156,7 @@ Timing has a use. People open a window at lighting and close it when the smell f
 
 ---
 
-## What the Instrument Measures Changes the Number
+## What the instrument measures changes the number
 
 **Direct answer:** Two instruments in one room can report different figures and both be right, because one weighs the mass it collected and the other estimates mass from scattered light.
 
@@ -172,7 +172,7 @@ A spike on a consumer monitor says something changed, not that a diagnosis has a
 
 ---
 
-## Who Is Standing in the Room
+## Who is standing in the room
 
 **Direct answer:** The same burn is a different event depending on who is breathing, and occupancy is what turns an emission figure into something a household should plan around.
 
@@ -206,7 +206,7 @@ Two questions sort a purifier quickly: how many grams of carbon media does it ho
 
 ---
 
-## What a Room Tells You Before You Light
+## What a room tells you before you light
 
 **Direct answer:** Most of the exposure decision is settled before the match is struck, because volume, openings, and air direction set the ceiling the smoke will reach.
 
@@ -218,7 +218,7 @@ Two mistakes follow from missing the path: opening a window in a closed room and
 
 ---
 
-## The Method Names, in Chinese and in Practice
+## The method names, in Chinese and in practice
 
 **Direct answer:** The low-emission end of the ladder has its own vocabulary, and the terms make it easier to ask for the right hardware instead of describing a smell.
 

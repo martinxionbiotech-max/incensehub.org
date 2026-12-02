@@ -119,7 +119,7 @@ The customer who buys the powder is buying routine. The customer who buys the pi
 
 Three lessons survive. Control beats quantity: a small chip heated properly gives more information than a large bundle burned badly, and the modern [indirect-heating setup guide](/blog/gehuo-fenxiang-setup/) is the practical descendant. Infrastructure shapes aesthetics: bulk imports made grading necessary, and grading made connoisseurship possible. Documentation is a technology: the manuals did not just record recipes, they made recipes arguable, and a craft that can be written down can be improved by strangers.
 
-## The Author's Take
+## The author's take
 
 **Position:** If you want to understand Song incense, stop looking for the oldest stick and start looking for the smallest heat — the Song contribution was restraint, not scale, and any modern product that equates "Song-style" with more smoke has missed the point.
 

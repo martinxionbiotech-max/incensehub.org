@@ -31,7 +31,7 @@ author: "IncenseHub Editorial Team"
 | Needed for sticks? | No — a holder and ash catcher are enough |
 | Modern alternative | An electric heater replaces most of the set |
 
-## Six Pieces, Six Jobs
+## Six pieces, six jobs
 
 **Direct answer:** The kit is small and finite, and every piece answers one specific handling problem.
 
@@ -60,7 +60,7 @@ The three objects sit together on a stand and form a small still life. The tools
 
 The practical reading is narrower. A censer is necessary. A box is convenient, because material measured out before the session keeps you from fumbling with containers over a hot coal. A holder keeps the tools upright and protects the working ends from a dusty table. None of the three changes the chemistry of the burn. What they change is the order and calm of the session, which in a slow method is not a small thing.
 
-## Metal for the Coal, Wood for the Ash
+## Metal for the coal, wood for the ash
 
 **Direct answer:** Material choice follows the job, and the dividing line is heat: anything that touches the ember must be metal, while anything that presses the ash should be soft wood or bamboo.
 
@@ -70,7 +70,7 @@ The other side runs the opposite way. The ash bed is cool and powdery → a meta
 
 A wrong pairing is easy to spot once the rule is clear. Wooden "chopsticks" intended for the coal will char at the tip and drop ash into the bed. A metal "tamper" will cut the bed and score the glaze. The material is a specification, and it announces the tool's job before the shape does.
 
-## The Ash Bed Is a Heat Control
+## The ash bed is a heat control
 
 **Direct answer:** The ash is not packaging around the charcoal. It is the medium that converts a hot point into a gentle field, and the tamper is the tool that tunes it.
 
@@ -80,7 +80,7 @@ That is why the bed's thickness matters as much as the coal's size. A thin bed l
 
 The same logic makes a lumpy bed a functional fault rather than an untidy one. A lump creates a thin spot, the thin spot runs hot, and the material above it scorches while the rest of the chip is still cold. Levelling is not cosmetic. It is the difference between an even release and a scorched centre.
 
-## The Order of Use
+## The order of use
 
 **Direct answer:** The tools appear in a fixed sequence, and using them out of order is the fastest way to spoil a chip.
 
@@ -95,7 +95,7 @@ The same logic makes a lumpy bed a functional fault rather than an untidy one. A
 
 Read top to bottom, the table is the method compressed. Every tool appears exactly when its job arises, and none appears twice. A beginner who memorises the order before the names will move correctly while still learning the vocabulary — and the order, not the shelf of objects, is what the practice actually is. The six pieces are the residue of six irreducible operations, which is why a seventh tool is usually a variant of one of these rather than a new function.
 
-## What a Beginner Actually Needs
+## What a beginner actually needs
 
 **Direct answer:** The honest answer depends on what you burn, and for most beginners the full set is premature.
 
@@ -111,7 +111,7 @@ A full 香具 set bought alongside a box of sticks is money spent on tools that 
 
 The transition point is a decision, not a purchase. Buy the set when you commit to 隔火焚香 — when the ash, the coal, and the plate become part of the practice you intend to keep. Before that, the tools are decoration with a job description. The formats themselves are compared in [which incense format](/blog/which-incense-format/), and the resin side is covered in [incense powder and resin](/blog/incense-powder-resin/).
 
-## Traditional Set or Electric Heater
+## Traditional set or electric heater
 
 **Direct answer:** Both routes warm material gently and produce little smoke; they differ in control, ritual, and the amount of gear on the table.
 
@@ -128,7 +128,7 @@ The traditional route gives the hand more to do, and that is either the point or
 
 The electric heater removes that skill curve and most of the apparatus. It also removes the ash, the coal, and the small uncertainties that make the traditional method feel like a practice rather than a setting. For a user who wants the low-smoke result and no ceremony, the heater is the rational choice. For a user who wants the session — the bed, the tools, the sequence — the traditional set is the thing itself, not an obsolete version of the heater.
 
-## Reading a Tool Before You Buy
+## Reading a tool before you buy
 
 **Direct answer:** Three quick reads — material, working face, and balance — separate a tool made for the job from a display piece wearing a tool's name.
 

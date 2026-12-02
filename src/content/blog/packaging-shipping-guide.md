@@ -35,7 +35,7 @@ author: "IncenseHub Editorial Team"
 - Document checks compare pages against each other, so internal agreement is the real standard.
 - Freight, duty, and transit figures are lane-specific and quoted per shipment; none are fixed on this page.
 
-## What the Package Is Actually Doing
+## What the package is actually doing
 
 **Direct answer:** Incense packaging has three simultaneous jobs — protect a fragile product, hold aroma inside the pack, and carry the labelling your market requires — and the three pull against each other more often than buyers expect.
 
@@ -125,7 +125,7 @@ The pattern behind the table is simpler than it looks: a customs officer reads t
 
 Layers add in sequence: goods value, then freight (incense is bulky for its mass, so cube often drives the number), then insurance, then duty set by the heading, then brokerage and port charges that weigh heaviest on small orders, then inland delivery and any storage at destination. Compare two quotes only after both are built up to the same point. A low FOB figure that leaves carriage, cover, duty, and delivery to the buyer can end up above a delivered quote that looked expensive on the page — not because the goods cost more, but because the term decided which costs were visible.
 
-## Destination Rules Lead the Shipment
+## Destination rules lead the shipment
 
 **Direct answer:** Destination requirements — duties, restricted materials, labelling, and origin marking — must be checked before the goods move, because none of them can be fixed in transit.
 
@@ -146,7 +146,7 @@ The broader compliance layer — CITES, documentation, and the restrictions that
 - [ ] Sample carton sent ahead on the same service.
 - [ ] Breakage tolerance written into the purchase terms.
 
-## Two Mistakes That Cost the Most
+## Two mistakes that cost the most
 
 ### A misclassification is an administrative error with physical consequences
 

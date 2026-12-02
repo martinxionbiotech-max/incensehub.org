@@ -31,7 +31,7 @@ Nothing in international trade dictates the contents of a botanical certificate,
 
 ---
 
-## One Promise, One Measurement
+## One promise, one measurement
 
 **Direct answer:** One document looks forward and the other looks backward. Confusing them is the most common documentation mistake in botanical purchasing.
 
@@ -47,7 +47,7 @@ A buyer who collects all five is not being bureaucratic. Each one closes a diffe
 
 ---
 
-## What Belongs on a Spec Sheet
+## What belongs on a spec sheet
 
 **Direct answer:** Eight fields carry a workable sheet: identity down to species, the plant part used, physical form, size grading, moisture with a tolerance, foreign-matter limit, provenance, and — where the goods are finished — how they burn. Each exists because a consignment can fail on exactly that field.
 
@@ -76,7 +76,7 @@ The sheet is a contract annex. Its value is that a later test can contradict it 
 
 ---
 
-## Which Evidence Fits Which Claim
+## Which evidence fits which claim
 
 **Direct answer:** Different claims need different evidence, and a certificate that answers the wrong question is worse than no certificate, because it looks like assurance.
 
@@ -93,7 +93,7 @@ The last row is the one buyers resist. Grade is not a measurable parameter in bo
 
 ---
 
-## What Paper Cannot Settle
+## What paper cannot settle
 
 **Direct answer:** Aromatics, grade, and age are sensory and market judgments. No document in the file will tell you whether the material is any good.
 
@@ -107,7 +107,7 @@ Hence the physical sample outranks the file. A [samples program](/blog/samples-p
 
 ---
 
-## A Verification Workflow
+## A verification workflow
 
 **Direct answer:** Five steps, run in order, will catch almost every documentation failure before money moves.
 
@@ -121,7 +121,7 @@ Steps one and three cost nothing but a sentence in the purchase order. Steps fou
 
 ---
 
-## Six Gaps Where Money Leaks
+## Six gaps where money leaks
 
 **Direct answer:** Documentation failures cluster into a handful of patterns, and each has a cheap preventive move.
 
@@ -138,7 +138,7 @@ The pattern behind the table is that documentation failures are cheap to prevent
 
 ---
 
-## Where the Line Sits
+## Where the line sits
 
 **Direct answer:** A certificate is evidence about one lot, not a character reference for the supplier who sent it.
 

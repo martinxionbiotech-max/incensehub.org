@@ -44,7 +44,7 @@ In a finished blend, the resinous family supplies the *depth* — the tacky, fra
 
 ---
 
-## Where a Resin Comes From
+## Where a resin comes from
 
 **Direct answer:** Every resin in this family starts as a tree's repair response — the bark is opened, the tree weeps a sticky gum to seal the wound, and the gum cures in the air into the solid lumps that carry the scent.
 
@@ -54,7 +54,7 @@ That origin story is the reason the whole family behaves as it does. A material 
 
 ---
 
-## Why Heat, Not Flame
+## Why heat, not flame
 
 **Direct answer:** A resin's scent comes out through melting, and a naked flame short-circuits that step by charring the material before its aromatics can vaporize.
 
@@ -82,7 +82,7 @@ Smoke colour carries a second signal. Pale, wispy vapor that rises and vanishes 
 
 ---
 
-## Chemistry, Reported Honestly
+## Chemistry, reported honestly
 
 **Direct answer:** Only one member of the family has named, published chemistry — frankincense, whose resin holds boswellic acids (chiefly AKBA), the target of lab work that this site reads as preliminary, not as clinical proof.
 
@@ -97,7 +97,7 @@ The restraint is intentional. Aroma writing that invents a chemical name to soun
 
 ---
 
-## The Four Members, One at a Time
+## The four members, one at a time
 
 ### Frankincense (乳香) — the heated ritual resin
 
@@ -125,7 +125,7 @@ Agarwood is the case where resin and wood cannot be separated: the sap saturates
 
 ---
 
-## The Balsamic Neighbors
+## The balsamic neighbors
 
 **Direct answer:** The family's nearest relatives are the balsamic resins — myrrh (没药) and benzoin (安息香) — which are the same physical class of material but tilt toward sweetness instead of the clean sap register.
 
@@ -136,7 +136,7 @@ Both live in the balsamic family because their character foregrounds sweetness a
 
 ---
 
-## Two Registers, One Substance
+## Two registers, one substance
 
 **Direct answer:** "Resinous" and "balsamic" look at the same gum-resin from two sides — the first names a dry, clean, aromatic register, the second a warm, vanilla-toned one — and plenty of materials show both.
 
@@ -168,7 +168,7 @@ The map makes plain that the family is not one flavor: a bright frankincense and
 
 ---
 
-## A Blender's Decision Table
+## A blender's decision table
 
 **Direct answer:** A second, action-shaped way to read the family is by function — which resin lifts, which anchors, and which one warms a blend without piling on smoke.
 
@@ -197,7 +197,7 @@ The distinction matters because a shopper who sees "pine resin" and "rosin" on t
 
 ---
 
-## Resins Across Traditions
+## Resins across traditions
 
 **Direct answer:** The resinous family keeps turning up in the same ritual roles across unrelated cultures — as a smoke offering, a room purifier, and a fixative — because the material's melting behaviour suits those jobs better than wood does.
 
@@ -215,7 +215,7 @@ The reason is volatility. A bright, low-molecular aromatic evaporates within min
 
 ---
 
-## Resins Inside Finished Formats
+## Resins inside finished formats
 
 **Direct answer:** A resin rarely reaches a burner as a bare tear — in sticks and cones it is ground to powder, folded into a combustible binder, and shaped, which changes how the same material burns.
 
@@ -223,7 +223,7 @@ Grinding a resin into fine powder and kneading it with a binder does two things.
 
 ---
 
-## Keeping Resins Fresh in Storage
+## Keeping resins fresh in storage
 
 **Direct answer:** Resins keep longest cool, dark, and dry in a sealed jar — heat, light, and open air are what slowly dull a tear and leave it sticky or crumbly over time.
 
@@ -231,7 +231,7 @@ The mechanism is the same oxidation chain that formed the resin, now running tow
 
 ---
 
-## Reading a Resin by Eye
+## Reading a resin by eye
 
 **Direct answer:** Before any heat touches a resin, its surface already reports its age and cure — translucency, gloss, and how it snaps under a fingernail are three quiet signals a buyer can read at the counter.
 
@@ -241,7 +241,7 @@ For a collector buying by the gram rather than the jar, this eye test is the che
 
 ---
 
-## The Data Layer
+## The data layer
 
 **Direct answer:** The resinous family is a `DefinedTerm` in [aroma.json](https://data.incensehub.org/datasets/aroma.json), carrying four `memberIngredients` — agarwood, frankincense, pine-resin, and sweetgum — and each member's `aroma` field carries the resinous tag.
 
@@ -249,7 +249,7 @@ The canonical list and the per-entity tags agree: the resinous tag shows up on t
 
 ---
 
-## The Author's Take
+## The author's take
 
 **Position:** The resinous-versus-balsamic split is a useful editorial lens, not a property baked into the material.
 

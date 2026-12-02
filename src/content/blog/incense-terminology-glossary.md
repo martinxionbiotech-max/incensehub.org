@@ -15,7 +15,7 @@ author: "IncenseHub Editorial Team"
 
 **Key facts:** What follows is **format and practice vocabulary**. Material words — sandalwood, frankincense, makko — are covered in the [ingredients glossary](/blog/incense-ingredients-glossary/), and the long Chinese–English list in the [terminology reference](/blog/incense-terminology-reference/). One rule applies throughout: a format word describes shape and heat, never quality.
 
-## Three Tiers, Not One List
+## Three tiers, not one list
 
 **Direct answer:** Format words, method words and material words answer three different questions, and most confusion comes from reading them as one.
 
@@ -25,7 +25,7 @@ A single product line often stacks all three: "single-origin agarwood, coreless,
 
 The tiers also explain why glossaries multiply. A format list, a method list and an ingredient list each serve a different decision. Merged into one alphabetical block, they produce length without usability, because nothing tells the reader which word belongs to which choice.
 
-## Five Formats, Sorted by What Feeds the Ember
+## Five formats, sorted by what feeds the ember
 
 **Direct answer:** The useful split is not shape but heat: stick, coil and cone carry their own fuel, while resin and powder need an external source.
 
@@ -42,7 +42,7 @@ The first three are complete objects: light one end and they finish without help
 
 The second sorting principle is geometry, and it is the one that predicts session length. A stick is a line; a coil is that line folded into a spiral; a cone is a line whose cross-section narrows as it goes; a seal is a line pressed into a pattern. Every format is a burn path, and the path is the clock. Once the shapes are read as paths, the vocabulary stops looking arbitrary.
 
-## Geometry Is the Clock
+## Geometry is the clock
 
 **Direct answer:** Cross-section, path length and airflow set the pace; the ingredient only decides what the smoke smells like.
 
@@ -52,7 +52,7 @@ Formulation sits underneath geometry. A stick with a high proportion of aromatic
 
 Smoke follows the same logic. A smouldering piece with a large exposed face throws more visible smoke than a small, tight one. A cone makes a concentrated plume at its tip, a coil a long thin trail, a stick a steady column that follows the room's air. If smoke volume is the concern, change the format before you change the ingredient — that is the variable with the largest effect.
 
-## The Two Practice Words That Change the Burn
+## The two practice words that change the burn
 
 **Direct answer:** 隔火焚香 and 篆香 are the two method terms worth learning first, because each describes a different way of controlling heat rather than a different object.
 
@@ -62,7 +62,7 @@ Smoke follows the same logic. A smouldering piece with a large exposed face thro
 
 The seal is also a visual form. A stick can be left alone; a seal asks to be watched, and the slow consumption of the line is part of the practice. That is why it appears in tea rooms and meditation settings where the burn is meant to be seen as well as smelled.
 
-## The Cultural Frame in Three Words
+## The cultural frame in three words
 
 **Direct answer:** 香道, 合香 and 四般闲事 name a discipline, a method and a social setting — context rather than equipment.
 
@@ -70,7 +70,7 @@ The seal is also a visual form. A stick can be left alone; a seal asks to be wat
 
 四般闲事 — the "four leisure arts" — places incense beside tea, hanging scrolls and flower arrangement. The list comes from 吴自牧's 梦粱录, a Song-dynasty record of urban life, and it is a compact statement of what a cultivated household was expected to enjoy. It also corrects a modern assumption: incense was not always a solitary sensory hobby. It belonged to a social and aesthetic setting, and it was judged in company.
 
-## Look-Alikes That Cost Money
+## Look-Alikes that cost money
 
 **Direct answer:** Four near-pairs cause most beginner purchases of the wrong object: stick against coreless stick, coil against spiral stick, cone against backflow cone, resin against powder.
 
@@ -85,7 +85,7 @@ The stick pair carries the largest practical consequence. A bamboo core adds a w
 
 The coil pair is mostly a retail problem. A coil is engineered for duration; a spiral-shaped stick is engineered for appearance. If a listing shows a spiral and omits the burn time, the buyer cannot tell which object is for sale. The cone pair works the same way: a backflow cone is a cone with a hole, and the hole redirects airflow rather than improving the material. Resin and powder are two states of the same substance — one solid, one particulate — and the format name describes the state, not the source.
 
-## Matching Format to Session
+## Matching format to session
 
 **Direct answer:** Choose by session length and attention first, scent second; a format that does not fit the occasion gets used badly no matter how good the material is.
 
@@ -114,7 +114,7 @@ A bamboo core adds a fifth element: the splint. Dough is applied around it, whic
 
 The same dough becomes other formats. A cone is moulded, a coil extruded and wound, a stick extruded straight. Consistency of moisture and particle size is what lets one blend leave the factory as all three; a plant that cannot hold those steady produces sticks that crack, cones that tunnel and coils that sag.
 
-## The Characters Are a Compressed Manual
+## The characters are a compressed manual
 
 **Direct answer:** The Chinese format names are descriptive, so a reader who knows a handful of characters can often guess the shape before seeing it.
 
@@ -122,7 +122,7 @@ The same dough becomes other formats. A cone is moulded, a coil extruded and wou
 
 The method words are equally literal. 隔 (gé) means to separate or interpose, 火 (huǒ) is fire, 焚 (fén) is to burn — so 隔火焚香 is burning with the fire kept apart. 篆 (zhuàn) is seal script or a carved pattern, hence 篆香. 合 (hé) means to join, so 合香 is joined incense, a blend. The names are not arbitrary labels; they are short instructions, and that is one of the small pleasures of learning them.
 
-## What a Format Word Cannot Tell You
+## What a format word cannot tell you
 
 **Direct answer:** A format word describes shape and heat path; it says nothing about whether the powder is fresh, the binder balanced, or the batch dried slowly enough.
 

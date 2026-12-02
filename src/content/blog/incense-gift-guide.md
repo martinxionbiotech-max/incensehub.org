@@ -51,7 +51,7 @@ A brief that answers all four has already chosen the format. What remains is cho
 
 ---
 
-## Why Setting Beats Scent
+## Why setting beats scent
 
 **Direct answer:** A gift only reads as thoughtful when the recipient can use it the way you pictured, and the way they use it is fixed by their room and their hardware, not by your taste. Solve the setting first and the scent has somewhere to land.
 
@@ -73,7 +73,7 @@ The three are not ranked. They answer different questions: *will they use it*, *
 
 ---
 
-## A Risk Table for Any Candidate
+## A risk table for any candidate
 
 **Direct answer:** Grade every candidate on four axes and treat any failure as disqualifying until you have fixed it, because a gift is remembered by its weakest part rather than its best.
 
@@ -90,7 +90,7 @@ Read the table from the right column inward. The two unrecoverable failures — 
 
 ---
 
-## What to Check at the Shelf
+## What to check at the shelf
 
 **Direct answer:** Read the ingredient line before the poetry on the front of the box. The names of real materials, the format, and the presence of a holder are the three things that survive contact with use.
 
@@ -134,7 +134,7 @@ Two design details make a sample set work. First, the materials should be genuin
 
 ---
 
-## Failure Modes Nobody Puts on the Box
+## Failure modes nobody puts on the box
 
 **Direct answer:** Gifts fail in storage and transit as often as in taste. Thin sticks snap, porous materials absorb neighbouring odours, and duplicate hardware gets quietly re-gifted.
 
@@ -154,7 +154,7 @@ The test is simple. Ask what the set would cost if the packaging disappeared and
 
 ---
 
-## Budget Without Prices
+## Budget without prices
 
 **Direct answer:** Money spent on material survives the first burn; money spent on packaging does not. Allocate toward the material and the holder, and let the box be plain.
 

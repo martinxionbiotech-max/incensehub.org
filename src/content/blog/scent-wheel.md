@@ -31,7 +31,7 @@ author: "IncenseHub Editorial Team"
 - Smoke and depth are unrelated. Resin on a heater gives almost nothing visible; a thin stick gives off some whatever it is made from.
 - Atmosphere words are cultural shorthand: "calming" is a character, not an outcome a body receives.
 
-## What the Wheel Sorts
+## What the wheel sorts
 
 **Direct answer:** It sorts by atmosphere — how a material reads in a room — using one bright-to-deep axis with four labelled stretches.
 
@@ -48,7 +48,7 @@ The axis is brightness against depth. Bright reads as fresh, clean, high, and qu
 
 Most disappointing sessions come from a correctly chosen scent used in the wrong room or hour, not from a bad material.
 
-## The Four Bands, Read One at a Time
+## The four bands, read one at a time
 
 ### Bright: citrus and the fresher face of frankincense
 
@@ -74,7 +74,7 @@ Agarwood sets the far end: heavy, sweet, gum-rich, layered, with a sugar that sh
 
 Depth is not volume. A well-heated piece of agarwood can fill a small room gently for an hour without becoming loud. Judged by intensity alone, it loses to a cheap smoky stick; judged over an hour, it wins easily.
 
-## Why One Axis Carries Most Choices
+## Why one axis carries most choices
 
 **Direct answer:** Because most choosing questions reduce to "lift the room or settle it", and one axis answers that before any material is named.
 
@@ -94,7 +94,7 @@ A resin or an oily heartwood is the reverse. Its aromatic material is heavier an
 
 The practical consequence: if you want a scent present at the start of a session, choose bright or floral. If you want it present at the end, choose woody or deep, and light it early. Choosing a deep material five minutes before guests arrive is a scheduling error, not a taste error.
 
-## What Moves a Scent's Position
+## What moves a scent's position
 
 The band a material belongs to is fixed by its character. Where it lands in your room is not. Five conditions shift the read, and each one has a compensation.
 
@@ -108,7 +108,7 @@ The band a material belongs to is fixed by its character. Where it lands in your
 
 None of this changes what the material is. It changes what the session is. That is why two people can burn the same sandalwood and disagree: one had a sealed study, the other a hallway with a window open. When a recommendation fails you, check the room before you doubt the material.
 
-## Three Axes People Confuse
+## Three axes people confuse
 
 Brightness, weight, and smoke get used as if they were the same scale. They are not.
 
@@ -122,7 +122,7 @@ A deep agarwood warmed on an electric heater sits low on smoke and deep on chara
 
 Smoke itself deserves a plain statement. Burning anything — wood, resin, paper, charcoal — adds combustion particles to indoor air, and the American Lung Association's guidance on indoor air pollutants applies to incense regardless of which family you choose. Ventilation, short sessions, and a heater instead of a flame all reduce exposure. None of them eliminates it. Anyone with respiratory sensitivity should treat incense as an exposure to manage, not a harmless habit.
 
-## Where Scents Get Misplaced
+## Where scents get misplaced
 
 | Confusion | What people assume | What is actually true | Fix |
 |---|---|---|---|
@@ -151,7 +151,7 @@ The same mechanism explains why a shop smells stronger than home: you are arrivi
 5. **Pick the format.** A stick for a short session, a cone for a slower build, resin on a heater for the cleanest read. The [format guide](/blog/which-incense-format/) covers the trade-offs.
 6. **Log it in one line.** Band, material, room, how it read. Three weeks of lines beats any chart.
 
-## Six Anchors Worth Learning
+## Six anchors worth learning
 
 | Anchor | Band | Why it earns a place | What it teaches |
 |---|---|---|---|
@@ -164,7 +164,7 @@ The same mechanism explains why a shop smells stronger than home: you are arrivi
 
 Learn these six before adding a seventh. An anchor need not be the best material in its band; it must be one you can call to mind without smelling it. Then any new scent gets placed by comparison: "brighter than sandalwood, deeper than lavender" is a real position, and enough to decide.
 
-## Making the Wheel Yours
+## Making the wheel yours
 
 - **Blind-place three scents.** Have someone light three materials from different bands without telling you which. Write down where each sits and why, then compare with the labels.
 - **Run a pairwise sort.** Take six materials and rank them from bright to deep by smell alone. Disagreements with the printed wheel are the interesting part — they usually come from a blend, a synthetic, or a format effect.
@@ -178,7 +178,7 @@ Learn these six before adding a seventh. An anchor need not be the best material
 
 What can be said with confidence is narrower and still useful: scent changes the feel of a room, people prefer certain characters at certain hours, and a well-chosen material makes a session feel intentional. That is the wheel's practical significance. It helps you choose, not to expect.
 
-## A Shared Room, and a Room of One
+## A shared room, and a room of one
 
 In a shared space the wheel becomes a negotiation aid. Two people who disagree about a scent often agree about an atmosphere — "something warm but not heavy" is solvable, "I don't like oud" is not. Ask for the band first, then the material.
 
@@ -186,7 +186,7 @@ Three rules keep shared burning civil. Choose the quietest material that satisfi
 
 For a single occupant the calculus is simpler. The wheel becomes a way to vary a routine deliberately: bright for the work block, floral for the transition, woody for the evening, deep for the rare long sit. Variety chosen on purpose is different from variety chosen at random, and it is the fastest way to learn what you actually like.
 
-## Reading a Description Before You Buy
+## Reading a description before you buy
 
 Shop copy is written to sell, and it still leaks. Four checks tell you whether a page locates a material or only decorates it.
 
@@ -195,7 +195,7 @@ Shop copy is written to sell, and it still leaks. Four checks tell you whether a
 - **Does it say how it is burned?** A stick, a cone, loose resin on charcoal, and resin on a heater produce different smoke and different pacing from the same material. The wheel position survives the format change; the experience does not.
 - **What is missing?** No species, no origin, no format, no burn time — that silence is the useful part. It tells you the page is selling a mood, and you should buy on the strength of the material rather than the paragraph.
 
-## One Evening, Worked Through
+## One evening, worked through
 
 Suppose the request is dinner for four in a small flat, and the host wants the room to feel finished rather than perfumed.
 
@@ -205,7 +205,7 @@ Timing follows from volatility. Light twenty minutes before guests arrive so the
 
 The method: hour, space, stretch, one material, timing, air.
 
-## Keeping the Stock So the Map Holds
+## Keeping the stock so the map holds
 
 A wheel places materials; storage decides whether a material still matches its place a year later. Three failure modes matter.
 
@@ -215,7 +215,7 @@ Moisture is the second. Powder and soft resins take it up, cake, and develop a m
 
 Smell transfer is the third. Resins pick up neighbouring odors, so a tin of frankincense stored beside spices will smell of the shelf rather than of itself. Keep aromatic stock apart, write the arrival date on the lid, and smell before you place — the wheel describes what is in the jar now, and the jar changes.
 
-## When Two Scents Both Fit
+## When two scents both fit
 
 Ties are common, and they are where the wheel stops being a chart and starts being a method. Four tie-breakers, in order.
 
@@ -227,7 +227,7 @@ Ties are common, and they are where the wheel stops being a chart and starts bei
 
 **Choose the one that leaves you curious.** Preference is data. A scent you want to smell again tomorrow is teaching you something about where your own nose sits, and that is worth more than a defensible choice you do not enjoy.
 
-## When the Wheel Is the Wrong Tool
+## When the wheel is the wrong tool
 
 The wheel places character. It does not price, grade, verify, or certify. Ask whether a sandalwood is genuine and the map is silent — that is verification work, and it belongs with species and sourcing references. Ask whether the smoke will bother your lungs and the answer lies in format and ventilation, not in the band. Ask what can stand in for an unavailable stock and the useful reference is a [substitution cross-reference](/blog/incense-substitution-cross-reference/), not the wheel.
 

@@ -60,7 +60,7 @@ Holding that line is not pedantry; it changes what you do next. If you believed 
 
 *Editorial judgment, not a verified claim.*
 
-## Why Repetition Does the Work
+## Why repetition does the work
 
 **Direct answer:** The ritual works by association — the fragrance becomes a learned signal for a quiet state — rather than by changing anything chemically.
 
@@ -74,7 +74,7 @@ That also explains why chasing a "more effective" note is a dead end. The active
 
 *The author's reading of the evidence, marked as opinion.*
 
-## Cue and Ambience Do Different Jobs
+## Cue and ambience do different jobs
 
 **Direct answer:** A cue is a signal you have trained yourself to read; ambience is background atmosphere. The ritual needs the first, and the second is optional.
 
@@ -86,7 +86,7 @@ Practical reading: if you want a room that smells good, rotate freely. If you wa
 
 *An editorial position rather than a research result.*
 
-## The Smallest Ritual That Survives a Tired Week
+## The smallest ritual that survives a tired week
 
 **Direct answer:** Two steps — light the scent, do one quiet thing — are enough, and a small ritual kept nightly beats a longer one kept rarely.
 
@@ -107,7 +107,7 @@ Change one thing at a time, or you will never learn which lever moved.
 
 *The author's view, offered as guidance and not proof.*
 
-## A Sequence Boring Enough to Keep
+## A sequence boring enough to keep
 
 **Direct answer:** The ritual is a short fixed order of steps, and its strength is that it is dull enough to repeat every night without decisions.
 
@@ -143,7 +143,7 @@ A backflow cone belongs in a different category again — it pours a thick ribbo
 
 *Editorial judgment; the reader may weigh it differently.*
 
-## Where the Smoke Enters the Equation
+## Where the smoke enters the equation
 
 **Direct answer:** The genuine cost of an evening burn is the smoke, and it is managed with three habits — ventilate, keep the burn short, extinguish before you lie down.
 
@@ -155,7 +155,7 @@ Any burning plant material releases smoke and fine particulate into the room (th
 
 That is the trade the sleep-label marketing never mentions. Smoke is the cost; ventilation and a short burn are how you pay it.
 
-## When Incense Is the Wrong Medium
+## When incense is the wrong medium
 
 **Direct answer:** A stick is one way to close the day, not the only way — where smoke is a problem for anyone in the house, keep the routine and change the medium.
 
@@ -182,7 +182,7 @@ The old use clarifies the modern one. When incense marks time, the fragrance is 
 
 *Traditional practice, cited as cultural context — not a health or efficacy claim.*
 
-## The Placebo Word, Used Correctly
+## The placebo word, used correctly
 
 **Direct answer:** If someone calls the ritual a placebo, the honest reply is that yes — its force comes from expectation and conditioning rather than chemistry, and that is exactly the mechanism, so the label is not an insult.
 
@@ -202,7 +202,7 @@ The stick slots into that older pattern rather than replacing it, adding a scent
 
 *Editorial judgment, not a verified claim.*
 
-## Adapting the Hour to the Season
+## Adapting the hour to the season
 
 **Direct answer:** The hour can drift with the season — earlier when daylight shortens, later in summer — because the anchor is a steady relative moment, not a fixed clock reading.
 
@@ -210,7 +210,7 @@ Daylight shapes when the body reads the day as closing, and the ritual works bes
 
 *The author's view; the experiment is yours to run.*
 
-## Two Weeks as an Experiment
+## Two weeks as an experiment
 
 **Direct answer:** Treat the first fortnight as observation rather than performance — same ritual nightly, one line in a notebook, and let the record decide whether to keep, shrink or swap the sequence.
 

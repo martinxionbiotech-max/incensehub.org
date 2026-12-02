@@ -23,7 +23,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## The Formula as the Text Records It
+## The formula as the text records it
 
 **Direct answer:** The 香乘 gives the recipe as 沉香三两、栈香三两、檀香一两、乳香一两、龙脑半钱、甲香一两、麝香一钱 — six liǎng of agarwood across two grades, three one-liǎng supports, and small qián-scale accents.
 
@@ -31,7 +31,7 @@ The instruction that follows the list is as important as the list itself. Everyt
 
 Read as a procedure, the formula has four stages: reduce the aromatics to a powder, add the two combustion aids, bind with honey, and condition the paste with gentle heat and rest. The order is not arbitrary. Grinding first lets the resins and woods meet as particles; the honey then coats those particles; the water bath warms the whole mass evenly; the rest lets the newly combined materials settle into one scent.
 
-## What Each Material Is Doing
+## What each material is doing
 
 **Direct answer:** The formula is a 君臣佐使 structure — a chief, ministers, assistants and guides — and every ingredient has a job beyond smelling pleasant.
 
@@ -60,7 +60,7 @@ Then the rest. Freshly ground materials carry sharp, separate top notes → seal
 
 The final stage is shape. A honey-bound paste can be pressed into cakes, and the cake form suits a court incense: it can be handled, stored and placed on a burner without a holder. The shape is a consequence of the binder, not a separate design decision.
 
-## Why Two Agarwood Grades
+## Why two agarwood grades
 
 **Direct answer:** The formula stacks 沉香 (sinking-grade agarwood) with 栈香 (a non-sinking grade) because the two solve different halves of one problem: one sustains, the other catches.
 
@@ -92,7 +92,7 @@ The word points at a workplace, not a province or a botanical. Officials burned 
 
 Fame and typicality are different things here. The 花蕊夫人 entry is the best known, yet its character comes from a particular choice: two cuts of agarwood, a borneol lift and a complete 君臣佐使 ladder. Treating 衙香 as one smell flattens the class; treating it as one price band flattens the variety inside the class.
 
-## Court Blend Against Scholar Blend
+## Court blend against scholar blend
 
 **Direct answer:** The clearest way to read this recipe is against its humble opposite, because the contrast shows the full social range of one tradition.
 
@@ -106,7 +106,7 @@ Fame and typicality are different things here. The 花蕊夫人 entry is the bes
 
 Neither side wins. A household with money could afford woods and resins, and the materials said so without a word; a scholar with a small budget could roast seeds by a window and lose nothing in seriousness. Calling one more authentic than the other mistakes expense for depth. The [cypress-seed recipe](/blog/baizi-incense-recipe/) shows the lean end.
 
-## What to Treat With Care
+## What to treat with care
 
 **Direct answer:** Two caveats frame the recipe: the attribution is traditional, and 甲香 is an animal-derived fixative that many modern makers omit.
 
@@ -114,7 +114,7 @@ The 花蕊夫人 attribution is a traditional label, not a signed document. Lady
 
 The second caveat is the material itself. 甲香 comes from a sea snail, and its inclusion makes the recipe unsuitable for vegetarian or vegan makers. Musk is also animal-derived, and many contemporary makers avoid it. A modern reproduction is therefore an interpretation, not a copy.
 
-## Reproducing It Today
+## Reproducing it today
 
 **Direct answer:** The structure of 花蕊夫人衙香 survives reproduction better than its materials: a two-grade base, trace-level accents and a combustion guide can be borrowed even when the original ingredients cannot be sourced.
 
@@ -124,7 +124,7 @@ Then separate substitution from imitation. Replacing 甲香 with another fixativ
 
 The judgment boundary: a maker who cannot source the original materials can still learn the structure, and the structure is the recipe's real content. See the [合香 blending system](/blog/hexiang-blending-system/) for the wider grammar this formula belongs to.
 
-## What a Court Blend Was For
+## What a court blend was for
 
 **Direct answer:** A court blend was a public statement of resources and taste, read by guests who knew the luxury trade.
 
@@ -132,7 +132,7 @@ A recipe like this one was never only a smell. In an office or a reception hall,
 
 The small accents made the same argument. Borneol and musk were costly, and trace doses demonstrated restraint as well as access; excess would have been vulgar. The proportions are a social document as much as a technical one. The blend was designed to be read, not to change anyone's fortune, and a modern maker who reproduces the structure without that setting is left with a fine incense and a lost context.
 
-## A Checklist for Reading Any Classical Formula
+## A checklist for reading any classical formula
 
 **Direct answer:** A historical recipe becomes usable when you can name each ingredient's job, normalize the units, separate the fixatives from the aromatics, and test the result — in that order.
 

@@ -26,7 +26,7 @@ These sticks run thicker than Indian agarbatti and carry no bamboo splint, becau
 - The smoke is heavier than most traditions deliver. Ventilation is part of using it well, not an afterthought.
 - No health or spiritual claim is made here, and none is implied.
 
-## Why the Thick, Coreless Shape Follows from the Recipe
+## Why the thick, coreless shape follows from the recipe
 
 **Direct answer:** The fat, coreless body of a Tibetan stick is a consequence of the recipe, not a stylistic choice — a dough dense with ground herbs needs a solid rod to hold together and to smoulder slowly without a bamboo splint.
 
@@ -34,7 +34,7 @@ Most incense traditions begin from one signature material and build outward. Tib
 
 That chain is why the form and the recipe cannot be separated. You cannot shave a Tibetan stick down to the dimensions of Japanese kōh and keep the same aroma, because the load of herbs that creates the earthy character also demands a certain mass to burn evenly. The shape is not decoration; it is the recipe made solid.
 
-## What Each Ingredient Is Doing in the Formula
+## What each ingredient is doing in the formula
 
 **Direct answer:** In a recipe tradition, every botanical has a function: structure, accent, lift, colour, or bulk. Reading a list that way tells you more about a stick than any single ingredient name does.
 
@@ -49,7 +49,7 @@ Lists differ between lineages, so treat any published one as an example of roles
 
 What matters for a buyer is the balance of roles rather than the count. A stick with plenty of wood and little aromatic herb reads soft and woody; one dominated by juniper and spice reads sharp and rustic. Two formulas with the same number of ingredients can land at opposite ends of that range.
 
-## What Changes as a Thick Stick Burns
+## What changes as a thick stick burns
 
 **Direct answer:** A coreless herbal baton does not burn like a coated splint. It chars from the outside in, holds its shape longer, and releases most of its smoke in the middle third of its life.
 
@@ -94,7 +94,7 @@ The practical question is not "which is most expensive" but "which costs are act
 
 The table is a reading aid, not a recipe. Its point is that a Tibetan stick is built the way a compound perfume is built — several materials each doing one job — and that structure is what a single-name "Tibetan scent" fails to capture.
 
-## Telling the Regional Styles Apart
+## Telling the regional styles apart
 
 **Direct answer:** The clearest signal of a traditional Tibetan stick is what is absent — a bamboo core — combined with a thickness no other regional style usually reaches.
 
@@ -107,13 +107,13 @@ The table is a reading aid, not a recipe. Its point is that a Tibetan stick is b
 
 The table matters because two of these traditions share the "coreless" label while sitting at opposite ends of the thickness and smoke spectrum. A Japanese coreless stick is nearly a pencil line; a Tibetan coreless stick is a fat rod. Using "coreless" alone to identify a Tibetan product is a mistake — you also need the thickness and the herbal smoke.
 
-## How the Herbal Load Changes the Burn
+## How the herbal load changes the burn
 
 **Direct answer:** The same dense herb load that makes the stick thick also makes it smoke differently — more botanical mass per inch of rod means a slower, denser, more visible burn than a thin floral stick.
 
 This is the practical consequence of the recipe, and it explains the smoke character without any mysticism. A thick rod carries more ground plant matter in every unit of length → the ember travels through more fuel per inch → the burn runs slower and cooler → more of the herbal material volatilizes and the smoke reads denser and greener. A thin, cored stick skips that: the bamboo splint is mostly neutral filler, so the smoke is lighter and the scent thinner. For a buyer, the thickness is not a cosmetic detail; it is a direct read on how much actual botanical material is in the stick.
 
-## The Medical and Ritual Context, Stated Honestly
+## The medical and ritual context, stated honestly
 
 **Direct answer:** The recipes come from Sowa Rigpa and from Buddhist monastic practice. That is provenance, not pharmacology: it explains why the formulas exist and how they are structured, and it says nothing about what happens when one is lit.
 
@@ -123,7 +123,7 @@ The drift in this category is predictable. A word like "medicinal" is lifted fro
 
 Where the line sits: lineage is documented; therapy is not; this page asserts neither and describes the material as a craft.
 
-## Choosing Between Two Sticks in a Shop
+## Choosing between two sticks in a shop
 
 **Direct answer:** When both are in front of you, the decision takes three comparisons: weight in the hand, smell cold, and how the surface looks under a fingernail.
 
@@ -133,7 +133,7 @@ Ask to break one. A stick that snaps cleanly with a dry, even interior is well m
 
 ---
 
-## Judging a Stick Before You Light It
+## Judging a stick before you light it
 
 **Direct answer:** Three visible signals — the thickness, the presence or absence of a core, and the evenness of the roll — let a buyer read most of a Tibetan stick's character before a single match is struck.
 
@@ -148,13 +148,13 @@ The reasoning follows directly from the recipe logic above. A stick that is thin
 
 None of these is a guarantee of quality, but together they are a far better guide than the word "Tibetan" on the wrapper.
 
-## How the Sticks Are Made
+## How the sticks are made
 
 **Direct answer:** Tibetan incense is made by grinding dried botanicals, mixing them into a paste with water and a natural binder, and hand-forming the paste into a thick, solid, coreless stick — the making itself is part of the tradition.
 
 The sequence is straightforward in outline: dried plants are ground, combined into a paste, and rolled or pressed by hand into a thick rod that dries without a bamboo support. In a monastery, the same labour can double as a meditative or ritual task, and the recipes get handed down as specific, often closely held formulas. That secrecy has a buyer-facing consequence: a "Tibetan" label on a commercial product does not guarantee a monastery recipe. Commercial Tibetan-style incense now exists across a wide quality range, and the label alone tells you almost nothing about what is inside.
 
-## Reading a Label Without Being Misled
+## Reading a label without being misled
 
 **Direct answer:** Three things on a pack are worth checking: whether there is an ingredient list, whether the stick is thick and splint-free, and whether the copy promises something smoke cannot deliver.
 
@@ -172,7 +172,7 @@ A fourth check costs nothing: ask who rolled it. Hand-rolling leaves small irreg
 4. **Counting ingredients as if the number were a spec.** Lists vary by lineage and by what the season supplied.
 5. **Burning a fat stick in a small sealed room.** The smoke load is real; ventilate or choose a smaller format.
 
-## The Author's Take
+## The author's take
 
 **Position:** No tradition is flattened harder by Western retail than this one. The category is sold as a mood, when what it actually offers is a formula.
 
@@ -189,7 +189,7 @@ A fourth check costs nothing: ask who rolled it. Hand-rolling leaves small irreg
 
 The ingredient list reads the way it does because of where and how the tradition grew. Juniper and rhododendron are mountain plants, abundant at elevation, which is why they anchor the green register rather than the sweeter woods that dominate lowland traditions. Sowa Rigpa supplied the framework that turned a pile of dried herbs into a formula with internal roles, and the monasteries supplied the continuity that kept specific recipes alive across generations. Each of those threads is cultural and historical — none of them is a claim that the resulting smoke does anything to the body. A reader who understands those three inputs can predict the aroma of an unfamiliar stick better than someone reading the label copy alone.
 
-## Storage and Handling of a Dense, Herbal Stick
+## Storage and handling of a dense, herbal stick
 
 **Direct answer:** A thick, coreless, herb-heavy stick is more fragile than a bamboo-cored one and more prone to absorbing ambient moisture and odors, so it repays a little care in how it is kept and handled.
 
@@ -201,7 +201,7 @@ The practical logic is the same physics as any formed incense, sharpened by the 
 
 The burn character drives the setup. A dense rod produces more ash and more smoke than a thin stick → the ash builds up faster → without a deep tray or bowl it will spill → a surface that can tolerate heat is the only safe choice. Ventilation matters more here than with a light Japanese stick, because the herbal smoke is denser and lingers longer. None of this is a health claim — it is the plain consequence of burning a thick, smoke-heavy material indoors. The general safety framing is in the [safety guidance](/safety/), and format details live in the [incense holder & burner guide](/blog/incense-holder-burner-guide/).
 
-## If You Want a Certain Effect, Here Is Where to Look
+## If you want a certain effect, here is where to look
 
 **Direct answer:** The family of Tibetan herbal blends is not one product, so a reader should pick by the register they actually want — greener and smokier, warmer and woodier, or spicier — rather than by the single label "Tibetan."
 
@@ -220,7 +220,7 @@ The table is a compass, not a guarantee — recipes shift by lineage, and a give
 
 This is the practical close of the whole argument above. The recipe logic means no single "Tibetan scent" exists, so a purchase decision needs concrete anchors. Start from the register: a juniper-forward stick gives the dry, green, high-altitude smoke; a sandalwood-anchored one gives a warmer, creamier burn; a clove-and-saffron-heavy one reads brighter and spicier on top. Then match the form to the session: a thick coreless stick is a slow, dense, hours-long burn, so it suits a long sit or a background room scent, not a quick pause. And read the wrapper for the three signals that matter — an ingredient list, a coreless thick form, and no healing claims. That sequence turns a vague preference into a defensible choice, and it is the honest end of treating Tibetan incense as a recipe tradition rather than a mood.
 
-## How Altitude Shapes the Plant Palette
+## How altitude shapes the plant palette
 
 **Direct answer:** The high-mountain character of Tibetan incense is not an accident of style — the plants that grow at elevation produce the green, resinous notes that anchor the blend, and the geography explains the ingredient list as much as any recipe does.
 

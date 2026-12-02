@@ -22,7 +22,7 @@ Burn time is the cleanest first cut: a stick runs twenty to sixty minutes, a con
 
 ---
 
-## Sort by Burn Time Before You Sort by Scent
+## Sort by burn time before you sort by scent
 
 **Direct answer:** The sitting you plan to keep should name the format before the fragrance does — forty minutes of meditation wants a stick, a five-minute reset a cone, an afternoon of background scent a coil.
 
@@ -80,7 +80,7 @@ One boundary: "a cone is shorter" holds for typical retail sizes, but not every 
 
 ---
 
-## The Backflow Cone Is a Different Purchase Entirely
+## The backflow cone is a different purchase entirely
 
 **Direct answer:** A backflow cone is not a stronger cone. It is the same ten-to-fifteen-minute cone with a hollow channel through its centre, bought for the smoke waterfall rather than for the scent.
 
@@ -124,7 +124,7 @@ The table is conditional: a large aired living room tolerates a coil a small bed
 
 ---
 
-## Format and Material Are Separate Choices
+## Format and material are separate choices
 
 **Direct answer:** Picking a shape does not pick a scent, and picking a scent does not pick a shape — a format guide ends where the material question begins.
 
@@ -132,7 +132,7 @@ Change the shape and keep the material: one sandalwood batch can be extruded int
 
 ---
 
-## Two Format Myths Worth Retiring
+## Two format myths worth retiring
 
 **Direct answer:** Duration and beauty both get read as quality, and neither one is. A longer burn is a longer commitment to smoke; a prettier shape is a styling choice.
 
@@ -142,7 +142,7 @@ Now the picture. Catalogues open with the falling smoke and the tidy spiral, and
 
 ---
 
-## A Regional Quick Reference
+## A regional quick reference
 
 **Direct answer:** The six shapes did not arrive together or for the same reason — some are old temple tools, some modern conveniences — and the lineage explains why each still exists.
 
@@ -171,7 +171,7 @@ Bend the smoke dial (cone for stick) and you lose smoothness; bend the time dial
 
 ---
 
-## Smoke, Scent, and the Confusion Between Them
+## Smoke, scent, and the confusion between them
 
 **Direct answer:** The plume and the aroma travel on separate channels. Heavy smoke is not more fragrance; it is more charred binder and carrier leaving the room as particles.
 
@@ -187,7 +187,7 @@ Picture the ember as a radiator with a small output. More heat and more smoke ca
 
 ---
 
-## Joss Sticks, Dhoop, and Other Names on the Same Shelf
+## Joss sticks, dhoop, and other names on the same shelf
 
 **Direct answer:** The six shapes reappear under different names across traditions — "joss stick" is a stick, "dhoop" a pressed or extruded mass, "agarbatti" the Indian stick — and the name marks a tradition and a binder, not a new geometry.
 
@@ -212,7 +212,7 @@ Then run a fixed routine on a fresh box. Hold the flame to the tip three seconds
 
 ---
 
-## The Combustion Front and Its Air Supply
+## The combustion front and its air supply
 
 **Direct answer:** A stick does not burn on its own. The glow point draws oxygen from the surrounding air, and a holder or a draft that chokes that supply changes both the burn time and the scent.
 

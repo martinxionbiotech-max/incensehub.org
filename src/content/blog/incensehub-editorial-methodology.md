@@ -130,7 +130,7 @@ IncenseHub is an independent knowledge platform. The "IncenseHub Editorial Team"
 
 ---
 
-## What We Will Not Do
+## What we will not do
 
 These are the editorial lines the site holds, stated plainly:
 

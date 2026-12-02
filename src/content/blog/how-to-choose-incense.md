@@ -20,7 +20,7 @@ No product is ranked or sold here. What follows is a sequence — purpose, shape
 
 <img src="/images/incense-quality-indicators-closeup-1200x675.webp" alt="Close view of a well-coated incense stick with pale, even ash" width="1200" height="675" loading="lazy">
 
-## Why the Order Matters
+## Why the order matters
 
 **Direct answer:** The four questions work as a sequence because each answer removes most of the remaining field; jump straight to a brand or a "best of" list and you are answering a question you have not yet defined.
 
@@ -33,7 +33,7 @@ A shelf presents hundreds of products as if they were interchangeable. A stick b
 
 No expertise is required, and the result beats most reviews.
 
-## Start With the Job, Not the Mood
+## Start with the job, not the mood
 
 **Direct answer:** Name the activity the incense will accompany, because "I want something pleasant" is not a specification and the activity narrows the aroma family before you smell anything.
 
@@ -48,7 +48,7 @@ The distinction between an activity and a mood is practical. "I need to concentr
 
 The boundary: the map serves someone who does not yet know their taste; it is not a rule about what a scent can do. Someone who dislikes citrus should not buy citrus because a chart assigned it to focus. Intention narrows the field; preference chooses inside it.
 
-## Format Sets the Clock and the Smoke
+## Format sets the clock and the smoke
 
 **Direct answer:** Format is two decisions disguised as one — it fixes how long the scent runs and how much smoke it produces — so match both to the session before considering the scent.
 
@@ -65,7 +65,7 @@ The mismatch is easy to picture. A cone chosen for a forty-five-minute sit is fi
 
 Format also decides the hardware. Sticks need a holder and an ash catcher; cones need a heatproof dish; coils need a stand or a hanging frame; resin needs a heater or a charcoal setup. A first purchase that ignores the accessory is a purchase that cannot be used on arrival. The [format guide](/blog/which-incense-format/) compares the shapes in more detail.
 
-## The Material Question Carries the Money
+## The material question carries the money
 
 **Direct answer:** A label may describe actual plant matter or a factory-made scent laid on an inert carrier; that gap, not the scent name, is where value and honesty live.
 
@@ -78,7 +78,7 @@ The price gap follows from the supply chain instead of from marketing. Real sand
 
 The proof comes from three signals used together: the ingredient list, the cold-versus-warm behaviour, and the after-smell. A stick that smells like a perfume counter when unlit and adds nothing when burning is announcing that the scent sits on the surface. A stick that is quiet cold and unfolds in layers when heated is behaving like material. The [natural vs synthetic comparison](/blog/natural-vs-synthetic-incense/) sets out the distinction in detail.
 
-## Smoke Is a Room Constraint
+## Smoke is a room constraint
 
 **Direct answer:** Any incense that burns gives off smoke and fine particles, so the question is not how to eliminate smoke but how much the space, the ventilation, and the people in it can absorb.
 
@@ -91,7 +91,7 @@ Ventilation is the standing rule. A small sealed room and a long coil are a poor
 
 This is also where "low smoke" claims deserve scrutiny. A thin stick produces less smoke per minute than a fat one, but a long burn still adds up; a resin heater shows almost none, yet still warms the material and releases volatiles. The honest comparison is total exposure over the session, not the plume at any instant.
 
-## A Decision Tree You Can Carry
+## A decision tree you can carry
 
 **Direct answer:** The whole framework compresses into one branch question and three checks that apply at every leaf.
 
@@ -105,7 +105,7 @@ This is also where "low smoke" claims deserve scrutiny. A thin stick produces le
 
 Three checks apply to every row: the label must name a material, the burn must fit the time you have, and the room must have moving air. None of the rows depends on a brand, a grade invented by marketing, or a health claim.
 
-## What a Label Can and Cannot Prove
+## What a label can and cannot prove
 
 **Direct answer:** A label is not a certificate, but it is a map of what the seller is willing to be checked on — and the gaps in that map are as informative as the claims.
 
@@ -120,7 +120,7 @@ Three checks apply to every row: the label must name a material, the burn must f
 
 The useful distinction is between claims that can fail and claims that cannot. "Sandalwood powder" can be tested against sandalwood; "premium fragrance" names a mood, not a material, and cannot be tested against anything. A seller who prints species and origin offers a checkable claim; one who prints only adjectives offers a claim you can only believe.
 
-## Three Sniffs Before You Spend
+## Three sniffs before you spend
 
 **Direct answer:** The cold sniff, the gentle-heat sniff, and the after-smell form a cheap three-stage test that catches most of what a label hides.
 
@@ -132,7 +132,7 @@ The useful distinction is between claims that can fail and claims that cannot. "
 
 The reversal is worth memorizing: real botanical material is quiet cold and expressive when warm; a scented industrial stick is loud cold and flat when warm. In real wood the oils are locked in the fibre, so room temperature releases little and heat draws them out in stages → the scent deepens as the burn proceeds. In a coated stick the scent sits on the surface → it flashes off early → the burn adds little → the room keeps a thin chemical trace.
 
-## A Grading Ladder for Words on a Box
+## A grading ladder for words on a box
 
 **Direct answer:** "Quality" does a dozen different jobs on a dozen different boxes; this ladder separates the mood words from the claims a buyer can actually verify.
 
@@ -147,7 +147,7 @@ The reversal is worth memorizing: real botanical material is quiet cold and expr
 
 The ladder exposes the gap between a claim and a check. "Premium" and "natural" ask you to feel something; "hand-rolled" and "pure sandalwood" ask you to believe something. Only the right-hand column can be confirmed.
 
-## Price Is a Signal, Not a Verdict
+## Price is a signal, not a verdict
 
 **Direct answer:** Low price does not automatically mean fraud, and high price does not automatically mean real material; the useful rule is that price should track the material, and a mismatch in either direction is the signal.
 
@@ -155,7 +155,7 @@ Two misconceptions pull in opposite directions. "Cheap means fake" pushes buyers
 
 A second frame helps: price per session instead of price per stick. Fifty cheap sticks that smell flat and go unused cost the whole box, because the money is spent and the sessions never happen; a smaller packet of real material burned to the last stick can cost less per enjoyable evening. Divide the price by the sessions you will actually repeat. *Editorial judgment.*
 
-## Buying a Gift Reorders the Questions
+## Buying a gift reorders the questions
 
 **Direct answer:** A gift starts with safe, likable, and legible instead of with the giver's intention, because the nose in the room will not be yours.
 
@@ -163,7 +163,7 @@ Gift buying turns the sequence around. Your own preference is the wrong starting
 
 The boundary: a gift should teach rather than impress. A decorative box of synthetic sticks may look generous but builds no reference point; one real material in a plain wrapper gives a standard that lasts years. See the [incense gift guide](/blog/incense-gift-guide/) for the fuller version. *Editorial judgment.*
 
-## The Second Burn Tells a Different Story
+## The second burn tells a different story
 
 **Direct answer:** A stick judged the day it arrives is only half-judged; the same stick a month later usually smells rounder, because the material is still settling after manufacture.
 
@@ -171,7 +171,7 @@ A freshly made stick carries residual moisture and a faint rawness from its bind
 
 The practical habit is to burn one stick on arrival, write a short note, then return to the box after a month before forming a verdict. The second burn is closer to what the maker intended, and it matters most with real wood, where the base notes are the part worth waiting for. *Editorial judgment.*
 
-## What Storage Does to What You Bought
+## What storage does to what you bought
 
 **Direct answer:** Incense is hygroscopic — it trades moisture with the air — so where a box sits changes how it lights, how strongly it throws, and how long it keeps its scent.
 
@@ -179,7 +179,7 @@ A dry room pulls water out of the stick, leaving it brittle and quick to light. 
 
 Two boxes of one product behave differently in different homes for that reason. Storage is not a detail after the purchase; it is the last stage of manufacture, performed by the buyer. *Editorial judgment.*
 
-## Burn Time Is Arithmetic, Not a Label Decoration
+## Burn time is arithmetic, not a label decoration
 
 **Direct answer:** Two sticks of equal length can finish minutes apart because burn time depends on how much material the ember consumes per step, not on the ruler alone.
 
@@ -187,7 +187,7 @@ Picture the ember as a front eating its way along the stick. A dense, tightly pa
 
 For a buyer, the rule is simple: when session length matters, trust a stated burn range and test it once rather than assuming a longer stick buys more time. Record the actual minutes for the formats you use, and the next purchase becomes a calculation.
 
-## Burning and Heating Are Different Purchases
+## Burning and heating are different purchases
 
 **Direct answer:** A stick, cone, or coil creates scent by combustion; resin and powder can be warmed on an electric heater instead, and the two methods ask different things of the buyer.
 
@@ -195,7 +195,7 @@ Combustion is self-sustaining: once lit, the ember consumes the material and the
 
 That control has a cost. A heater needs a power point and a stable surface, and it is equipment rather than a stick and a dish. Heating still releases volatiles, so ventilation matters even with little visible smoke. If smoke is the constraint, heating is the lower-output method; if simplicity is the constraint, a stick wins. Neither is better in general. *Editorial judgment.*
 
-## What a Sample Pack Should Contain
+## What a sample pack should contain
 
 **Direct answer:** A sampler is worth buying only if it lets you compare materials under the same conditions, so the pack should be small, labelled, and narrow enough to test in one sitting.
 
@@ -203,7 +203,7 @@ A useful sampler holds one format and several distinct materials, not several fo
 
 Keep a short record: material, format, burn time, and whether the aroma arrived early or late. That turns a sampler from entertainment into a reference library and makes the next full-size purchase a decision rather than a guess. An unlabeled sample cannot teach you anything after the evening ends.
 
-## Mistakes That Cost the Most
+## Mistakes that cost the most
 
 **Direct answer:** Most bad incense purchases trace back to one of five avoidable errors, and every one of them is caught by the framework above.
 

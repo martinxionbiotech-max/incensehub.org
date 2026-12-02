@@ -29,7 +29,7 @@ This page covers the raw stock under finished sticks and cones, not stick-making
 
 ---
 
-## The Second Delivery Is the Purchase
+## The second delivery is the purchase
 
 **Direct answer:** A retail buyer judges a finished stick by burning it. A bulk buyer commits weeks before anything burns, so the object of the deal changes: you are no longer buying material but the supplier's ability to send it again.
 
@@ -47,7 +47,7 @@ Reputation works as a proxy while the stakes stay small. At volume it becomes a 
 
 ---
 
-## Form Comes First, Because Form Is Process
+## Form comes first, because form is process
 
 **Direct answer:** Chips, whole pieces, powder, and resin are four materials wearing one name. The first decision is which one your line can consume without adding a step it cannot run.
 
@@ -95,7 +95,7 @@ The [authentication database](/blog/incense-authentication-database/) supplies t
 
 ---
 
-## The Swatch and the Trial
+## The swatch and the trial
 
 **Direct answer:** A swatch tells you what a material is. A trial run tells you whether the supplier can send it again. Confusing the two is how buyers end up committed to a process they have never seen.
 
@@ -113,7 +113,7 @@ What no swatch can show is the shape of the supplier's process. Repetition depen
 
 ---
 
-## Where Fakery Pays
+## Where fakery pays
 
 **Direct answer:** Risk is not spread evenly. The material worth the most checking is the one where a near-match is easy to source and the money gap between real and near-real is widest.
 
@@ -131,7 +131,7 @@ Grade letters need their own warning. One house's "A" is another house's "B": th
 
 ---
 
-## Drift, and How to See It
+## Drift, and how to see it
 
 **Direct answer:** Consistency shows up across deliveries, never inside one. The signal is drift: the same name arriving as a slightly different material, cut, or water content.
 
@@ -149,7 +149,7 @@ The chain runs one way: a fixed reference → a comparison at each receipt → a
 
 ---
 
-## Price Comes Last
+## Price comes last
 
 **Direct answer:** A price quoted before the brief exists is a number attached to nothing. Species, part, grade, form, water content, and volume all move it, and none of them is fixed until the brief is written.
 
@@ -161,7 +161,7 @@ Brief first, swatch second, price third, terms fourth. Lead with "how much per k
 
 ---
 
-## Five Answers Before a Trial
+## Five answers before a trial
 
 **Direct answer:** Five short answers, written down, decide who deserves a trial — and let the decision be defended later.
 
@@ -169,7 +169,7 @@ Ask how a batch is sampled, what it is tested against, what happens on a failure
 
 ---
 
-## Resins Between Harvest and Use
+## Resins between harvest and use
 
 **Direct answer:** Gum-resins are the least stable thing on the shelf. Heat softens them, air oxidises them, and every surface they touch holds a smell.
 
@@ -181,7 +181,7 @@ Sorting has its own conventions. Tears get graded by size, colour, and how much 
 
 ---
 
-## Reading a Lab Report Without a Chemistry Degree
+## Reading a lab report without a chemistry degree
 
 **Direct answer:** A lab report is a list of measurements with limits attached. The buyer's job is to check that the limits match the ones agreed, not to interpret the chemistry from scratch.
 
@@ -197,7 +197,7 @@ Read it as three columns: what was measured, the agreed limit, what this lot ret
 
 ---
 
-## The Inbound Box
+## The inbound box
 
 **Direct answer:** Look at the packaging before the material. A torn liner, a swollen bag, or condensation under the wrap describes the journey more honestly than a certificate.
 
@@ -212,7 +212,7 @@ Inspect before signing. Once a delivery is accepted, an argument about which sta
 
 ---
 
-## The Crop Calendar
+## The crop calendar
 
 **Direct answer:** Botanicals are harvested in windows, so availability is a calendar question before it is a commercial one. Anything quoted as "in stock" off-season has usually sat somewhere since the last harvest.
 
@@ -222,7 +222,7 @@ The questions change with the calendar. In season, ask about freshness and dryin
 
 ---
 
-## Borneol, Camphor, and the Cooling Line
+## Borneol, camphor, and the cooling line
 
 **Direct answer:** Two crystalline materials sit at the cool end of the Chinese palette, and both are bought in small quantities where purity matters more than volume.
 
@@ -242,7 +242,7 @@ What to check on arrival is visual and tactile. Leaf should look whole unless po
 
 Herbal lines also carry the highest risk of species confusion, because many leaves look alike once dried. Ask for the botanical name, keep a labelled reference portion, and treat a change in supplier as a change in material until proven otherwise.
 
-## Name the Part, Not Just the Plant
+## Name the part, not just the plant
 
 **Direct answer:** Most of the difference between a good parcel and a disappointing one is not the species but the part, and the part is the thing a quotation most often leaves out.
 
@@ -252,7 +252,7 @@ Part confusion is easy to miss because the trade name stays the same. "Sandalwoo
 
 The specification line that prevents most of this is short: plant, part, district, form, cut, water. Six fields, and the last four are the ones buyers skip.
 
-## A Short Glossary for Chinese Supply
+## A short glossary for Chinese supply
 
 **Direct answer:** Chinese suppliers quote in trade names that do not map cleanly onto English ones, and a buyer who knows 沉香 from 檀香 is harder to mislead.
 
@@ -297,7 +297,7 @@ Species naming matters especially here because the genus spans several traded pl
 
 For a buyer, the sequence is species, then part, then grade. Ask for the botanical name, ask whether the material is heartwood, and only then discuss the letter. A retained sample warmed on a plate will tell you more about oil content than any description.
 
-## Keeping Water Out of the Warehouse
+## Keeping water out of the warehouse
 
 **Direct answer:** Most moisture problems are solved before they start: keep material off the floor, out of the sun, and inside a sealed liner opened as little as possible.
 
@@ -313,7 +313,7 @@ Three layers do the work: an inner liner that blocks water vapour, an outer sack
 
 Ask how the material will be packed before the order ships, and specify the liner.
 
-## Two Quotations, Side by Side
+## Two quotations, side by side
 
 **Direct answer:** Two replies that both say "sandalwood powder" can describe different products, and the only way to see that is to lay the answers beside the questions you asked.
 
@@ -323,7 +323,7 @@ The second names *Santalum album*, states heartwood rather than a mix, gives a s
 
 The practical habit: never compare two numbers until the surrounding answers match. Where they differ, the difference is the product.
 
-## When to Walk Away
+## When to walk away
 
 **Direct answer:** Most bad suppliers announce themselves early, in the small evasions rather than the large claims.
 
@@ -338,7 +338,7 @@ A short list of signals worth acting on:
 
 None of these proves bad faith. Each removes a way for you to check, and a vendor who removes your checks asks to be trusted instead of verified. Trust is what verification produces over time; it does not replace it.
 
-## Traditional Language Is Not a Specification
+## Traditional language is not a specification
 
 **Direct answer:** Many plants carry traditional materia-medica descriptions — warming, calming, moving qi — and those record traditional belief rather than modern evidence. Sourcing rests on identity and sameness, never on the vocabulary.
 
@@ -346,7 +346,7 @@ The words are old and precise inside their own frame, and that history explains 
 
 ---
 
-## The Author's Take
+## The author's take
 
 **Position (editorial):** The most expensive mistake in bulk botanicals is buying a name, and the cheapest insurance is a written brief plus a jar of the approved material kept on a shelf.
 

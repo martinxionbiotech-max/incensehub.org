@@ -201,7 +201,7 @@ The red flags are consistent:
 
 None of these proves fraud. Together they describe a transaction where the buyer is carrying all the information risk.
 
-## The Author's Take
+## The author's take
 
 **Position:** I would rather buy a documented, mid-grade plantation piece than an undocumented "wild 奇楠" whose only evidence is a dark photograph and a confident sentence.
 

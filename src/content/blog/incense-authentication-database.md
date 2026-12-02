@@ -24,7 +24,7 @@ author: "IncenseHub Editorial Team"
 - Ask what the wood is, where it grew, and what grade it claims before spending a cent.
 - Grade terms carry the real information: 沉水 (sinking), 半沉半浮 (half-sinking), floating, and 奇楠 (kyara); a label reading only "agarwood" has declined to state a grade.
 
-## The Four Routes, and What Each One Buys
+## The four routes, and what each one buys
 
 **Direct answer:** Every treatment is a countermeasure aimed at one specific check, which is why a buyer who relies on a single test is standing where the fake was designed to pass.
 
@@ -37,7 +37,7 @@ author: "IncenseHub Editorial Team"
 
 Look at the right-hand column and the pattern appears. Cooking buys weight, injection buys density, soaking buys colour, and substitution buys the name itself. A forger chooses according to what the buyer is likely to inspect, so the countermeasure is never general — it is aimed.
 
-## Reading the Plume, the Scent, and the Water
+## Reading the plume, the scent, and the water
 
 **Direct answer:** The three field checks are directional, not decisive, and their strength is that they measure different things: combustion, volatile chemistry, and mass.
 
@@ -52,7 +52,7 @@ The plume has a mechanical cause worth understanding. Resin-heavy wood burns as 
 
 That same chain sets the limit. A careful operator can tune a batch to burn pale, so a clean plume means the material is behaving well, not that it is genuine. Aroma is the harder check to defeat because it asks for change over time: real resin releases in stages as heat climbs, while injected oil tends to arrive at once and then go flat.
 
-## The Water Test Has Two Jobs, and They Are Not Equal
+## The water test has two jobs, and they are not equal
 
 **Direct answer:** 沉香 means "sinking fragrance," and the name records a real density test. It is trustworthy for rejecting light wood and untrustworthy for confirming heavy wood.
 
@@ -60,7 +60,7 @@ Follow the mechanism one way. Resin is denser than water → wood carrying a hig
 
 That asymmetry is the useful part. A chip that floats is a strong rule-out: it is not resin-heavy agarwood. A chip that sinks is a weak rule-in: it is heavy, and heavy can be bought. The mistake to avoid is promoting a rule-out into a rule-in — "it sank, so it is real" — because that promotion is the exact behaviour injection is built to reward. The [agarwood grading guide](/blog/agarwood-grading-guide/) sets out the 沉水 bands in full.
 
-## An Order of Work That Spends Attention Before Money
+## An order of work that spends attention before money
 
 **Direct answer:** The checks have a natural sequence: free questions first, sensory work second, laboratory analysis last. Run out of order, and money gets spent before attention does.
 
@@ -74,7 +74,7 @@ That asymmetry is the useful part. A chip that floats is a strong rule-out: it i
 
 In practice, steps one and two do most of the filtering, and they cost nothing. A vendor who cannot name a species has already failed step one, and no later burn rescues that purchase. The laboratory is not a better version of the earlier steps; it answers a different kind of question, which is why it belongs last and only when the value of the piece justifies it.
 
-## Agarwood and Sandalwood Are Faked in Opposite Ways
+## Agarwood and sandalwood are faked in opposite ways
 
 **Direct answer:** Both woods are heavily counterfeited, but the fraud targets different properties, so a checklist built for one is close to useless on the other.
 
@@ -87,7 +87,7 @@ In practice, steps one and two do most of the filtering, and they cost nothing. 
 
 Agarwood fraud is an engineering problem about mass and resin appearance. Sandalwood fraud is an identity problem about which tree was cut. Applying "watch the smoke" to a sandalwood purchase checks a signal the fraud never touched, and that mismatch is common precisely because the two materials get lumped together as " incense woods." The [sandalwood guide](/blog/sandalwood-incense/) covers the species question, and the [agarwood incense guide](/blog/agarwood-incense/) covers the material.
 
-## Why the Vendor Question Outranks Every Test
+## Why the vendor question outranks every test
 
 **Direct answer:** Every physical test assumes you already know what the piece claims to be. The claim is the part a fake disputes, and only the vendor can state it.
 
@@ -95,19 +95,19 @@ A water test assumes agarwood. A burn test assumes agarwood. A warmed sniff assu
 
 My own view runs against the usual "spot the fake" list: the strongest signal is not a test at all, it is the vendor. Someone who cannot say what the wood is, where it came from, and how it grades has already answered the question. The burn and aroma checks are the backup, not the verdict. *This is the author's editorial position, not a verified fact.*
 
-## Price Works as a Veto, Never as a Certificate
+## Price works as a veto, never as a certificate
 
 **Direct answer:** A price far below the market for the claimed grade is the strongest reason to walk away. A high price does not mean the piece is genuine, because the fraud exists to capture high prices.
 
 The reasoning runs in one direction. Genuine top-grade agarwood is scarce and costly → a piece offered at a fraction of that level is almost certainly not that grade → the price alone justifies refusing it. Turn it around and the logic collapses: an expensive fake remains a fake, and paying more is what the seller wants. Use price to eliminate the too-cheap piece on sight, then spend the slower checks on whatever survives.
 
-## The Label's Grading Vocabulary
+## The label's grading vocabulary
 
 **Direct answer:** The trade grades agarwood with a short vocabulary — 沉水 for sinking, 半沉 for half-sinking, 奇楠 for kyara — and a label using those words is at least speaking the trade's language.
 
 沉水 marks resin-heavy wood that goes down in water, the top density band. 半沉半浮 names the middle, partly resinous and mid-priced. Floating wood sits at the low end with little resin. 奇楠 is the structural outlier: oil-rich enough to feel soft, and the most expensive material in the market. For a buyer, a label that says only "agarwood" leaves the grade unstated, which is not the same as having no grade — it means the seller chose silence.
 
-## Four Ways Buyers Get Fooled
+## Four ways buyers get fooled
 
 1. **Trusting a single signal.** Each treatment is built around one check, and that check is the one it beats.
 2. **Reading the water test as proof.** It rejects light wood and cannot confirm resin.

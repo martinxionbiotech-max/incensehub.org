@@ -26,7 +26,7 @@ author: "IncenseHub Editorial Team"
 - Grit, cold smell and the way a rod snaps are evidence; a badge on the box is a claim.
 - The forming route sets how tight a purchase specification can honestly be written.
 
-## Two Labels, Two Different Questions
+## Two labels, two different questions
 
 **Direct answer:** One word names a bench process, the other makes a statement about contents, and neither implies the other.
 
@@ -38,7 +38,7 @@ Correlation is not a rule. A roller can add a fragrance oil to lift a dull batch
 
 That reframing is the practical takeaway: "hand-rolled" tells you where the money went, not what the hands were handling.
 
-## Four Families on the Shelf
+## Four families on the shelf
 
 **Direct answer:** Most comparisons collapse four distinct production styles into one hand-versus-machine split, and the collapse hides the variable that governs behaviour — what carries the burn.
 
@@ -51,7 +51,7 @@ That reframing is the practical takeaway: "hand-rolled" tells you where the mone
 
 Quality does not descend a single column. A pressed coreless stick sits nearer a wound *masala* on the material axis than to a dipped blank, even when the first two both carry a handmade tag and neither resembles the third. Anyone reading only the method label will misprice at least one of the four.
 
-## What the Bench Actually Controls
+## What the bench actually controls
 
 **Direct answer:** A person shaping by hand adjusts binder, water and pressure by feel from batch to batch; a die freezes those variables and lets mechanical pressure do the forming.
 
@@ -63,7 +63,7 @@ Water is the second lever, and it is where hand work pays later. Wetter paste �
 
 Traditional belief in the craft holds that slow, shaded drying beats forced heat. That is workshop lore rather than a measured result, and it should be labelled as such; the mechanism above makes it plausible, which is not the same as demonstrating it.
 
-## What a Dipping Line Buys, and What It Spends
+## What a dipping line buys, and what it spends
 
 **Direct answer:** A dipping line delivers evenness, throughput and low unit cost by applying aroma to a surface instead of building it into a mass.
 
@@ -73,7 +73,7 @@ Two consequences follow. Batch-to-batch sameness is real rather than a marketing
 
 Consistency is not a vice, and it is worth saying plainly. A venue that wants the same smell in its lobby every week is well served by a dipped stick honestly sold as one. The failure is not the method; it is the price tag attached when nobody asks which method produced the stick.
 
-## Reading a Stick in the Hand
+## Reading a stick in the hand
 
 **Direct answer:** Eyes, nose and fingers narrow a stick to its family in about two minutes, and only the last test costs a stick.
 
@@ -90,7 +90,7 @@ Consistency is not a vice, and it is worth saying plainly. A venue that wants th
 
 Four of these deserve a note. **Price per stick, not per box:** hand labour puts a floor under unit cost that a dipping line does not have, so a price far below the rest of the shelf is evidence about method before the wrapper is open. **Surface, seen sideways:** hold the rod to a lamp at an angle — a wound stick shows overlapping laps and plant fibre proud of the binder, an extruded one shows a smooth wall with occasional die lines, a dipped blank shows a coating that stops where bare core emerges. **Cold smell:** applied fragrance announces itself as sharp, sweet and faintly solvent, while a resin-and-wood paste smells dull and granular until heated. **The snap:** a wound rod breaks dry and powdery with visible paste thickness, a dipped blank breaks nearer the core with a distinct shell.
 
-## What the Ember and the Ash Say
+## What the ember and the ash say
 
 **Direct answer:** The burn is a second signal about forming and a poor signal about material — worth reading, easy to overread.
 
@@ -100,7 +100,7 @@ The boundary is what matters. This test reads forming, not contents. A machine-e
 
 Burn time is not a quality score either. Diameter, density, binder share and room airflow all move it, so a slow stick may be dense, damp, over-bound or simply fat. A long burn is a specification value, not a verdict.
 
-## Three Sticks, Three Prices
+## Three sticks, three prices
 
 **Direct answer:** A worked comparison shows how price, method and material line up in practice — and where they come apart.
 
@@ -110,7 +110,7 @@ Now move one variable. Suppose the second stick costs as much as the third. Noth
 
 Reading the shelf this way — object first, price second — is the habit that protects a buyer. Price is a claim about the object; the object itself is the evidence.
 
-## Misconceptions That Cost Money
+## Misconceptions that cost money
 
 **Direct answer:** Most bad purchases here come from a handful of shortcuts that feel like expertise.
 
@@ -123,7 +123,7 @@ Reading the shelf this way — object first, price second — is the habit that 
 
 *These are editorial judgments drawn from the mechanics above rather than measured findings.*
 
-## Writing the Method Into a Purchase Document
+## Writing the method into a purchase document
 
 **Direct answer:** The forming route sets how tight a specification can honestly be, and machine tolerances written against hand work describe a product that cannot exist.
 
@@ -140,7 +140,7 @@ The chain runs: forming route → process capability → honest tolerance → in
 
 Two notes for a buyer. Put the method into the specification before the numbers, because the numbers follow from it. And when a supplier offers hand-rolled goods at a machine price, ask which of the two they intend to ship — the question is cheap and the answer is informative. The same discipline runs through [quality control](/blog/incense-manufacturing-quality-control/) and the [spec sheet and COA](/blog/incense-spec-sheet-coa/) material, where tolerance bands and test records work as separate instruments.
 
-## The Question This Comparison Cannot Answer
+## The question this comparison cannot answer
 
 **Direct answer:** Both routes burn, and neither label says anything about what leaves the tip.
 

@@ -26,7 +26,7 @@ author: "IncenseHub Editorial Team"
 | English status | Scattered excerpts; no systematic translation |
 | Attribution | Several compilers across Song and Ming; no single author |
 
-## A Genre, Not a Title
+## A genre, not a title
 
 **Direct answer:** The 香谱 are a shelf, not a spine — several manuals by different compilers, each building on what came before.
 
@@ -34,7 +34,7 @@ The character 谱 (pǔ) is the tell. It means a register or tabulated record, th
 
 The genre also explains a confusion that catches new readers. Asking "who wrote the 香谱?" assumes a single author. No such person exists. Each manual has its own compiler, and each compiler worked on top of earlier books. The lineage is the author.
 
-## Four Titles That Carry the Lineage
+## Four titles that carry the lineage
 
 **Direct answer:** Four names anchor most discussion of the canon, and each occupies a different place in the chain rather than a rank in a league table.
 
@@ -49,7 +49,7 @@ The genre also explains a confusion that catches new readers. Asking "who wrote 
 
 Reading the table as a hierarchy is the first mistake. 香乘 is later and larger, which makes it the best catalogue of what the tradition contained. It is not the oldest witness, and it is not automatically the most faithful to any single recipe.
 
-## How One Manual Absorbs Another
+## How one manual absorbs another
 
 **Direct answer:** A later manual grows by swallowing earlier ones, and that growth is exactly why the same recipe appears in several forms.
 
@@ -59,7 +59,7 @@ That transmission path produces a strange trade-off. Completeness and originalit
 
 For anyone rebuilding these blends, the practical consequence is concrete: the canon is a body of variant records, not a single canonical recipe file. A responsible reconstruction flags the divergence instead of quietly choosing the tidier version. That is the editorial rule this site applies whenever a named blend appears in more than one manual.
 
-## The Translation Problem, Stated as a Chain
+## The translation problem, stated as a chain
 
 **Direct answer:** The manuals are untranslated for structural reasons, not because no one noticed them.
 
@@ -92,7 +92,7 @@ Early texts were written by hand in small numbers. Each copy was exposed to fire
 
 That is why careful descriptions say "most complete known" rather than "complete." The qualifier is not hedging. It marks the difference between a corpus and the whole shelf that once existed. A reader who forgets it will over-read the evidence — treating absence from the canon as absence from the practice.
 
-## Reading a Recipe as a Design
+## Reading a recipe as a design
 
 **Direct answer:** A 合香 formula is a structure with assigned roles, and the manuals record the structure, not just the shopping list.
 
@@ -100,7 +100,7 @@ The organising principle is 君臣佐使 — chief, minister, assistant, guide. 
 
 Once you see the roles, a formula stops looking like a random pile. The same materials can build a dozen different blends because the roles and their weights change. The manuals preserve hundreds of such arrangements, which is why reading one means reading a design rather than a list. The wider logic is set out in [the blending system](/blog/hexiang-blending-system/).
 
-## Rebuilding a Blend Today
+## Rebuilding a blend today
 
 **Direct answer:** Turning a manual formula into something burnable is a reconstruction, not a recipe follow.
 
@@ -108,7 +108,7 @@ The chain: a formula lists classical material names → the reader identifies wh
 
 Every arrow is a place where the modern version can drift. A name may have shifted meaning, a measure may be lost, a material may be restricted today. The manuals are historical records, not validated instructions, and none of their formulas should be treated as guidance for consumption or therapy. Start with a simple, well-documented blend from a secondary source that has already done the modern mapping, then treat the classical text as the origin you are approximating.
 
-## Where the Canon Sits Beside Other Chinese Books
+## Where the canon sits beside other Chinese books
 
 **Direct answer:** The 香谱 are one canon among several, and placing them beside the others shows what only they contain.
 
@@ -129,7 +129,7 @@ My view, stated as an editorial judgment rather than a fact: the most valuable u
 
 The misconception to correct is that "untranslated" means "minor" or "unavailable." It means neither. These are the most complete known manuals of their kind, and their obscurity in English follows from commercial incentives, not from the texts' worth. The boundary to hold is simple: this page is an orientation to the tradition, not a translation of it, and not a claim that the work is finished.
 
-## A Reader's Route In
+## A reader's route in
 
 **Direct answer:** There are three practical ways into the manuals, and they differ in effort rather than in legitimacy.
 

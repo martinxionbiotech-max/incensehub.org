@@ -20,7 +20,7 @@ This page is a decision framework, not a directory of vendors. It lays out the v
 
 ---
 
-## Why the Sequence of Questions Matters
+## Why the sequence of questions matters
 
 Ordering is not decorative. You begin with who-you-are-facing because every later finding is meaningless until you know which entity you are dealing with; only then do you ask what it can build, how it builds it, and what paperwork backs the story.
 
@@ -37,7 +37,7 @@ One failure mode threads through all four tiers, and it never changes shape: the
 
 ---
 
-## What Skipping a Tier Actually Costs
+## What skipping a tier actually costs
 
 Most purchasers imagine vetting as a luxury they can trim. The economics run the other way: each skipped tier is a particular, predictable loss.
 
@@ -52,7 +52,7 @@ The pattern repeats every time: the screen you skipped was the cheap one, and th
 
 ---
 
-## The Real Test of a Workmanship System
+## The real test of a workmanship system
 
 A genuine workmanship scheme has three stages, and a plant that actually runs one can explain all three without pausing to hunt for a brochure.
 
@@ -66,7 +66,7 @@ The case for insisting on a spoken walk-through is a short causal chain: a plant
 
 ---
 
-## What a Pilot Lot Can and Cannot Prove
+## What a pilot lot can and cannot prove
 
 A pilot lot is the cheapest genuine probe you can run, but its reach is narrower than most purchasers assume.
 
@@ -104,7 +104,7 @@ The line to hold here is subtle: a credential does not mean the goods in *your* 
 
 ---
 
-## A Grading Table for Any Candidate
+## A grading table for any candidate
 
 To turn the four tiers into something you can actually score, here is a table to run versus any vendor. Most buying guides stop at "screen the referrals," so this framing is rarely spelled out.
 
@@ -123,7 +123,7 @@ The scoring logic is additive in the wrong direction: three strong axes do not r
 
 ---
 
-## When an Independent Audit Earns Its Cost
+## When an independent audit earns its cost
 
 An on-site or outside review costs money and time, so align with it to the stakes instead of applying it uniformly to every purchase.
 
@@ -139,7 +139,7 @@ The scaling follows a plain mechanism: a small lot caps your downside at that on
 
 ---
 
-## Warnings That Predict Trouble
+## Warnings that predict trouble
 
 Some warnings surface before you place any purchase, and they cluster around one theme: a vendor that cannot be pinned down.
 
@@ -154,7 +154,7 @@ The unifying read: every one of these is a spot where the vendor is inviting you
 
 ---
 
-## Reading a Capability Questionnaire
+## Reading a capability questionnaire
 
 Many plants answer a written questionnaire instead of a call, and the sheet itself is a signal. How they fill it in tells you nearly as much as what they fill in.
 
@@ -171,7 +171,7 @@ A plant that answers a capacity sheet the way a manufacturer would — with figu
 
 ---
 
-## What to File Away for the Next Order
+## What to file away for the next order
 
 Good vetting compounds. The questions you ask this quarter make the next quarter cheaper, because you only have to ask them once if you keep the answers somewhere you will actually look.
 
@@ -213,7 +213,7 @@ A useful walk-away line is short and testable, for example: no verifiable legal 
 
 ---
 
-## Reading the Four Signals in a Factory Visit
+## Reading the four signals in a factory visit
 
 If you do get on site, the physical walk-through confirms or contradicts what the vendor told you on the phone. A tour is a fact-screen, not a formality, and it is cheap compared to the purchase you are protecting.
 

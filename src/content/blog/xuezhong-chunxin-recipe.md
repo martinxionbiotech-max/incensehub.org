@@ -24,7 +24,7 @@ author: "IncenseHub Editorial Team"
 - **Attribution:** the link to 苏轼 (Su Shi) is traditional and unverified, and the manual postdates him by centuries.
 - **Proportion:** four 两 of cyperus against one 钱 of camphor makes the naming note roughly one fortieth of the chief mass — the material that names a blend need not be the material that dominates it.
 
-## The Formula, and the Trick Inside It
+## The formula, and the trick inside it
 
 **Direct answer:** The camphor-forward version reads 香附子四两、鬱金二两、檀香一两、麝香少许、樟脑一钱、羊脛灰四两 — four liǎng of cyperus, two of turmeric, one of sandalwood, a trace of musk, one qián of camphor, and four liǎng of sheep-shin-bone ash — ground fine, bound with refined honey, aged, and burned in the usual way.
 
@@ -39,7 +39,7 @@ Read the roles rather than the shopping list:
 
 The mechanism is a contrast, not a flavor. A very small charge of a volatile, sharp-smelling solid sits inside a much larger warm mass → heat releases the camphor before the woods begin to give up their oils → the first thing the nose meets is cold and clean → the sandalwood and the cyperus-turmeric middle arrive a beat later → the mind reads the sequence as a cold surface over something warm and growing. That is the "snow in spring" effect. Increase the camphor and the sequence collapses into a single cold note, because a contrast needs two sides.
 
-## Two Legible Versions, One Idea
+## Two legible versions, one idea
 
 **Direct answer:** The 香乘 preserves 雪中春信 in at least three forms; two are legible enough to compare, and their disagreement is part of the record rather than a problem to solve.
 
@@ -66,7 +66,7 @@ Version A is a three-material aromatic core with a mineral base: cyperus, turmer
 
 The two versions also teach different things. A has nowhere to hide → one cool note against three warm materials makes the assistant role visible at a glance. B buries the same logic in a crowd → it shows how a signature note behaves when the base is rich and wide. Neither is the "real" one. They are two experiments on one question: how little cold does it take to change the season of a warm blend?
 
-## Reading the Old Units Without Pretending to Precision
+## Reading the old units without pretending to precision
 
 **Direct answer:** The quantities are written in 两, 钱, and 分, and the defensible reading is relational — ratios between materials — because the absolute weight of a 两 drifted across dynasties and regions.
 
@@ -76,7 +76,7 @@ Ratios survive that drift. Version A's four 两 of cyperus against one 两 of sa
 
 The same discipline applies to the ash. Four 两 of 羊脛灰 is not a spice measurement to be halved casually; it is a structural share of the mixture, closer to the amount of a base material than to the amount of an aromatic.
 
-## The Ash That Looks Like Filler
+## The ash that looks like filler
 
 **Direct answer:** 羊脛灰 — ash from burned sheep shin bones — reads as a medieval oddity to a modern eye, but in this formula it is a mineral base with a thermal job, not inert padding.
 
@@ -84,7 +84,7 @@ Bone ash is largely calcium phosphate, a fine, non-combustible powder. Its funct
 
 A filler adds weight and subtracts character. This material adds weight and changes the burn's physics. The distinction matters for anyone adapting the recipe: if you remove the ash and change nothing else, you have not simplified the formula, you have removed its temperature control. A clean, heat-stable mineral carrier can stand in for the historical ash, but the function should be replaced, not deleted. *Editorial view, not a verified fact.*
 
-## Three Kinds of Cold
+## Three kinds of cold
 
 **Direct answer:** Camphor is not the only material that smells cold, and confusing it with borneol or menthol changes the blend more than most substitutions do.
 
@@ -96,7 +96,7 @@ A filler adds weight and subtracts character. This material adds weight and chan
 
 The three occupy different sensory rooms. Camphor reads as weather and medicine; borneol reads as a refined, almost creamy chill; menthol reads as candy and toothpaste. A maker who swaps menthol in because "snow means cold means mint" has not intensified the effect, only changed its genre. The specificity is the point: 雪中春信 names 樟脑, and the name depends on that particular kind of cold. *Editorial view, not a verified fact.*
 
-## The Legend, and the Cost of Chasing It
+## The legend, and the cost of chasing it
 
 **Direct answer:** The Su Shi attribution, including the story of collecting plum-blossom snow water for seven years, is a romantic later invention; the formula itself appears in Ming-era manuals compiled long after his lifetime.
 
@@ -104,7 +104,7 @@ That does not make the recipe worthless. It makes the recipe a different kind of
 
 The boundary is worth stating plainly: "traditional attribution" is not a synonym for "documented authorship." A page can honor the tradition and still tell you the attribution is unverified. Those two positions are compatible, and holding both is more useful than choosing between a credulous story and a dismissive one.
 
-## Reconstructing the Structure, Not the Recipe
+## Reconstructing the structure, not the recipe
 
 **Direct answer:** A modern maker can build a workable study version by keeping the skeleton — warm wood body, herbal middle, trace cool note, mineral base, honey binder — and marking every restricted or archaic part as a substitution.
 
@@ -112,7 +112,7 @@ The skeleton translates cleanly. Sandalwood powder carries the 君 role. Cyperus
 
 The finishing chain deserves its own attention. Honey wets the powder into a workable mass → it seals the volatile particles to some degree → the shaped incense rests → over weeks the materials interdiffuse and the sharper edges oxidize and soften → the camphor's menthol-like bite rounds into the wood → the blend stops smelling assembled. Ageing is not a garnish on the recipe; it is the step that turns four ingredients into one scent. Judge a fresh batch on its first day and you will reject a blend that a month of rest would have finished.
 
-## Reading It Before You Grind
+## Reading it before you grind
 
 **Direct answer:** Before buying or milling anything, answer three questions: what is the core the blend is about, which single material gives it its identity, and which parts are you substituting or marking.
 

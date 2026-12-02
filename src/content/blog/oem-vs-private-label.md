@@ -30,7 +30,7 @@ The test is counterfactual. If the product would exist whether or not you ever c
 
 ---
 
-## Two Contracts, One Question
+## Two contracts, one question
 
 The incense trade uses "OEM" and "private label" loosely, sometimes for the same transaction. That looseness is expensive, because the two names describe contracts with different obligations, different risks, and different exit costs.
 
@@ -42,7 +42,7 @@ The counterfactual test is the cleanest way to tell them apart in a conversation
 
 The commercial consequence is worth stating plainly. In private label, your brand is the only thing that distinguishes the offer, because the product behind it is available to anyone else who asks. In OEM, the product itself can carry some of the distinction, if the formula is genuinely yours or genuinely exclusive.
 
-## The Four Burdens, and Who Carries Each
+## The four burdens, and who carries each
 
 Both routes distribute the same four burdens — development, tooling, inventory, and documentation — but they distribute them differently. Seeing where each burden lands explains most of the day-to-day difference between the two experiences.
 
@@ -57,7 +57,7 @@ Both routes distribute the same four burdens — development, tooling, inventory
 
 The table is the real cost comparison. A private-label quote often looks cheaper because development and tooling are invisible — they were paid for by someone else, long before you arrived. An OEM quote looks expensive because you are paying for those burdens directly, and because you will pay again every time you change your mind.
 
-## What Actually Drives the Quote
+## What actually drives the quote
 
 There is no price list in this industry, and a supplier who offers one is either quoting a single standard item or guessing. A quotation is assembled from a handful of cost drivers, and knowing them tells you which levers are worth pulling.
 
@@ -81,7 +81,7 @@ Sample charges confuse first-time buyers because a sample is not a small order; 
 
 Two habits make the sample stage cheaper. First, ask for the sample in the final packaging, not only the bare stick, because packaging problems surface early and are cheap to fix. Second, ask for two samples from different production days, which reveals batch-to-batch variation that a single perfect sample hides.
 
-## The Development Loop, as a Mechanism
+## The development loop, as a mechanism
 
 OEM's timeline is not production time. It is the loop before production, and the loop is where projects die.
 
@@ -91,7 +91,7 @@ Two things follow from that chain. First, most of the elapsed time sits in the m
 
 The loop also has a natural stopping point that buyers often miss. A sample is approved, the run is produced, and the delivered goods differ slightly because natural materials vary and because a bench sample is not a production sample. That gap is normal. The defence is a retained master sample, sealed and dated, against which production can be compared — a small piece of discipline that prevents most quality arguments later.
 
-## The Quote Is Not the Cost
+## The quote is not the cost
 
 A quoted unit price is the beginning of a landed-cost calculation, not the end of one. Buyers who compare quotations as if they were final prices routinely choose the more expensive supplier and discover it two months later at the customs desk.
 
@@ -106,7 +106,7 @@ The components that sit between the quotation and the warehouse shelf:
 
 Two suppliers quoting the same unit price can differ by a wide margin once these lines are added. The discipline is to ask each supplier to quote on the same Incoterm and the same destination, then compare. A supplier who cannot quote on a named Incoterm is a supplier who has not shipped to your market before.
 
-## Agents, Trading Companies, and Who You Are Actually Talking To
+## Agents, trading companies, and who you are actually talking to
 
 The entity that answers your enquiry is not always the entity that makes the product. Three arrangements are common, and they carry different risks.
 
@@ -118,7 +118,7 @@ A **sourcing agent** represents your interest for a fee or commission, and may w
 
 The practical question is not which arrangement is best but which one you can verify. Ask for the production address, the name of the workshop that forms the sticks, and permission for a third-party inspection at that address. An intermediary who cannot answer those three questions is adding cost without adding control.
 
-## What You Own After the Invoice
+## What you own after the invoice
 
 Ownership is the part of the deal that feels abstract until it matters. Four assets are in play, and each has a different default.
 
@@ -133,7 +133,7 @@ The pattern is consistent: the things a buyer assumes are included are exactly t
 
 For an OEM buyer, the formula question is the one that decides whether the investment is real. If the factory owns the recipe and merely licenses it to you, you have bought a private label with extra steps and a longer lead time. If you own it, you can move production, defend the product against copies, and treat the formula as an asset on a balance sheet. The [合香 blending system](/blog/hexiang-blending-system/) is useful here because it gives a vocabulary for what "the formula" actually consists of — base, supporting materials, accents, and the proportions between them — which makes the assignment clause specific instead of vague.
 
-## Where Private Label Turns Into a Trap
+## Where private label turns into a trap
 
 Private label is a legitimate route, and for many sellers it is the correct one. The trap is not the route; it is entering it without noticing what it cannot do.
 
@@ -157,7 +157,7 @@ The third is second-source lockout. A custom format with custom tooling can be v
 
 The fourth is the ownership illusion described above — a custom product whose recipe belongs to the factory. The buyer has paid for development and received a dependency.
 
-## A Sourcing Sequence for Either Route
+## A sourcing sequence for either route
 
 The sequence below works for both routes, with the development steps skipped in private label. It is ordered so that the cheapest checks come first and the expensive commitments come last.
 
@@ -172,7 +172,7 @@ The sequence below works for both routes, with the development steps skipped in 
 
 The [incense manufacturing quality control](/blog/incense-manufacturing-quality-control/) page covers the inspection points in detail, and [how incense is made](/blog/how-incense-is-made/) explains why certain defects are inherent to certain processes rather than signs of a bad factory.
 
-## Reading a Factory's Answers
+## Reading a factory's answers
 
 A factory's replies to a first enquiry are a sample of its operating discipline. Vague answers are not necessarily dishonest; they are often the sign of a sales office answering questions the production floor never sees. What matters is whether the answers become specific when you ask specifically.
 
@@ -187,7 +187,7 @@ A factory's replies to a first enquiry are a sample of its operating discipline.
 
 None of these answers proves quality. They establish whether the counterpart can hold a technical conversation, which is the precondition for everything else.
 
-## The Same Order, Three Years Later
+## The same order, three years later
 
 Route decisions look similar at launch and diverge over time. Seeing the second and third year is what separates a considered choice from a fast one.
 
@@ -202,7 +202,7 @@ The timeline is not an argument that OEM always wins. A private-label seller who
 
 A useful way to decide is to ask which year matters most. A seller testing whether a market exists should optimise for month one. A seller who already knows the market exists and expects to be in it for five years should optimise for year three. Most bad route decisions come from optimising for the wrong year.
 
-## What to Look At on the Floor
+## What to look at on the floor
 
 A factory's process explains its defects, and a buyer who understands the sequence can predict which complaints will recur. The questions below are the ones that separate a real audit from a tour.
 
@@ -220,7 +220,7 @@ Two of these stages cause most of the complaints buyers blame on "quality" in ge
 
 A video walk-through that follows the material from store to carton tells you more than a certificate. Certificates describe a system; the floor shows whether the system is operating on the day you looked. Ask for the walk-through unedited, with the batch code of your production run visible at the packing stage.
 
-## What a Defect Costs at Each Stage
+## What a defect costs at each stage
 
 Quality failures are cheap at the bench and expensive in the market. Mapping the cost curve explains why experienced buyers spend money on sampling and inspection rather than on discounts.
 
@@ -236,7 +236,7 @@ The curve is steep for a simple reason: every stage after the factory gate adds 
 
 The table also explains a common negotiation error. Buyers push for a lower unit price and accept a thinner specification, which moves the expected defect cost to the last row. The saving is visible on the invoice; the cost is not.
 
-## The Paperwork That Decides the Argument Later
+## The paperwork that decides the argument later
 
 Most sourcing disputes are not about goodwill; they are about a document that does not exist. The list is short and worth assembling before the first payment.
 
@@ -249,7 +249,7 @@ Most sourcing disputes are not about goodwill; they are about a document that do
 
 A supplier who resists putting these in writing is telling you something. A supplier who supplies them without being asked is telling you something better.
 
-## A Decision Matrix by What You Already Hold
+## A decision matrix by what you already hold
 
 The route question is easier when you start from what you actually have rather than from what you would like to have.
 
@@ -292,7 +292,7 @@ Six clauses carry most of the risk in either route. They are unglamorous, and th
 
 A factory that negotiates these clauses seriously is usually a factory that has been through them before. A factory that treats them as distrust is telling you how the first dispute will go.
 
-## When to Walk Away
+## When to walk away
 
 Some signals are not negotiable, because they predict a relationship rather than a product.
 
@@ -313,7 +313,7 @@ None of these require hostility to check. They require asking once, in writing, 
 5. **Skipping the master sample.** Without a retained reference, every later quality conversation becomes a matter of memory.
 6. **Assuming private label means inferior.** It means existing. The quality is whatever the factory's standard is, which is exactly what you verify.
 
-## The Author's Position
+## The author's position
 
 **Position:** The route question is usually answered before the first email, by whether the buyer has a product or only a brand.
 

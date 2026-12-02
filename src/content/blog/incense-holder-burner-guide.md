@@ -25,7 +25,7 @@ author: "IncenseHub Editorial Team"
 - **Charcoal:** the disc sits on ash or sand inside a heatproof vessel, never directly on a thin dish, wood, or plastic.
 - **Three words, three objects:** a holder supports and catches, a burner contains the heat source, a censer is a covered vessel for appreciation.
 
-## The Format Decides the Holder
+## The format decides the holder
 
 **Direct answer:** Each incense form behaves differently — a stick stands, a cone sits, a coil sprawls, resin melts into charcoal — and the holder has to match that behaviour rather than the other way round.
 
@@ -66,7 +66,7 @@ Stable is geometry. A tall stick in a small base is a lever waiting for a nudge;
 
 Placement is part of the setup, not an afterthought: a level, non-flammable surface, clear of curtains, paper, and anything that can catch. Moving air matters too — it bends a flame, scatters ash, and breaks the downward flow of a backflow burner. The [incense safety](/safety/) page collects the full precautions.
 
-## Why Heat Breaks Ceramic
+## Why heat breaks ceramic
 
 **Direct answer:** Ceramic fails not because it is weak but because it is rigid — a hot spot expands against cooler material, and the stress runs out as a crack.
 
@@ -94,7 +94,7 @@ Two details decide whether the effect happens. The cone must sit upright with it
 
 One caution. Backflow cones are formulated for heavy smoke, which means more particulate matter in a room than a thin stick. Enjoy the effect with ventilation and for short sessions, not as an all-evening burn.
 
-## Coils and Long Burns
+## Coils and long burns
 
 **Direct answer:** A coil burns for hours, so its holder has to survive sustained heat rather than a brief ember, and it has to keep the spiral clear as ash accumulates.
 
@@ -117,7 +117,7 @@ Improvised setups work for a short stick and much less well for a coil. A cerami
 
 The ladder concerns the contact surface, not the whole object. A metal tray on a wooden base is fine if the ember never reaches the wood; a wooden holder with a metal insert is only as good as the insert's coverage. Read the construction, not the label.
 
-## What Sits Under the Holder
+## What sits under the holder
 
 **Direct answer:** The surface beneath the holder is the second failure point, and it deserves the same scrutiny as the holder itself.
 
@@ -127,7 +127,7 @@ A heatproof mat or stone tile under the holder, wide enough for stray ash and th
 
 Ventilation belongs to the same layer. A holder cannot fix a stale room: burning incense releases smoke and particulate matter whatever it sits on. The [EPA indoor air quality](https://www.epa.gov/indoor-air-quality-iaq) material is a reasonable starting point for indoor pollutants; burn in a ventilated space, keep sessions short, and do not treat a holder as an air-quality solution.
 
-## Reading a Holder Before You Buy
+## Reading a holder before you buy
 
 **Direct answer:** Four checks separate a holder that will work from one that will disappoint, and none requires expertise.
 
@@ -138,7 +138,7 @@ Ventilation belongs to the same layer. A holder cannot fix a stale room: burning
 
 A raised lip keeps ash on the tray and stops a rolling cone from leaving — useful, but not a substitute for the four checks.
 
-## Decorative Is Not Safe
+## Decorative is not safe
 
 **Direct answer:** The common misconception in this category is that a beautiful holder is a good holder — appearance and heat performance are independent, and the prettiest piece in the shop may be the least suitable.
 

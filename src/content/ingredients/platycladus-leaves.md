@@ -123,7 +123,7 @@ The botanical reference is [*Platycladus orientalis* in Flora of China](http://w
 
 ---
 
-## Harvest, Drying, and the Green Note
+## Harvest, drying, and the green note
 
 **Direct answer:** The leaf is gathered and dried, and the drying method decides whether the green note survives. Slow drying in shade preserves it; fast heat drives it off; light and air finish the job over months of storage.
 
@@ -137,7 +137,7 @@ Storage continues the process. A well-dried leaf packed in an opaque, sealed con
 
 ---
 
-## Harvest Timing and the Seasonal Question
+## Harvest timing and the seasonal question
 
 **Direct answer:** The leaf can be gathered across the growing season, but young growth and older growth are not the same material. Young sprays are softer, greener, and more aromatic; older foliage is woodier, duller, and carries more stem.
 
@@ -155,7 +155,7 @@ The same logic explains why a small grower can outperform a large one on this ma
 
 ---
 
-## Quality Grading for a Leaf
+## Quality grading for a leaf
 
 **Direct answer:** Leaf quality turns on four things — correct part, freshness, cleanliness, and species clarity. There is no formal grading ladder, so the table below is an editorial aid rather than a trade standard.
 
@@ -176,7 +176,7 @@ The check takes a minute: spread a handful on white paper and look at the silhou
 
 ---
 
-## Why the Leaf Is Not a Classical Incense Lead
+## Why the leaf is not a classical incense lead
 
 **Direct answer:** The classical fame of *Platycladus orientalis* belongs to its seed. 柏子香 is built on roasted 柏子, and the leaf appears in the record chiefly as a materia-medica part rather than as the aromatic heart of a formula.
 
@@ -190,7 +190,7 @@ That distinction also protects against a common marketing move: selling the leaf
 
 ---
 
-## Where the Leaf Does Earn a Place
+## Where the leaf does earn a place
 
 **Direct answer:** The leaf earns its place in sachets, as a green accent in blends, in seasonal and symbolic use, and as a botanical study material. It is a supporting player with a distinctive note, not a substitute for the seed.
 
@@ -254,7 +254,7 @@ That symbolic load does two things in the market. It supports demand for foliage
 
 ---
 
-## The Materia Medica Record
+## The materia medica record
 
 **Direct answer:** 侧柏叶 appears in the classical Chinese materia medica, and the *Bencao Gangmu* records the tree under 柏 with the naming explanation that also identifies the part. That record is historical and traditional.
 
@@ -270,7 +270,7 @@ The distinction between "the text records X" and "X is true" is the whole discip
 
 ---
 
-## Green Conifers Compared
+## Green conifers compared
 
 **Direct answer:** Green conifer materials share a register but differ in sharpness, sweetness, and persistence. Placing 侧柏叶 beside pine, cedar, juniper, and thuja shows what is distinctive about it — and why it rarely leads a blend.
 
@@ -290,7 +290,7 @@ There is a second pattern in the sharpness. Pine and juniper carry a volatile sh
 
 ---
 
-## Storage and the Freshness Clock
+## Storage and the freshness clock
 
 **Direct answer:** A well-dried leaf holds its green note for roughly a season under good storage, and loses it within weeks under bad storage. Light, heat, air, and moisture are the four variables, and all four are under the keeper's control.
 

@@ -30,7 +30,7 @@ The format is a carrier plus a volatile payload. Wood, lava stone, and unglazed 
 
 ---
 
-## What the Format Actually Is
+## What the format actually is
 
 String a set of small porous beads, apply oil, wear the result. That is the whole product, and its simplicity is why the category attracts so much storytelling. The physical facts are modest: a porous solid absorbs a liquid, the liquid evaporates slowly from the surface and the pore mouths, and body warmth speeds the process slightly.
 
@@ -38,7 +38,7 @@ The beads are usually wood, lava stone, or clay. Wood brings its own faint backg
 
 What the bead is not: a source of essential oil. A bead described as "sandalwood" is not expressing santalol from its own tissue. It is a piece of wood, sometimes sandalwood, sometimes another species, sometimes a composite, that has been scented. The distinction matters at the price level, and it matters more at the expectation level — a buyer who thinks the bead is the material will expect the smell to be permanent.
 
-## The Evaporation Loop, Step by Step
+## The evaporation loop, step by step
 
 The behaviour of a bead follows a short chain, and almost every complaint about the format traces back to one link in it.
 
@@ -48,7 +48,7 @@ Two consequences follow. First, the smell you get in the first day is not the sm
 
 The loop also explains why the format is quiet. Evaporation from a small surface at skin temperature releases a tiny mass per hour compared with a burning stick, which is converting solid material to smoke continuously. A bead cannot fill a room because it was never designed to move that much material.
 
-## Bead Material as the Mechanism
+## Bead material as the mechanism
 
 Material choice is the main engineering decision in the format, and it is usually discussed as a style question. It is not.
 
@@ -63,7 +63,7 @@ Material choice is the main engineering decision in the format, and it is usuall
 
 The last two rows are the ones buyers miss. A polished, glossy bead can be beautiful and completely useless as a carrier. If the product description emphasizes the finish and never mentions porosity, that is the tell.
 
-## Worn Scent vs Room Scent
+## Worn scent vs room scent
 
 | Property | Bead bracelet | Stick or cone | Diffuser |
 |---|---|---|---|
@@ -89,7 +89,7 @@ Three claims to separate when you read a listing:
 
 The same pattern shows up across the site's [substitution cross-reference](/blog/incense-substitution-cross-reference/) — one word carrying several different products. For beads, the practical rule is to buy the carrier and the oil as separate decisions, then combine them yourself. You get a known wood, a known oil, and a rechargeable object instead of a sealed promise.
 
-## Testing Porosity Before You Commit
+## Testing porosity before you commit
 
 Porosity is invisible in a product photo, which is why the format is so easy to mis-sell. Four checks, in order of how much they tell you:
 
@@ -124,7 +124,7 @@ There is no universal schedule, because bead mass, porosity, oil volatility, and
 
 Water is the enemy of wood and clay beads. A bracelet worn into the shower will swell, crack, or grow mould in the grain, and no amount of oil will fix that. Take it off before washing.
 
-## The Skin Question
+## The skin question
 
 A bead is a better carrier than bare skin for concentrated oils, but it is not a licence to ignore dose. Essential oils are concentrated plant extracts; some are common skin sensitizers, and repeated exposure to the same material raises the risk rather than lowering it.
 
@@ -137,7 +137,7 @@ Practical boundaries:
 
 None of this is a therapeutic protocol. It is handling guidance for a fragrance object, which is the correct frame for the entire category. The [essential oils in incense](/blog/essential-oils-in-incense/) page covers the material side in more depth.
 
-## What the Bead Does Not Do
+## What the bead does not do
 
 The category's marketing routinely promises mood effects, calm, balance, and sleep. Those are therapeutic claims, and this page does not make them. A scent can be pleasant; a scent can be associated with a memory; an object can be reassuring to wear. None of that is a physiological effect, and none of it requires a bracelet.
 

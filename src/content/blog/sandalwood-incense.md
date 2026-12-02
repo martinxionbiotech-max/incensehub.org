@@ -26,7 +26,7 @@ author: "IncenseHub Editorial Team"
 - Promises about sleep and worry are old cultural claims, not findings; the English web repeats them without buying.
 - Extract two facts first: the plant, and the form. Treat cost as a third check rather than a verdict.
 
-## Two Questions Before Any Other
+## Two questions before any other
 
 **Direct answer:** Every sandalwood purchase resolves into which tree and which form. Answer those two and the rest of the label turns into detail; skip them and the rest of the label turns into persuasion.
 
@@ -34,7 +34,7 @@ Which tree is a question with a checkable answer. *Santalum album* is a claim ba
 
 Which form decides what you can expect from the burn. A milled solid opens slowly and keeps unfolding. A bound stick carries the binder's habits into the smell. A distilled liquid arrives fast and departs fast. A built scent does the same thing every time, because it was designed to.
 
-## The Plant and the Trade
+## The plant and the trade
 
 **Direct answer:** *Santalum* belongs to Santalaceae and lives half off its neighbours, taking part of its nutrition from their roots while still feeding itself from light.
 
@@ -44,7 +44,7 @@ Four trees matter. *Santalum album* carries the reference grade — Indian, or w
 
 Chinese practice knows it as 檀香 (tánxiāng). It turns up in 香道 sessions, in Buddhist and Taoist temple use, in beads and small votive carvings, and in the old pharmacopoeia, where the 本草纲目 lists it among fragrant woods. In a formula it takes the floor rather than the headline: warm, rounded, generous enough to hold louder notes up without arguing.
 
-## Why Cream Reads as Cream
+## Why cream reads as cream
 
 **Direct answer:** Heavy alcohols called santalols — α-santalol and β-santalol above all — carry the creamy quality, and their weight explains both the softness and the staying power.
 
@@ -52,7 +52,7 @@ Three things follow from that molecular weight. These molecules are large → th
 
 None of that is a claim about the body. Knowing why the note is creamy tells you what to expect and how long to wait. It says nothing about what the material does inside a person, and a page that jumps from molecule to medicine has changed the subject mid-sentence.
 
-## What You Are Actually Buying, and How Swaps Show
+## What you are actually buying, and how swaps show
 
 **Direct answer:** The shelf holds four different products under one word, and most stand-ins come from inside the family — which makes them quieter and harder to spot than the outright fakes that plague the resin woods.
 
@@ -71,7 +71,7 @@ The pattern worth remembering: the closer the stand-in, the softer the deception
 
 One name collision deserves its own warning. "Red sandalwood" belongs to an unrelated plant and is not a stand-in for the fragrant wood in any sense; the [comparison page](/blog/sandalwood-vs-red-sandalwood/) sorts that out in detail.
 
-## From Felled Trunk to Powder
+## From felled trunk to powder
 
 **Direct answer:** Freshly cut wood does not smell like the sandalwood in a finished stick. It has to dry, and often to rest, before the aromatic fraction settles into something worth heating.
 
@@ -79,7 +79,7 @@ Follow the chain. A trunk is sawn and the pale outer wood stripped away → that
 
 Two trade-offs sit inside that order. Speed buys cash flow and costs depth, which is why a maker's drying practice is a better question than a species claim alone. And the split between inner and outer wood is where quiet dilution happens: powder that includes the pale fraction is still "sandalwood powder" by a loose reading, and it will smell paler than a pure lot at the same price.
 
-## What Happens at the Mill
+## What happens at the mill
 
 **Direct answer:** Four decisions between the block and the stick — grind, binder, moisture, drying — each leave a fingerprint on how the finished product behaves.
 
@@ -89,7 +89,7 @@ The binder is second. Plant gums such as makko burn cleanly and add little of th
 
 Rolling and drying come last, and that is where cheap output shows. Rolled too wet, a stick warps and splits as it dries. Dried too fast, it hardens outside while the core stays damp, and the burn turns sour later. Slow drying in a stable room costs floor space and time — costs that a low price per box has to have been removed from somewhere.
 
-## Judging Before the Flame
+## Judging before the flame
 
 **Direct answer:** Most of what you need to know arrives before ignition — and a burn test is a comparison, not a verdict, so its value comes from running the same procedure on two samples.
 
@@ -99,7 +99,7 @@ Then the surface and the break. A rolled stick has a granular skin and a matte f
 
 A burn test formalises all of it. Set up one burner, one heat source, one room, one nose, and change a single variable at a time. Note the airflow and the dose, since those are the first explanations anyone offers for a disappointing result. Warm a small quantity and smell it cold, at arm's length, before any heat. Then apply gentle heat and note the first minute, the fifth, and the end. Let the room clear, step outside for a few minutes, and repeat with the second sample — the nose adapts fast, and a comparison made without that reset measures fatigue rather than material.
 
-## Heat, Ash, and the Burner
+## Heat, ash, and the burner
 
 **Direct answer:** The burner is a thermostat you already own. Distance from heat, depth of ash, and airflow around the stick decide which part of the wood reaches you.
 
@@ -119,7 +119,7 @@ Surface area drives it. A fine mill exposes more material to the same heat → t
 
 For a buyer, consistency is the practical read. A well-milled lot is even in colour and texture, without pale streaks of outer wood and without the grit that suggests mineral filler. Clumping is a storage symptom rather than a milling one — moisture got in, and the powder will smell flatter than it should.
 
-## At the Bottom of a Blend
+## At the bottom of a blend
 
 **Direct answer:** Sandalwood behaves like a base note by temperament: heavy, slow, and round enough to hold other material up without covering it.
 
@@ -127,7 +127,7 @@ In the 君臣佐使 structure — chief, minister, assistant, guide — it usual
 
 For a buyer, the practical result is that sandalwood is often present in a blend without being the headline. A stick sold as "jasmine and sandalwood" may be mostly accord with a little wood, or mostly wood with a floral top, and the order of the ingredient line is the only clue. The [blending page](/blog/hexiang-blending-system/) goes further into how those roles get assigned.
 
-## Beads, Carvings, and the Offcut Trade
+## Beads, carvings, and the offcut trade
 
 **Direct answer:** A large share of the world's sandalwood never becomes incense. It becomes beads and carvings, and the powder trade lives partly on what those workshops leave behind.
 
@@ -135,7 +135,7 @@ Carving has its own logic. A bead needs dense, sound wood that will hold a shape
 
 That explains two things for a buyer. Powder can cost less than chips by weight because it is partly a by-product stream. And a bead or small carving is sometimes the most reliable way to smell real wood, since a solid object shows its material honestly and the warmth of a hand is enough to lift the note. The catch is unchanged: carvings are easy to fake with a scented stand-in, and a bead that shouts when cold is more likely coated than genuine.
 
-## Storage, and How a Stick Changes in the Box
+## Storage, and how a stick changes in the box
 
 **Direct answer:** Sandalwood keeps better than most aromatic material, but heat, light and moisture still take a toll — and a sealed box is not a paused product: the stick keeps drying and the note keeps shifting for weeks.
 
@@ -145,7 +145,7 @@ Inside a sealed box the same clock runs at a smaller scale. The first change is 
 
 None of that is infinite. Over years the volatile top leaves and what remains is the heavy, creamy middle — pleasant in its own right, but no longer the same product. The practical version: buy what you will burn within a season or two, keep it sealed and dark, write the date on the lid, and give a freshly milled lot a short rest. Powder is more fragile than sticks, and liquid more fragile than either.
 
-## Where Price Lies, and Two Corrections
+## Where price lies, and two corrections
 
 **Direct answer:** Sandalwood pricing is a stack of costs rather than one number, and the two beliefs that cost buyers most are that Indian is always better and that a higher price proves better material.
 
@@ -157,7 +157,7 @@ Price reflects shortage and licensing, not a ranking of pleasure. A costly stick
 
 *A judgement, not a finding: a lot is worth what its character and its paperwork say it is. Price belongs to the plausibility check and to nothing after it.*
 
-## Sandalwood Against Agarwood
+## Sandalwood against agarwood
 
 **Direct answer:** Different trees, different families, different failure modes: sandalwood's exposure is a swap between relatives, while agarwood's is resin grading and outright fakery.
 
@@ -171,13 +171,13 @@ Price reflects shortage and licensing, not a ranking of pleasure. A costly stick
 
 In practice they are partners rather than rivals. Classical compounds often use both — agarwood as the deep centre, sandalwood as the warm floor beneath — and the [agarwood guide](/blog/agarwood-incense/) explains the grading vocabulary (沉水, 奇楠) that governs the more costly material.
 
-## Three Traditions, One Wood
+## Three traditions, one wood
 
 **Direct answer:** Chinese, Indian, and Japanese practice all burn the same wood for different purposes, which is why it turns up in temple use, in 香道 sessions, and inside blended sticks.
 
 Chinese practice treats it as a blending material as much as a solo one: 檀香 supports a formula, rounds a sharper note, gives a blend a floor. Indian settings tie it to ritual and to carving, where paste and bead carry as much weight as smoke. Japanese incense often places it inside a structured exercise where the point is telling scents apart rather than setting a mood.
 
-## A Grading Frame for Blocks and Powder
+## A grading frame for blocks and powder
 
 **Direct answer:** Sandalwood has no single worldwide grade, so the useful approach is a private frame of four checks — density, colour, smell, and honesty of paperwork — and a consistent order in which to apply them.
 
@@ -208,7 +208,7 @@ A supplier's ease with specific questions tells you as much as the answers. Whic
 
 At volume the questions shift from "is this good" to "will the next batch match this one." Batch consistency is the first thing to settle: ask how a lot is named, whether samples are retained, and whether the same lot can be reordered rather than merely the same product. A supplier who can answer those is running a process; one who cannot is running a shop. The invoice becomes the record — plant, grade, quantity, date — and that record is what lets you compare one delivery with the next and what a dispute is settled with. Keep a small sealed reference from each delivery, labelled with date and lot; over a year that shelf becomes the most useful quality instrument in the workshop. One caution: consistency is not quality, since a supplier can be perfectly consistent at a mediocre grade. Settle both, in that order.
 
-## If It Smells Like Something Else
+## If it smells like something else
 
 **Direct answer:** Sandalwood has neighbours that are cheaper and often sold in its place, and each one misses the cream in a different direction.
 
@@ -218,7 +218,7 @@ The test is not whether the note is woody but whether the wood has a middle: ced
 
 There is also a modern stand-in with no tree in it at all. A built scent can copy the opening of sandalwood convincingly — the sweet, slightly powdery lift — and then sit there, unchanged. That flatness is the tell. Development is expensive to fake; the top of a note is not.
 
-## What the Powder Looks Like
+## What the powder looks like
 
 **Direct answer:** Powder is where a swap is easiest to hide and easiest to catch, because the eye can see structure that the nose has to work for.
 
@@ -228,7 +228,7 @@ Water offers a crude second look. A pinch dropped into a glass tends to float at
 
 The same lens explains price in a way adjectives cannot. A pure inner-wood powder is even, slightly oily, and consistent from bag to bag. A blended bag is patchy: lighter patches, darker patches, and a texture that changes as the scoop moves through it. Patchiness is the cheapest fraud in the trade, and the easiest to catch with the eye.
 
-## Reading a Block in the Hand
+## Reading a block in the hand
 
 **Direct answer:** A minute of tapping, weighing and looking at end grain says more about a block than any label, and on a carved piece the same minute belongs to wear and repairs.
 
@@ -240,7 +240,7 @@ On a carved bead or figure, read the marks instead. Genuine wear polishes the hi
 
 Age is not quality. An old piece cut from pale wood is still pale wood, and a well-carved modern bead can out-smell a tired antique. Age adds a story and a patina; it does not add aroma, and a seller who leans on the first while saying nothing about the second is telling you which one they are selling.
 
-## Smoke, and What You Are Actually Inhaling
+## Smoke, and what you are actually inhaling
 
 **Direct answer:** Sandalwood smoke is still smoke, and part of what reaches you from a burning stick is the wood while part is the burning itself. Natural material produces fine particles when it burns, and a small closed room gathers them faster than an open one.
 
@@ -268,7 +268,7 @@ So the practical rules are ordinary ones, and they belong inside the buying deci
 
 The pattern is consistent: claims about process and place are checkable, claims about effect are not, and the vaguest words do the most selling.
 
-## Terms You Will Meet on Chinese Labels
+## Terms you will meet on Chinese labels
 
 **Direct answer:** A handful of characters cover most of what appears on a Chinese-language package, and knowing them removes the guesswork that English translations introduce.
 

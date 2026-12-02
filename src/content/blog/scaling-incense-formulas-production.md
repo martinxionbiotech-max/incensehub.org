@@ -36,7 +36,7 @@ A formula written for a household has no batch size, no loss allowance, and ofte
 
 ---
 
-## Why Multiplication Fails
+## Why multiplication fails
 
 **Direct answer:** Multiplying every line by ten preserves the recipe and changes the process. Mixing, heat transfer, drying, and handling do not scale linearly with mass.
 
@@ -136,7 +136,7 @@ The yield formula, in one line:
 
 This is a planning model, not a laboratory result. It assumes the lost material has the same composition as the retained material, which is close enough for trim and dust but not for a process that loses fine aromatic powder preferentially. If the dust is richer in aroma than the stick, the finished product is not just lighter; it is different.
 
-## A Worked Batch, End to End
+## A worked batch, end to end
 
 **Direct answer:** A production sheet is a table of inputs, intermediate masses, and outputs. If one row is missing, the batch is not repeatable.
 
@@ -155,7 +155,7 @@ This is a planning model, not a laboratory result. It assumes the lost material 
 
 The sheet does not prove the incense is good. It proves the batch can be repeated. Quality is a separate judgment, made by burn and smell against a reference.
 
-## What Changes at Ten Times the Size
+## What changes at ten times the size
 
 **Direct answer:** Mixing, drying, and heat are the three places where a linear scale-up stops being linear.
 
@@ -167,7 +167,7 @@ The sheet does not prove the incense is good. It proves the batch can be repeate
 
 There is a fourth, less obvious change: the cost of a mistake. A failed 1 kg batch is a lesson. A failed 50 kg batch is a financial event. That asymmetry is the argument for a pilot at the smallest size that still uses the real equipment.
 
-## The Pilot Batch Protocol
+## The pilot batch protocol
 
 **Direct answer:** A pilot is not a miniature recipe. It is a test of the process at a size that exposes the equipment's behaviour.
 
@@ -183,7 +183,7 @@ A workable sequence:
 
 A pilot that only tests the aroma is half a pilot. It also has to test the handling, the drying time, and the yield. Those are the numbers the production plan needs.
 
-## Moisture and Curing at Scale
+## Moisture and curing at scale
 
 **Direct answer:** Moisture is a specification, not a feeling. Curing time scales with thickness, not with the number of sticks.
 
@@ -201,7 +201,7 @@ Pull samples from the finished batch, label them with the batch code, and keep t
 
 Sampling should also happen at the start, middle, and end of a run. A batch can be uniform at the top of the mixer and stratified at the bottom. Three points catch the failure that one point hides.
 
-## Cost per Finished Gram
+## Cost per finished gram
 
 **Direct answer:** The useful cost figure is cost per finished gram at the target moisture, not cost per kilogram of input.
 
@@ -228,7 +228,7 @@ This is also where "same formula, different format" becomes a financial question
 
 The table is diagnostic, not exhaustive. Its value is that it forces a check of the process rather than a hunt for a better ingredient.
 
-## The Author's Take
+## The author's take
 
 **Position:** I would rather see a maker's batch sheet than their material list. The sheet tells me whether they can repeat what they made; the list only tells me what they hoped to make.
 

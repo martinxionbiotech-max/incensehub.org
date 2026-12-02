@@ -20,7 +20,7 @@ Whatever benefit exists lives in the repetition: one scent, one hour, one sequen
 
 ---
 
-## What Matters Most
+## What matters most
 
 - The note should read warm, soft, and low: something that settles rather than announces.
 - Its function is cue and atmosphere. It is not a remedy, and no sleep claim is made anywhere on this page.
@@ -29,7 +29,7 @@ Whatever benefit exists lives in the repetition: one scent, one hour, one sequen
 
 ---
 
-## Reading a Scent by Its Temperature, Not Its Loudness
+## Reading a scent by its temperature, not its loudness
 
 **Direct answer:** Warmth and softness carry the hour; brightness and projection fight it. Sandalwood and lavender are the two anchors most people reach for, with a light cedar blend as the third option.
 
@@ -61,7 +61,7 @@ Read the table as orientation rather than instruction. The right choice is the w
 
 ---
 
-## The Loop That Trains the Cue
+## The loop that trains the cue
 
 **Direct answer:** The scent supplies only half the value; the routine is the part that trains the cue.
 
@@ -75,7 +75,7 @@ Three consistent moves are enough to build the loop:
 
 ---
 
-## Burn Time Is a Boundary, Not a Timer
+## Burn time is a boundary, not a timer
 
 **Direct answer:** The stick's burn is less a countdown and more a boundary — a visible marker that the day is winding down and, once it stops, the evening is officially closed.
 
@@ -85,7 +85,7 @@ This is why the length matters less than the consistency: a 25-minute coreless s
 
 ---
 
-## A Format Map for a Small, Sealed Room
+## A format map for a small, sealed room
 
 **Direct answer:** When the burn happens an hour before sleep, the room's volume and its airtightness should choose the format, ahead of which note you prefer.
 
@@ -100,7 +100,7 @@ The logic runs the other way from a daytime burn. In the morning a smoky stick i
 
 ---
 
-## The Line This Page Refuses to Cross
+## The line this page refuses to cross
 
 **Direct answer:** "A calming atmosphere" describes the room, while "a sleep aid" describes a physiological effect on the body — and every honest evening-incense page has to stay on the room side of that line.
 
@@ -110,7 +110,7 @@ The boundary deserves a hard edge because its two halves are not the same kind o
 
 ---
 
-## What a Reader Can Actually Count On
+## What a reader can actually count on
 
 **Direct answer:** Pages in this category usually promise a bodily outcome. This one describes a smell and a habit, and asserts nothing beyond them.
 
@@ -129,7 +129,7 @@ A common mix-up collapses "relaxing" and "sedating" into a single word. They are
 
 ---
 
-## One Position, Stated Plainly
+## One position, stated plainly
 
 **Direct answer:** The stick is a marker for a habit, and the habit is what does the work.
 
@@ -181,7 +181,7 @@ None of these checks is about safety alone; they are about whether the seller is
 
 ---
 
-## Two Ways a Burn Time Gets Read
+## Two ways a burn time gets read
 
 **Direct answer:** A burn time means something different to a seller than to a buyer, and knowing which reading you are using changes how you plan the evening.
 

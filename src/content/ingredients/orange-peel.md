@@ -36,7 +36,7 @@ related: ["cinnamon", "pomelo-peel"]
 - In scent work it is a helper note, softening heavy woods and resins rather than leading.
 - Both price drivers are easy to overstate, so the buyer's job is checking rather than choosing.
 
-## The Botany Behind the Peel
+## The botany behind the peel
 
 **Direct answer:** Chenpi comes from *Citrus reticulata*, the mandarin or tangerine — a small rue-family tree whose rind separates cleanly from the flesh.
 
@@ -53,7 +53,7 @@ The rind is the commercial point. A peel that tears away in clean sections can b
 
 The description rests on the Flora of China treatment and the GBIF record for the species, both listed under Sources.
 
-## Xinhui, and Why a Place Name Carries Weight
+## Xinhui, and why a place name carries weight
 
 **Direct answer:** Rind is made across southern China, but Xinhui in Guangdong is the benchmark, and its name is protected. Origin is the first thing a serious buyer checks.
 
@@ -68,7 +68,7 @@ The reason is not mysterious: a district with particular conditions and a locall
 
 A useful way to hold the two variables together: origin sets the ceiling on what a lot can become, and age moves it toward that ceiling. A young Xinhui piece can outrank an old piece from a district with no standing, because the starting material has more to give. That is editorial judgment rather than a laboratory finding, and it matches how the trade prices the two.
 
-## From Fruit to Aged Peel
+## From fruit to aged peel
 
 **Direct answer:** Fruit is opened, the rind is dried, and the pieces are stored for years. Only the waiting is passive.
 
@@ -82,7 +82,7 @@ The three-way cut is not decoration. Sections that dry at an even rate keep thei
 
 Nothing is distilled, extracted, or concentrated. The whole rind is the product, pith included, and the storage step is where the value sits. Methods vary between workshops — some turn the stock, some keep it sealed, some use breathable containers — so a declared age describes a process in general terms rather than a fixed protocol.
 
-## What Ageing Does to the Material
+## What ageing does to the material
 
 **Direct answer:** Storage drives off part of the light citrus fraction, concentrates what is left, and lets browning darken the rind. The result smells lower, sweeter, and more like tea than like fruit.
 
@@ -92,7 +92,7 @@ Two things follow from that sequence. The change is gradual and cumulative, whic
 
 Water is the other half. Rind that takes on moisture can support mould, and a musty note is the clearest evidence that storage failed. A well-kept piece smells clean and sweet at twenty years; a badly kept one can turn in a single damp season. The trade treats storage as part of the product for exactly that reason.
 
-## The Aroma, Layer by Layer
+## The aroma, layer by layer
 
 **Direct answer:** Matured rind reads in three layers — a soft citrus top, a bittersweet middle, a woody-tea floor — and the balance shifts with age and district.
 
@@ -106,7 +106,7 @@ Young rind is dominated by the top; older rind can seem quiet until it is warmed
 
 For a blender, the practical reading is that usefulness depends on which layer survives the application. Brief high heat favours the top; slow warmth favours the middle and floor. Buying an old, costly piece to use where only the top escapes wastes both material and money.
 
-## The Age Ladder
+## The age ladder
 
 **Direct answer:** Chenpi trades by year bands rather than a formal grade, and the bands track colour, scent, and typical use. They are market labels, not a regulatory standard.
 
@@ -122,7 +122,7 @@ The table maps a direction, not a ruler. A five-year lot kept badly can present 
 
 That gap between label and reality is the central fact of the age trade. Age is a claim about the past, and the past does not travel in the packet. What travels is colour, condition, and scent — three signals that correlate with age without proving it.
 
-## Fresh Zest and Aged Peel Are Different Materials
+## Fresh zest and aged peel are different materials
 
 **Direct answer:** Zest is a bright, volatile top note. Matured rind is darker, lower, bittersweet, and woody at the base. Neither substitutes for the other in a pot or a blend.
 
@@ -139,7 +139,7 @@ Substitute zest for chenpi and the dish smells brighter and shallower. Substitut
 
 The English phrase "orange peel" collapses both, which is how the confusion spreads. A translated recipe may say orange peel when it means the matured article, and a reader following the English words can end up with the wrong ingredient without ever noticing a choice was made.
 
-## Chenpi Among the Citrus Peels
+## Chenpi among the citrus peels
 
 **Direct answer:** Chenpi is one of several citrus-peel materials used in Chinese cooking and incense, and the family members are different species with different aromas. They are not interchangeable.
 
@@ -170,7 +170,7 @@ An intact piece carries information the other forms destroy: colour, thickness, 
 
 For blending, powder is the practical form because it measures and mixes easily. The cost is that powder is also the easiest form in which to pass cheap rind off as expensive. A blender who cares about provenance buys whole pieces and grinds them, or buys powder only from a source that can trace the lot.
 
-## Where Chenpi Sits in an Incense Blend
+## Where chenpi sits in an incense blend
 
 **Direct answer:** Chenpi is a supporting note in warm spice-and-wood blends. It adds a softened, dried-fruit citrus that rounds off heavier materials without the sharpness of fresh zest.
 
@@ -180,7 +180,7 @@ In the classical Chinese framework of 君臣佐使 (chief, minister, assistant, 
 
 The culinary parallel is exact. In a braise, a piece of chenpi is not there to make the dish taste of orange; it is there to round off the meatiness and give the sauce a longer finish. In a blend, the same logic applies to the aroma. The note is a modifier, not a headline.
 
-## How the Note Behaves on Heat
+## How the note behaves on heat
 
 **Direct answer:** On heat, chenpi releases its remaining citrus top first, then the bittersweet middle, then a woody base. The order is why the material works in slow, warm applications and disappoints in fast, hot ones.
 
@@ -219,7 +219,7 @@ One caution about colour: a very dark piece is not automatically old. Darkness c
 
 None of these makes the material dangerous in the way contaminated food would be. They are integrity problems, and they yield to the same tools: a supplier who names the source, a sensory check, and the willingness to reject a lot that does not smell right.
 
-## Storage and the Slow Decline
+## Storage and the slow decline
 
 **Direct answer:** Keep the rind dry, dark, and away from strong smells. Damp is the enemy that matters most, and a single wet season can undo years of careful storage.
 
@@ -229,7 +229,7 @@ Sealed and breathable containers each have a cost. A sealed jar keeps out humid 
 
 Age is not indefinite improvement. A peel held twenty years in good conditions is a different material from one held twenty years in a damp cupboard, and the difference cannot be recovered. That is the argument for buying from a source whose storage can be described rather than merely whose age can be claimed.
 
-## The Economics of Patience
+## The economics of patience
 
 **Direct answer:** The price reflects two scarce things — a named district and years in store — and both are expensive to guarantee and easy to overstate.
 
@@ -251,7 +251,7 @@ The implication is blunt. Very cheap "old" chenpi is a contradiction — either 
 
 **Compare.** The method is most useful as a comparison between two or three samples, not as an absolute judgment. Set a young Xinhui peel beside an older one and the direction of ageing becomes obvious; set a Xinhui peel beside an unknown-origin peel and the origin difference shows in the middle layer.
 
-## In the Kitchen and the Teacup
+## In the kitchen and the teacup
 
 Cantonese cooking treats chenpi as a background material. It goes into soups, braises, and congee in small pieces, valued for rounding off richness rather than for pronounced orange flavour. Added early, it lengthens the finish; added late, it keeps a brighter top note.
 
@@ -259,7 +259,7 @@ In tea it is brewed alone or with pu-erh. The peel's bittersweet character cuts 
 
 The same material appears as 九制陈皮 (jiǔzhì chénpí), a preserved sweet-savoury snack. That form is a reminder that chenpi is a food first; its use in incense is a small extension of a much larger culinary life.
 
-## Traditional Use, and the Evidence Line
+## Traditional use, and the evidence line
 
 **Direct answer:** Chenpi has a long record in Chinese cooking and materia medica, where it is described in traditional language for digestive support and for "regulating qi" (理气). That record is historical, and it is not modern clinical evidence.
 
@@ -277,7 +277,7 @@ The safety point is not about the peel's toxicity; it is about combustion. Any m
 
 For readers who want the general framework, the site's [safety guide](/safety/) covers ventilation, heat sources, and handling. The specific material does not change those rules.
 
-## Mistakes That Cost Money
+## Mistakes that cost money
 
 1. **Buying the word, not the material.** "Chenpi" on a packet is a claim about process, and process is the easiest thing to overstate.
 2. **Assuming older is always better.** A poorly stored old peel can be worse than a well-kept younger one.
@@ -285,7 +285,7 @@ For readers who want the general framework, the site's [safety guide](/safety/) 
 4. **Buying powder for provenance.** Powder is convenient and uninspectable; whole pieces are the form that carries evidence.
 5. **Storing in the kitchen cupboard.** Heat, light, and cooking odours are the three things the material should avoid.
 
-## Three Ways to Use the Material
+## Three ways to use the material
 
 **Direct answer:** Cooking, tea, and incense each want a different age and form, and matching the grade to the job matters more than buying the oldest piece on the shelf.
 
@@ -300,7 +300,7 @@ The pattern is that the kitchen tolerates a wider range than the teacup, and the
 
 The practical consequence is that "best" is not a property of the peel alone. It is a match between the material and the application, and the most expensive piece is often the wrong purchase for the job in front of you.
 
-## Reading a Single Piece by Hand
+## Reading a single piece by hand
 
 **Direct answer:** A whole piece carries information that no label can supply — thickness, surface texture, flexibility, and the state of the cut edge — and a minute of handling is worth more than a paragraph of description.
 
@@ -310,7 +310,7 @@ Then flex it gently. A sound piece bends a little before it creases. A piece tha
 
 Finally, look at the cut edge. The three-part cut leaves a clean line where the peel was opened, and the thickness of the rind is visible there. A very thin rind dries quickly and ages quickly; a thick one holds more pith and more water. Neither is better in the abstract, but the difference tells you what to expect from the piece in storage.
 
-## When Storage Goes Wrong
+## When storage goes wrong
 
 **Direct answer:** Most chenpi failures are storage failures, and they announce themselves through texture, smell, and colour before they become visible mould.
 
@@ -327,7 +327,7 @@ The order of checks is deliberate. Texture catches moisture before mould does, s
 
 The container question returns here. A sealed jar protects against humid air and kitchen odours, but it also holds any moisture that was already in the peel. A breathable container avoids that trap but exposes the material to the room. In a humid climate, the sealed jar with a periodic inspection is usually the safer default; in a dry climate, breathable storage gives more margin for error.
 
-## Chenpi Beside Other Aged Products
+## Chenpi beside other aged products
 
 **Direct answer:** Chenpi belongs to a family of foods whose value comes from controlled time — aged pu-erh, aged vinegar, cured meat — and the comparison shows what ageing can and cannot do.
 
@@ -342,7 +342,7 @@ The shared logic is that time is a processing step, not a delay. A young pu-erh 
 
 The difference lies in what changes. Tea ageing is driven largely by microbial and enzymatic activity, which is why humidity and air matter so much. Rind ageing is closer to slow drying and oxidation: water leaves, volatiles evaporate, browning proceeds, and the remainder concentrates. That is why chenpi tolerates dry storage better than tea does, and tolerates damp far worse.
 
-## Building a Blend Around a Modest Note
+## Building a blend around a modest note
 
 **Direct answer:** Chenpi is easy to overuse in a blend, and the fix is to treat it as a seasoning rather than an ingredient — a small amount that changes the shape of the composition.
 
@@ -357,7 +357,7 @@ The table is a way of thinking rather than a recipe. The exact amount depends on
 
 The same logic explains why chenpi pairs well with resins and poorly with delicate florals. A resin has the weight to sit under the peel's bittersweet middle; a light floral does not, and the peel's base note covers it. The material is a good citizen in a heavy blend and a poor one in a light blend, which is a statement about compatibility rather than quality.
 
-## Mandarin, Tangerine, and the Naming Problem
+## Mandarin, tangerine, and the naming problem
 
 **Direct answer:** English uses "mandarin," "tangerine," and "orange" loosely, and the looseness hides which fruit a packet came from. The Chinese trade is more exact, and the exactness is worth borrowing.
 
@@ -367,7 +367,7 @@ What matters for chenpi is narrower: the rind must come from a citrus whose peel
 
 So read the Chinese name and the district before the English fruit word. 陈皮 with a named district is a specific product; "dried orange peel" is a category that contains it and much else.
 
-## How the Piece Is Used in Cooking
+## How the piece is used in cooking
 
 **Direct answer:** In the kitchen chenpi is a flavouring agent, not an ingredient — a small piece, added at the right moment, that changes a dish's finish without making it taste of orange.
 
@@ -377,7 +377,7 @@ Timing does the rest. Added at the start of a long braise, the piece dissolves i
 
 Quantities are small by design. A thumbnail-sized piece can perfume a pot for four, and doubling it does not double the effect — it moves the dish from rounded to medicinal. The same lesson applies in blending: the material is potent out of proportion to its modest appearance.
 
-## The Preserved Snack, and What It Reveals
+## The preserved snack, and what it reveals
 
 **Direct answer:** 九制陈皮 (jiǔzhì chénpí) is the same rind processed into a sweet-savoury snack, and its existence says something useful about how the culture treats the material.
 
@@ -387,7 +387,7 @@ Two things follow. The first is that chenpi is not a precious substance kept apa
 
 For a buyer, the snack is a useful reference point for the aroma. Someone who knows how 九制陈皮 tastes already knows the bittersweet citrus signature, and can recognise it in a drier, less sweet form.
 
-## A First Purchase, Step by Step
+## A first purchase, step by step
 
 **Direct answer:** Buy small, buy whole, buy from a seller who names the district, then compare two samples before buying more.
 
@@ -401,7 +401,7 @@ Comparison is the step buyers skip. One piece in isolation has no reference poin
 
 A first purchase is calibration, not a verdict. The buyer who notes what they bought, how it smelled, and how it behaved in the pot learns faster than one who simply buys the most expensive piece available.
 
-## What the Buyer Is Actually Choosing
+## What the buyer is actually choosing
 
 **Direct answer:** Most chenpi decisions come down to a handful of trade-offs, and separating what each choice changes from what it leaves alone keeps the purchase honest.
 
@@ -416,7 +416,7 @@ A first purchase is calibration, not a verdict. The buyer who notes what they bo
 
 Read down the middle column and the pattern is that money buys depth and documentation, not safety or species. Read down the right column and the pattern is that the material's identity survives most of these choices. The two columns together are why a buyer can spend a little and still get something sound, provided the storage was right.
 
-## Terms That Appear on a Label
+## Terms that appear on a label
 
 **Direct answer:** A handful of Chinese terms cover most of what a chenpi label is trying to say, and recognising them is faster than decoding an English description.
 
@@ -431,7 +431,7 @@ Read down the middle column and the pattern is that money buys depth and documen
 
 The useful discipline is to separate the terms that describe the material from the terms that describe a claim. 陈皮 and 橘皮 describe what the goods are. 新会 and 茶枝柑 describe where they came from. 九制 describes a different product made from the same starting point, and 理气 belongs to traditional belief rather than to a label's factual content.
 
-## Cooking Applications at a Glance
+## Cooking applications at a glance
 
 | Dish type | When the piece goes in | What it contributes | What to avoid |
 |---|---|---|---|
@@ -442,7 +442,7 @@ The useful discipline is to separate the terms that describe the material from t
 | Tea | Short steep, alone or with pu-erh | Cuts earthiness | A long steep turns bitter |
 | Snack | Ready-made | Sweet-savoury chew | It is not a substitute for dried rind |
 
-## Defects and What They Suggest
+## Defects and what they suggest
 
 | What you see | What it usually means | What to do |
 |---|---|---|
@@ -465,7 +465,7 @@ Pairing follows the same logic. Sweet, balsamic resins take a trace without losi
 
 Dose by weight rather than by eye. Years of water loss concentrate the aromatic load, so a pinch that looks trivial beside a resin tear can carry an entire blend. Weigh the first attempt, note the plate setting, and change one variable at a time — the second attempt will then tell you something.
 
-## What Pairs Well, and What Does Not
+## What pairs well, and what does not
 
 | Partner | What chenpi adds | Risk |
 |---|---|---|
@@ -493,7 +493,7 @@ The table is a way of predicting failure rather than a set of rules. A cool, dry
 
 The practical adaptation is simple. In a humid climate, seal the container and inspect monthly; in a dry one, use a breathable container and inspect quarterly. In both cases, keep the material away from the kitchen's steam and from anything with a strong smell, because rind picks up odours readily and never gives them back.
 
-## A Buying Conversation, Start to Finish
+## A buying conversation, start to finish
 
 **Direct answer:** The most useful thing a buyer can do is ask four questions in order and listen for what is not said. The answers matter less than whether the seller can give them at all.
 
@@ -507,7 +507,7 @@ The practical adaptation is simple. In a humid climate, seal the container and i
 
 Listen for the fourth answer especially. Many sellers will answer the first three from a script and stumble on the fourth, because the first three describe the product and the fourth describes the stock. The distinction is practical: the product is what the market says chenpi is, and the stock is what will arrive in the post.
 
-## What Changes in the Cup
+## What changes in the cup
 
 **Direct answer:** Brewing exposes the middle and floor of the rind, and the variables that matter are water temperature, steep time, and proportion — not the theatrics.
 
@@ -519,7 +519,7 @@ Blending with tea follows the same logic. With an aged pu-erh, the rind's bitter
 
 There is a practical test worth doing once. Brew two cups from the same lot — one at a short steep, one at a long one — and taste them side by side. The difference tells you where the material's useful range sits, and that range is what you are buying when you buy age.
 
-## Packaging, Post, and the Condition of the Arrival
+## Packaging, post, and the condition of the arrival
 
 **Direct answer:** Rind travels badly when it travels damp, and the condition of the parcel on arrival is part of the material's history, not a separate concern.
 
@@ -529,7 +529,7 @@ On arrival, open the parcel away from steam and check three things in order: sme
 
 The condition of the arrival also sets the storage clock. Material that has picked up moisture in transit needs to be dried gently and inspected before it goes into long storage, because sealing damp rind in a jar is the fastest way to lose a lot. That is the one point where the buyer's handling matters as much as the seller's.
 
-## Comparing Two Lots Without a Laboratory
+## Comparing two lots without a laboratory
 
 **Direct answer:** A side-by-side comparison of two lots, run the same way twice, teaches more than any single tasting and costs nothing but attention.
 
@@ -541,7 +541,7 @@ Write down what you find. The notes do not need to be elaborate — a line on co
 
 The method has an obvious limit. It compares lots to each other, not to an absolute standard, so a comparison between two poor lots will simply rank them. That is still useful: knowing which of two mediocre pieces is better is the practical question most buyers actually face.
 
-## Buying at Three Budgets
+## Buying at three budgets
 
 **Direct answer:** A small budget, a middle budget, and a large budget should each buy a different thing — and none of them should buy "the oldest available."
 
@@ -553,7 +553,7 @@ The method has an obvious limit. It compares lots to each other, not to an absol
 
 The pattern across all three budgets is the same: pay for information before paying for age. Information is what lets the next purchase be better, and age without information is just an expensive guess.
 
-## What a Good Lot Smells Like at Each Stage
+## What a good lot smells like at each stage
 
 **Direct answer:** The smell of a sound lot changes in a predictable direction with age, and knowing the direction is more useful than memorising any single descriptor.
 
@@ -565,7 +565,7 @@ Old rind, ten years and beyond, smells low and persistent. The top note is thin 
 
 The direction matters because it gives a buyer a way to check an age claim. A piece sold as old but smelling bright is probably younger than claimed; a piece sold as young but smelling of nothing but tea and wood is probably older, or has been stored warm for a long time. Neither inference is proof, and both are useful.
 
-## A Note on Quantity and Pace
+## A note on quantity and pace
 
 **Direct answer:** The material is used in small amounts, and buying in small amounts is not a compromise — it is the correct match for how it behaves.
 

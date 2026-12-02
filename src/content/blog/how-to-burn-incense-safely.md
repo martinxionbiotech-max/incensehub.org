@@ -26,7 +26,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## The Table That Prevents Most Fires
+## The table that prevents most fires
 
 **Direct answer:** Matching the holder to the shape removes the single biggest cause of incense fires before a match is ever struck.
 
@@ -65,7 +65,7 @@ The draft rule deserves more weight than it usually gets. A window breeze does t
 
 ---
 
-## Ventilation Belongs in the Method, Not After It
+## Ventilation belongs in the method, not after it
 
 **Direct answer:** The smoke is part of the burn, so air movement is part of the setup — plan it before you light, not as a cleanup step afterward.
 
@@ -75,7 +75,7 @@ The practical version of this is a sequence you run before the match: open the w
 
 ---
 
-## Extinguishing Without Guessing
+## Extinguishing without guessing
 
 **Direct answer:** End every burn by making the ember stop — snuff it, snap it, or wait for it to cool — and confirm it is out before you walk away.
 
@@ -89,7 +89,7 @@ The rule behind all three is the same: an ember you cannot see is still an ember
 
 ---
 
-## The Two Mistakes Behind Almost Every Incident
+## The two mistakes behind almost every incident
 
 **Direct answer:** Nearly every avoidable accident is either the wrong holder or an unattended burn — fix those two and the rest is margin.
 
@@ -101,7 +101,7 @@ The rule behind all three is the same: an ember you cannot see is still an ember
 
 ---
 
-## A Kit Worth Assembling Before You Ever Light Up
+## A kit worth assembling before you ever light up
 
 **Direct answer:** The single best fire-safety purchase is not a fancier stick — it is a small kit that lives beside your burner: one matched holder, a heatproof tray, and a way to snuff an ember on demand.
 
@@ -118,7 +118,7 @@ Most incidents start because the right object was in another room. A kit closes 
 
 ---
 
-## Reading the Holder Before the Burn
+## Reading the holder before the burn
 
 **Direct answer:** The holder itself can be checked in ten seconds — material, weight, fit, and tray size — and that check catches most of the fire risk the way a shelf inspection catches a cracked coil.
 
@@ -133,7 +133,7 @@ A holder that fails any one of these is a holder that will fail during a burn, a
 
 ---
 
-## The Final Inch, Where the Risk Concentrates
+## The final inch, where the risk concentrates
 
 **Direct answer:** The last inch of a burning stick is where the temperature concentrates, and it is the part most people stop watching just as the danger peaks.
 
@@ -176,7 +176,7 @@ Run the chain: a still ember burns at the rate its own air supply allows → a b
 
 ---
 
-## A Longer Stick Is a Different Physics Problem
+## A longer stick is a different physics problem
 
 **Direct answer:** A long stick changes two things at once — more ash to catch over a longer span, and a higher centre of gravity once the rod is seated — so the support should be sized to the burn it must survive, not to the stick's length alone.
 

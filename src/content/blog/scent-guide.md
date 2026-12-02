@@ -55,7 +55,7 @@ Four registers cover the span, and none is a grade. The clarifying end — peel,
 
 One more thing the axis is not: a ladder. There is no top end. Deep is not more advanced than bright, and a preference for citrus says nothing about a buyer's sophistication. Placing a scent on the axis tells you what it is like, never how good it is.
 
-## Aroma Is Not Atmosphere
+## Aroma is not atmosphere
 
 **Direct answer:** Aroma is what the material smells like; atmosphere is the feeling people hang on that smell. The two travel together in conversation and come apart the moment someone turns a feeling into a claim about effects.
 
@@ -67,7 +67,7 @@ Sandalwood shows the split cleanly. Its aroma is a fact about the material — b
 
 The practical test is a rewrite. When a description says a scent "calms the mind," remove the claim: "a warm, rounded wood that people associate with quiet evenings." If the second version still sells the product, the first was decoration. If removing the claim empties the sentence, nothing was underneath.
 
-## The Classical Materials, One Line Each
+## The classical materials, one line each
 
 **Direct answer:** The Chinese canon can be reduced to four one-line readings — agarwood is quiet depth, sandalwood is warm cream, frankincense is bright resin, myrrh is dark balsamic — and those four lines place almost any traditional blend.
 
@@ -107,7 +107,7 @@ The distinction rescues the guide from a common trap. A "lotus" stick is almost 
 
 Knowing which of the three you are buying beats knowing the name, because each promises a different experience. A single material promises development; an accord, consistency; a blend, arrangement. A buyer who expects development from an accord will call it flat; one who expects consistency from a single material will call it inconsistent. Both are category errors.
 
-## A Burn Has a Beginning, a Middle, and an End
+## A burn has a beginning, a middle, and an end
 
 **Direct answer:** Very few materials hold one note from the match to the last ember. Most move through three stages the classical vocabulary names 头香, 本香, and 尾香, so picking a scent means picking an arc, not a still frame.
 
@@ -121,7 +121,7 @@ So "what does it smell like" is a harder question than it appears. Ask when. A c
 
 That has a buying consequence. A description from a single moment is one slice. The informative version names the opening, the middle, and the close, and says which one the seller likes; a page that says only "creamy and sweet" has told you the body and left the rest to guesswork.
 
-## Heat Decides Which Part of the Wood You Smell
+## Heat decides which part of the wood you smell
 
 **Direct answer:** The same material smells different on an ember than on a warmer, because combustion drives off every fraction at once while gentle heat releases them in order. Format is part of the scent, not a footnote to it.
 
@@ -131,7 +131,7 @@ Same wood, two experiences. A sandalwood stick can read sharp where the same woo
 
 Format has a second half — pace. A thin stick burns fast and throws hard for a short window; a coil or long stick stretches the same material over a longer session. A bright top note on a long coil exhausts itself in the first minutes and leaves the rest flat. The [format comparison](/blog/which-incense-format/) covers duration and smoke; the point is that scent and format are one decision seen from two ends.
 
-## Matching Weight to Room, Hour, and Season
+## Matching weight to room, hour, and season
 
 **Direct answer:** The atmosphere you want and the room you are in are two separate inputs. A deep scent in a small sealed room turns oppressive, and a light scent in a large aired room disappears — so weight has to match the space as well as the mood.
 
@@ -143,7 +143,7 @@ The working adjustment: shrink the dose when you shrink the room, and move to a 
 
 Weight is not volume, a confusion worth naming. A quiet agarwood can hold a room without raising its voice, while peel notes pass through as a suggestion. The axis tracks density and pace, not decibels. Read "deep" as strong and a subtle wood will disappoint you; read "bright" as gentle and a sharp one will surprise you.
 
-## The Families Behind the Headline Scents
+## The families behind the headline scents
 
 **Direct answer:** The named headliners sit inside six broader families, and placing an unfamiliar scent in one of them is faster than trying to memorize individual materials.
 
@@ -160,7 +160,7 @@ Two questions place almost anything here: how bright, how heavy. Cedar answers b
 
 The middle families do the connective work. Green and herbal notes cut sweetness; balsamic resins hold a composition together and lengthen the tail. A formula built only from the two poles reads as two scents taking turns rather than one, and the middle glues them. That is why classical recipes reach for herbs, roots, and spices that never appear in a headline: they are the mortar, not the brick.
 
-## Five Questions That Read Any Label
+## Five questions that read any label
 
 **Direct answer:** Five questions — the species, the form, the binder, the format, and whether the name is a substance or an impression — catch most of the misreads in this category in about the time it takes to read a box.
 
@@ -174,7 +174,7 @@ Run those five and the choice stops being a guess. They also expose the quietest
 
 The fifth question is not cynicism. A fragrance accord is a legitimate product — many people prefer a consistent lotus to a variable real one — and a good accord is craft. The problem is never the accord; it is the accord sold as a flower. Naming the category correctly lets a buyer choose deliberately instead of by accident.
 
-## Where Price Speaks, and Where It Stays Silent
+## Where price speaks, and where it stays silent
 
 **Direct answer:** Price is a one-way signal. A very low price on a scarce material is near-certain evidence of substitution; a high price on a common one proves nothing about quality.
 
@@ -198,17 +198,17 @@ Rotation matters more than collection. A single signature scent is a perfume hab
 
 A small set you know beats a shelf you cannot describe. Three scents — warm wood, bright note, deep resin — cover most hours; once each sits on the axis and you can say what it is made of, every new scent has somewhere to go: brighter than the sandalwood, deeper than the frankincense, or in the middle you have not tried.
 
-## Two Corrections Worth Making
+## Two corrections worth making
 
 **Direct answer:** Two beliefs cost buyers money — that deep scents are for experts, and that a calm scent acts like a sedative. Both confuse a property of the material with something it does not have.
 
-### Deep Is Not Difficult
+### Deep is not difficult
 
 The myth reasons that agarwood is precious and complex, so it must be a connoisseur's material. The shelf says something narrower: cheap bright citrus is easy to make badly — flat, chemical, air-freshener — while a deep wood, even modest, tends to smell like what it is. Depth is not difficulty. The real barrier at the deep end is price and substitution risk, not complexity, and a quiet agarwood is often more obviously real than a loud synthetic citrus.
 
 The boundary: none of this means a beginner should start at the deep end. It means the reason to wait is money and fakes, not the sophistication of your nose.
 
-### Calm Is a Room, Not a Dose
+### Calm is a room, not a dose
 
 A warm sandalwood builds a still, familiar room. That room may help someone settle, the way dim light or a cleared desk might, and the honest description stops there. A scent does not act on the nervous system like a drug, and a page that slides from "calming atmosphere" to "calming effect" has changed the subject without saying so.
 
@@ -224,7 +224,7 @@ The third kind is the problem: any sentence where the smell fixes a condition. T
 
 *Editorial judgment: a page that describes character honestly is more useful than one that promises outcomes, even when the honest page is less exciting to read. The dull version is the one you can act on.*
 
-## When a Scent Fails in the Room
+## When a scent fails in the room
 
 **Direct answer:** A disappointing burn is usually a mismatch rather than a bad material, and the mismatch is diagnosable — dose, airflow, room volume, and format account for most of it.
 
@@ -240,7 +240,7 @@ Start with the symptom. Overwhelming and thick: the dose is too large for the sp
 
 That last row is worth dwelling on. A stick that smells strong in the box and silent in the burner keeps its scent on the outside — a dip or a spray — with filler inside. The failure is not the room or your nose; it is the construction, and it will behave the same way in every room.
 
-## What the Censer Changes
+## What the censer changes
 
 **Direct answer:** The vessel is not neutral furniture. Distance from the heat, the depth of the ash bed, and the airflow around the burner all change which fractions of the material reach you, so the same stick can read differently in two holders.
 
@@ -250,7 +250,7 @@ The mechanism is the temperature gate again: how much heat reaches the material 
 
 So the censer is a cheap experiment. Before deciding a material is not for you, burn it two ways: open, and bedded in ash. The gap between those sessions is often larger than the gap between two mid-priced materials.
 
-## Buying for Someone Else
+## Buying for someone else
 
 **Direct answer:** A gift flips the problem — you are choosing an atmosphere for a nose you do not have — so the safe default is the middle of the axis, not the scent you love most.
 
@@ -258,7 +258,7 @@ The extremes polarize. A very bright citrus can read thin or sharp to a nose tha
 
 Two practical additions. Put material and atmosphere in writing — a line naming the species and the kind of room it suits — so the recipient can place the gift on the axis instead of guessing from the box. Avoid floral accords unless you know the person's taste: floral divides opinions fastest, one nose hearing a garden, another hearing soap.
 
-## The Question of Dose
+## The question of dose
 
 **Direct answer:** Most scent complaints are dose complaints. The right material in the wrong amount reads as the wrong material, and dose is the one variable a buyer controls completely.
 
@@ -266,7 +266,7 @@ A room has a carrying capacity. Below it, a note reads as a hint and never quite
 
 Dose is also a matter of timing. A short burn in a closed room leaves a residue that keeps working after the fire is out, so ten minutes can scent an evening. Burning continuously is the habit that produces the headache people blame on the material. The sequence: burn briefly, leave, come back, and judge what is left in the air rather than what is in it while the stick is lit.
 
-## Smoke, Ventilation, and the Small Room
+## Smoke, ventilation, and the small room
 
 **Direct answer:** Every burning incense produces smoke and suspended particulate matter, and that is a fact about combustion rather than about the material — a natural stick is not a clean-burning one by virtue of being natural.
 
@@ -293,7 +293,7 @@ Two get misused more than the rest. "Smoky" names the particulate character of c
 
 When a label uses these words precisely, it does real work: it tells you what to expect and gives you something to check against the burn. When it reaches for "luxurious," "exotic," or "premium," it has left the shared vocabulary and started describing a price.
 
-## Two Words That Do the Most Damage
+## Two words that do the most damage
 
 **Direct answer:** "Natural" and "aromatherapy grade" both sound like standards and neither is one. Both describe intent rather than content, and both are cheapest to print on the products that can least afford inspection.
 
@@ -305,7 +305,7 @@ Start with natural. The word suggests a clean boundary — plant on one side, la
 
 The test is simple in a shop: cover the front of the box and read only the back. Species, form, binder, weight, maker, place. If the back tells you nothing and the front tells you everything, the product is sold by mood, and the mood is all that is on offer.
 
-## The Plants Behind the Names
+## The plants behind the names
 
 **Direct answer:** Each classical substance comes from a different plant, and knowing the genus is what turns a trade name into something a supplier can be asked about directly.
 

@@ -34,7 +34,7 @@ The craft has five operations, always in this order: **select → process → co
 
 ---
 
-## Craft Is a Sequence, Not a Recipe
+## Craft is a sequence, not a recipe
 
 **Direct answer:** The recipe is the least portable part of incense-making. The sequence is what a workshop actually owns.
 
@@ -52,7 +52,7 @@ The five operations are worth naming plainly because most guides collapse them i
 
 A failure at any step looks similar at the end: a stick that smells thin, burns hot, or goes out. That similarity is why diagnosis is hard. The symptom does not name the operation.
 
-## The Material Is Not Yet the Incense
+## The material is not yet the incense
 
 **Direct answer:** Raw aromatic material is a candidate, not a finished voice. 炮制 decides how much of it survives the burn.
 
@@ -64,7 +64,7 @@ The same logic runs through the more expensive materials. 甘松 (spikenard) is 
 
 This is where the craft gets interesting and where most English-language guides get vague. They describe materials as if the aroma were a fixed property. It is not. It is a range, and processing selects a point inside that range.
 
-## Four Jobs, and Why the Scheme Is Older Than the Recipes
+## Four jobs, and why the scheme is older than the recipes
 
 **Direct answer:** 君臣佐使 assigns each material a job in the arrangement: chief carries, minister supports, assistant signs, guide binds or fixes. The vocabulary comes from pharmacy, not perfumery.
 
@@ -111,7 +111,7 @@ The classical manuals rarely explain the mechanism. They record the action becau
 
 One practical warning: these operations are not additive in a simple way. A material that was roasted and then soaked is not "roasted plus soaked." The roast opens the structure; the soak then penetrates farther than it would have. Sequence matters inside 炮制, not just between the five big operations.
 
-## The Binder Is the Fifth Role
+## The binder is the fifth role
 
 **Direct answer:** Every formed incense needs something that holds the particles together and keeps the ember alive. That something is fuel, and its share changes the scent as surely as any aromatic.
 
@@ -140,7 +140,7 @@ Two consequences follow. First, a formula that specifies "add water" is not inco
 
 Drying then removes most of that water. The target is not "bone dry" — a completely dry stick is brittle and burns hot. The target is a moisture band that keeps the stick strong, lights reliably, and does not mould in storage. That band is format-specific and should be measured, not guessed.
 
-## Form Changes the Formula
+## Form changes the formula
 
 **Direct answer:** The same aromatic blend behaves differently as a stick, a coil, a cone, a seal, or a pellet. Geometry sets the burn rate, the smoke, and the binder demand.
 
@@ -156,7 +156,7 @@ The practical differences:
 
 This is why a formula cannot be judged apart from its format. A blend that makes a superb hand-rolled stick may fail as an extruded coil. The aromatic is the same; the physics is not.
 
-## Drying Is a Gradient Problem
+## Drying is a gradient problem
 
 **Direct answer:** Fast drying creates a hard skin and a wet core. Slow drying lets water migrate out evenly. The second is slower, and it is the one that produces a stable stick.
 
@@ -190,7 +190,7 @@ The terms are not independent. More binder means more water demand and more mass
 
 This is also why historical formulas are poor production specifications. They were written for a household or a small workshop, not for a factory. The ratios are the transferable part. The batch size, equipment, and loss factors are local knowledge that has to be measured.
 
-## Quality Control Is a Craft Skill
+## Quality control is a craft skill
 
 **Direct answer:** A batch is repeatable when the workshop measures the variables that move: identity, particle size, moisture, density, and burn behaviour.
 
@@ -220,7 +220,7 @@ Temple use adds a procurement layer: long runs, repeatable smoke, and storage in
 
 This is also where the "more natural means better" assumption gets complicated. A natural binder that attracts insects or moulds in a damp storeroom is not serving the use case. The right question is fitness for the environment, not a purity ranking.
 
-## A Failure Map
+## A failure map
 
 **Direct answer:** Most incense failures cluster around five symptoms, and each symptom narrows the operation to inspect.
 
@@ -234,7 +234,7 @@ This is also where the "more natural means better" assumption gets complicated. 
 
 The map is not a diagnosis. It is a way to stop guessing. A crack is not automatically a binder problem; it can be a drying problem that looks like a binder problem. The only way to separate them is to change one variable at a time on a small batch.
 
-## Reading a Label That Claims Craft
+## Reading a label that claims craft
 
 **Direct answer:** A craft claim is only as good as the process detail behind it. The label should tell you what was done, not just what was used.
 
@@ -257,7 +257,7 @@ Weak signals:
 
 None of these signals proves quality. They tell you whether the maker is thinking in process terms or in marketing terms.
 
-## The Author's Take
+## The author's take
 
 **Position:** The most overrated variable in incense is the ingredient list; the most underrated is the process schedule. I would rather burn a common material handled well than a precious material handled carelessly.
 

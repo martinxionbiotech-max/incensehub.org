@@ -31,7 +31,7 @@ author: "IncenseHub Editorial Team"
 - The pear works as a vehicle; its juice enters the wood and lifts the top of the scent rather than adding a competing material.
 - 两 and 钱 are proportions in disguise. Their gram values changed with the dynasty, so exact weights promise more than the text can deliver.
 
-## The Formula and Its Sequence
+## The formula and its sequence
 
 **Direct answer:** The flagship recipe is short enough to memorize: one liǎng agarwood powder, one qián sandalwood powder, ten goose pears, hollowed and steamed three times.
 
@@ -41,7 +41,7 @@ The method is compact. Hollow each pear through the top as though making a small
 
 Every instruction closes a failure path. Filling without sealing lets steam flood the cavity and wash the powder out. Steaming once leaves the infusion at the surface. Peeling before the third pass exposes the fruit to direct heat and drives off the volatiles the process is trying to trap. That pattern — each step preventing a specific error — is characteristic of formulas refined by practice rather than composed at a desk.
 
-## Four Roles, One Fruit
+## Four roles, one fruit
 
 **Direct answer:** The blend assigns 君 (chief), 臣 (minister), 佐 (assistant), and 使 (guide) — and this recipe is unusual because the assistant is a fruit and the guide is a process rather than a material.
 
@@ -76,7 +76,7 @@ Ten to one is not a magic number, and the text makes no claim that it is optimal
 
 For a modern blender, the practical consequence is direct. If a substitution pushes the sandalwood share upward — because the available agarwood is thin or the sandalwood unusually loud — balance is the first thing lost, and ageing will not restore a chief that was dosed too low.
 
-## Three Versions, Three Deliveries
+## Three versions, three deliveries
 
 **Direct answer:** The 香乘 preserves the same idea in three forms — fruit infused into powder, juice steamed into wood, and a resin-and-spice base — and they are variations on a theme rather than rival recipes.
 
@@ -119,7 +119,7 @@ The hundred-day soak is the same mechanism at a different clock speed. Storax oi
 
 Read 久窨 as a test as much as a step. A batch that has rested and still smells of two separate materials was probably under-infused or badly proportioned; time cannot create a fusion the process never started.
 
-## What the Attribution Can and Cannot Carry
+## What the attribution can and cannot carry
 
 **Direct answer:** The link to Li Yu is traditional and widely repeated, but no signed document ties the formula to him, and the recipe does not need one.
 
@@ -139,7 +139,7 @@ The setting constrains the formula. A curtained bed is small and poorly ventilat
 
 Reading the name as a specification explains choices that otherwise look arbitrary. The pear is not there to make the incense poetic; it lifts a heavy base into a range that works in a confined space. The low sandalwood dose keeps the blend from thickening the air. Even the ageing step fits: a settled scent is less aggressive at close range than a freshly blended one.
 
-## Reconstructing It Today
+## Reconstructing it today
 
 **Direct answer:** The structure can be followed today, but three things cannot be recovered exactly — the pear cultivar, the original wood, and the classical weights — so a modern attempt is an interpretation rather than a reproduction.
 

@@ -90,7 +90,7 @@ Those final two rows carry the commercial weight. A piece fails in public — a 
 
 ---
 
-## What Grinding Costs
+## What grinding costs
 **Direct answer:** Grinding destroys two things at once — the piece's identity and its aromatic top — and what remains can be screened only by specification, comparison and paperwork.
 
 Start with the piece, because that is where evidence is richest. Genuine resin-bearing heartwood shows dark, irregular veining against paler fibre, and the distribution is never tidy: resin follows the injury that produced it, so it pools, streaks and thins. Weight is a rough proxy for resin load, and the water test formalises it — a piece dense enough with resin displaces more than its own weight and sinks. Warmth is the most informative check, because a real piece changes as it heats while a treated one tends to deliver one flat note, often with a burnt or chemical edge.
@@ -154,7 +154,7 @@ The table is deliberately blunt, and it produces one answer that surprises peopl
 
 ---
 
-## Failure Modes and the Bench Each Form Demands
+## Failure modes and the bench each form demands
 **Direct answer:** A chip fails physically and usually in view; powder fails chemically and often silently — and the two forms ask for different kinds of workspace.
 
 A chip can be scorched by impatience, which leaves a bitter note that no gentle reheating repairs. It can take up moisture in a humid room and refuse to warm properly, or bloom pale mould along softer fibre if stored badly. It can also be a convincing treated fake whose tell appears only at temperature. None of that is subtle once you have warmed a few genuine pieces, and all of it is visible in the hand before the heater is switched on.

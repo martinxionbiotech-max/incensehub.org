@@ -29,7 +29,7 @@ One family is Santalaceae, the other Burseraceae; apart from smelling good, the 
 
 ---
 
-## Two Physical States, and Why They Govern the Rest
+## Two physical states, and why they govern the rest
 
 **Direct answer:** Start with what the stuff is, not with how it smells. A solid and an exudate answer heat, damp and blending in different ways, and the hand can tell them apart before the nose joins in.
 
@@ -53,7 +53,7 @@ That is a mechanical difference, not a matter of taste. A maker who treats one m
 | Storage enemy | Damp, odour pickup | Heat, light, oxidation |
 | Substitution risk | High | Low |
 
-## Where Each Material Comes From
+## Where each material comes from
 
 **Direct answer:** *Santalum* supplies the wood; its benchmark species is *S. album*, a Santalaceae tree. *Boswellia* supplies the resin; *B. sacra*, *B. carterii* and *B. serrata* account for most of what is traded.
 
@@ -63,7 +63,7 @@ The resin's botany runs from the Horn of Africa across Arabia to India. *B. sacr
 
 Both Chinese names are descriptions. 檀香 (tánxiāng) says what the wood smells of; 乳香 (rǔxiāng) says what the fresh sap looks like — milk. Sound links them; scent does not. 紫檀 is *Pterocarpus santalinus*, cut from another family, and it yields a dye rather than a perfume — nothing sweet, nothing buttery. Every 檀 is not the same tree, and a label that leans on the character is describing another plant. Profiles: [sandalwood](/ingredients/sandalwood/), [frankincense](/ingredients/frankincense/), and the lookalike at [red sandalwood](/ingredients/red-sandalwood/).
 
-## What the Nose Meets
+## What the nose meets
 
 **Direct answer:** The wood gives warm cream and soft timber; the resin gives lemon, pine and a warm earthy bed.
 
@@ -97,7 +97,7 @@ What follows is practical. Being wood, it will smoulder on a coal or inside a st
 
 Smoke is the shared caveat. Any smouldering or melting operation produces particulate matter, and indoor use needs ventilation. Resin on a hot coal can produce more visible smoke than a low electric warmer. That is a room-management issue, not a reason to rank one material above the other.
 
-## A Supply Picture With Two Different Pressures
+## A supply picture with two different pressures
 
 **Direct answer:** The wood is limited by biology and law — decades to a fragrant core, and a CITES listing for wild *S. album*. The resin is limited by harvest discipline, with reports of over-tapping in several parts of its range.
 
@@ -133,7 +133,7 @@ The practical rule is to judge a material in the form you will actually use. The
 | Frankincense powder | Fast melt, mixed grade | Blending | Hides the grade of the input |
 | Frankincense oil | Bright top, thin base | Fragrance work | Volatile loss in storage |
 
-## From Material to Stick
+## From material to stick
 
 **Direct answer:** A stick is an engineered delivery system, not a material in a new shape. The fragrant component is one of three parts, and the other two decide how it burns.
 
@@ -157,7 +157,7 @@ A stick also tells you about itself while it burns. Ash that stays pale and hold
 
 For a buyer, the useful inference is that "sandalwood stick" or "frankincense stick" describes a formula, not a purity claim. A stick can contain genuine material and still smell poor because the binder, the charcoal or the drying was wrong. That is a quality problem separate from substitution, and it is common enough to check.
 
-## A Sample Protocol for a Workshop
+## A sample protocol for a workshop
 
 **Direct answer:** A sample is only useful when it is labelled, coded and tested the same way twice. Otherwise the result is an impression, not a comparison.
 
@@ -172,7 +172,7 @@ A workable sequence:
 
 What this protocol cannot do is decide for you. It produces a record that makes a decision defensible, which is a different and more useful thing than a verdict.
 
-## Reading Ash and Residue
+## Reading ash and residue
 
 **Direct answer:** What a burn leaves behind is a cheap cross-check on what went into the stick or onto the plate.
 
@@ -196,7 +196,7 @@ The resin side fails differently. Faking it outright rarely pays, since the raw 
 
 The shared lesson is the one the [comparison matrix](/blog/incense-material-comparison-matrix/) makes across all incense materials: substitution risk belongs in the buying decision, not in the footnotes. A material with high substitution risk needs a named species and a traceable seller. A material with low substitution risk needs a grade check and a look at the actual lot.
 
-## A Fair Comparison Method
+## A fair comparison method
 
 **Direct answer:** A comparison is only as good as its controls — same dose, same room, same nose, and enough of a gap between samples that the first one does not colour the second.
 
@@ -230,7 +230,7 @@ Sandalwood's oils are heavier and evaporate slowly, so the wood keeps its charac
 | Frankincense tears | Heat and light | Weak citrus, dull surface | Sealed, cool, dark |
 | Frankincense powder | Volatile loss | Faint smell, clumping | Buy whole, grind to order |
 
-## Troubleshooting the First Ten Minutes
+## Troubleshooting the first ten minutes
 
 **Direct answer:** Most disappointing sessions are temperature or dose errors rather than bad material, and the symptom usually names the cause.
 
@@ -247,7 +247,7 @@ Sandalwood's oils are heavier and evaporate slowly, so the wood keeps its charac
 
 The last row is a safety note, not a medical one. Incense smoke is particulate matter, and a small closed room concentrates it quickly. Anyone who reacts badly should stop the session and air the room rather than push through.
 
-## Where Each Sits in a Blend
+## Where each sits in a blend
 
 **Direct answer:** Sandalwood supplies the floor and frankincense the ceiling; most blend problems are solved by deciding which end is missing rather than by adding more of everything.
 
@@ -280,7 +280,7 @@ A frankincense tear gives more away cold. Whole tears with clean surfaces and so
 
 One piece cannot grade a lot. Take several from across the bag, because a top layer of good tears over a base of dust is a common way to sell an average batch as a good one.
 
-## The Cost of a Session
+## The cost of a session
 
 **Direct answer:** Price per gram is a poor comparison across forms, because the number of sessions a unit delivers depends on dose, density and waste — three things the price tag does not show.
 
@@ -294,13 +294,13 @@ There is a second cost that never appears on a price list: the cost of finding o
 
 Sandalwood's high substitution risk makes this arithmetic sharper. A perfumed stick can undercut every real one by weight and still deliver nothing; the true cost carries the wasted purchase as well as the price. The resin is copied less, which softens the sums. Grade does not vanish, though: sweepings sold as whole lumps exist, and they move the cost of a session.
 
-## Reading a Lot Before You Buy
+## Reading a lot before you buy
 
 **Direct answer:** Ask the wood which species, whether the lot is wood or oil, and where it grew. Ask the resin which species, how clean the tears are, and what form it takes. A label that will not name the plant has answered none of these.
 
 Paperwork is the last check, not the first. Species on the label, form, origin, and — for wild *S. album* — a permit basis. The physical sequence above does the rest, and it is the part a seller cannot write for you.
 
-## Traditional Standing, and the Limit of That Language
+## Traditional standing, and the limit of that language
 
 **Direct answer:** Each has centuries of ritual and medical writing behind it, in China and elsewhere. That writing is cultural history, not evidence of effect.
 
@@ -310,7 +310,7 @@ Both appear in classical materia medica. That record is a historical claim about
 
 Notice the pairing: one wood is read against agarwood, one resin against myrrh. That pairing is a sanity check — solids against solids, exudates against exudates. A sales story that mixes the two carelessly is worth a second look.
 
-## Two Judgments Worth Keeping Apart
+## Two judgments worth keeping apart
 
 **Direct answer:** Aroma preference is a taste judgment; material quality is a set of measurable and inspectable properties. Mixing them is how buyers end up paying for a word.
 
@@ -322,7 +322,7 @@ My editorial position: buy the behaviour you need. If a blend wants a slow, crea
 
 *These are editorial judgments, not verified facts.*
 
-## Two Worked Examples
+## Two worked examples
 
 **Direct answer:** A comparison only sharpens when it is tied to a decision. Two invented cases, clearly hypothetical, show how the checks fall into order.
 
@@ -332,7 +332,7 @@ My editorial position: buy the behaviour you need. If a blend wants a slow, crea
 
 Both cases land on one rule — name the job, then choose. That order is the whole method, and it is the opposite of starting from a grade word.
 
-## Packaging, Repacking and the Loss In Between
+## Packaging, repacking and the loss in between
 
 **Direct answer:** Most material is damaged after purchase rather than before: repacking, moisture and label transfer cost more quality than a mediocre lot does.
 
@@ -346,7 +346,7 @@ Label transfer matters more than it sounds. Write species, origin, supplier, dat
 
 None of this is expensive. It is the difference between a lot that is still comparable six months later and one that has quietly become anonymous.
 
-## The Second Purchase
+## The second purchase
 
 **Direct answer:** The first purchase teaches you what the material does; the second should test whether the seller can repeat it.
 

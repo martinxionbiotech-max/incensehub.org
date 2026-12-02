@@ -30,7 +30,7 @@ Steam distillation makes the bulk of the world's essential oil. Citrus peel gets
 
 ---
 
-## Where the Plant Keeps Its Smell
+## Where the plant keeps its smell
 
 **Direct answer:** An essential oil is the water-avoiding, volatile portion of a plant that holds its odor, separated out by extraction.
 
@@ -51,7 +51,7 @@ ISO confines the "essential oil" label to steam distillation, cold pressing, and
 
 ---
 
-## One Label, Three Different Materials
+## One label, three different materials
 
 **Direct answer:** An extract, the whole plant part, and a manufactured scent are three distinct materials that incense marketing keeps collapsing into one word.
 
@@ -66,7 +66,7 @@ At the point of purchase this means: a stick labelled "sandalwood essential oil"
 
 ---
 
-## What Happens When the Oil Meets the Ember
+## What happens when the oil meets the ember
 
 **Direct answer:** On a lit stick, the ember's heat turns the oil to vapor, the volatile molecules enter the air, and the lightest ones depart before the heavy ones — so the scent opens bright and thins as the burn continues.
 
@@ -76,7 +76,7 @@ That is the mechanical version of the "oil vs wood" difference. Oil gathers the 
 
 ---
 
-## The Two Ways Oil Gets Into a Stick
+## The two ways oil gets into a stick
 
 **Direct answer:** Oil reaches a stick either by coating a neutral base or by joining a blend of whole botanicals — two products at two price points, not "good" versus "bad."
 
@@ -87,7 +87,7 @@ What separates the two is disclosure, not price: does the label tell you whether
 
 ---
 
-## Reading a Label Without Getting Fooled
+## Reading a label without getting fooled
 
 **Direct answer:** The words "essential oil," "natural," and "fragrance" each promise more than they deliver, so the useful test is to ask what the aromatic material actually is.
 
@@ -111,7 +111,7 @@ This is why "essential oil" and "whole wood" differ in practice, not just in def
 
 ---
 
-## Why Citrus Gets Pressed Instead of Distilled
+## Why citrus gets pressed instead of distilled
 
 **Direct answer:** Citrus peel oils survive pressing far better than they survive steam, because the heat of distillation can tear apart the delicate citrus molecules.
 
@@ -153,7 +153,7 @@ Neither column is dishonest on its own. A well-labelled oiled stick can be a fin
 
 ---
 
-## Quick Checks You Can Run Without a Lab
+## Quick checks you can run without a lab
 
 **Direct answer:** A handful of low-tech checks — label specificity, price sanity, and how fast the scent dies — give a rough read on an oil's quality even with no instrument.
 
@@ -171,7 +171,7 @@ None of these proves anything on its own. A flat aroma can be a deliberate, hone
 
 ---
 
-## Aromatherapy, Without the Medical Claims
+## Aromatherapy, without the medical claims
 
 **Direct answer:** Aromatherapy is the use of fragrance inside a wellness, ambiance, and self-care routine — a sensory practice, not a treatment for any condition.
 
@@ -185,7 +185,7 @@ IncenseHub describes fragrance as an aromatic and ambiance experience, never as 
 
 ---
 
-## What Adulteration Actually Looks Like
+## What adulteration actually looks like
 
 **Direct answer:** The most common ways an oil gets "cut" are dilution with a cheaper carrier, blending with a synthetic that mimics the target, and replacing the named plant with a cheaper one that smells close.
 
@@ -197,7 +197,7 @@ The practical takeaway is not that every oil is fake — it is that the label is
 
 ---
 
-## A Short History of How the Two Paths Split
+## A short history of how the two paths split
 
 **Direct answer:** Incense began with whole woods and resins burned directly, and only later acquired a parallel track of extracted oils — a divergence driven by cost, scale, and the rise of modern perfumery.
 
@@ -209,7 +209,7 @@ The result is two lineages that share a vocabulary but not a process. The older 
 
 ---
 
-## How a Supplier Proves an Oil Is Real
+## How a supplier proves an oil is real
 
 **Direct answer:** The credible evidence for an oil's identity is an analytical test — gas chromatography, mass spectrometry, or similar — that separates the mixture and matches it against the named plant's known profile.
 
@@ -245,7 +245,7 @@ The boundary, not the ban, is the point. An oil-scented stick becomes a problem 
 
 ---
 
-## Where the Buying Decisions Actually Break Down
+## Where the buying decisions actually break down
 
 **Direct answer:** The three questions that matter — aromatic, binder, base — are the same three that cheap listings refuse to answer, which is itself the most useful signal.
 
@@ -257,7 +257,7 @@ The second trap is price. Real aromatic material costs real money, so a very che
 
 ---
 
-## Four Ways People Misread This Topic
+## Four ways people misread this topic
 
 1. **Treating "essential" as a health word.** The term points at smell — the plant's essence — never at nutrition or necessity.
 2. **Swapping the oil for the raw material.** Oil and wood are different fractions with different heat behaviour; they are not the same ingredient under two names.
@@ -266,7 +266,7 @@ The second trap is price. Real aromatic material costs real money, so a very che
 
 ---
 
-## The Author's Take
+## The author's take
 
 **Position:** The split between oil and wood is the most useful single idea in incense buying, and almost no label or listing explains it.
 
@@ -279,7 +279,7 @@ The second trap is price. Real aromatic material costs real money, so a very che
 
 ---
 
-## Reading a Lab Report in Plain Terms
+## Reading a lab report in plain terms
 
 **Direct answer:** A credible oil's identity rests on an instrument that separates the mixture into its individual compounds and reports each one — and a buyer can read that report as a fingerprint rather than a chemistry textbook.
 
@@ -305,7 +305,7 @@ For a buyer the lesson is a habit, not a rule: treat an oiled product as a peris
 
 ---
 
-## How Much Oil Is Actually in a Stick
+## How much oil is actually in a stick
 
 **Direct answer:** The share of essential oil in a finished stick is tiny — fragrance is dosed in drops per batch, not percentages of the visible body — and most of the stick's mass is the carrier, the binder, and the combustible base.
 
@@ -329,7 +329,7 @@ For a buyer the practical read is sillage versus tenacity. Sillage is how far th
 
 ---
 
-## Choosing by Volatility Class, Not Just by Name
+## Choosing by volatility class, not just by name
 
 **Direct answer:** Before you trust a scent name, ask which volatility class it belongs to — because a "wood" oil and a "wood" resin sit in different parts of the evaporation curve and will not behave the same way in a burner.
 

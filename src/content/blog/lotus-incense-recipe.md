@@ -25,7 +25,7 @@ author: "IncenseHub Editorial Team"
 - **The modern exception:** 燕居香语 by 陈云君 uses fresh lotus petals with saffron, agarwood and dendrobium juice, and gives no fixed weights.
 - **The unit scale:** one 两 ran roughly 31–41 g across dynasties, near 37 g in the Song–Ming period; ten 钱 to the 两, ten 分 to the 钱.
 
-## Two Objects Share One Name
+## Two objects share one name
 
 **Direct answer:** "Lotus incense" can describe an accord assembled from other materials or a blend that actually contains petals, and the classical canon almost always means the first.
 
@@ -48,7 +48,7 @@ The recorded line runs 丁香一两、檀香一两、甘松一两、零陵香半
 
 That role map is an editorial reading of the recorded weights, not a line the Ming compiler wrote. The proportions support it: three materials at a full liǎng form the body, two at half a liǎng form the accent, and one at two fēn sits at the edge as a trace.
 
-## Weights First, Names Second
+## Weights first, names second
 
 **Direct answer:** The formula is a ratio before it is a shopping list, and the ratio is what travels across centuries; the gram values are local currency.
 
@@ -56,7 +56,7 @@ A 两 was not a fixed mass. Sources place it around 31–41 g depending on dynas
 
 Read the ratio instead. Three full measures of body, two half measures of accent, one two-fēn trace. Double the peony bark and the blend turns greener and thinner; double the sandalwood and the flower recedes behind wood; drop the fennel and the two registers separate into a warm half and a cool half. The same six names at different weights are a different incense. This is why the classical manuals bother to record 两 and 分 at all — the numbers are the composition, and the nouns are only its cast.
 
-## Why the Petal Fails the Ember
+## Why the petal fails the ember
 
 **Direct answer:** A lotus petal holds its fragrance in delicate, heat-labile compounds, and a burning ember destroys them faster than the nose can read them — which makes the accord a physical necessity rather than a stylistic preference.
 
@@ -64,7 +64,7 @@ Follow the sequence. A fresh petal releases its faint scent at skin temperature 
 
 That is the whole argument for building lotus from other things. The classical maker was not avoiding the flower out of symbolism. The flower simply lost the contest with fire, and a blend that insisted on it would have smelled of burning vegetation.
 
-## How the Accord Rebuilds the Impression
+## How the accord rebuilds the impression
 
 **Direct answer:** The accord works by placing a cool, green, petal-like register directly over a warm wood floor, then binding the seam with a trace note — the flower is reconstructed as a contrast rather than as an ingredient.
 
@@ -72,7 +72,7 @@ Trace it as a chain. Sandalwood burns steadily and lays down a warm, slightly cr
 
 The contrast is the point. A warm floor alone is plain sandalwood; a cool top alone is a thin, unsupported floral. The impression exists in the gap between them, which is why the formula needs both halves and why the smallest ingredient has a structural role rather than a decorative one.
 
-## The Modern Version With Real Petals
+## The modern version with real petals
 
 **Direct answer:** A present-day manual, 燕居香语 by 陈云君, does build a lotus blend around the flower itself — petals, saffron, agarwood and dendrobium — yet it belongs to modern practice, not to the classical 香谱, and it gives a procedure instead of a ratio.
 
@@ -103,7 +103,7 @@ A 衣香 perfumes fabric. Its notes have to sit close, read clean on cloth, and 
 
 So the format and the formula shape each other. Judging a clothes incense by how much smoke it throws is a category error; judging it by the freshness it leaves in woven fibre is the right test. The 香乘 entry is a garment scent first and a lotus statement second.
 
-## Symbol Before Scent
+## Symbol before scent
 
 **Direct answer:** 出淤泥而不染 — "it grows from the mud yet is unstained" — gives the lotus its moral weight, and the classical accord turns that idea into something a room can smell.
 
@@ -113,7 +113,7 @@ My editorial position is that this is the clearest case in the whole tradition o
 
 *Editorial judgment, not a documented fact.*
 
-## A Substitution Map for the Lotus Register
+## A substitution map for the lotus register
 
 **Direct answer:** The lotus register can be reached by several material routes, and the choice among them is a decision about which facet of the flower the blend should hold.
 

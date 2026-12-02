@@ -30,7 +30,7 @@ Makko (抹香) is the classical choice: bark of *Machilus thunbergii*, a Laurace
 
 ---
 
-## The Word Does Almost No Work
+## The word does almost no work
 
 **Direct answer:** "Natural" tells you the seller wants you to think a certain thing. It does not tell you what is in the stick, because no major market treats the term as a certified claim for incense.
 
@@ -48,7 +48,7 @@ None of these statements is a lie on its face. All of them are compatible with a
 
 ---
 
-## Three Layers, and Which One Is Lying to You
+## Three layers, and which one is lying to you
 
 **Direct answer:** Any shaped piece — rod, cone, spiral — is a three-part composite: the scented load, the adhesive holding it, and the route the ember travels. Plant origin has to hold for all three before the word natural applies. In the manufactured version, the scented load is often a thin surface coat while a mineral body supplies the burn.
 
@@ -82,7 +82,7 @@ Other plant binders appear too, and they are not interchangeable:
 
 ---
 
-## A Reading Protocol for a Real Purchase
+## A reading protocol for a real purchase
 
 **Direct answer:** Ask four questions in this order — what is the aromatic, what holds it together, what carries the burn, and what does the ash look like — and you will learn more than any front-of-pack word can tell you.
 
@@ -95,7 +95,7 @@ The protocol is not a laboratory test. It is a way of noticing which answers arr
 
 ---
 
-## Why Dipped Sticks Smell Wrong at Both Ends
+## Why dipped sticks smell wrong at both ends
 
 **Direct answer:** A fragrance coat sits on the outside of the stick, so it leaves early and unevenly. The opening is loud, the middle is thin, and the tail is whatever the base does on its own.
 
@@ -121,7 +121,7 @@ None of these observations is decisive alone, and none of them names a material.
 
 ---
 
-## Plant Origin Says Nothing About the Plume
+## Plant origin says nothing about the plume
 
 **Direct answer:** Nothing about plant origin reduces what combustion produces. Wood, resin, and bark all yield fine particulate matter, carbon monoxide, and organic compounds when they burn.
 
@@ -133,7 +133,7 @@ For anyone weighing formats, the comparison that actually matters is not natural
 
 ---
 
-## Price, Craft, and Two Misconceptions
+## Price, craft, and two misconceptions
 
 **Direct answer:** Price is a weak signal and craft language is a weaker one, because both can be produced without the materials they imply.
 
@@ -145,7 +145,7 @@ One inference survives scrutiny: a rock-bottom figure excludes anything slow-gro
 
 ---
 
-## Where the Line Actually Sits
+## Where the line actually sits
 
 **Direct answer:** The line runs between disclosed composition and undisclosed composition, not between plant and laboratory.
 

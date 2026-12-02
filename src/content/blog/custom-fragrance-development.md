@@ -31,7 +31,7 @@ What follows is written from the buyer's chair. It covers the brief as a technic
 
 ---
 
-## What You Are Actually Buying
+## What you are actually buying
 
 **Direct answer:** You are not buying a scent. You are buying a written specification plus the evidence that a factory can hit it repeatedly. The scent is the output; the specification is the product.
 
@@ -41,7 +41,7 @@ The distinction has a commercial consequence. A formula you can hand to a second
 
 ---
 
-## The Six Gates and Their Exit Tests
+## The six gates and their exit tests
 
 **Direct answer:** Each gate has an output and a pass condition. If you cannot state the pass condition, you are not at that gate yet — you are still in the previous one.
 
@@ -58,7 +58,7 @@ The gate structure matters because it tells you where a project is stuck. A proj
 
 ---
 
-## The Brief as a Technical Document
+## The brief as a technical document
 
 **Direct answer:** A workable brief fills six slots: aroma direction, reference or anti-reference, material constraints, format and burn, intensity, and intended use. Fill all six and you have removed most of the guesswork a formulator would otherwise do at your expense.
 
@@ -73,7 +73,7 @@ The mapping between intention and aroma family is covered in [scent by intention
 
 ---
 
-## The Revision Loop as a Convergence Process
+## The revision loop as a convergence process
 
 **Direct answer:** Each round is a test of one hypothesis. Rounds converge when the buyer isolates a single variable; they diverge when the buyer reports a global impression.
 
@@ -89,7 +89,7 @@ A practical discipline helps here. Keep the previous sample. Judge the new one a
 
 ---
 
-## A Feedback Ladder You Can Grade Yourself On
+## A feedback ladder you can grade yourself on
 
 **Direct answer:** Feedback sits on four levels, and each level up removes roughly one source of ambiguity. Most stalled projects are sitting on level one.
 
@@ -146,7 +146,7 @@ Ask any supplier to break a quote into these four lines. A single lump figure hi
 
 ---
 
-## Failure Modes and What They Signal
+## Failure modes and what they signal
 
 **Direct answer:** Most disappointing developments fail in one of five recognisable ways, and each failure points at a specific question to ask before the next round.
 
@@ -162,7 +162,7 @@ The pattern behind the table: failures that appear at scale are almost always sp
 
 ---
 
-## The Author's Take
+## The author's take
 
 **Direct answer:** Precision, not taste, is the buyer's contribution to a development project.
 

@@ -26,7 +26,7 @@ That single move — replacing flame with conducted heat — is the answer to "h
 - A session can run long. One chip of resin or wood, kept warm, releases scent slowly enough that the sitting becomes part of the method.
 - The fire is hidden, not absent. A live ember stays hot under the ash, and the safety habits that apply to any open heat source still apply.
 
-## Reading the Stack From the Bowl Upward
+## Reading the stack from the bowl upward
 
 **Direct answer:** Five components sit in a fixed order, and each one answers a different question: where the heat comes from, how much of it arrives, and what it passes through.
 
@@ -52,7 +52,7 @@ That single move — replacing flame with conducted heat — is the answer to "h
 
 The plate deserves more attention than it usually gets. A sheet that is too thick lags behind the ember, so the user compensates by raising the coal, and the correction overshoots. A sheet that is dirty or coated carries yesterday's residue into today's scent. Thin, clean and inert is the whole specification.
 
-## Building a Bed That Behaves
+## Building a bed that behaves
 
 **Direct answer:** Sift the ash, level it, sink the ember, cover it, lay the plate flat, then add the material and tune by symptom rather than by clock.
 
@@ -66,7 +66,7 @@ The plate deserves more attention than it usually gets. A sheet that is too thic
 
 The first minute is diagnostic. If the material darkens at the edge before it releases any scent, the heat arrived too fast. If nothing happens at all after several minutes, the ash layer is too deep for the ember you lit.
 
-## Following the Heat Path
+## Following the heat path
 
 **Direct answer:** The mechanism is a chain of throttles. Each stage removes energy or spreads it, so the material only ever sees a mild, averaged warmth.
 
@@ -78,7 +78,7 @@ The important consequence is that this method fails gradually and locally, while
 
 With a stick, the aromatic material is the fuel: it catches, and smoke plus fine particles are the by-products of that combustion. Here the material is never fuel. It sits outside the reaction, absorbing heat until its volatile fraction lifts away. Fewer combustion by-products reach the room, and the wood's or resin's own character arrives without a smoke layer over it.
 
-## Failure Modes and What Each One Tells You
+## Failure modes and what each one tells you
 
 **Direct answer:** Almost every bad session announces its cause through a specific symptom, and the fix is usually one adjustment rather than a new tool.
 
@@ -103,7 +103,7 @@ A second boundary: "no smoke" describes the material, not the whole experience. 
 
 This distinction matters for anyone choosing the method for a small apartment or a bedroom. The lower particulate load is real and is the strongest argument for the technique. The absence of a flame is not a licence to skip a stable base, a heat-proof mat, and a rule against leaving it unattended.
 
-## Indirect Fire, a Burning Stick, or a Heater
+## Indirect fire, a burning stick, or a heater
 
 **Direct answer:** The three routes differ on where the heat comes from and how much attention the session demands, not on whether they can produce a pleasant scent.
 
@@ -118,7 +118,7 @@ This distinction matters for anyone choosing the method for a small apartment or
 
 The comparison is not a ranking. A stick wins on convenience and on the ritual of lighting something; a heater wins on repeatability; indirect fire wins on control and on the honesty of the scent. The difference between them is mostly a difference in what you are willing to spend attention on. For the wider menu of sticks, cones, coils and powders, see [Which Incense Format Is Right for You?](/blog/which-incense-format/).
 
-## The Electric Shortcut and What It Costs
+## The electric shortcut and what it costs
 
 **Direct answer:** A plug-in heater reproduces the physical condition — gentle heat below ignition — while removing the ash bed and the ember. What it removes along with them is the tuning.
 
@@ -126,7 +126,7 @@ An electric unit holds a set temperature far more steadily than a coal bed can. 
 
 The cost is the feedback loop. With charcoal, every adjustment is a decision you make with your nose and your hands: more ash, less ash, ember up, ember down. With a dial, the decision has already been made for you, and the material either suits that setting or does not. Neither approach is superior in the abstract. They train different sensitivities.
 
-## Judging a Material Without the Smoke Note
+## Judging a material without the smoke note
 
 **Direct answer:** The method's least obvious benefit is critical rather than sensory: it lets you smell what a material actually is, without combustion adding a roasted layer that flatters poor quality.
 
@@ -134,7 +134,7 @@ Smoke is a strong flavour. It can make a thin wood smell deeper and a harsh resi
 
 This is an editorial judgment, and it cuts against the instinct that more smoke equals more incense. For a buyer comparing two pieces of the same wood, the plate is a better test than the stick. For a casual user who simply likes the smell of a burning stick, the test has no purpose. The method is a tool for a specific question, not a universal upgrade.
 
-## An Author's Position
+## An author's position
 
 **Position:** 隔火焚香 is the most transferable technique in the tradition for a modern household, because it separates the two things a burning stick bundles together — the scent and the smoke — and lets you keep one without the other.
 

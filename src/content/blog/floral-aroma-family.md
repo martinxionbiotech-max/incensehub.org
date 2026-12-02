@@ -36,7 +36,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## Four Blossoms, One Register
+## Four blossoms, one register
 
 The family is small and unusually well defined, which makes it a good place to learn how aroma families work. Each member is a single flower with a single cultural home, and each one teaches a different lesson about how floral notes behave when they are burned, heated, or worn.
 
@@ -49,7 +49,7 @@ The family is small and unusually well defined, which makes it a good place to l
 
 The table is a working aid rather than a rulebook. Rose absolute and rose accord can both be "rose," and the same flower smells different depending on whether it is dried, distilled, or rebuilt from isolates.
 
-## Reading the Four, One at a Time
+## Reading the four, one at a time
 
 **Rose** is built from petals picked at a particular moment and handled fast, because the volatile fraction is fragile. Its yield is low enough that the oil and absolute command high prices, and that price is the single best clue when you are reading a supplier's list: a "rose" stick sold at the same price as a plain sandalwood stick is not carrying a meaningful load of rose absolute. The scent itself is round rather than sharp, sweet without being sugary, and it reads as a middle note because it takes a moment to bloom and then sits close. The [rose entity page](/ingredients/rose/) covers the material in more detail.
 
@@ -59,7 +59,7 @@ The table is a working aid rather than a rulebook. Rose absolute and rose accord
 
 **Chrysanthemum** is the outlier and the reason the family is not simply "sweet flowers." Its note is floral at the top and distinctly bitter-herbal underneath, which makes it a bridge to the herbal family rather than a pure blossom. It also behaves differently in a blend: instead of lifting, it grounds, and a small amount can pull a too-sweet composition back toward something drier. The [chrysanthemum entity page](/ingredients/chrysanthemum/) treats it as both floral and herbal, which is the honest classification.
 
-## The Economics Behind the Smell
+## The economics behind the smell
 
 The floral family has an unusually direct relationship between cost and chemistry, and understanding it explains most of what you smell on the market.
 
@@ -82,7 +82,7 @@ Three very different things get sold under floral names, and they behave differe
 
 The fourth row matters because jasmine and osmanthus are famous as tea scenters, and the two uses get conflated in marketing. A jasmine bud that scented tea leaves has done its job through contact, not through combustion; putting the same bud in a stick adds bulk and a little plant-smoke character, not a jasmine note.
 
-## Why Floral Works as an Accent and Fails as a Base
+## Why floral works as an accent and fails as a base
 
 A base note has to survive the whole burn and hold the composition together. Floral volatiles are built to evaporate — that is their biological function in the flower — so they leave early and leave nothing behind.
 
@@ -92,7 +92,7 @@ That is not a defect. An opening gesture is exactly what a top note is for, and 
 
 There is a second, subtler failure: overdosing. Because floral isolates are powerful, a maker trying to make the flower unmistakable can push the load past the point where the note reads clean. The result is the soapy, perfumey quality that puts people off floral incense entirely. The fix is dose, not material — a trace of jasmine reads expensive, a flood of it reads like laundry detergent.
 
-## Chemistry, Stated as Far as It Goes
+## Chemistry, stated as far as it goes
 
 Published descriptions of floral chemistry are uneven, and this page will not fill the gaps with invention.
 
@@ -100,7 +100,7 @@ Published descriptions of floral chemistry are uneven, and this page will not fi
 
 What the chemistry does explain is behaviour. Benzyl acetate and ionones are relatively light, mobile molecules, which fits the observation that jasmine and osmanthus arrive fast and fade early. The heavier, waxier fraction of a rose absolute is what gives rose its slower bloom and its ability to sit in the middle of a burn rather than at the very start.
 
-## Where Floral Sits in the Canon, and on the Wheel
+## Where floral sits in the canon, and on the wheel
 
 Chinese incense tradition was built on materials that could be stored, traded, and burned as a base: agarwood, sandalwood, frankincense, and the resinous gums. Flowers entered through other doors — as tea scenters, as seasonal foods, as symbols in poetry, and later as accents in composed blends. Treating floral as a foundation is a modern habit, and it is a legitimate one, but it is not an ancient one.
 
@@ -120,11 +120,11 @@ The practical consequence: floral is the natural complement to the [woody family
 
 This table is the practical heart of the family. Floral is a tool for adjusting the first two minutes of a burn, and almost every mistake with it comes from asking it to do more than that.
 
-## The Data Layer
+## The data layer
 
 In [aroma.json](https://data.incensehub.org/datasets/aroma.json) the family appears as a `DefinedTerm`, and four ingredients are listed under `memberIngredients`: chrysanthemum, jasmine, osmanthus, rose. On the entity side, the same four pages tag floral in their `aroma` field, sometimes beside a second family — chrysanthemum is tagged herbal as well, which is why it keeps turning up in two places. Where prose and dataset disagree, treat the dataset as authoritative.
 
-## A Short Protocol for Judging a Floral
+## A short protocol for judging a floral
 
 Floral incense purchases go wrong because the buyer judges the note from a cold stick sniffed in a shop. A stick smells of binder, dust, and the strongest isolate in the blend; the flower appears only once heat is applied. A better protocol, in order:
 

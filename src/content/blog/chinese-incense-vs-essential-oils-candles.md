@@ -20,7 +20,7 @@ Incense works by combustion, or by warming wood and resin until they give up sce
 
 ---
 
-## Begin With the Mechanism, Not the Smell
+## Begin with the mechanism, not the smell
 
 **Direct answer:** What separates the three is not their fragrance but their release mechanism — whether the smell reaches you by burning a solid, misting a liquid, or consuming a fuel.
 
@@ -32,7 +32,7 @@ The reason this matters before you spend anything: a device's *inconvenience* is
 
 ---
 
-## What Runs Through Each Device
+## What runs through each device
 
 **Direct answer:** Incense and candles both burn, but they consume different substances — plant matter versus wax — while a diffuser burns nothing at all.
 
@@ -44,7 +44,7 @@ Two of the three routes end in flame; the third avoids fire altogether. That is 
 
 ---
 
-## Smoke, Flame, and Cleanup Side by Side
+## Smoke, flame, and cleanup side by side
 
 **Direct answer:** The three part ways on four practical axes — what carries the scent, whether there is smoke, whether there is an open flame, and what you clean up afterward.
 
@@ -63,7 +63,7 @@ Two more columns are worth holding in your head even though they rarely appear o
 
 ---
 
-## Where Each Choice Stops Being Right
+## Where each choice stops being right
 
 **Direct answer:** Each of the three is the right tool only inside a condition, and the instant that condition breaks, the same object becomes the wrong tool.
 
@@ -77,7 +77,7 @@ Here is the boundary of judgment, written as conditions rather than rankings:
 
 ---
 
-## The Category Error That Costs Money
+## The category error that costs money
 
 **Direct answer:** The most common mistake is collapsing "essential oil" and "incense" into one category — one is an extract, the other is whole plant material, and they behave differently in every way that matters.
 
@@ -89,7 +89,7 @@ There is a second, quieter version of the same error that runs the other directi
 
 ---
 
-## Reading the Three as a Decision, Not a Contest
+## Reading the three as a decision, not a contest
 
 **Direct answer:** Name what you actually want released — depth and ritual, clean continuity, or light plus scent — then pick the route that delivers exactly that.
 
@@ -103,7 +103,7 @@ Answer those three and "which is best" dissolves, because each answer points to 
 
 ---
 
-## How the Smoke and the Mist Actually Travel
+## How the smoke and the mist actually travel
 
 **Direct answer:** A smoke plume and an oil mist behave like two different fluids in the same room — one settles, the other hangs — and that is the physical difference you experience as "heavy" versus "clean."
 

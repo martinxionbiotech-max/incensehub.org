@@ -34,7 +34,7 @@ author: "IncenseHub Editorial Team"
 - Quantity is a design decision: spices are loud in small doses, woods quiet in large ones.
 - Storage damage is usually invisible at purchase and obvious a season later.
 
-## Six Families, One Logic
+## Six families, one logic
 
 **Direct answer:** The families are not a marketing taxonomy. They group materials by how they hold and release aromatic compounds under heat.
 
@@ -103,7 +103,7 @@ The choice of binder is a design decision with audible consequences. More binder
 
 The dedicated treatment sits in [makko and natural binders](/blog/makko-natural-binders/). The short version for a reader of ingredient lists: if a product names no binder at all, the list is incomplete rather than pure.
 
-## Animal and Mineral Notes
+## Animal and mineral notes
 
 **Direct answer:** A small residual group of materials sits outside the plant families, and most of it is restricted, expensive, or both.
 
@@ -135,7 +135,7 @@ Two cautions. Pinyin spellings vary (xiang / hsiang, chen / chenxiang), and olde
 
 The classical manual tradition is where most of these names were fixed; the [Xiangpu manuals page](/blog/xiangpu-incense-manuals/) covers how the lists were compiled and what they assumed.
 
-## Reading a Label You Have Never Seen
+## Reading a label you have never seen
 
 **Direct answer:** Read the list in four passes — family, proportion, role, and claim — and most labels stop being opaque.
 
@@ -146,7 +146,7 @@ The classical manual tradition is where most of these names were fixed; the [Xia
 
 A worked example: a label reading "sandalwood, benzoin, jasmine, clove" suggests a wood-led blend with a resin fixative, a floral accent and a spice edge — a conventional and coherent construction. The same words in reverse order would describe an odd product: mostly clove, a little jasmine, a trace of benzoin and a whisper of sandalwood. Order is information.
 
-## The Pairs That Keep Getting Swapped
+## The pairs that keep getting swapped
 
 **Direct answer:** A handful of confusions recur so often that they deserve their own table, because each one changes what you should expect from a blend.
 
@@ -163,7 +163,7 @@ The pattern behind the table: confusion flourishes where a single English word c
 
 The full cross-reference treatment, including substitution logic, sits in the [substitution cross-reference](/blog/incense-substitution-cross-reference/).
 
-## A Substitute Matrix by Role
+## A substitute matrix by role
 
 **Direct answer:** Substitution works by role — chief, accent, fixative, fuel — because two materials in the same role can trade places, while two in different roles cannot.
 
@@ -193,7 +193,7 @@ Two rules keep substitution honest. Never substitute across a family boundary an
 
 The trap is that each family's quality markers are invisible in different ways: wood quality is internal, resin quality is visual, floral quality is perishable, spice quality is olfactory. A buyer who applies one test across the shelf will misjudge at least half of it.
 
-## The Burn Signature of Each Family
+## The burn signature of each family
 
 **Direct answer:** Every family has a characteristic arc across a burn, and recognising the arc is faster than reading a label.
 
@@ -207,7 +207,7 @@ The trap is that each family's quality markers are invisible in different ways: 
 
 Read across the four and the design rule appears: a blend needs a wood or resin spine if it is to have a second half. Flowers and spices are punctuation; they cannot carry a burn.
 
-## The Classical Palette and the Modern Gap
+## The classical palette and the modern gap
 
 **Direct answer:** The historical manuals list materials that are now scarce, restricted, or unobtainable, and modern blends substitute quietly.
 
@@ -219,7 +219,7 @@ The honest framing for a buyer: a modern "classical" blend is a reconstruction, 
 
 The [classical recipes](/blog/chinese-incense-recipes/) and the [scent guide](/blog/scent-guide/) show how the palettes were organised in practice.
 
-## Roots, Barks, and the Materials Between Families
+## Roots, barks, and the materials between families
 
 **Direct answer:** A number of materials sit between the tidy families — roots, barks, and woody herbs that behave partly like woods and partly like spices — and they are where most regional character comes from.
 
@@ -231,7 +231,7 @@ The lesson is that a family is a behavioural category, not a botanical one. Sort
 
 *Family assignment here is editorial, based on observed burn behaviour rather than on a formal classification.*
 
-## How Proportions Change With Format
+## How proportions change with format
 
 **Direct answer:** The same palette produces a stick, a coil, a cone, or a loose powder with different proportions, because each format asks something different of the mix.
 

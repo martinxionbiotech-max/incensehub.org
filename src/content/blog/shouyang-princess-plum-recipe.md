@@ -27,7 +27,7 @@ author: "IncenseHub Editorial Team"
 
 <img src="/images/recipe-shouyang-plum-blossom-800x533.webp" alt="Plum blossom petals with small dishes of pale aromatic powders" width="800" height="533" loading="lazy">
 
-## The Formula as the Manual Records It
+## The formula as the manual records it
 
 **Direct answer:** The record is nine weights and three verbs, and the verbs are where most of the craft sits.
 
@@ -37,7 +37,7 @@ Read it as a list of materials first: spikenard (甘松), angelica (白芷), peo
 
 Three verbs — roast, grind, seal — and two of them are the ones a modern maker is most likely to compress. Roasting removes water before the powder goes into a jar; sealing gives the ground materials time to stop smelling like separate ingredients. Neither step adds a material, which is why a formula this short still takes a month to finish.
 
-## Four Roles, One Structure
+## Four roles, one structure
 
 **Direct answer:** The nine materials are arranged on the 君臣佐使 ladder borrowed from pharmacy, and the ladder explains why the weights fall where they do.
 
@@ -52,7 +52,7 @@ The structure is not decoration. A chief at a full liǎng against ministers at h
 
 A reader who knows the ladder can predict what a change will do. Raise the sandalwood and the blend gets heavier and slower; raise the plum and the tart note sharpens but the wood recedes; cut the guides and the whole thing smells flatter at the top. That predictive use is the reason the classical manuals bother to name the roles at all.
 
-## What the Weights Say About the Blend
+## What the weights say about the blend
 
 **Direct answer:** Read as ratios, the formula is a four-part herbal group at half weight, a three-part backbone at full weight, one small resin accent, and a fruit measured by count instead of mass.
 
@@ -72,7 +72,7 @@ A liǎng in the Song–Ming period was on the order of 37 grams, though the figu
 
 The fruit is the exception to the whole system. A hundred plums is a count, not a weight, which means the formula's largest single ingredient by volume is also the one the text declines to weigh. That is not an oversight so much as a different kind of measurement — the maker judges the fruit by size and condition, and the ratio adjusts around it.
 
-## Building the Plum Note
+## Building the plum note
 
 **Direct answer:** The scent called "plum" here is a construction with two moving parts: a stable fruit note standing in for a flower that cannot survive heat, and a tart-over-warm contrast that the nose reads as blossom.
 
@@ -82,7 +82,7 @@ The fruit is the exception to the whole system. A hundred plums is a count, not 
 
 That second chain explains a detail a modern reader might otherwise skip. Peony bark is not a plum material and does not smell of plum; it supplies a dry, slightly astringent edge that makes the fruit read as flower rather than as pickle. Take it out and the blend still smells of plum, but of stewed plum — heavier, sweeter, less like something growing.
 
-## Fire Before Grinding, and the Sandalwood Exception
+## Fire before grinding, and the sandalwood exception
 
 **Direct answer:** Roasting dries the herbs so they grind into powder instead of paste, and the one material the text pulls away from direct heat is the sandalwood — which is also the material the method seems to include.
 
@@ -92,7 +92,7 @@ The clove bark is the stated exception, and the reason is not mysterious: clove 
 
 The sandalwood is the harder case. The weight table marks 檀香 as 不见火 — "does not see fire" — while the method says to roast everything except the clove bark. The two instructions do not sit easily together, and I would not pretend the text resolves them. My reading, as an interpretation rather than a fact, is that 不见火 governs direct flame contact: the sandalwood is dried gently, away from an open fire, while the herbs take the harsher roast. A maker working from the text has to choose, and the choice shows up in the result — a roasted sandalwood reads drier and more resinous, an unroasted one keeps more of its creamy top. *The author's view, not a verified fact.*
 
-## The Month in the Jar
+## The month in the jar
 
 **Direct answer:** 窨 — sealing the ground blend for a month — is the step that turns a pile of powders into one material, and it is the step most often skipped.
 
@@ -100,7 +100,7 @@ The rationale is equilibration rather than chemistry. Freshly ground particles e
 
 In practice the step costs nothing but patience and a labelled jar. Keep it closed, keep it out of heat and light, and resist opening it weekly to check progress — each opening vents the headspace the blend is trying to build. The one-month figure is a rule of thumb from the manual rather than a threshold where something switches on; a blend left longer will not spoil, and one opened early will simply smell more separated.
 
-## One Idea, Several Recipes
+## One idea, several recipes
 
 **Direct answer:** 梅花香 is a theme rather than a single formula, and the manual preserves several settings of it — including this one — without treating any of them as definitive.
 
@@ -108,7 +108,7 @@ In practice the step costs nothing but patience and a labelled jar. Keep it clos
 
 That has a practical consequence for anyone reading the manual today. Comparing two 梅花香 entries tells you which materials the tradition considered interchangeable for the plum effect — which barks, which fruits, which woods — and that comparison is more useful than hunting for the one "correct" version.
 
-## The Legend and the Craft
+## The legend and the craft
 
 **Direct answer:** 寿阳公主 lends the recipe a name and an atmosphere; she does not lend it an author, and the distinction is worth keeping.
 

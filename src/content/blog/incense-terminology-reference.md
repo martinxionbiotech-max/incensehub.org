@@ -23,7 +23,7 @@ author: "IncenseHub Editorial Team"
 - The terms cluster into roughly a dozen directions — materials, grades, aroma, forms, tools, texts, manufacturing, geography, ritual and counterfeit warnings among them.
 - One Chinese word can carry more than one English sense. The dataset records the context instead of forcing a single gloss.
 
-## What This Page Is, and What It Is Not
+## What this page is, and what it is not
 
 **Direct answer:** It is a navigation aid for a much larger dataset, so a reader should expect orientation rather than completeness.
 
@@ -33,7 +33,7 @@ The useful way to read what follows is as a set of doors. Each section names a d
 
 What the page does not do is settle disputes about translation. It records the choices the dataset makes and explains the reasoning behind them. Where a term has competing English renderings, the page says so rather than pretending a single answer exists.
 
-## The Record Behind Every Term
+## The record behind every term
 
 **Direct answer:** Every entry uses the same four fields, which is what makes the set usable by both a person and a program.
 
@@ -48,7 +48,7 @@ The order matters. Starting from the Chinese keeps the entry tied to the textual
 
 A reader can travel either direction through the record. From a Chinese label, the headword leads to pinyin, meaning and English. From an English word in a catalogue, the preferred translation leads back to the Chinese and to the literal sense that explains it. A glossary that stored only two columns would support the first journey and badly serve the second.
 
-## Why One Word Can Carry Two Plants
+## Why one word can carry two plants
 
 **Direct answer:** The dataset's governing rule is that one Chinese word does not always map to one English word, and 藿香 is the standard demonstration: it can name agastache or patchouli depending on the setting.
 
@@ -58,7 +58,7 @@ The dataset's response is procedural. Record the Chinese term → record the con
 
 This principle has a practical consequence for buyers. A product label that says "patchouli" may be translating 藿香 from a source that meant agastache, or it may be describing a genuinely different material. The English word alone cannot tell you. Asking for the Chinese term, or for the botanical name, is the only way to collapse the uncertainty.
 
-## The Twelve Directions, Mapped
+## The twelve directions, mapped
 
 **Direct answer:** The vocabulary divides into a dozen natural groups, and their sizes are uneven because the trade's precision is uneven — agarwood grading alone accounts for a large share.
 
@@ -118,7 +118,7 @@ The action layer names what a person does:
 
 Holding the layers apart is not pedantry. A note that says "sweet coil" mixes a descriptor with a shape; a note that says "sweet, coil, warmed" records three separable facts. The second note can be compared with another; the first cannot.
 
-## Tools, Vessels and the Apparatus
+## Tools, vessels and the apparatus
 
 **Direct answer:** The tool vocabulary is small but concrete, and each term names an object you could put on a table.
 
@@ -126,7 +126,7 @@ Holding the layers apart is not pedantry. A note that says "sweet coil" mixes a 
 
 The specificity is useful. A buying list built from these terms is unambiguous in a way that "incense tools" is not. It also reveals how the practice is organised: the plate materials (silver leaf, mica) belong to the indirect method, the ash belongs to the heat bed, and the spoon and chopsticks belong to handling. The vocabulary encodes a workflow.
 
-## Texts, Manufacture, Geography, Culture
+## Texts, manufacture, geography, culture
 
 **Direct answer:** The supporting directions are smaller but they explain where the words come from and how the material is made.
 
@@ -147,7 +147,7 @@ These are historical place-names as much as product labels, and they carry assum
 
 Culture and ritual terms name the social setting — markets, gatherings, households, warmers — and they show incense as a practice embedded in daily life rather than a hobby isolated from it.
 
-## The Small List of Fakes
+## The small list of fakes
 
 **Direct answer:** Only a handful of terms cover adulteration, and their bluntness is the point: 假货, 高压灌油, 泡药水 name the tricks directly.
 
@@ -155,7 +155,7 @@ Culture and ritual terms name the social setting — markets, gatherings, househ
 
 For a buyer, this list is a compact warning set. A piece that is unusually heavy, unusually fragrant at room temperature, or unusually cheap for its stated grade is describing one of these practices rather than a natural result. The vocabulary does not tell you how to detect every fake, but it tells you which stories to be suspicious of. That is the honest limit of a glossary.
 
-## Resolving a Term in Four Steps
+## Resolving a term in four steps
 
 **Direct answer:** A repeatable procedure beats a lucky lookup: find the headword, read the literal sense, check the context, then confirm against a second source.
 
@@ -166,7 +166,7 @@ For a buyer, this list is a compact warning set. A piece that is unusually heavy
 
 The chain is simple: characters first → literal sense second → context third → confirmation last. Run in that order, it prevents the common failure of accepting the first English gloss and building an argument on it. Run out of order, it produces confident errors.
 
-## How the Words Are Built
+## How the words are built
 
 **Direct answer:** Most of the vocabulary is compositional rather than arbitrary: a small set of heads and modifiers combine to name objects, grades and actions, and noticing the pattern makes new terms easier to read.
 
@@ -176,7 +176,7 @@ Grade names lean on physical description. 沉水 records a density observation; 
 
 Action terms are usually verb-like compounds: warming, sealing, blending, appreciating. They name a practice rather than an object, and they tend to survive translation less well than material names, because the English verb carries different associations. 品香 is not simply "smelling incense"; it names a deliberate practice of attention. The gap between the two is where most translation loss happens.
 
-## What the Index Cannot Do
+## What the index cannot do
 
 **Direct answer:** A vocabulary reference can tell you what a term means; it cannot tell you whether the thing in front of you deserves the term.
 
@@ -184,7 +184,7 @@ A buyer who can name 沉水 has learned a word, not a test. The word describes a
 
 The same limit applies to grade names. A label that uses a precise term is making a claim; the term's precision is evidence that the claim is specific, not that it is true. What the index does is shorten the path to a good question — which grade, which formation, which source — and a good question is where verification starts.
 
-## A Note on Pinyin
+## A note on pinyin
 
 **Direct answer:** The pinyin field is not decoration; it is the search key, and small conventions decide whether a search finds the term or misses it.
 
@@ -196,7 +196,7 @@ Capitalisation follows the same logic. A term at the start of a sentence may be 
 
 These details look trivial until a search fails. A buyer who cannot find 奇楠 because they typed qinan instead of qínán may conclude the term is absent, when the record exists one spelling away. The pinyin field exists to prevent that failure, and using it well is part of using the dataset.
 
-## How the Dataset Is Maintained
+## How the dataset is maintained
 
 **Direct answer:** The records are versioned and changelogged, which turns a glossary from a static page into something a reader can audit.
 
@@ -204,7 +204,7 @@ A version number tells you which edition you are citing. A modification date tel
 
 For a researcher, the practical consequence is citation. A claim drawn from version 1.4 should say so, because a later edition may revise a rendering or add a term. For a developer, the consequence is dependency: pin the version you tested against, and record when you move. Neither habit is glamorous, and both prevent the quiet drift that makes old references unreliable.
 
-## Three Ways to Use the Index
+## Three ways to use the index
 
 **Direct answer:** The vocabulary serves three practical jobs — buying, reading and building — and each one enters the index at a different point.
 
@@ -222,7 +222,7 @@ For a researcher, the practical consequence is citation. A claim drawn from vers
 4. **Treating a historical place-name as a quality guarantee.** 海南香 and 安南香 are origins, not certificates.
 5. **Using an English gloss as evidence.** A translation is a decision; the Chinese term is the record.
 
-## An Author's Position
+## An author's position
 
 **Position:** Terminology is the cheapest available upgrade to a reader's understanding of Chinese incense, because most confusion in this subject is a translation problem wearing the costume of a technical one.
 

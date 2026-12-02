@@ -248,7 +248,7 @@ Governance produced vocabulary. When material arrives by the boatload, a buyer n
 
 The practical consequence for a reader today is a correction. The refined Song method was not a bigger burn; it was a smaller, more controlled one. A coal buried in ash, a plate above it, and a chip warmed below its ignition point — the [隔火焚香 setup](/blog/gehuo-fenxiang-setup/) is the technique that made restraint reproducible. That is the part of the Song worth learning, and it survives better than any claim about which dynasty smelled best.
 
-## The Author's Take
+## The author's take
 
 **Position:** In my view, the right entry point to Chinese incense is a technique, not a dynasty — learn indirect heating first, because it teaches you what the tradition actually values and makes every later comparison more honest.
 

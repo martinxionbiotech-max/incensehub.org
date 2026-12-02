@@ -27,7 +27,7 @@ author: "IncenseHub Editorial Team"
 - Almost every "faulty cone" is a setup problem, and setup problems are diagnosable in minutes.
 - Buy it to watch it. For scent alone, a plain cone costs less and smokes less.
 
-## What the Object Is
+## What the object is
 
 **Direct answer:** A cone pressed around a tapered mandrel, leaving an internal void that opens through a pinhole in the base.
 
@@ -37,7 +37,7 @@ The geometry has consequences you can feel. The wall between channel and outside
 
 *Editorial note: hollow shells crack, and gift packaging that lets cones rattle in a box is asking for it.*
 
-## Three Conditions, All Required
+## Three conditions, all required
 
 **Direct answer:** A sealed foot, an enclosed chamber, and still air — remove any one and the smoke simply rises like any other smoke.
 
@@ -49,7 +49,7 @@ The geometry has consequences you can feel. The wall between channel and outside
 
 The three are not equally obvious, and the second is the one buyers miss. A burner can look correct — hollow-looking, with an opening — and still have no enclosed volume, which turns the whole exercise into a cone burning on a stand.
 
-## The Descent, Link by Link
+## The descent, link by link
 
 **Direct answer:** Heat loss in the channel, density contrast with room air, a sealed path at the base, and motionless air. Each link depends on the one before it.
 
@@ -69,7 +69,7 @@ The same chain explains the two complaints owners repeat. The effect takes a min
 
 What cannot be pinned down from published sources is how much of the cooling happens in the channel versus the chamber — the split is not something we can point to a measurement for [need-source]. The density account is the standard explanation, and it is consistent with what owners report.
 
-## Setting One Up
+## Setting one up
 
 **Direct answer:** Five steps, in this order, take about two minutes and eliminate the majority of failures.
 
@@ -81,7 +81,7 @@ What cannot be pinned down from published sources is how much of the cooling hap
 
 Most of the ritual is inspection, and none of it is technical. The point of doing it in order is that each step is cheaper than the one after it.
 
-## When It Will Not Cascade
+## When it will not cascade
 
 **Direct answer:** The symptom usually names the broken link, which is why diagnosis beats replacement.
 
@@ -98,7 +98,7 @@ Two of the six are product faults; four are setup. That proportion explains why 
 
 *Editorial note: the table joins the mechanism to the complaints that recur in owner forums; it is not a manufacturer's diagnostic sheet.*
 
-## Backflow Against Standard Cone
+## Backflow against standard cone
 
 **Direct answer:** Identical material, opposite smoke path, different job. One exists to be watched; the other exists to be smelled.
 
@@ -116,7 +116,7 @@ Two of the six are product faults; four are setup. That proportion explains why 
 
 A standard cone is a scent-delivery device whose smoke is tolerated. The backflow version reverses the terms: smoke is the point, scent the side effect. That single inversion is the buying decision.
 
-## What Ownership Costs After a Week
+## What ownership costs after a week
 
 **Direct answer:** Residue, cleaning, short sessions, and hardware that only accepts cones of one size.
 
@@ -138,7 +138,7 @@ Rules we apply, and label as ours rather than as regulation: burn near a window 
 
 Nothing here is a health claim in either direction. The object is a small fire making visible smoke where people breathe, and the sensible response is dull: short sessions, open air, a cold burner wiped clean.
 
-## Where the Selling Overshoots
+## Where the selling overshoots
 
 **Direct answer:** The fall is a real effect on a real object; most of the language wrapped around it is not.
 
@@ -148,7 +148,7 @@ The specific misconception worth naming: that a backflow cone "diffuses" fragran
 
 *Editorial view: as a kinetic ornament that happens to smell of something, this object holds up. As a wellness device, the buyer pays for a claim the product cannot carry.*
 
-## Choosing Between Formats
+## Choosing between formats
 
 **Direct answer:** Decide by what you want to watch, not by what you want to smell.
 

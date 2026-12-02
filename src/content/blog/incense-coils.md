@@ -26,7 +26,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## What a Coil Actually Is
+## What a coil actually is
 
 Strip away the spiral and a coil is a plain incense stick that has been bent, ring after ring, before the dough set. 盘香 packs the equivalent of a long straight rod into a footprint that fits a small dish. That single fact explains almost everything about how the format behaves.
 
@@ -36,7 +36,7 @@ The material side of a coil tracks the same recipe logic as any stick: aromatic 
 
 ---
 
-## Why a Spiral Burns So Much Longer
+## Why a spiral burns so much longer
 
 **Direct answer:** The spiral extends burn time by lengthening the smoulder path without growing the footprint — more distance travelled, not more incense consumed per minute.
 
@@ -99,7 +99,7 @@ The judgment here is conditional, and the condition is ventilation plus supervis
 
 *The author's view, not a verified fact.*
 
-## Reading a Coil Before You Light It
+## Reading a coil before you light it
 
 **Direct answer:** Three visible checks — the spacing of the rings, the evenness of the dough colour, and the state of the centre hole — expose most manufacturing faults before a single match is struck.
 

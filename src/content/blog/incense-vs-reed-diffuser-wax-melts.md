@@ -24,7 +24,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## Three Mechanisms, Three Different Rooms
+## Three mechanisms, three different rooms
 
 **Direct answer:** Incense sets solid material glowing and releases volatiles in smoke; a reed diffuser moves oil up a wick and off the tip; a wax melt drives fragrance out of a melted pool. None of the three shares hardware with the others, and none leaves the same air behind.
 
@@ -42,7 +42,7 @@ The fifth row is the one buyers underestimate. Incense does not scent a room so 
 
 ---
 
-## Why a Reed Diffuser Runs Itself
+## Why a reed diffuser runs itself
 
 **Direct answer:** Porous rattan works as a passive pump — surface tension pulls oil up the reed's channels, evaporation at the exposed tip keeps pulling more behind it, and the loop continues until the bottle runs dry.
 
@@ -54,7 +54,7 @@ That is why flipping on a fixed schedule wastes oil. Every flip spends a little 
 
 ---
 
-## Why Wax Melts Cycle Instead of Burn
+## Why wax melts cycle instead of burn
 
 **Direct answer:** A warmer holds the wax below its smoke point, so the cube melts, releases fragrance, and sets again when the power goes off — a reversible cycle that a burning stick can never repeat.
 
@@ -64,7 +64,7 @@ That distinction matters for cost. A melt is not "used up" in the way a stick is
 
 ---
 
-## Choosing by Constraint, Not by Ranking
+## Choosing by constraint, not by ranking
 
 **Direct answer:** Decide by which constraint is non-negotiable — smoke in the room, the need for a power outlet, or how often you want to change the scent — and the format selects itself.
 
@@ -113,7 +113,7 @@ The maintenance story is the same one. Reeds saturate and clog, the oil level dr
 
 ---
 
-## How Many Reeds, and What the Carrier Decides
+## How many reeds, and what the carrier decides
 
 **Direct answer:** Reed count is a throw dial — every added reed is another wick pulling oil to the surface — and the fill itself is a fragrance diluted in a carrier, which sets both the strength and the lifetime.
 

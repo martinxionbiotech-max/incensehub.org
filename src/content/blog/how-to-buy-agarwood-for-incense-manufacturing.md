@@ -23,7 +23,7 @@ author: "IncenseHub Editorial Team"
 - Numbers and floors are quoted case by case. The comparison that counts is landed cost per usable unit.
 - A piece proves a product. A trial proves a seller.
 
-## What the Word Names
+## What the word names
 
 **Direct answer:** The word names a state of wood, not a product line. A healthy *Aquilaria* stem is pale, light, and nearly scentless; the dark deposit comes only after the tree is wounded or infected, and it settles unevenly around the damage.
 
@@ -37,7 +37,7 @@ Two trees dominate the trade a maker will meet. *Aquilaria sinensis* (白木香,
 
 Standing deserves its own note. A famous district can ship plain wood; an unknown farm can ship excellent wood. Paying extra for a name is defensible when the name is on paper and the piece supports it. Paying for the story alone is another transaction, and it is not purchasing.
 
-## The Basin Test and What It Cannot Show
+## The basin test and what it cannot show
 
 **Direct answer:** A piece that stays up, hangs in the basin, or goes down is being sorted by density, and density tends to track deposit. The check is a useful first sort and a weak proof, as mass can be added with no deposit at all.
 
@@ -54,7 +54,7 @@ Chinese dealers use three working bands: 沉水 (chénshuǐ), which goes down; �
 
 A float result establishes density. It does not establish species, district, or honesty. Wood loaded with oil or resin is made to sink, and it will pass the basin with no argument. Treat the water as one clue among many, never as the last one. The wider terms, with the five-colour ladder used by some dealers, sit in the [agarwood grading guide](/blog/agarwood-grading-guide/).
 
-## Farmed Wood, Forest Wood, and the Paper Behind Each
+## Farmed wood, forest wood, and the paper behind each
 
 **Direct answer:** Most stock on the market is farmed, and the useful asks are which farm, which wounding method, and which band it can repeat — not if farmed wood is real.
 
@@ -71,7 +71,7 @@ Forest wood tracks no schedule. The tree is wounded by chance, the deposit accum
 
 The farm label says how the tree was grown. It says little about deposit load, and it is not a quality grade. A careful farm can produce serious stock; a careless one can produce wood that is technically farmed and aromatically thin. The same caution runs in reverse for "wild," which is an origin rather than a promise.
 
-## Form, Grind, Wetness
+## Form, grind, wetness
 
 **Direct answer:** The form you receive decides which problems travel with the lot. Chips keep their shape, powder exposes far more surface to air, and wetness decides how either acts once it reaches the mill.
 
@@ -89,7 +89,7 @@ The mechanisms behind the complaints are not mysterious. Powder carrying too muc
 
 The window is set by the binder, the rest of the recipe, and the dampness of the room. Numbers do not carry between shops with another press, climate, or recipe. The [powder and resin guide](/blog/incense-powder-resin/) covers the format trade-offs, and the [manufacturing quality-control guide](/blog/incense-manufacturing-quality-control/) holds the same logic down the line.
 
-## How Powder Becomes a Stick
+## How powder becomes a stick
 
 **Direct answer:** A buyer who understands the next step writes a better powder brief. A stick is not powder pressed into a shape; it is a paste, a forming route, and a drying schedule working together.
 
@@ -105,7 +105,7 @@ Curing comes after drying in some traditions. Finished sticks rest in a sealed s
 
 All of this shows why a trial batch beats a piece in the post. The piece says what the wood is. The trial says what it does when it meets your binder, your water, your die, and your drying room. The second answer decides if an order can become a product.
 
-## What the Flame Does
+## What the flame does
 
 **Direct answer:** Scent leaves the wood before the wood burns, and that is why a stick perfumes the air. Deposit turns to vapour at temperatures well below the point where cellulose breaks down, so the scent load reaches the nose ahead of the smoke.
 
@@ -119,7 +119,7 @@ Binder behaviour finishes the picture. Makko burns to a clean ash and adds littl
 
 Residue is the last page of the test. Clean grey ash that falls apart suggests a complete burn and a modest binder load; a hard, dark clinker suggests gum, mineral matter, or a core that never fully burned. A greasy film on the burner points back to loading or to a deposit that was never properly cured. None of these readings names a species, and all of them tell you if the rod is behaving the way the brief asked.
 
-## Three Ways a Kilo Is Doctored
+## Three ways a kilo is doctored
 
 **Direct answer:** Doctoring takes three usual shapes: pale wood stained and perfumed, a tree from another family dressed in the name, and low-grade wood loaded with oil or resin to raise its weight.
 
@@ -129,7 +129,7 @@ Checking works as a sequence rather than a single trick. Cut a face and look at 
 
 The [authentication database](/blog/incense-authentication-database/) collects recorded cases, and the [substitution cross-reference](/blog/incense-substitution-cross-reference/) shows how one trade name can hide more than one kind of wood. Both are useful before a bargaining session, not after it.
 
-## Drawing a Sample Worth Keeping
+## Drawing a sample worth keeping
 
 **Direct answer:** A piece is proof only when it was pulled to match a description on paper, taken from the lot actually offered, and sealed before anyone handled it.
 
@@ -137,7 +137,7 @@ Put species, district, growing method, band, form, grind, and water on one page.
 
 Then run the checks: warm a sliver, burn a sliver, cut a face, float a piece. Seal the portion you accept, label it with date and batch code, and keep it. Every later arrival gets compared with that sealed piece rather than on memory. What a piece cannot show is repetition; a trial order answers that. The [samples program](/blog/samples-program/) sets out the wider process.
 
-## Writing a Brief That Can Be Enforced
+## Writing a brief that can be enforced
 
 **Direct answer:** A brief becomes enforceable when each attribute names a method, a limit, and a remedy. Strip out the third and the first two become decoration.
 
@@ -153,7 +153,7 @@ The acceptance clause decides if a dispute can be won. "Buyer's satisfaction" so
 
 Figure and order floor belong in the same paper, but they come last. Band, form, amount, port, and paper all move the figure. Ask what shifts it, what the floor is for this exact combination, and which papers travel with the batch. Currency and validity belong in the same conversation; a number with no expiry is not an offer.
 
-## Paper, Weight, and What Each Proves
+## Paper, weight, and what each proves
 
 **Direct answer:** Weight, papers, and lab work each answer one question and leave a second one open; the buyer has to know which is which.
 
@@ -171,7 +171,7 @@ Paper proves a claim, not the stock behind it. Check the issuer, match the amoun
 
 Water deserves its own paragraph: most disputes begin there. An oven-dry result is the reference: a weighed portion is dried to a steady mass, and the loss is reported as a percentage. A handheld meter gives a comparative reading in seconds and is useful for sorting pieces on a table, not for settling a claim. The portion counts as much as the instrument — a chip and a powder dry at unlike rates, and a surface reading on a damp day reads the room as much as the wood. Write the method, the portion size, and the tolerance into the brief, then read the arrival with the same instrument the seller used. Two procedures produce two numbers and one argument. The [factory vetting guide](/blog/factory-vetting-guide/) turns this paper into a seller list.
 
-## From Quoted Figure to Cost per Unit
+## From quoted figure to cost per unit
 
 **Direct answer:** The figure per kilo is an input, not the cost of the product. Yield, water loss, rejects, freight, duty, and tied-up capital sit between the offer and the finished unit.
 
@@ -179,7 +179,7 @@ Build the model backward from the unit you will sell. A kilo of wet stock delive
 
 The habit is to compare landed cost per usable unit. That needs a trial, a yield measurement, and an honest reject count — more work than lining up two offers, and the only comparison that matches the output call. Suppose one seller quotes less but a tenth of the batch fails inspection; the surviving stock can cost more than a dearer lot that converts cleanly. The arithmetic is the buyer's own, and no seller will do it for them. The [MOQ and pricing guide](/blog/moq-pricing-guide/) covers the quotation side.
 
-## Clauses, Payment, and Freight
+## Clauses, payment, and freight
 
 **Direct answer:** Most disputes about a batch are settled by wording agreed before dispatch, not by the argument after it. Payment and freight terms divide cost, risk, and control, and folding them into one delivered figure hides who is exposed at each step.
 
@@ -198,7 +198,7 @@ Payment terms deserve the same precision as the stock. A deposit before output, 
 
 Insurance is a set of definitions, and one definition counts more than the rest to a plant buyer: the exclusion for loss caused by the goods' own state. A policy priced on a low declared value caps recovery at that figure. The chain runs quietly: declare low to save premium → the policy is priced on the declared figure → a total loss occurs → the payout stops at the figure you declared → the gap becomes an uninsured loss. Under-insuring is not a saving. It is a bet that the cargo will not fail.
 
-## After It Lands
+## After it lands
 
 **Direct answer:** The first hour after arrival is the cheapest evidence a buyer will collect, and the way the stock is stored decides whether the brief survives the month.
 
@@ -208,7 +208,7 @@ Packing should seal against air and water vapour, not merely contain the stock. 
 
 A buyer who treats storage as part of purchasing avoids complaints that look like seller failures and are really post-arrival losses.
 
-## The Broker in the Middle
+## The broker in the middle
 
 **Direct answer:** Many lots pass from hand to hand and never change owner. A broker can add real service — translation, aggregation, licences, freight — and can also add distance between the buyer and the party who must fix a fault.
 
@@ -220,7 +220,7 @@ A broker earns a place when the alternative is worse. Small lots from a number o
 
 The trap is a broker who presents a farm's paperwork as his own. Ask for the mill name and check that the species sheet and permit describe the same lot, not merely the same region. A relationship with a broker is worth having; a relationship with a broker in place of a seller is not.
 
-## When Supply Tightens
+## When supply tightens
 
 **Direct answer:** A rising market shifts which risk dominates, from getting a good figure to getting any stock at the agreed band.
 
@@ -244,7 +244,7 @@ Wording comes fourth. Most buyers describe scent with a handful of borrowed word
 
 Fatigue comes last, and it is the one buyers deny. After hours in the trade your judgment declines and you will not feel it. Stop. The best test is often the first one after a break, on a piece that has been sealed and labelled.
 
-## Why Bad Lots Get Signed Off
+## Why bad lots get signed off
 
 **Direct answer:** Most bad stock is not smuggled past a buyer. It is signed off by one, under a predictable set of pressures.
 
@@ -256,7 +256,7 @@ The third pressure is social. A seller is pleasant, responsive, and generous wit
 
 The fourth pressure is the spreadsheet. An over-budget order is visible; a slightly wrong order is not. The wrong batch enters the warehouse, gets consumed gradually, and the cost turns up as a hundred small adjustments rather than one bad line. By the time the pattern is clear, the proof has been burned. Intake records matter more than they look, as they turn a slow invisible loss into a dated fact.
 
-## A Second Source, Qualified Early
+## A second source, qualified early
 
 **Direct answer:** A second source is cheap to qualify while you do not need it and very costly to qualify while you do.
 
@@ -266,7 +266,7 @@ A qualified alternative is also a yardstick. A buyer with two comparable sources
 
 The mistake is to qualify the second source on an identical brief. That produces a substitute that acts the same, which is useful, and a qualification that was easy, which is suspicious. A better second source overlaps but does not duplicate: an outside district, a slightly narrower band, a form the line can absorb. The overlap gives compatibility; the difference gives options. Switching costs also live in the files. A new seller with no kept reference, no batch history, and no intake records is not qualified, even if the first consignment looks right — with no such records, every order is a first order.
 
-## Two Bands, One Product
+## Two bands, one product
 
 **Direct answer:** The choice between a middle band with paper behind it and a top band with no paper is not a choice between good and better. It is a choice between two risk profiles, and the product decides which one fits.
 
@@ -286,13 +286,13 @@ There is a second-order effect. A line built on a steady band can raise its pric
 
 None of this is an argument for rejecting top-band wood. The argument is about buying it for a product that cannot carry its risk. The band belongs to the wood; the fit belongs to the line.
 
-## Old Texts, Modern Claims
+## Old texts, modern claims
 
 **Direct answer:** The old pharmacy had its own words for this wood — it moves qi and warms the centre — and that is traditional belief, not clinical proof.
 
 Three kinds of record get conflated in a sales pitch. Ritual: centuries of use in temples and homes, real as custom. Textual: a high place in the old manuals of scent, with the basin check as old trade custom. Lab bench: modern work on the resin's volatile fraction. Each stands inside its own category. None is a claim about what the wood does inside a person. Buy on provenance, band, and steadiness; this page offers no health claim.
 
-## The Author's Stand
+## The author's stand
 
 **Stand:** The brief on paper is the only part of an order that survives the people who made it. A buyer who opens with a figure has passed over the question that gives the figure its sense.
 

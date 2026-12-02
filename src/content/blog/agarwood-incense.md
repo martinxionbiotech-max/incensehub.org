@@ -25,7 +25,7 @@ author: "IncenseHub Editorial Team"
 - Every common fake adds material to the outside; none rebuilds the inside.
 - A seller able to name species, harvest country, and cultivation method is worth more than a certificate with no issuer.
 
-## A Wound, Not a Species
+## A wound, not a species
 
 **Direct answer:** *Aquilaria* belongs to Thymelaeaceae, and sound stock from its trees is pale, light, and almost scentless. What the trade sells is the darkened zone around an old injury.
 
@@ -35,7 +35,7 @@ Three near-neighbors explain most counter confusion. Sandalwood belongs to anoth
 
 That point deserves holding on to. A label can be botanically vague and still honest, but the buyer should know the word names a category rather than a plant.
 
-## The Sequence Behind a Dark Piece
+## The sequence behind a dark piece
 
 **Direct answer:** A seal of aromatic tissue is what the buyer eventually owns, and the order of events behind it explains the unevenness, the slowness, and the cost.
 
@@ -49,7 +49,7 @@ The second is time. Accumulation is slow, so planted stock cut after a few years
 
 The third is that the words wild and cultivated describe a process, not a rank. A well-run plantation with a long grow-out and careful handling can beat badly kept forest stock. What old forest material offers, when it is legal and documented, is age — and age is usually what the nose recognizes.
 
-## What a Sink Test Actually Measures
+## What a sink test actually measures
 
 **Direct answer:** The old water test sorts pieces into three bands, and the bands estimate how much tissue has converted. They are not a verdict on quality.
 
@@ -61,7 +61,7 @@ The third is that the words wild and cultivated describe a process, not a rank. 
 
 Use the bands as a rough index. A floating fragment can be excellent on a heater, and a sinking block can smell dull. The test is also easy to defeat: oil injection makes pale wood heavy. A sink result is a screening step, and treating it as a certificate is how buyers pay for density that was added rather than grown.
 
-## Weighing Instead of Guessing
+## Weighing instead of guessing
 
 **Direct answer:** Buoyancy is a yes-or-no answer to a question that has a number behind it, and the number is easy to get with a scale and a graduated jar.
 
@@ -73,7 +73,7 @@ What the number cannot tell you is how the density arrived. Oil raises the ratio
 
 Method note: a wide jar is useless for small chips, since a millilitre of rise vanishes into the meniscus. A narrow cylinder, a steady hand, and the same procedure every time will separate pieces that a sink test lumps together.
 
-## The Apex Grade
+## The apex grade
 
 **Direct answer:** 奇楠 is a separate condition of the material, not a higher step on the ordinary ladder. In it, resin has occupied the fibre rather than merely lining passages inside it.
 
@@ -98,7 +98,7 @@ The name's origin is contested. One camp reads it from Sanskrit *kāla*, "black"
 
 A buyer can ask which term applies. No answer can be confirmed from the fragment in hand, so treat the vocabulary as background for a story, not as a test result.
 
-## How the Smell Unfolds
+## How the smell unfolds
 
 **Direct answer:** Agarwood rewards change, not loudness, and gentle heat is simply the technique that lets change unfold in order.
 
@@ -108,13 +108,13 @@ That is the reasoning behind 隔火焚香, heating at a distance — usually a m
 
 There is a diagnostic in this. A fragment that smells identical at one minute and at twenty is either simple stock or mislabeled stock. Good material moves, and the movement is the thing being sold.
 
-## A Note on the Chemistry
+## A note on the chemistry
 
 **Direct answer:** The scent is not one substance but a mixture, and the mixture explains both the staged release and the way an oil differs from a chip.
 
 The review cited under Sources describes a volatile fraction built mostly from sesquiterpenoids, with chromone derivatives and small aromatic compounds such as benzylacetone contributing the sweeter register. Two practical readings follow. The molecules that carry the opening are the smallest and most mobile, so they are also the first to escape a badly kept piece. Distillation does not merely collect the smell; it selects, concentrating some fractions and leaving others in the spent charge. That is why an oil and a heated chip from one batch read as relatives rather than twins: same family, different cut of the family.
 
-## Species and the Geography Problem
+## Species and the geography problem
 
 **Direct answer:** Several species yield the material, trade names do not map cleanly onto botany, and regional labels are marketing as often as geography.
 
@@ -149,7 +149,7 @@ Three questions follow. How long was the grow-out? Which induction method was us
 
 A short cycle gives light, deposit-poor stock. A long one costs the grower money and produces something closer to the old material. Neither label guarantees quality: "wild" without paperwork is an adjective, and "plantation" without a grow-out figure is a category.
 
-## Four Ways Wood Gets Faked
+## Four ways wood gets faked
 
 **Direct answer:** Price attracts fraud, and the methods repeat often enough to learn by shape.
 
@@ -164,7 +164,7 @@ The thread running through all four: every one of them works on the outside, and
 
 The [authentication database](/blog/incense-authentication-database/) collects reference material for these checks, and the [grading guide](/blog/agarwood-grading-guide/) explains the grade vocabulary in more depth.
 
-## Five Bench Checks
+## Five bench checks
 
 **Direct answer:** The useful tests are cheap, quick, and cumulative. No single one proves anything.
 
@@ -174,7 +174,7 @@ The [authentication database](/blog/incense-authentication-database/) collects r
 4. **Weigh it in the hand.** Impregnated stock feels slick or sticky; aged stock feels dry with a faint waxiness. Weight means something only beside a piece of known size, and a sink result sorts a batch rather than certifying one item.
 5. **Ask for the paper trail.** Species, harvest country, and category, written down. Where those are missing, the risk has a home.
 
-## Heat, Not Fire
+## Heat, not fire
 
 **Direct answer:** Heating is not burning, and the gap between them explains how one fragment can smell ordinary on one rig and remarkable on another.
 
@@ -203,7 +203,7 @@ Most inexpensive heaters report a number that tracks the element, not the plate.
 
 A session log pays for itself. Record the piece, the date, the plate reading at first aroma, the minutes to the body, and the minutes to the tail. Three or four entries make a personal baseline, and a baseline is what turns "this smells good" into a comparison. Without one, every session starts from zero and every seller's description sounds equally plausible.
 
-## Chips, Blocks, and Portioning
+## Chips, blocks, and portioning
 
 **Direct answer:** A chip has more exposed surface for its mass, so it gives up its scent faster and runs out sooner than the block it came from.
 
@@ -213,7 +213,7 @@ Cutting matters. A saw leaves dust, and dust burns rather than warms, putting sm
 
 Portioning is the discipline beginners skip. Buy a modest quantity, split it into single-session portions, and keep them apart so a mistake with one does not consume the supply. A small glass vial per portion, labelled with date and the seller's description, is enough. Do not grind agarwood for a warmer: powder belongs in sticks and cones, where a binder carries it, and on a plate it scorches almost at once.
 
-## From Chips to Sticks
+## From chips to sticks
 
 **Direct answer:** A stick is manufactured, and the manufacturing steps decide how much agarwood you actually receive. Chips and sticks are different products that happen to share a name.
 
@@ -231,7 +231,7 @@ The consequence is arithmetic. A stick holds powder, binder, water that has sinc
 
 Reading a stick claim follows from the table. Ask what fraction is wood, which species, and whether the scent comes from the wood or from an addition. A maker who can answer is describing a recipe; one who cannot is describing a mood.
 
-## Oil, Beads, and the Rest of the Trade
+## Oil, beads, and the rest of the trade
 
 **Direct answer:** A large share of the world's agarwood ends up as oil rather than incense, and that split explains what reaches a chip buyer.
 
@@ -243,7 +243,7 @@ Oil and warmed wood are related experiences, not identical ones. Distillation co
 
 Jewellery sits at another edge of the trade. Beads often use fragments too small or too irregular for display, and carving uses pieces with figure and enough size to hold a form. Skin oil and friction darken a bead over years; that patina belongs to the object rather than counting as damage. Cleaning should be a dry wipe, since water and detergent strip the surface and can lift the deposit.
 
-## Japan's Second Vocabulary
+## Japan's second vocabulary
 
 **Direct answer:** Japanese incense culture handed the material a second vocabulary and a different way of using it, and both travel internationally.
 
@@ -279,7 +279,7 @@ The pattern repeats today. A famous port becomes a style name, the style becomes
 
 The 本草纲目 carries lines such as 行气止痛，温中降逆，补五脏 — loosely, "move the qi, ease pain, warm the middle, support the organs." They appear here because retail copy still quotes them, not because they carry evidential weight. Read them as a traditional belief system set down by physicians; nothing on this page is a treatment claim. The commercial consequence is narrower: medicine language on a label counts as a regulatory statement in many jurisdictions, and its presence says something about how a seller works.
 
-## Permits and the Legal Supply
+## Permits and the legal supply
 
 **Direct answer:** Forest agarwood has been cut faster than it regrows, and the answer is a permit system that shapes what can legally move.
 
@@ -291,7 +291,7 @@ A permit is not a vague blessing; it is a form with fields. It names a species, 
 
 For an individual buyer the question is smaller. A single piece carried in luggage sits in a different category from a commercial import, and the rules that apply depend on the countries at both ends. That is a question for the relevant authority, not for a seller's reassurance, and a supplier who brushes it aside has told you how the rest of the transaction will go.
 
-## What Drives a Quote
+## What drives a quote
 
 **Direct answer:** Agarwood has no published price list, and any page offering one is quoting a single grade or guessing. What can be described is the set of factors that move a number.
 
@@ -355,7 +355,7 @@ The exercise teaches two things reading cannot. Smell memory is weak and needs a
 
 A pair test is a useful variation: two pieces, one variable. Same region different grade, same grade different region, or one stock at two temperatures. A single variable is easier to detect, and detection builds vocabulary. Keep the notes; after a few months they become a reference no listing can replace.
 
-## What a Laboratory Can and Cannot Tell You
+## What a laboratory can and cannot tell you
 
 **Direct answer:** Laboratory work settles identity far better than it settles origin, and it says nothing at all about grade.
 
@@ -363,7 +363,7 @@ DNA barcoding can name a species from a small sample, which matters when a listi
 
 Each method has a boundary worth knowing before you pay for it. A species name does not establish a country of harvest, since the same tree grows across borders and logs move. A volatile profile does not date a piece or prove cultivation method. And every result inherits the sample: a shaving taken from the dark face of a block describes that face, not the block. Ask what was sampled, by whom, and whether the report covers one object or a consignment. A laboratory that will not answer those questions is selling a stamp.
 
-## Three Pieces on the Table
+## Three pieces on the table
 
 **Direct answer:** Rules become usable only when they meet an object, so here are three pieces of the sort that show up in a first purchase, read against the checks above.
 
@@ -373,7 +373,7 @@ Each method has a boundary worth knowing before you pay for it. A species name d
 | A bag of chips, evenly black, faintly shiny, loud through the plastic | "Old stock" | The note lands at once and never moves; gone inside eight minutes; fingers feel slick | Treated. Gloss plus a flat curve plus quick exhaustion is the signature |
 | A pale chip, dark threads visible, silent at room temperature, modest price | "Ordinary plantation" | Quiet for two minutes, then resinous and slightly sour, twenty good minutes, woody finish | Honest material, and the most instructive of the three because it behaves the way the wood is supposed to |
 
-## What Goes Wrong in Transit
+## What goes wrong in transit
 
 **Direct answer:** Most damage to a good piece happens between the seller's shelf and yours, and the failures are boring: humidity, heat, paperwork, and repacking.
 
@@ -389,7 +389,7 @@ Paperwork fails in predictable ways too. A permit that names one species and an 
 | Customs | Species or weight mismatch | Compare permit, invoice, and label before shipping |
 | Handling | Skin oil on the working face | Lift by the edges, or with tweezers |
 
-## A Buyer's Heuristic
+## A buyer's heuristic
 
 **Position:** A new buyer's best skill is spotting a seller who answers a species question without hesitation.
 

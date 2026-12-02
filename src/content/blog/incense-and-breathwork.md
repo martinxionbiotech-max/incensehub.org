@@ -30,7 +30,7 @@ A breathing practice needs two things — a pattern to follow and a cue to retur
 
 ---
 
-## What Breathwork Means on This Page
+## What breathwork means on this page
 
 **Direct answer:** Breathwork here means deliberately attending to the breath and slowing it on purpose, usually with a counted or paced pattern. It is a practice of attention, not a therapy, and the incense plays no role beyond giving that attention somewhere to rest.
 
@@ -40,7 +40,7 @@ Two things follow from that definition. The first is that the technique matters 
 
 ---
 
-## Why a Cue Helps at All
+## Why a cue helps at all
 
 **Direct answer:** Attention wanders. The practice is not preventing that, it is shortening the interval before you notice and return. A stable cue makes the return cheaper, because there is no decision to make about where to go back to.
 
@@ -50,7 +50,7 @@ This is why a cue should be *boring in the right way*. Something that changes co
 
 ---
 
-## The Two Cues Incense Provides
+## The two cues incense provides
 
 **Direct answer:** The scent is a steady presence you can notice with your eyes closed; the smoke is a slow visible movement you can follow with them open. They suit different practice styles, and the choice is practical rather than symbolic.
 
@@ -66,7 +66,7 @@ A third cue is often present without being noticed: the small ritual of lighting
 
 ---
 
-## Matching the Pattern to the Room
+## Matching the pattern to the room
 
 **Direct answer:** The breath pattern sets the pace; the format sets how much smoke you are breathing alongside it. Choose the pattern first, then pick a format the room can absorb.
 
@@ -84,7 +84,7 @@ Two judgment calls sit behind that table. Short sessions tolerate a heavier form
 
 ---
 
-## Smoke in a Room You Are Breathing Into
+## Smoke in a room you are breathing into
 
 **Direct answer:** Any burning incense releases smoke and fine particles; that is what burning is. In breathwork you are breathing deliberately, often more deeply than usual, in a room you have usually closed for quiet — so the format and the ventilation matter more here than anywhere else on this site.
 
@@ -96,7 +96,7 @@ One rule follows that is worth stating flatly: do not draw smoke into your lungs
 
 ---
 
-## Setting Up the Corner
+## Setting up the corner
 
 **Direct answer:** A heatproof base, a ventilated spot, a chair you can sit in without fidgeting, and a timer. The setup should take two minutes, because a complicated setup becomes a reason not to practice.
 
@@ -140,7 +140,7 @@ Two related points. First, incense smoke is an irritant to some people, and a sc
 
 ---
 
-## Where Sessions Go Wrong
+## Where sessions go wrong
 
 **Direct answer:** The failures are practical, and they repeat: too much smoke, too elaborate a setup, an anchor that entertains, and a session that outlasts the material.
 
@@ -154,7 +154,7 @@ Each of these is fixable with one adjustment, which is why they are worth listin
 
 ---
 
-## How This Differs From Meditation Incense
+## How this differs from meditation incense
 
 **Direct answer:** The two overlap in materials and setup, but the object of attention differs. In breathwork the breath is primary and the incense is secondary; in meditation the incense often carries a third job as a timekeeper and a signal that the session has begun.
 
@@ -170,7 +170,7 @@ That third column is where the practices separate in practice. A meditation sess
 
 ---
 
-## Choosing a Scent for a Practice
+## Choosing a scent for a practice
 
 **Direct answer:** Choose something quiet, familiar enough to be unremarkable, and low in smoke. Woods and resins do this better than florals and spices, which tend to pull attention rather than hold it.
 

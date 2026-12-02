@@ -210,7 +210,7 @@ Neither wood benefits from the refrigerator. Condensation is a real risk when th
 
 This protocol will not turn a beginner into an appraiser. It will do something more useful: it will make the seller's claims testable, and it will give you a record when a claim fails.
 
-## The Author's Take
+## The author's take
 
 **Position:** I would rather buy a modest, honestly described plantation chip than a dramatic "wild 奇楠" with no chain of custody. The first is a material you can learn from; the second is a story you cannot audit.
 

@@ -28,7 +28,7 @@ author: "IncenseHub Editorial Team"
 - Heat is the enemy at every bench from the mill to the rack, because whatever smells good is also what evaporates.
 - A better-made stick burns more evenly, and even burning still fills a room with particles. Open a window.
 
-## Two Stages, One Determined Difference
+## Two stages, one determined difference
 
 **Direct answer:** Water leaves in one stage, and in the other the mixture stops contradicting itself. Nothing about the second is implied by the first.
 
@@ -46,7 +46,7 @@ A second route runs through the same room. Drive the drying hard and the surface
 
 Rhythm, not total time, is what the maker manages: enough air to carry moisture away, spread across every face, with nothing so warm that the surface outpaces the core. Traditional shops use shaded moving air and turn the rack; industrial rooms use the same logic with sensors. Neither method is inherently better — what matters is whether the surface and the interior stay in step.
 
-## The Three Kinds of Water in a Wet Stick
+## The three kinds of water in a wet stick
 
 **Direct answer:** Water leaves a formed stick in stages because it is held in three different ways, and the last stage is where the craft's risks concentrate.
 
@@ -56,7 +56,7 @@ That structure produces a curve with two personalities. Early on, everything is 
 
 No proportion between the three kinds belongs in a general article, because the split follows the powder, the binder, and the mixing water. The shape of the curve is what travels between workshops, and the practical warning is that the quiet final phase is the one that decides the batch.
 
-## What a Bad Dry Looks Like
+## What a bad dry looks like
 
 **Direct answer:** A dried stick carries a record of how it dried, and most of that record is legible before you light anything.
 
@@ -81,7 +81,7 @@ The Chinese craft gives the interval a name and a place in the procedure. 窨 co
 
 What makes curing hard to teach is that nothing visible happens. There is no colour change that reliably marks readiness, no test that gives a date. A maker works from experience with a given formula: how it smelled on day five, how it smells now, whether the edge has softened enough to suit the intent.
 
-## What Actually Changes During Rest
+## What actually changes during rest
 
 **Direct answer:** Rest does three separate things to a blend, and lumping them together is why the stage is so often described in vague language.
 
@@ -93,7 +93,7 @@ The third is mechanical. A rested stick holds its shape better in the flame, smo
 
 In a workshop these effects overlap, and no one separates them. For a reader, the useful split is diagnostic: a sharp opening suggests redistribution has not finished; a lingering harshness that never softens points to the material or the processing rather than to a short rest.
 
-## Why Nobody Can Give You a Number
+## Why nobody can give you a number
 
 **Direct answer:** Every moisture target and rest period is a local decision, and a page that quotes one figure for all incense is describing a habit rather than a standard.
 
@@ -105,7 +105,7 @@ What transfers is direction. More air movement speeds loss. More heat speeds los
 
 The same reasoning applies to rest. A blend built for brightness is often used early; a blend built for depth is left for months. When a recipe names a long ageing step, it records a decision made for that formula, not a rule for the craft.
 
-## Heat Is the Shared Enemy of Drying and Grinding
+## Heat is the shared enemy of drying and grinding
 
 **Direct answer:** Aromatic compounds evaporate, and heat makes them evaporate faster. That single fact ties the grinder, the drying rack, and the curing jar into one problem.
 
@@ -115,7 +115,7 @@ The failure is quiet. The stick's body is fine, the colour is normal, and nothin
 
 The chain continues upstream. Powder production makes most of the aromatic decisions, and the drying room can only preserve or waste them, which is why the two stages are described together in [how incense powder is made](/blog/how-incense-powder-is-made/).
 
-## The Binder's Double Life
+## The binder's double life
 
 **Direct answer:** The binder is both the skeleton of a stick and a reservoir of water, and those two roles explain why identical powders can dry to opposite results.
 
@@ -125,7 +125,7 @@ Chemically, the same material holds water. It absorbs at mixing and releases slo
 
 For a maker, most of the leverage sits before the rack. Sieve the binder, hydrate it fully, and mix until it is evenly distributed; the drying stage then has less to fight. For a buyer, a single cracked stick means little, while a pattern of cracks in the same place points at this interaction rather than at the fragrance. The material itself is covered in the [makko and natural binder guide](/blog/makko-natural-binders/).
 
-## Drying Routes Compared
+## Drying routes compared
 
 **Direct answer:** Shade, sun, and controlled warmth are three different tools rather than three intensities of the same one, and each trades speed against what survives.
 
@@ -139,7 +139,7 @@ Production usually combines them: a shaded period for the bulk of the water, the
 
 The vocabulary is a useful signal in itself. A language that names shade, sun, and heat separately is describing three techniques with different risks, not one technique at three speeds. When a supplier says "naturally dried", the honest follow-up is which of the three they mean; sun drying is natural, and it is also the hardest on delicate material.
 
-## A Seasonal Reading
+## A seasonal reading
 
 **Direct answer:** Weather does not change the goal, it changes the schedule, and a maker who ignores the season is really letting the season decide.
 
@@ -161,7 +161,7 @@ Two field tests need no instrument. Weight in the hand: a dried stick should fee
 
 **Disclosure, kept in the body:** a well-dried stick burns more predictably and still produces smoke and fine particles. Ventilation and session length matter for good stock as much as for poor stock.
 
-## Reading a Shelf Product
+## Reading a shelf product
 
 **Direct answer:** The stages are invisible, and their consequences are not. A finished box still tells you something about both, if you read behaviour rather than appearance.
 
@@ -176,7 +176,7 @@ Two field tests need no instrument. Weight in the hand: a dried stick should fee
 
 None of this is proof. A lifted opening can be deliberate, and a quiet stick can be a light formula honestly made. In practice the table is most useful as a set of questions rather than verdicts, and it is worth saying that a well-rested stick is not automatically a better one — it is a different one, matched or mismatched to what the maker intended.
 
-## Where the Buyer's Leverage Ends
+## Where the buyer's leverage ends
 
 **Direct answer:** A buyer can read evidence of drying and curing, and cannot audit either. Knowing where that line sits keeps the conversation honest in both directions.
 
@@ -184,7 +184,7 @@ You cannot test moisture through a sealed box. You cannot date a rest by smell, 
 
 The line cuts both ways. It stops a buyer from asserting things about stages nobody witnessed, and it stops a seller from dressing a rushed batch in tradition. The workable middle is a question about conditions rather than a request for a number: was the batch dried slowly, and was it rested before packing? A seller who answers with specifics is describing a process even when the specifics cannot be verified.
 
-## What Rest Cannot Fix
+## What rest cannot fix
 
 **Direct answer:** Curing improves integration, and it cannot rescue proportions, materials, or heat damage. Knowing that boundary saves buyers from expensive patience.
 
@@ -194,7 +194,7 @@ The distinction matters because "it just needs time" is the most convenient expl
 
 For a buyer, the practical use is a rule of thumb: buy the first box on behaviour, and judge rest only by change over time within that same batch. If the second stick from the same box, burned a month later, behaves better, the rest is real. If nothing changes, time was not the missing ingredient.
 
-## What the Two Stages Cost the Maker
+## What the two stages cost the maker
 
 **Direct answer:** Waiting is not free. The stages that decide quality also consume floor space, calendar time, and working capital, which is why they are the first thing a pressured workshop shortens.
 
@@ -226,7 +226,7 @@ The practical correction is small: ask not "is it cured?" but "how long did it r
 
 **The third is blaming the recipe for a rushed batch.** A thin, sharp, or disjointed scent is often a stage problem, and reformulating to fix it treats a symptom. There is a common myth that a bad smell always means bad materials; in practice the stages are the cheaper explanation far more often.
 
-## A Buying Checklist
+## A buying checklist
 
 **Direct answer:** Ask about the process in the order the process happens, and listen for conditions rather than adjectives.
 

@@ -39,7 +39,7 @@ Li Shizhen's editorial choice is the tell. He took the entry out of the vegetabl
 
 At the bench, the names behave as expectation markers. "香薷" is the standard trade label. "香柔" or "蜜蜂草" signals an older name, not a different grade. None of them names a species, and none predicts a lot's freshness. They describe what the tradition thought the plant should smell like; the binomial says which plant it is.
 
-## The Plant Behind the Name
+## The plant behind the name
 
 **Direct answer:** *Elsholtzia ciliata* is a soft, erect annual of the mint family, and its botanical description is unusually concrete: height, leaf dimensions, flower size, and season are all on record.
 
@@ -51,7 +51,7 @@ The genus holds more than one species. *E. ciliata* is the common one; *E. splen
 
 The plant's softness is not incidental either. It is an annual herb with little woody tissue, which is why the material dries quickly, crumbles easily, and loses its scent faster than a wood or resin. The botany and the handling instructions are the same fact seen from two angles.
 
-## A Life Cycle of One Season
+## A life cycle of one season
 
 **Direct answer:** The annual habit explains the herb's brightness and its short shelf life better than any marketing claim about quality.
 
@@ -61,7 +61,7 @@ The sequence from field to bench follows the plant's structure: one season of gr
 
 This is also why the material is a top note by nature rather than by convention. Light oils leave early when warmed. The green flash at the opening is the chemistry of a leaf, not a stylistic choice by the blender. A formula can support that flash or waste it, but it cannot turn the herb into a base.
 
-## The Range and What It Means for Supply
+## The range and what it means for supply
 
 **Direct answer:** The species covers a huge stretch of East and Southeast Asia, which makes it available and variable at the same time.
 
@@ -81,7 +81,7 @@ The mint comparison is useful but imperfect. Peppermint is sharply cooling and s
 
 Temperature changes the reading. Cold, the dried leaf smells grassy and a little flat; warmed, the mint and spice rise; overheated, the green turns hay-like and then acrid. That is why a cold sniff is a poor test and a warm one is a good test. The herb is telling you what it will do in a burn, and it only speaks when the volatiles are moving.
 
-## Three Greens That Share a Register
+## Three greens that share a register
 
 **Direct answer:** 香薷, 藿香, and 紫苏 are different genera with overlapping green notes, and a fourth, mint, is the sharp reference point they are often measured against.
 
@@ -98,7 +98,7 @@ The family relationship is the trap. A label reading "mint-family aromatic" has 
 
 A quieter confusion is worth naming: the assumption that a culinary herb is the same material in an incense context. Perilla in a kitchen and perilla in a blend may be the same species, but the cut, grade, and freshness are different. The name travels; the specification does not.
 
-## Where It Sits in a Formula
+## Where it sits in a formula
 
 **Direct answer:** In a 合香 blend, elsholtzia is an assistant or guide material — a green lift at the top or middle, never the chief that defines the scent.
 
@@ -110,7 +110,7 @@ Dose is the other half. A small amount opens the blend; too much turns it medici
 
 The wider architecture is set out in [the blending system](/blog/hexiang-blending-system/). Read against that structure, the herb's position is easier to see than in isolation.
 
-## Drying, and the Fight Against Loss
+## Drying, and the fight against loss
 
 **Direct answer:** Processing for 香薷 is drying, not tapping or distilling, and the quality question is how much of the volatile note survives it.
 
@@ -139,7 +139,7 @@ Species clarity is the other half. A bag labelled 香薷 that holds agastache or
 
 This page takes an editorial position here: buy 香薷 as a freshness specification, not as a static grade. "Premium," "grade A," and "selected" are tier words. The variable that decides quality is time and storage, and no tier name captures either.
 
-## Whole, Cut, or Powdered
+## Whole, cut, or powdered
 
 **Direct answer:** The herb reaches buyers in three physical states, and the right one follows the method and the storage window rather than a hierarchy of quality.
 
@@ -155,7 +155,7 @@ For small-scale blending, cut herb is the practical middle. It measures easily, 
 
 Classical practice uses the dried herb, not a distilled oil or a resin. That distinction matters in a modern market that sells oils and extracts under the same plant name. An essential oil is a different material with a different intensity and safety profile; it is not a stronger version of the dried herb in a blend. This page is about the dried aerial herb.
 
-## Following the Note Through a Burn
+## Following the note through a burn
 
 **Direct answer:** Elsholtzia behaves as a classic top note — a quick green opening that is mostly gone by the time the middle arrives — and the format changes only the timing.
 
@@ -165,7 +165,7 @@ Format modifies the speed. Loose powder or a heap on a heater releases fast and 
 
 That is why "how much" and "in what form" are separate questions. A bright opening calls for a small amount of cut herb near the top of the formula. A green that persists into the middle cannot be achieved by adding more of the same material; something heavier must carry the impression forward, or the green must be reintroduced at a later stage. Chemistry sets the ceiling, and format decides how quickly it is reached.
 
-## What the Texts Say, and What They Do Not
+## What the texts say, and what they do not
 
 **Direct answer:** The species, its family placement, the name entry, and the 香乘 listing can all be checked. The medicinal applications belong to tradition, not to established clinical evidence.
 
@@ -175,7 +175,7 @@ The same line applies to scent language. "Minty, herbal, spicy, slightly sweet" 
 
 Safety belongs in the same register. Burning any plant material produces smoke and fine particles, and those are not harmless. Ventilation, quantity, and duration all matter. The aromatic use of 香薷 is a scent practice, not a therapeutic protocol, and the traditional framing should not be read as a modern clinical claim.
 
-## A Buyer's Five Checks
+## A buyer's five checks
 
 **Direct answer:** Five questions cover most of the risk: which species, how it smells warm, what condition the leaf is in, which form suits the method, and how the lot has been stored.
 
@@ -189,7 +189,7 @@ The list is short on purpose. A longer one invites the belief that paperwork can
 
 For a blender working across lots, keep a sealed sample of a good batch. It gives the nose a fixed point and turns "this smells right" into a comparison.
 
-## Naming, Substitution, and the Label
+## Naming, substitution, and the label
 
 **Direct answer:** The main sourcing risk is naming rather than adulteration: several mint-family greens share the register, and a label that stops at the family has not identified the material.
 
@@ -221,7 +221,7 @@ Then the nose, with gentle heat. Warm a pinch in the palm, over a radiator, or o
 
 Storage follows the same chemistry. Heat, light, and moving air accelerate oxidation, so the container should be airtight, opaque or kept in the dark, and stored cool. Buy only what will be used within a season or two. No published shelf life exists for dried 香薷, which is itself a reason to treat it as perishable. A jar at the back of a warm shelf is a slow way of discarding the herb.
 
-## Drift Between Lots, and How to Record It
+## Drift between lots, and how to record it
 
 **Direct answer:** A wild-gathered annual from a wide range will not deliver a uniform note, and the buyer's job is to manage drift rather than reject it.
 
@@ -233,7 +233,7 @@ The practical response is a lot record. Note the species, supplier, pack date, f
 
 Region is not a guarantee of quality here, but it is a clue about the kind of variation to expect. A supplier who can name the gathering area and season is offering information that predicts something. A supplier who offers only a grade word is offering nothing.
 
-## Layering Greens Without Mud
+## Layering greens without mud
 
 **Direct answer:** Several green materials in one blend can produce a muddy, indeterminate green, so the discipline is to let one lead and keep the others at a distance.
 
@@ -243,7 +243,7 @@ The fix is structural. Give one green the lead and assign the others a different
 
 A simple test is to smell the blend and name the green. If the answer is "green" rather than "minty-spicy 香薷 with a hint of anise," the layers have merged and the design has lost information. The target is not maximum green; it is a green with a shape.
 
-## Sustainability and the Trade Route
+## Sustainability and the trade route
 
 **Direct answer:** 香薷 is a widespread, fast-growing annual, so the sustainability question is local and modest rather than a species-level crisis.
 
@@ -253,7 +253,7 @@ Trade routing adds a different risk. The herb moves through general herb and mat
 
 The honest summary is that this is a low-risk material with a low-cost supply chain, and the buyer's attention belongs on freshness rather than scarcity. A seller who frames a common annual as a rare harvest is describing a market position, not a botanical fact.
 
-## The Wider Mint Family
+## The wider mint family
 
 **Direct answer:** Elsholtzia belongs to the same botanical family as basil, thyme, oregano, rosemary, sage, lavender, and the mints, and that family resemblance explains both why its scent feels familiar and why it cannot be replaced by a kitchen herb.
 
@@ -263,7 +263,7 @@ That shared toolkit is why a cook can recognize the herb's family at once. The l
 
 The practical value of the comparison is calibration. If a blend needs a green, mint-adjacent lift with a spice edge and a short life, elsholtzia is the material. If it needs a durable herbal base, another family member or a different material altogether is the better choice. Knowing the family helps a blender describe what is missing; it does not license a swap.
 
-## Green Notes in Other Traditions
+## Green notes in other traditions
 
 **Direct answer:** The green register is not unique to Chinese incense, and placing elsholtzia beside patchouli, vetiver, galbanum, oakmoss, and clary sage shows what kind of green it is — fresh, brief, and top-weighted.
 
@@ -273,7 +273,7 @@ Elsholtzia sits at the fresh, brief end of that band. Its green is leafy rather 
 
 The comparison also clarifies what the herb is not. It is not a moss, not a resin, not a root. It has no fixative power and no aged depth. Those absences are not defects; they are the shape of the material. A blender who wants a green that lasts has to look elsewhere or build the persistence from other materials.
 
-## A Note on the Genus Name
+## A note on the genus name
 
 **Direct answer:** The Latin binomial is an identification tool, not an aroma description: *Elsholtzia* names the genus, and *ciliata* points to a physical feature of the leaf.
 
@@ -298,7 +298,7 @@ A distilled oil is not a stronger version of the leaf. Distillation concentrates
 
 The oil has legitimate uses in perfumery and scenting, where a measured dilution is normal practice. Those uses sit outside the classical incense method, and they should not be treated as interchangeable with it. A buyer who wants the herb's green, leafy opening should buy the herb, not a bottle that promises the same plant in concentrated form.
 
-## How a Lot Fails
+## How a lot fails
 
 **Direct answer:** Most disappointing 香薷 fails in one of four ways: heat damage during drying, oxidation in storage, moisture and mould, or a lot that was mostly stem and dust.
 
@@ -310,7 +310,7 @@ Moisture is the dangerous one. Damp herb can grow mould, and mould is not a note
 
 The fourth failure is dilution by stem and dust. Stems carry little oil, and dust is mostly broken leaf that has already lost its volatiles. A lot with a high stem fraction and a dusty bag is not fraudulent; it is simply lower grade in a material that has no official grades. Sieving and hand-sorting can improve it, but the oil that left cannot be restored.
 
-## What the Scent Pyramid Gets Wrong
+## What the scent pyramid gets wrong
 
 **Direct answer:** The top-middle-base pyramid is a teaching model, not a law of nature, and a single herb rarely respects the boundaries it draws.
 
@@ -322,7 +322,7 @@ Heat changes the timeline. A perfume on skin warms slowly and unevenly; incense 
 
 The practical lesson is to judge a blend across its whole burn, not from the first minute. A top note that vanishes is doing its job if the middle that follows is coherent. A top note that hangs around too long is usually a sign that something heavier was used to prop it up.
 
-## Questions to Put to a Supplier
+## Questions to put to a supplier
 
 **Direct answer:** Five questions separate a described lot from a known one, and none of them requires the supplier to use technical language.
 
@@ -334,7 +334,7 @@ None of these questions is adversarial. A good supplier answers them easily beca
 
 One more question is worth asking: whether the lot is a single harvest or a blend of leftovers. A blended lot can smell fine and still vary from bag to bag, because the proportions shift. A single-harvest lot is easier to document and easier to compare against a reference sample. Neither is automatically better, but the answer tells a buyer what kind of consistency to expect.
 
-## Three Misreadings Worth Correcting
+## Three misreadings worth correcting
 
 **Direct answer:** A top note is not a minor ingredient, a common herb is not a poor one, and a camphor-like lift does not mean the plant contains camphor.
 

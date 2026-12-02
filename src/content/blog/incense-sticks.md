@@ -17,7 +17,7 @@ author: "IncenseHub Editorial Team"
 
 The two builds are **bamboo-core** (heavier, the Indian and Chinese style, around 45–60 minutes) and **coreless** (lighter, the Japanese and Tibetan style, around 25–30 minutes and noticeably less smoke). How long one lasts tracks its length, its gauge, and its packing — not its scent.
 
-## The Core Decides Almost Everything
+## The core decides almost everything
 
 **Direct answer:** Almost every trait of a stick traces back to one question — is a wooden splint running through it — because the core fixes the burn time, the smoke load, and the handling strength in a single stroke.
 
@@ -30,7 +30,7 @@ Break a stick open and you find either a bamboo sliver inside a jacket of paste,
 
 Neither build is "the good one" in the abstract. The bamboo-core rod shrugs off rough handling and runs long; the coreless rod is slimmer, sheds less smoke, and suits a shorter sitting. Ranking them as premium versus cheap is the error, and the [format overview](/blog/which-incense-format/) sorts out which job is yours.
 
-## What the Scent Is Actually Made Of
+## What the scent is actually made of
 
 **Direct answer:** A stick's smell comes from one of two very different sources — real ground plant matter, or a manufactured fragrance oil — and mixing up the two is how a buyer ends up paying for "sandalwood" that was never a tree.
 
@@ -41,7 +41,7 @@ This split outweighs any burn-time figure, because it is the difference between 
 
 A label tells the truth when the maker wants it told: an honest shop states which of the two you are buying, while a vague "sandalwood stick" could be either. The deeper split is covered in [natural vs synthetic incense](/blog/natural-vs-synthetic-incense/).
 
-## From Damp Paste to Finished Rod
+## From damp paste to finished rod
 
 **Direct answer:** Every stick begins as a workable damp paste that is either squeezed through a die into a bare rod or smeared over a splint — and that one forming choice is where the two builds part ways for good.
 
@@ -63,13 +63,13 @@ The die is where gauge is decided, before any heat. The extruder pushes damp pas
 
 What it cannot change is character. A buyer who assumes a fat stick smells stronger has confused volume with strength: a fat rod does not mean a stronger note, only more of the same note for longer. Choose gauge for time and throw, never for the scent itself.
 
-## The Binder Is Fuel, Not Filler
+## The binder is fuel, not filler
 
 **Direct answer:** The binder is not inert glue — it is the combustible carrier that keeps the ember moving, and its share of the mix is one of the quiet knobs that decides burn time and throw.
 
 Paste is two things: aromatic material (the woods, resins, and botanicals that smell) and a binder, usually a natural wood powder such as makko, that carries the ember along. The binder matters because it is the fuel the ember leans on. More binder → the rod lights more readily and smolders hotter → the ember advances faster → the same length finishes sooner but throws harder. Less binder and more aromatic material → there is less carrier fuel to ride → the ember crawls, and can gutter if the mix runs too lean. Two rods of identical length and gauge can therefore burn differently for no reason beyond binder share. That is why a maker's stated time beats a ruler. See [makko & natural binders](/blog/makko-natural-binders/) for what these carriers actually are.
 
-## How to Light and Hold One
+## How to light and hold one
 
 **Direct answer:** Touch the flame to the very tip until it glows, blow the flame out so the rod smolders instead of flaring, and set it over a heatproof surface that can catch the falling ash.
 
@@ -90,13 +90,13 @@ Each step has a reason. The flame is only the starter — you want a glowing tip
 
 The rule behind the rows: build and label are the two things true about a rod *before* it burns, while quality is a verdict the box cannot give you.
 
-## Storage Is a Slow Input
+## Storage is a slow input
 
 **Direct answer:** A stick is hygroscopic — it drinks or sheds moisture with the room — so how it spent the past month quietly reshapes the burn you get tonight.
 
 Incense paste is porous, so it trades water with the surrounding air. Stored humid → the paste soaks up moisture → the ember spends heat boiling that water off → the rod burns cooler, slower, and less evenly, and the scent comes through muted. Stored dry → the paste stays lean → it catches eagerly and burns hot and even, occasionally a touch fast. Seal the sticks, keep them dark and dry, and the burn will match what the maker intended. The full routine is in [incense storage & longevity](/blog/incense-storage-longevity/).
 
-## The Ember Is a Cone, Not a Wall
+## The ember is a cone, not a wall
 
 **Direct answer:** A stick does not burn as a wall of flame moving down a rod — it burns as a shallow cone of char at the tip, and that cone's exposed surface is what sets the pace.
 
@@ -104,7 +104,7 @@ Only the outermost paste catches when you light it. The flame chars that skin �
 
 The same tip does two jobs at once. As the ember advances it burns binder and carrier → that combustion supplies heat → the heat volatilizes the fragrant oils just ahead of the glow → scent releases in front of the ember. Too little binder frees the note slowly and it reads thin; too much burns hot and scorches it. The middle is the target.
 
-## The Ash Column Is a Record
+## The ash column is a record
 
 **Direct answer:** The grey tail a stick drops reports on the paste — its colour, firmness, length, and curl all carry information about minerals, moisture, and binder load.
 
@@ -151,7 +151,7 @@ Here is where the everyday format hides its sharpest trap. Genuine sandalwood po
 
 The point of the matrix is that "stick" is a habit, not a verdict — each row is a case where the everyday format is quietly the wrong answer.
 
-## The Sniff Test, and the Three Stages of a Burn
+## The sniff test, and the three stages of a burn
 
 **Direct answer:** A buyer can often identify the build without lighting anything, and once lit, every stick moves through three stages — opening, hold, close — that explain why it smells different at minute five and minute forty.
 

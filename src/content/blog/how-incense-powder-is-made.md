@@ -65,7 +65,7 @@ Tissue type then dictates the setup, since no single setting suits four kinds of
 
 How far to reduce it is a judgment, not a specification. Dense, close-grained meal packs tight, keeps the ember low and runs cool; loose, gravelly meal gives more air, burns hotter and ends sooner. The right answer depends on the destination — a heater plate, a bound stick, a scattered trail — and one micron number cannot serve all three.
 
-## Why Resins Fail in the Mill
+## Why resins fail in the mill
 
 **Direct answer:** Resin is the ingredient most likely to ruin a run, because the trait that gives it value — going soft when warm — is also the trait that gums the equipment.
 
@@ -96,7 +96,7 @@ Two properties are routinely confused here, and separating them is the useful mo
 
 A coarse lot, sieved hard, finishes quickly but evenly; an unsieved dust drags and stutters. Which is why a bad burn is rarely fixed by grinding smaller, and often fixed by making everything one size — a decision made at the screen, not the cutter.
 
-## Moisture and Static Before the Mill
+## Moisture and static before the mill
 
 **Direct answer:** Two invisible conditions shape a grind before the cutting starts — how much water the material holds, and how much charge it carries — and both are cheaper to fix beforehand than to correct afterwards.
 
@@ -104,7 +104,7 @@ Damp tissue behaves badly under a mill. **Water makes fibres limp → limp fibre
 
 Static is the second nuisance. **Particles rub against each other and the chamber → charge builds on the fines → fine material clings to walls, lid and sieve → the cut is uneven and the sieve blinds over.** Letting a batch rest, working in a slightly humid room, or earthing the equipment all reduce it. Neither problem is visible in the finished jar except as a signature: a powder that fights the sieve or clings in sheets has told you about the room it was milled in.
 
-## Judging Uniformity in the Jar
+## Judging uniformity in the jar
 
 **Direct answer:** Pour, look, rub and burn a pinch. Four checks, no instruments, and they say more than any claim printed on the container.
 
@@ -125,7 +125,7 @@ That yields a test a buyer can run without equipment. Tip the jar and look for b
 Proportions remain the maker's private capital. What can be discussed is the structure: every material has an office, and the blend is balanced across offices instead of being led by whichever note shouts loudest.
 
 
-## A Lexicon of Common Materials
+## A lexicon of common materials
 
 **Direct answer:** The same eleven materials recur across Chinese incense work, and each has a name, a plant behind it, and a behaviour at the cutter.
 
@@ -172,7 +172,7 @@ The second row is the test that matters. Plant tissue holds scent inside cells a
 
 One caution on reading price alone: a very low price is a strong hint of a carrier, but a high price proves nothing, since expensive powder can be poorly milled material. Price narrows the question; only the label and the warm test answer it.
 
-## Buying Powder or Milling Your Own
+## Buying powder or milling your own
 
 **Direct answer:** Most people should buy ready-milled powder from a supplier who names the species; milling at home is worth it when provenance or constant small-lot freshness matters more than time.
 
@@ -187,7 +187,7 @@ Doing it yourself has two genuine advantages. You see the material before it is 
 
 Put bluntly: buying buys convenience, milling buys control, and the two are not competing virtues. If you do mill, the binder question is a separate one, covered in [makko and natural binders](/blog/makko-natural-binders/).
 
-## What the Maker Writes Down
+## What the maker writes down
 
 **Direct answer:** A usable batch note records six things — material, supplier, moisture, cutter setting, screen, and weight out — because without them a good result cannot be repeated and a bad one cannot be explained.
 
@@ -205,7 +205,7 @@ The practice is plain. A screw-top jar or tin beats a folded bag; sunlight and w
 
 One habit is worth adopting: keep a small working jar and leave the reserve sealed. Every opening exchanges air with the entire contents, and the last spoonful from an often-opened jar is rarely the powder that was bought. [Incense storage and longevity](/blog/incense-storage-longevity/) covers formed incense under the same conditions.
 
-## Smoke, Ventilation and the Honest Caveat
+## Smoke, ventilation and the honest caveat
 
 **Direct answer:** Heat a pinch of powder and it still gives off fine particles and combustion gases — the loose form is not exempt. Air movement is therefore part of the process, not an afterthought to it.
 
@@ -230,7 +230,7 @@ The pattern in that table is uncomfortable but reliable: the faster the tool, th
 
 Scale changes the failure mode, not the principle: hand work drifts across a long session, while a line fights heat, because throughput rewards speed. So the question to ask of any powder is not "how fine" but "how cool did it run, and how tight is the spread."
 
-## When a Burn Misbehaves
+## When a burn misbehaves
 
 **Direct answer:** Most burn faults trace back to the powder, and the symptom usually names the cause.
 
@@ -244,7 +244,7 @@ Scale changes the failure mode, not the principle: hand work drifts across a lon
 
 Read the table as a diagnostic order rather than a list of equal options. Powder problems appear before shaping problems, and shaping problems appear before drying problems; working from the top down saves the effort of fixing the wrong stage.
 
-## Three Chinese Terms for Processing
+## Three Chinese terms for processing
 
 **Direct answer:** Chinese practice names three stages that English usually folds together: 炮制 (páo zhì), the preparation of raw material; 阴干 (yīn gān), drying in shade; and 陈化 (chén huà), deliberate ageing.
 
@@ -264,7 +264,7 @@ A buyer can check the same things without opening every sack. Ask what the inner
 
 It is ordinary logistics, not an exotic problem — and it belongs beside the mill, because a good batch and a bad sack still end as bad powder.
 
-## Specifying Powder to a Supplier
+## Specifying powder to a supplier
 
 **Direct answer:** A powder order is only as good as its written terms, and five of them decide whether the jar that arrives matches the jar you approved.
 
@@ -276,7 +276,7 @@ Expect the reply to include what cannot be promised. Powder varies with the harv
 
 Keep the approved trial sealed and labelled. When a later delivery is disputed, that jar is the reference, and without it the argument becomes one opinion against another.
 
-## The Author's Take
+## The author's take
 
 **Position:** Quality is settled at the mill, and the mill is the one stage a buyer almost never sees.
 

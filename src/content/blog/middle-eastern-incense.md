@@ -39,7 +39,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## Two Materials, One Ritual
+## Two materials, one ritual
 
 **Direct answer:** Oud is a substance; bakhoor is a product made from a substance. Confusing the two is the most expensive mistake a new buyer makes, because the words are used interchangeably in shops and almost never interchangeably in price.
 
@@ -53,7 +53,7 @@ Two consequences follow. Bakhoor is repeatable in a way raw oud is not, which is
 
 ---
 
-## What Bakhoor Actually Is
+## What bakhoor actually is
 
 **Direct answer:** Bakhoor is wood that has been loaded, cured, and dried before sale, so a single piece releases several layers at once instead of the flat smoke of plain timber.
 
@@ -78,7 +78,7 @@ Two consequences follow. Bakhoor is repeatable in a way raw oud is not, which is
 
 ---
 
-## Why the Format Is Chips
+## Why the format is chips
 
 **Direct answer:** A chip holds heat in its mass, releases fragrance slowly from the inside out, and keeps producing smoke for as long as the ember or element stays hot — which is precisely what a room-scenting ritual needs.
 
@@ -90,7 +90,7 @@ That gradient is why a good bakhoor session changes character over twenty or thi
 
 ---
 
-## Four Regional Buying Patterns
+## Four regional buying patterns
 
 **Direct answer:** The Gulf, the Levant, North Africa, and South Asia share materials but not habits — they differ in the format they reach for, the volume they burn, and the criteria they use to judge a batch.
 
@@ -113,7 +113,7 @@ That gradient is why a good bakhoor session changes character over twenty or thi
 
 ---
 
-## Formats on the Market and What Each Demands
+## Formats on the market and what each demands
 
 **Direct answer:** Every format in this tradition is a different answer to the same question — how to get aromatic volatiles into a room — and each one makes different demands on the material.
 
@@ -142,7 +142,7 @@ That gradient is why a good bakhoor session changes character over twenty or thi
 
 ---
 
-## Matching Format to Occasion and Room
+## Matching format to occasion and room
 
 **Direct answer:** Choose the format from the room and the moment first, then choose the material to fit the format — not the other way around.
 
@@ -181,7 +181,7 @@ This is why two boxes labelled with the same scent name can behave completely di
 
 ---
 
-## Charcoal, Electric, and the Temperature Question
+## Charcoal, electric, and the temperature question
 
 **Direct answer:** Charcoal delivers a hot, fast, smoky session that fills a room and carries a char note; an electric element delivers a cooler, slower, cleaner session that never reaches the same volume.
 
@@ -206,7 +206,7 @@ For a fuller treatment of vessels and heat sources, the [burners and tools guide
 
 ---
 
-## Keeping Bakhoor Alive in a Hot, Humid Climate
+## Keeping bakhoor alive in a hot, humid climate
 
 **Direct answer:** Heat, humidity, light, and air are the four enemies, and in a Gulf or South Asian summer all four are present at once — so storage is a material decision, not housekeeping.
 
@@ -229,7 +229,7 @@ How long a batch keeps depends on the oil load, the climate, and the seal — ma
 
 ---
 
-## What Commercial Buyers Screen For
+## What commercial buyers screen for
 
 **Direct answer:** A hotel, a retailer, and a gift brand are buying three different things from the same shelf, and a batch that delights one will fail another.
 
@@ -249,7 +249,7 @@ How long a batch keeps depends on the oil load, the climate, and the seal — ma
 
 ---
 
-## Questions to Ask a Supplier
+## Questions to ask a supplier
 
 **Direct answer:** Six questions separate a described product from a known one, and a supplier who cannot answer them is telling you something useful.
 
@@ -287,7 +287,7 @@ The lesson is a boundary rather than a rule: "oud" printed on a box does not mea
 
 ---
 
-## Mistakes That Cost Money or Ruin a Session
+## Mistakes that cost money or ruin a session
 
 **Direct answer:** Most failures are category errors or heat errors, and a short checklist catches both before money is spent.
 
@@ -301,7 +301,7 @@ The lesson is a boundary rather than a rule: "oud" printed on a box does not mea
 
 ---
 
-## The Author's Take
+## The author's take
 
 **Direct answer:** This section states an editorial position and the reasoning behind it, not a verified fact.
 

@@ -31,7 +31,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## Three Parts, One Effect
+## Three parts, one effect
 
 **Direct answer:** A 博山炉 is a base, a bowl, and a pierced mountain lid, and the three exist to produce one illusion together.
 
@@ -45,7 +45,7 @@ The base is the least discussed part and the most structural. A stemmed dish lif
 
 The lid is not a cover with holes punched for safety. Its peaks, figures, and animals are cast in relief, and the openings are placed among the ridges so the smoke has to negotiate the terrain on its way out. That placement is why the effect works: a hole in a flat lid produces a jet; a hole tucked behind a ridge produces a curl.
 
-## The Smoke as the Real Subject
+## The smoke as the real subject
 
 **Direct answer:** The vessel is built around a single causal chain, and every part of the design serves it.
 
@@ -55,7 +55,7 @@ This is why the burner is best understood as a performance piece. The bronze sup
 
 The same chain explains why the design is fragile in practice. A draught in the room pushes the threads sideways and the illusion collapses into a smear. Too much fuel produces a column that overwhelms the piercings. Too little produces nothing visible at all. The object asks for a still room and a modest fire, which is exactly the condition the later refined tradition would turn into a principle. *Editorial reading of the design, not a documented rule.*
 
-## What Went Into the Bowl
+## What went into the bowl
 
 **Direct answer:** Han practice used raw aromatic material — resins, woods, dried herbs — placed loose in the bowl, not the pressed sticks and cones of later centuries.
 
@@ -65,7 +65,7 @@ The reversal came later. 隔火焚香 — warming material over buried charcoal,
 
 Set the two methods side by side and the history of the object becomes legible: a form built to display smoke lost its purpose when the culture decided smoke was a defect. The pierced mountain lid did not become ugly; it became irrelevant to the new goal.
 
-## The Mountain as a Cosmological Model
+## The mountain as a cosmological model
 
 **Direct answer:** The lid depicts the isles of the immortals, and that makes the burner a small model of a sacred geography rather than a decorated container.
 
@@ -75,7 +75,7 @@ Read this way, the object's scale is part of its argument. A mountain range that
 
 For a modern viewer, the risk is to see only the craftsmanship and miss the programme. The peaks are not an ornamental excuse for a lid. They are the content, and the piercings are placed to make that content move.
 
-## Boshan and the Later Plain Burner
+## Boshan and the later plain burner
 
 **Direct answer:** The 博山炉 and later plain burners such as the 宣德炉 represent opposite priorities within one tradition, and comparing them is the fastest way to see what the Han object valued.
 
@@ -108,7 +108,7 @@ On material, the surviving record is dominated by bronze because bronze was the 
 
 Patina and casting are reading aids, not a certificate. Layered, uneven surface colour that appears to grow through the metal is a better sign than a uniform finish sitting on top, and old castings often show slight irregularities at seams. None of this replaces expert authentication for a claimed antiquity. *Editorial guidance, not an authentication method.*
 
-## What the Name Does and Does Not Mean
+## What the name does and does not mean
 
 **Direct answer:** "博山" points at the mountain programme, not at a hole pattern, and a modern reproduction shares the look without inheriting the original's context.
 

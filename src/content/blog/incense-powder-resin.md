@@ -24,7 +24,7 @@ author: "IncenseHub Editorial Team"
 - **Pace:** more hands-on than a stick, and best for short, attentive sessions.
 - **Provenance:** substitution is common in loose material, so source and species count for more here than in any other format.
 
-## Two Materials, Two Behaviours
+## Two materials, two behaviours
 
 **Direct answer:** Resin melts; wood warms. That single difference explains most of what goes wrong on a heater.
 
@@ -39,7 +39,7 @@ The practical translation is simple. Resin wants just enough heat to melt and no
 
 See [frankincense](/ingredients/frankincense/), [myrrh](/ingredients/myrrh/), [sandalwood](/ingredients/sandalwood/), and [agarwood](/ingredients/agarwood/) for the individual materials.
 
-## Why Indirect Heat Changes the Result
+## Why indirect heat changes the result
 
 **Direct answer:** A flame burns the aromatic fraction before you can smell it. A barrier slows the transfer of heat, so the material warms gradually and releases its scent instead of its smoke.
 
@@ -49,7 +49,7 @@ Each layer in that stack is a thermal resistor: coal, ash, plate, material. The 
 
 An electric heater does the same job with a dial instead of a pile of ash. The plate holds a set temperature, the material sits on it, and the user adjusts upward in small steps. The result is more repeatable than charcoal and considerably less smoky, because the fuel is not combusting in the room.
 
-## Three Ways to Apply Heat
+## Three ways to apply heat
 
 **Direct answer:** The three common methods trade control against intensity, and each suits a different material and occasion.
 
@@ -81,7 +81,7 @@ Watching the melt teaches more than any label. A resin that pools cleanly and re
 
 The same logic applies to powder. A powder that darkens immediately at the edge of the pile is being overheated; one that sits inert is not warm enough or has lost its volatiles in storage.
 
-## Resin, Gum, and Balsam
+## Resin, gum, and balsam
 
 **Direct answer:** The words get used interchangeably in shops, but resin, gum, and balsam behave differently on a heater, and the difference changes how you should treat them.
 
@@ -111,7 +111,7 @@ A fine grind exposes its oils all at once, so the scent arrives quickly and leav
 
 The trade-off appears again in blending. Powder measures and mixes evenly, which is why it dominates blend work, while chips are the form for studying a single material on its own. See [incense powder vs wood chips](/blog/incense-powder-vs-wood-chips/) for the fuller comparison.
 
-## Where Authenticity Matters Most
+## Where authenticity matters most
 
 **Direct answer:** Loose material is the format with nowhere to hide — no binder, no fragrance oil, no wrapper — which makes it both the truest test of a material and the easiest place to be sold a substitute.
 
@@ -127,7 +127,7 @@ For the wider question of material versus fragrance oil, see [natural vs synthet
 2. **Skipping the ash bed.** The bed buffers the coal and protects the surface beneath.
 3. **Storing powder in an open dish.** Surface area is the enemy of shelf life.
 
-## A Field Check for Loose Resin
+## A field check for loose resin
 
 **Direct answer:** Five visible and tactile checks — colour, clarity, tack, debris, and rubbed scent — tell you most of what the heater will confirm later.
 
@@ -143,7 +143,7 @@ The rubbed-scent check is the fastest of the five. Warm a tear against the skin 
 
 Debris deserves a second look. A little bark or sand is normal in hand-collected resin; a bag with visible grit at the bottom is either poorly cleaned or deliberately weighted. Both are reasons to weigh the value of the lot rather than its headline price.
 
-## The Same Name, Different Material
+## The same name, different material
 
 **Direct answer:** A resin name covers a botanical genus, several producing regions, and a range of grades, and the differences are large enough to change how the heater should be set.
 
@@ -158,7 +158,7 @@ Two consequences follow. The first is that a buyer comparing "frankincense" pric
 
 For a collector, that variability is part of the appeal rather than a defect. It also means the first session with an unfamiliar lot should be treated as a calibration run — small material, low heat, and attention to when the scent peaks — rather than as a performance.
 
-## Storage, and Why Powder Ages Faster Than Tears
+## Storage, and why powder ages faster than tears
 
 **Direct answer:** Loose aromatics lose their top notes to air, light, and heat, and powder loses them far faster than tears because its surface area is so much greater.
 
@@ -168,7 +168,7 @@ The practical routine is the same for both: keep the material in a closed contai
 
 Freezing is sometimes suggested for long storage. It slows the loss, but every opening of the container brings condensation onto cold material, and water is worse for resin than air. A cool, dark cupboard is the safer default.
 
-## What a Session Should Teach You
+## What a session should teach you
 
 **Direct answer:** A well-run session answers three questions — how the material opens, where it peaks, and how it fails — and those answers are worth more than any description.
 

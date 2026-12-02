@@ -24,7 +24,7 @@ author: "IncenseHub Editorial Team"
 - **Ventilation comes first:** an open window or cross-draft outranks format, portion size, and any purifier used afterward.
 - **Sensitive occupants face a higher dose:** asthma, a compact sealed room, and birds raise the effective exposure without changing the substance.
 
-## What Burning Incense Puts in the Air
+## What burning incense puts in the air
 
 **Direct answer:** Burn plant matter and two things appear: particles small enough to reach deep into the airways, and gases released by the burning. That is the whole of the concern.
 
@@ -34,7 +34,7 @@ Pyrolysis is worth spelling out because it explains why the smell is not simply 
 
 The framing that keeps this honest is relative. One stick in a room with airflow is a small exposure. Continuous burning in a sealed room is a different exposure. The difference between those two cases is ventilation and duration, not the incense.
 
-## Incense Is One Combustion Source Among Several
+## Incense is one combustion source among several
 
 **Direct answer:** A candle and a frying pan emit the same pollutant categories, so judging incense against "clean air" sets the wrong baseline.
 
@@ -56,7 +56,7 @@ Picture the room as a bowl filling with particles while air pours through it. Th
 
 The equilibrium point is where the two rates meet. A stick emits at a roughly steady rate, and the room removes at a rate set by its leaks and drafts. Concentration rises until the two balance: a drafty room settles at a low level, a sealed room keeps climbing toward its ceiling. That is why "crack a window" is not a vague nicety but the direct way to push the balance point down. Ventilation does not make the burn cleaner; it makes the accumulation slower, and accumulation is the variable you actually control.
 
-## Mitigation, Ranked by Leverage
+## Mitigation, ranked by leverage
 
 **Direct answer:** Ventilation is the highest-value step; format choice, amount burned, and post-burn airing all support it.
 
@@ -77,7 +77,7 @@ Four habits turn that table into a routine:
 
 The order is not interchangeable. A HEPA purifier is downstream: it removes what has already built up, while an open window prevents the buildup. Ventilate at the source, moderate the amount, and treat the purifier as a finishing step for people who burn often.
 
-## Who Is More Exposed
+## Who is more exposed
 
 **Direct answer:** Three groups should treat incense smoke as a live issue rather than a preference: people with breathing conditions, anyone burning in a tight closed room, and households with birds.
 
@@ -89,7 +89,7 @@ The boundary here is tolerance, not the safety of the incense itself. A stick th
 
 Read the list as multipliers rather than warnings. The smoke is the same substance in every case; what changes is the occupant's sensitivity and the room's ability to dilute. Someone with asthma in a sealed room faces a higher effective dose than a healthy person in a drafty hall, not a different chemical. The mitigation does not change either — it just becomes more necessary.
 
-## Reading a Room Before You Light
+## Reading a room before you light
 
 **Direct answer:** Room size, the state of windows and vents, and who is present tell you how much ventilation the next burn will need.
 
@@ -101,7 +101,7 @@ Read the list as multipliers rather than warnings. The smoke is the same substan
 
 The rule the rows share: the tighter the room, the more the ventilation habit earns its keep. A large aired living room lets you be casual; a small sealed bedroom does not. Ceiling height changes where the smoke sits rather than how much there is: a tall room lets particles pool in the upper layer first, which buys a little breathing room near the floor but removes nothing. Noticing which room you are in, before lighting, is the cheapest safety decision on this page.
 
-## Where the Particles Go, and Why the Smell Stays
+## Where the particles go, and why the smell stays
 
 **Direct answer:** Smoke does not vanish when it thins — some particles settle, some stick to surfaces, some ride the air out, and the aromatic gases leave on a different schedule from the particles.
 
@@ -118,7 +118,7 @@ That table explains a mismatch that confuses people: the visible plume clears wh
 
 The smell and the smoke also part ways. Aromatic molecules are gases: they spread by diffusion and stay aloft, so the nose reads scent long after the burn ends. Smoke particles are solids suspended in air: they settle, deposit, or leave on a draft, and the eye reads haze only while they are dense. The particles may clear while the fragrance hangs in the air, and a strong draft may carry the haze away while scent stays in the fabric. That split is why airing out is not the same as deodorizing — a window moves both, but slowly for molecules already soaked into soft surfaces.
 
-## Why Some Spots Stay Hazy
+## Why some spots stay hazy
 
 **Direct answer:** Rooms are not uniformly smoky; air follows paths, and the corners off those paths become stagnant pockets where particles collect.
 

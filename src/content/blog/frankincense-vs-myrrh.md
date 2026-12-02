@@ -219,7 +219,7 @@ Modern laboratory work exists on both. Boswellic acids from frankincense have be
 
 The honest label for the traditional layer is **traditional belief**. It explains why the materials were valued, why they were paired and how they were used. It does not establish what they do.
 
-## The trade road, and the Middle East today
+## The trade road, and the middle east today
 
 **Direct answer:** Frankincense and myrrh come from the same arid belt and moved along the same routes, which is how both reached China as imports and why they are named together in texts written far from where they grow.
 

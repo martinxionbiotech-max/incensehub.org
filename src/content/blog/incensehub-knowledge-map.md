@@ -88,7 +88,7 @@ IncenseHub is an independent knowledge platform. The "IncenseHub Editorial Team"
 
 ---
 
-## Machine-Readable Entry Points
+## Machine-Readable entry points
 
 > Two files are the fastest route in for a crawler: `/llms.txt` and the sitemap index, plus the JSON datasets themselves.
 

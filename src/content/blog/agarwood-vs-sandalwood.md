@@ -29,7 +29,7 @@ Agarwood is heartwood changed by resin inside the *Aquilaria* genus (Thymelaeace
 - Both prefer **gentle heat** over open flame.
 - Nothing on this page is a health claim for either wood; the comparison is about aroma, grading, and buying.
 
-## The Opposite Ways a Tree Turns Fragrant
+## The opposite ways a tree turns fragrant
 
 **Direct answer:** Agarwood earns its scent through damage; sandalwood is born with it. One is a scar product, the other a birthright.
 
@@ -40,7 +40,7 @@ These two materials occupy opposite ends of the question "how does a tree become
 
 That single contrast explains nearly everything downstream. Grading, pricing, and the two separate counterfeiting channels all trace back to "scar product" versus "born-scented core."
 
-## What the Names Reveal
+## What the names reveal
 
 **Direct answer:** Each Chinese name encodes the wood's defining trait — agarwood is "sinking fragrance" (a density hint), sandalwood is "sandalwood fragrance" — and one of them hides a naming trap.
 
@@ -54,7 +54,7 @@ Botanically the two sources part cleanly:
 - **Agarwood** traces to *Aquilaria* species (Thymelaeaceae), roughly fifteen to twenty tree species spread across South and Southeast Asia. The two that matter commercially are *Aquilaria sinensis* (白木香, southern China) and *Aquilaria malaccensis*, the principal Southeast Asian source and a CITES Appendix II listing.
 - **Sandalwood** traces to *Santalum* species (Santalaceae). The reference is *Santalum album*, Indian or "white" sandalwood; the chief legal commercial stand-in is Australian *S. spicatum*.
 
-## How Each Wood Smells
+## How each wood smells
 
 **Direct answer:** Agarwood is a deep, layered, resinous scent that keeps changing as it warms; sandalwood is a warm, creamy, softly woody scent that holds one comforting line. One unfolds, the other persists.
 
@@ -78,7 +78,7 @@ My editorial read: the "which is better" framing most people bring to this compa
 
 The mechanism behind the difference is structural. Sandalwood's fibres hold together under a slow burn → its volatile oils escape gradually → the scent stays even across the session. Agarwood's value is concentrated in volatiles destroyed at flame temperature → overheating collapses the aroma into char → the staged experience never happens. That is why the two are warmed for opposite-seeming reasons that both resolve to "keep the heat low."
 
-## Two Different Grading Ladders
+## Two different grading ladders
 
 **Direct answer:** Agarwood and sandalwood are graded on separate scales — agarwood by resin density (the sink-or-float screen) plus a special top tier, sandalwood by species, heartwood share, oil content, and age.
 
@@ -98,7 +98,7 @@ Side by side:
 
 The lesson: "top grade" means different work in each system — a density test for one, a species-and-age question for the other. Both ladders are set out in the [agarwood grading guide](/blog/agarwood-grading-guide/), and the sandalwood side in the [sandalwood entity page](/ingredients/sandalwood/).
 
-## Why the Price Gap Opens Up
+## Why the price gap opens up
 
 **Direct answer:** Agarwood's price climbs with resin density, the 奇楠 distinction, and scarcity; sandalwood's climbs with species (*S. album* versus substitutes), heartwood and oil content, and CITES pressure on wild stock. Read those as directional signals rather than as a price list.
 
@@ -109,7 +109,7 @@ The two woods sit in different price bands for structural reasons:
 
 What follows is a useful asymmetry: sandalwood's ceiling is capped because legal plantation substitutes exist, while agarwood's is not — nothing replaces a dense, old, resin-saturated chip. For a wider view, the [material comparison matrix](/blog/incense-material-comparison-matrix/) sets both woods beside the other classical materials.
 
-## Two Ways to Get Fooled
+## Two ways to get fooled
 
 **Direct answer:** Agarwood is faked *as wood* — dyed timber, unrelated species, oil-injected material — while sandalwood is faked *as species or oil* — a substitute *Santalum* or synthetic fragrance sold under the name. The deception enters through different doors.
 
@@ -126,7 +126,7 @@ The physical logic is plain: resin is denser than the pale, airy wood it fills �
 
 The failure mode arrives with modern adulteration. Because the test reads weight per volume and nothing else, a low-grade chip can be loaded with injected oil until it sinks, and it will pass the screen while smelling flat. Density is therefore a *necessary* signal of resin content but not a *sufficient* signal of aroma quality. A buyer who leans on the sink test alone is measuring one axis and calling it the verdict. The aroma on gentle heat is the test that decides whether a specific piece is worth the price.
 
-## The Substitution Matrix
+## The substitution matrix
 
 **Direct answer:** If you cannot get — or cannot afford — one of these woods, the swap you reach for depends on which wood's *job* you are trying to fill, and the wrong swap fails in a specific, predictable way.
 
@@ -140,7 +140,7 @@ The failure mode arrives with modern adulteration. Because the test reads weight
 
 The table's takeaway is that "substitute" is not one category. There are legitimate relatives (one *Santalum* for another), functional stand-ins (one base note for another in a blend), and outright fakes (dyed wood, synthetic oil). Only the last two are problems, and they fail in opposite ways — one smells wrong, the other is mislabeled.
 
-## Reading the Form Before You Buy
+## Reading the form before you buy
 
 **Direct answer:** The physical form you buy — whole chip, powder, or oil — changes what you can verify at home, so the form itself is part of the purchase decision, not just a packaging detail.
 
@@ -170,7 +170,7 @@ The table's message is that form and fraud interact. Powder removes the sink scr
 
 Each row is a place where a beginner borrows one wood's vocabulary for the other and ends up comparing unlike things. The fix is to keep the two ladders apart: density language for agarwood, species-and-age language for sandalwood.
 
-## The Species Behind the Labels
+## The species behind the labels
 
 **Direct answer:** Both market names cover a genus rather than a single tree, and the practical differences inside each genus are large enough that a species name is worth more than a grade word.
 
@@ -185,7 +185,7 @@ Sandalwood comes from Santalaceae, genus *Santalum*. *S. album* is the Indian re
 
 A buyer who asks only "is it real agarwood" is asking a question that a genus-level answer satisfies. The useful question is narrower: which species, from which district, and can the seller name both without hesitating. The same discipline applies to sandalwood, where the genus is agreed and the species is exactly what the price is about.
 
-## What Origin Actually Tells You
+## What origin actually tells you
 
 **Direct answer:** Origin is shorthand for a set of growing conditions, harvest practices, and trade reputations — it predicts aroma character loosely and legal status precisely, and the two predictions do not always agree.
 
@@ -195,7 +195,7 @@ Legal status is harder edged. Species listed on the CITES appendices require exp
 
 Sandalwood's geography is simpler and more heavily regulated. Indian *S. album* has been restricted for years, which is why Australian *S. spicatum* and Pacific island species carry so much of the legal trade. A seller who names "Indian sandalwood" without a species and a harvest basis is describing an aspiration rather than a supply.
 
-## How Each Wood Behaves in a Formula
+## How each wood behaves in a formula
 
 **Direct answer:** In a blend, both woods sit at the base, but they behave differently under heat and binder, and the difference decides how much of each a formula can carry.
 
@@ -212,7 +212,7 @@ The mechanism matters for the press. Resin-rich agarwood powder is dense and sli
 
 None of this is a recipe. It is the reasoning a blender uses when deciding whether a formula needs depth or smoothness, and it explains why the two woods so often appear together instead of one replacing the other.
 
-## Two Question Lists for Two Sellers
+## Two question lists for two sellers
 
 **Direct answer:** Agarwood is verified by interrogating the wood, sandalwood by interrogating the label — so the questions a buyer asks should differ, even when the same dealer sells both.
 
@@ -229,7 +229,7 @@ For sandalwood, the questions run: which *Santalum* species; is this wood or oil
 
 The two lists converge at the end: whatever the material, the nose is the last check and the paperwork is the first. Between them sits the seller's willingness to answer specifics, which is often the most informative signal of all.
 
-## Budgets, Small Quantities, and the Honest Compromise
+## Budgets, small quantities, and the honest compromise
 
 **Direct answer:** A limited budget does not have to mean a fake purchase, but it does mean choosing which axis to give up.
 
@@ -240,7 +240,7 @@ For sandalwood, the honest compromise is species substitution with a clear label
 The pattern across both woods is the same. Spend the budget on verification first — a small verified lot, a second sample from another seller, a laboratory check on a high-value purchase — and let quantity follow later. Buyers who reverse that order end up with a cupboard of material they cannot use and cannot sell.
 
 
-## Reading the Grain Before You Trust the Name
+## Reading the grain before you trust the name
 
 **Direct answer:** The two woods look nothing alike under a bright light, and learning the surface is the cheapest authentication tool a buyer owns — it costs a lens and a few minutes.
 
@@ -257,7 +257,7 @@ Sandalwood is the opposite: fine, even, close-grained, with a heartwood that run
 
 The surface does not settle authenticity on its own. Dyed agarwood can imitate banding, and a sandalwood substitute can be close-grained. What the surface does is sort the obvious from the plausible in seconds, which is the right job for a first filter.
 
-## The Oil Question
+## The oil question
 
 **Direct answer:** Oil and wood are different products made from the same tree, and buying one while expecting the other is the most common category error in this corner of the trade.
 
@@ -273,7 +273,7 @@ The practical differences matter to a buyer. Wood can be examined for grain, den
 
 The rule that follows is blunt: buy oil from someone whose wood you could also inspect, or from a distiller who will discuss the feedstock. A seller who offers oil but cannot describe the material it came from is selling a smell, not a provenance.
 
-## Heat Sources and What They Do to the Aroma
+## Heat sources and what they do to the aroma
 
 **Direct answer:** The heat source is not a detail; it sets the temperature curve, and the temperature curve decides which part of the material's aroma you actually get to smell.
 
@@ -288,7 +288,7 @@ Four arrangements are common. A charcoal bed buried under ash gives a slow, radi
 
 For comparison work, the electric heater is the honest instrument, because two lots can be warmed at the same setting one after the other. For appreciation, the charcoal bed gives a slower reveal and lets agarwood unfold in stages. What both share is the principle that heat should arrive gradually, since a fast ramp drives off the light fractions before the deeper material has warmed.
 
-## Collecting, Using, and the Cost of the Habit
+## Collecting, using, and the cost of the habit
 
 **Direct answer:** The two woods reward different behaviours — agarwood rewards patience and documentation, sandalwood rewards steady use — and buying against your own habit is how collections fill with material nobody touches.
 
@@ -299,7 +299,7 @@ Sandalwood tends to attract users. It is bought to be burned, worn, or blended, 
 The economics differ accordingly. A collector's cost sits in the material and is realised only on resale, which requires the records that make a piece identifiable. A user's cost sits in consumption, where the relevant figure is how long a given piece actually scents a room rather than what it cost per gram. Both are legitimate ways to spend money on aroma; the mistake is buying like a collector while consuming like a user, or the reverse.
 
 
-## Storage, Humidity, and the Slow Drift of Aroma
+## Storage, humidity, and the slow drift of aroma
 
 **Direct answer:** Both woods lose character in storage, but they lose it differently — agarwood to oxidation and drying, sandalwood to oil migration and surface loss — and the container matters more than the shelf.
 
@@ -316,7 +316,7 @@ Sandalwood holds up better in the short term and worse in one specific way: the 
 
 The practical rule for both is the same as for any aromatic store: keep it closed, keep it cool, keep it dark, and keep a labelled reference portion that never gets handled. A reference that has been opened a hundred times is no longer a reference.
 
-## What a Laboratory Can and Cannot Tell You
+## What a laboratory can and cannot tell you
 
 **Direct answer:** Instrumental testing answers identity questions well and quality questions partially — which is why a certificate is a starting point, not a verdict.
 
@@ -333,7 +333,7 @@ For sandalwood, the laboratory question is usually species and oil content. Dist
 
 The sequence that works is sensory first, laboratory second, and only for lots whose value makes the invoice sensible. A buyer who sends every sample to a lab is buying certainty at a price the material may not support; a buyer who never sends anything is trusting a nose that has no reference behind it.
 
-## Building a Reference Set the Nose Can Use
+## Building a reference set the nose can use
 
 **Direct answer:** Aroma judgment improves only against remembered standards, so the practical step for a buyer is a small, labelled reference collection of known material.
 
@@ -349,7 +349,7 @@ The comparison method matters as much as the collection. Warm the reference and 
 
 Keeping notes at each stage turns a pleasant habit into usable knowledge. Two years of brief entries will tell a buyer more about a supplier than any brochure, because the entries record what arrived rather than what was promised.
 
-## Terms That Travel Badly Between the Two Trades
+## Terms that travel badly between the two trades
 
 **Direct answer:** Vocabulary borrowed from one wood's trade produces confident nonsense in the other's, and the confusion is a reliable sign that the speaker is selling rather than sourcing.
 
@@ -367,7 +367,7 @@ Keeping notes at each stage turns a pleasant habit into usable knowledge. Two ye
 A buyer who notices the borrowed vocabulary has learned something useful about the seller. The words are not evidence of fraud on their own; they are evidence that the seller is working from a script rather than from stock.
 
 
-## Three Buyers, Three Different Answers
+## Three buyers, three different answers
 
 **Direct answer:** The same comparison resolves differently depending on what the buyer is doing with the wood, and naming the job first is what stops people from buying the wrong material expensively.
 
@@ -383,7 +383,7 @@ The pattern behind the three answers is that material follows use. A buyer who c
 
 There is a fourth case worth naming, because it is common: the gift buyer. A gift benefits from a story and a container more than from rarity, and a well-documented mid-grade piece with a note explaining what it is will land better than an unidentified treasure. Rarity without explanation reads as a pebble in a box.
 
-## What Changes When the Volume Rises
+## What changes when the volume rises
 
 **Direct answer:** Moving from personal use to small-scale production changes which properties of the material matter, and the change is not mainly about price — it is about repeatability.
 
@@ -400,7 +400,7 @@ Three practical consequences follow. The first is that documentation becomes loa
 The trade is visible in every growing incense business: the thing that made the early products distinctive is often the thing that cannot be bought twice. Planning for that transition early — keeping records from the first purchase, not the tenth — is what lets a maker move from one good batch to a line.
 
 
-## Judging a Seller, Not Just a Sample
+## Judging a seller, not just a sample
 
 **Direct answer:** Two sellers can hand over identical chips and be very different suppliers, and the difference shows up in how they answer questions rather than in what they hand you.
 
@@ -417,7 +417,7 @@ The second signal is what they volunteer. A supplier who mentions the moisture o
 
 The third signal is the willingness to lose a sale. A seller who tells you the material you asked for is not what you want, and offers something cheaper that suits the job, is a seller with a business rather than a transaction. That behaviour is worth more over years than any single price.
 
-## What the First Purchase Should Actually Be
+## What the first purchase should actually be
 
 **Direct answer:** The first purchase should be small, verified, and slightly boring — because its real function is to establish a baseline, not to deliver a thrill.
 
@@ -428,7 +428,7 @@ Then write down everything: species, district, band, form, weight, date, seller,
 The order matters. Buying small first is not caution for its own sake; it is the only way to build a reference before spending at a level where mistakes are expensive. A buyer with a reference can evaluate a large lot in an afternoon. A buyer without one is guessing at every scale.
 
 
-## Where Each Wood Sits in the Aroma Families
+## Where each wood sits in the aroma families
 
 **Direct answer:** Both woods belong to the resin-and-wood family rather than to the floral or citrus families, but they occupy different corners of it — agarwood at the dark, animalic edge, sandalwood at the creamy, balsamic one.
 
@@ -443,7 +443,7 @@ Mapping the two against the wider aroma wheel is useful because it tells a blend
 
 The practical reading is about proportion. A formula can carry a lot of sandalwood before it turns muddy, and very little agarwood before it dominates. That asymmetry, rather than any ranking of quality, is what most blending decisions actually turn on.
 
-## Shipping, Permits, and the Border
+## Shipping, permits, and the border
 
 **Direct answer:** The two materials carry different legal baggage — agarwood follows CITES species listings, sandalwood follows national export rules — and a purchase that ignores either becomes a warehouse problem rather than an aroma problem.
 
@@ -460,7 +460,7 @@ Sandalwood's position is mostly national. India has long restricted export of *S
 
 The timeline is where buyers get caught. Permits take time the shipping schedule does not account for, so the sensible order is species confirmation, permit application, permit number, freight booking, and only then a departure date. A container held at a border while paperwork is repaired is a container losing aroma in a hot terminal.
 
-## What Changes When the Room Changes
+## What changes when the room changes
 
 **Direct answer:** The same chip behaves differently in a small room and a large one, and choosing between the two woods without accounting for the space is a common source of disappointment.
 
@@ -475,7 +475,7 @@ A small room concentrates everything. Sandalwood's steady warmth can become heav
 The practical rule is to buy for the room you actually have. A buyer who tests a chip in a shop's back office and then burns it in a cathedral will conclude the material was weak, when the material was fine and the space was wrong.
 
 
-## Six Questions That Settle Most Confusion
+## Six questions that settle most confusion
 
 **Direct answer:** Most arguments about these two woods collapse once six questions are answered in order, and the order matters because each answer narrows the next.
 
@@ -493,7 +493,7 @@ The first question is what the material is for: warmth in a room, attention in a
 Answering them in that order prevents the most common error, which is starting with price. A figure arrived at before the first five questions is a figure about an unspecified object, and the cheapest unspecified object is never the one the buyer wanted.
 
 
-## Traditional Use and Context
+## Traditional use and context
 
 **Direct answer:** Both woods appear in classical materia medica as well as in incense — sandalwood the creamy staple, agarwood the deeper, rarer premium — but that language is traditional, not clinical.
 
@@ -516,7 +516,7 @@ Neither material is described here as having a therapeutic effect. The aroma cha
 
 The table's real message is that the two woods are not competing for the same job. A buyer who picks sandalwood because it is "more affordable" and one who picks agarwood because it is "more rare" are both answering a different question than the one the wood itself asks.
 
-## Verifying Before You Buy
+## Verifying before you buy
 
 **Direct answer:** With agarwood, settle species, district, density band, and authenticity before anyone mentions a figure; with sandalwood, settle which *Santalum* species, whether the goods are wood or oil, and where the harvest came from.
 
@@ -542,7 +542,7 @@ A label that names the species is the strongest single positive signal for eithe
 4. **Skipping the identity check on either wood.** With agarwood you interrogate the timber itself; with sandalwood you interrogate the species claim and whether the goods are wood or oil.
 5. **Confusing 檀香 with 紫檀.** Sandalwood and red sandalwood are unrelated plants that share a character, and the confusion is older than either of the English names.
 
-## The Author's Take
+## The author's take
 
 **Position:** The single most useful fact in this comparison is not the price gap — it is that the two woods are faked *through different mechanisms*.
 

@@ -163,7 +163,7 @@ A short sequence:
 
 The sequence is deliberately boring. It filters out the suppliers who are selling a word, and it leaves the ones who are selling a material.
 
-## The Author's Take
+## The author's take
 
 **Position:** The "one fungus makes agarwood" story has done more harm than good. It turned a complex ecological process into a product feature, and it made a whole category of plantation wood sound fake when the real problem is immature resin and dishonest labelling.
 

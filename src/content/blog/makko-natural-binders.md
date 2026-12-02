@@ -24,7 +24,7 @@ author: "IncenseHub Editorial Team"
 - **What it is not:** a cheap extender; the job is mechanical.
 - **Dosage:** set per recipe and format, never a single industry figure.
 
-## The Tree Behind the Powder
+## The tree behind the powder
 
 **Direct answer:** Makko is not a generic wood dust but the bark of one named species, and the powder's usefulness follows from three properties that species happens to supply: fineness, pale colour, and a nearly silent scent.
 
@@ -34,7 +34,7 @@ Those qualities are selection criteria, not accidents. A binder has to disappear
 
 Wood is not the only route. Some pressed or kneaded blends use [beeswax](/ingredients/beeswax/) to hold the material, and wax binds by a different logic — melting and resetting rather than burning alongside the fragrant material. That difference matters later, when the question turns to how a form behaves in fire.
 
-## A Binder That Has to Burn
+## A binder that has to burn
 
 **Direct answer:** An incense stick is a self-feeding column, and the binder is a large part of its fuel; a binder that could not burn would hold the shape and then starve the ember before it reached the base.
 
@@ -84,7 +84,7 @@ Water sets the working window. Too much and the form sags under its own weight, 
 
 A named wood powder is evidence of a choice, not proof of quality. A synthetic binder does not automatically make a bad stick; it changes what else deserves scrutiny. The overreach to avoid is treating the presence of a binder as a warning at all — every formed stick, cone, and coil contains one. The only meaningful question is which kind.
 
-## Reading the Stick Before and After the Burn
+## Reading the stick before and after the burn
 
 **Direct answer:** A binder leaves physical evidence on the cold stick and in the spent ash, and those traces are a field check that costs nothing.
 
@@ -99,7 +99,7 @@ A named wood powder is evidence of a choice, not proof of quality. A synthetic b
 
 The logic is straightforward: the binder is plant material, so a stick built on it tends to look and behave like plant material. A very smooth, very white, heavily perfumed stick may be engineered for shelf appeal rather than for a clean burn. None of these signals is proof on its own. Together they let a buyer test the label against the object.
 
-## The Wider Family of Binders
+## The wider family of binders
 
 **Direct answer:** Makko is the best-known member of a family, not the only member — other cultures bind with different bark powders and gums, and the materials are not interchangeable.
 
@@ -112,7 +112,7 @@ The logic is straightforward: the binder is plant material, so a stick built on 
 
 The last column is the one that matters. A binder chosen for silence keeps the fragrance legible; a binder with its own voice competes with it. Makko and joss powder are valued for staying quiet; gums are valued for stickiness in forms that do not rely on a long smoulder; wax suits shapes that are pressed rather than extruded. "Natural binder" names a category, not a material, and a label that names the plant has said more than one that names only the category.
 
-## The Filler Misconception
+## The filler misconception
 
 **Direct answer:** The filler charge is misapplied. Makko is structural — it is what lets a powder hold a shape — while a filler is bulk that stretches a scented coating, usually charcoal or sawdust in a low-cost stick.
 
@@ -128,7 +128,7 @@ The substitution looks reasonable until the aromatic woods enter. Grind a binder
 
 So the useful question about any binder is not "is it natural?" but "what does it smell like when it burns?" A cheap sawdust can be natural and still wrong. The species is the checkable fact, and the silence is the point.
 
-## Troubleshooting, Binder First
+## Troubleshooting, binder first
 
 **Direct answer:** Each common failure — cracking, bowing, tunneling, acrid smoke — points to a different binder or hydration fault, and the fragrance is usually the last thing to blame.
 
@@ -142,7 +142,7 @@ So the useful question about any binder is not "is it natural?" but "what does i
 
 The habit that follows: when a batch misbehaves, inspect the binder and the dough before reformulating the fragrance. A scent that smells fine in the jar and burnt in the stick is often reporting a combustion problem, not a perfumery problem.
 
-## Buying Makko as a Material
+## Buying makko as a material
 
 **Direct answer:** A buyer of raw makko is buying three things at once — species, grind, and freshness — and the label should be able to answer all three.
 
@@ -150,7 +150,7 @@ Species first: *Machilus thunbergii* is a commitment; "natural binder powder" is
 
 The raw material is where a buyer has the most leverage, because the powder can be seen, touched, and smelled before it enters a stick. That is a better position than reading a finished label and guessing.
 
-## How the Shape Changes the Binder's Job
+## How the shape changes the binder's job
 
 **Direct answer:** A stick, a cone, and a coil ask the same powder to do three different structural jobs, so the binder share and the grind are re-tuned for each format rather than fixed across a product line.
 

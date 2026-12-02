@@ -25,7 +25,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## The Split Is About Verbs, Not Smells
+## The split is about verbs, not smells
 
 **Direct answer:** One tradition composes and the other rolls; English gives both the same noun, and that noun is where most comparisons go wrong.
 
@@ -67,7 +67,7 @@ The seal deserves a note because it is the form most often mistaken for decorati
 
 ---
 
-## Volume and the Clock Are One Dial
+## Volume and the clock are one dial
 
 **Direct answer:** Intensity is a design decision, not a quality signal — and the same variables that make a stick loud also make it short.
 
@@ -83,7 +83,7 @@ That design produces the most common mismatch in domestic use. "Too strong for m
 
 ---
 
-## The Label Question on Each Side
+## The label question on each side
 
 **Direct answer:** Indian incense has one label question that does real work — masala or dipped — and Chinese incense has its mirror: material or fragrance oil.
 
@@ -134,7 +134,7 @@ The ash is the same fact, later. The splint smoulders alongside the paste → it
 
 ---
 
-## Halmaddi, the Resin Nobody Names
+## Halmaddi, the resin nobody names
 
 **Direct answer:** Some hand-rolled masala sticks lean on a sticky tree resin, halmaddi, to bind the paste and give it a wet, earthy lift — a material that rarely appears in marketing copy yet changes the texture of the whole stick.
 
@@ -144,7 +144,7 @@ That one resin explains a behaviour that otherwise reads as a defect. Halmaddi i
 
 ---
 
-## Moisture Is the Hidden Variable
+## Moisture is the hidden variable
 
 **Direct answer:** A stick does not stop changing the day it is packed; it keeps trading water with the air, and where it sleeps decides how it burns weeks later.
 
@@ -158,7 +158,7 @@ Climate leaves a trace here too. A hot, humid workshop makes paste sticky and sl
 
 ---
 
-## Reading the Stick Before You Light It
+## Reading the stick before you light it
 
 **Direct answer:** A hand-rolled stick telegraphs its making on its surface, and the scent it leaves after the burn is the hardest signal to fake.
 
@@ -179,7 +179,7 @@ The after-smell is the test that follows. A synthetic top note is volatile by de
 
 ---
 
-## Where the Money Goes
+## Where the money goes
 
 **Direct answer:** The price of a stick is a stack of separate costs, and the two traditions spend their money in different layers.
 
@@ -195,7 +195,7 @@ The table explains why two objects under the same word price so far apart. A bud
 
 ---
 
-## Buying Without Being Sold
+## Buying without being sold
 
 **Direct answer:** Most buying mistakes come from scoring one tradition on the other's axis, and the fix is to judge a stick by the job it was made for.
 

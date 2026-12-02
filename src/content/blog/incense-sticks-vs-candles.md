@@ -65,7 +65,7 @@ The practical result: comparing "how long does it last" across the two formats i
 
 A burn-time figure on a stick usually describes a full rod under still-air conditions, so a draft or a tilted holder shortens it. A candle's quoted hours assume a trimmed wick and a full melt pool on each burn; tunneling can waste a third of the jar before the wick drowns. Read both numbers as best-case estimates under disciplined use, not as guarantees. The label describes the product, while the room and the handler decide the session.
 
-## Residue Reads the Burn
+## Residue reads the burn
 
 **Direct answer:** Ash tells you plant material was consumed; soot tells you carbon escaped the flame. Neither residue is a clean-air certificate.
 
@@ -75,7 +75,7 @@ In a candle, most of the wax converts to carbon dioxide and water vapor when the
 
 The residue is a diagnostic, not a moral verdict. Grey ash says plant fuel. A black smudge says incomplete candle combustion. A clean jar says the candle burned efficiently, not that the room stayed particle-free.
 
-## Fire Risk Without a False Ranking
+## Fire risk without a false ranking
 
 **Direct answer:** The candle presents the more obvious hazard because you can see the flame. The stick presents a quieter one because a glowing tip does not look like fire.
 
@@ -87,7 +87,7 @@ Both formats submit to the same three rules: a stable, heatproof surface; clear 
 
 Calling one safer than the other is a boundary error. The honest statement is that each has a different failure mode, and the failure mode you prepare for is the one that will not hurt you.
 
-## The Candle's Own Failure Modes
+## The candle's own failure modes
 
 **Direct answer:** Most candle problems come from the wick-to-wax relationship, not from bad fragrance. Trim, wick size, and burn length control the experience.
 
@@ -101,7 +101,7 @@ Blowing out a candle produces a brief white plume. That plume is wax vapor, not 
 
 None of this has a stick equivalent. A stick has no wick to trim, no pool to tunnel, and no stored reservoir to overfeed. Its failures are positional: draft, tilt, and falling ash.
 
-## The Stick's Failure Modes Are About Position and Air
+## The stick's failure modes are about position and air
 
 **Direct answer:** A stick is mechanically simple, so its problems come from where it sits and how the air moves around it.
 
@@ -139,7 +139,7 @@ People rank a glowing tip below an open flame because it lacks the visual cue of
 
 The useful question is not "which is safer" but "what does each need to fail safely." A candle needs a tip-resistant holder on a clear surface. A stick needs a weighted holder over a heatproof tray, with nothing flammable within the fall zone. Both need a person present. *This is the author's judgment, not a measured safety rating.*
 
-## A Decision Table for Real Rooms
+## A decision table for real rooms
 
 **Direct answer:** Choose by the job the object has to do, then check whether combustion is wanted at all.
 
@@ -156,7 +156,7 @@ The last two rows matter. Stick and candle sit on the same side of a larger divi
 
 For a wider view of the three-way choice, see [incense vs candles vs diffusers](/blog/incense-vs-candles-vs-diffusers/).
 
-## Ten Seconds Before You Light
+## Ten seconds before you light
 
 **Direct answer:** A quick inspection of the wick or the stick predicts most of the burn quality before anything is lit.
 

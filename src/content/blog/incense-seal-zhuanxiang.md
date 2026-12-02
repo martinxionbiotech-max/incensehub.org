@@ -31,7 +31,7 @@ The format does three jobs at once — a picture, a slow clock, and an exercise 
 
 The timer claim rests on recorded practice rather than on a measured burn-rate study: the Chinese incense manuals cited below describe the form and its use, while the duration of any single seal depends on the powder, how evenly it was packed, and the air in the room. Treat quoted burn times as indicative rather than calibrated, and the craft guidance here as workshop experience rather than laboratory data.
 
-## What the Object Actually Is
+## What the object actually is
 
 **Direct answer:** A 香篆 is a raised line of incense powder sitting on a flat bed of ash, held in a shape only by the care of the hand that laid it.
 
@@ -39,7 +39,7 @@ A metal plate with the design cut clean through it — the 香篆模, or 香印 
 
 The design is always a single connected path. That is not an aesthetic preference; it is the operating condition. A break in the line is a break in the burn, which makes the whole format a test of continuity — and explains why the practice rewards a slow hand more than an expensive mould.
 
-## Two Jobs in One Object
+## Two jobs in one object
 
 **Direct answer:** The same burning line marks time and anchors attention, and the older of the two jobs is the clock.
 
@@ -49,7 +49,7 @@ The second job is attention. Filling a narrow channel to an even depth cannot be
 
 A common mistake is to treat the pattern as decoration with a pleasant smell attached. The decoration is real, but it is downstream of function: the shape exists to make a measurable burn, and the beauty is what makes the measurement worth watching.
 
-## Five Steps, Two of Them Hard
+## Five steps, two of them hard
 
 **Direct answer:** The sequence is short — level the ash, set the mould, fill it, lift it, light one end — but almost all of the risk lives in the fill and the lift.
 
@@ -70,7 +70,7 @@ An uneven fill leaves thin spots, a thin spot stalls the ember, and a stalled em
 
 The table is also a teaching order. Beginners should start with a broad spiral, where a small error costs little, and move to dense characters only after the lift is reliable. The mould's intricacy is not a difficulty setting; the bed and the hand are.
 
-## Powder and Binder Decide the Burn
+## Powder and binder decide the burn
 
 **Direct answer:** A seal fails at the bag level as often as at the hand level — coarse, damp, or badly bound powder will clog, clump, or flash no matter how steady the laying was.
 
@@ -80,7 +80,7 @@ There is a second variable inside the powder itself. The aromatic material is fu
 
 For a buyer, this is the practical distinction between a powder that "works" and one that merely "fills." A cheap bag that clogs or flashes is usually a binder or particle problem, not a scent problem — and it is the most common reason a beginner blames their own hand.
 
-## Still Air, or the Line Breaks
+## Still air, or the line breaks
 
 **Direct answer:** A seal's ember is a moving combustion front, and a draft feeds one edge more oxygen than the other, so the front tilts, races, and snaps.
 
@@ -88,7 +88,7 @@ Follow the chain: air crosses the censer → the leading edge of the ember recei
 
 The remedy is removal, not resistance. Kill the draft, keep the censer off the floor and away from vents, and cup a hand loosely around the rim if the room is restless. If the break always happens at the same place, suspect the fill there rather than the air: a crescent-shaped death points to a draft, a clean snap to a thin patch.
 
-## The Bed Underneath Is the Real Ceiling
+## The bed underneath is the real ceiling
 
 **Direct answer:** An elaborate mould on a poor bed produces a broken line every time, so the ash is equipment, not packing material.
 
@@ -103,7 +103,7 @@ This table answers a puzzle that frustrates beginners: the same hand, the same m
 
 So the priority order for spending is censer and ash first, mould second. A modest mould on a well-packed bed will outperform an antique on a lumpy one. The mould is a stencil; the bed is the foundation, and a stencil stamps nothing clean on a bad foundation.
 
-## Reading the Burn, Before and After
+## Reading the burn, before and after
 
 **Direct answer:** A finished seal leaves a readable record, and a laid but unlit seal can be judged in ten seconds by its line, its outline, and the stray powder around it.
 
@@ -111,7 +111,7 @@ Before lighting, read three things. Even width and even colour along the ridge m
 
 After the burn, the residue repeats the story. A continuous ribbon of spent ash is a clean run. A break near the start points to lighting or the first ring; a break in the middle points to a thin fill or a draft. Look before you sweep, then sift and reuse the clean ash. The residue is free diagnostic information, and it turns a failed attempt into a specific correction.
 
-## The Name, and the Words Around It
+## The name, and the words around it
 
 **Direct answer:** 香篆 names the form after the calligraphy it imitates, and the small vocabulary around it separates the mould, the stamp, and the script.
 
@@ -128,7 +128,7 @@ After the burn, the residue repeats the story. A continuous ribbon of spent ash 
 
 The terms are not interchangeable, and conflating them is the first confusion for a newcomer. Once the mould, the stamp, and the script are separate words, the practice stops looking exotic and starts looking like a craft with a precise kit.
 
-## Why the Format Converts People
+## Why the format converts people
 
 **Direct answer:** 香篆 makes the process visible, and visible process is what separates a ritual from a purchase.
 

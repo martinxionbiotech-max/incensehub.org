@@ -25,7 +25,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## What the Manual Actually Records
+## What the manual actually records
 
 **Direct answer:** Four actions and a seal — scald, steep, honey-seal for a week, shade-dry — and not a single weight anywhere in the entry.
 
@@ -83,7 +83,7 @@ The snag is linguistic rather than botanical. Chinese 柏 sweeps up a loose clus
 
 ---
 
-## Reading a Batch of Seeds Before You Use Them
+## Reading a batch of seeds before you use them
 
 **Direct answer:** Three visible cues — hue, whether the husk is closed, and surface oil — separate a workable batch of 柏子 from one the classical method never assumed.
 
@@ -107,7 +107,7 @@ The single rule linking the rows: **a kernel that is already brown, split, or ho
 
 ---
 
-## A Batch You Can Actually Compare
+## A batch you can actually compare
 
 **Direct answer:** A one-material formula is the easiest place in this craft to run a controlled comparison, because there is only one aroma variable to taste and only three process variables worth changing.
 
@@ -138,7 +138,7 @@ The difference between a repeatable batch and a lucky one is the record. A lucky
 
 ---
 
-## The Author's Take
+## The author's take
 
 **Position:** 柏子香 is the most instructive formula in this cluster for a reader today, because it demonstrates that the tradition was a *practice* a poor scholar could afford — not a luxury reserved for the court.
 

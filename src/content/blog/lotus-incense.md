@@ -27,7 +27,7 @@ author: "IncenseHub Editorial Team"
 - Chinese tradition treats the lotus as a symbol of purity and as the seat of the Buddhist lotus throne (莲座) — significance that long predates any use in incense.
 - This page makes no therapeutic, psychoactive or spiritual-power claim. Its subject is a plant, a scent and a cultural image.
 
-## One Word, Two Plants
+## One word, two plants
 
 **Direct answer:** The lotus and the waterlily are separate families with different growth habits, and that botanical fact is the first thing a buyer needs, because it decides which plant a label is actually describing.
 
@@ -44,7 +44,7 @@ author: "IncenseHub Editorial Team"
 
 The table settles the naming question, but not the commercial one. A product can be labelled "blue lotus" and contain no *Nelumbo* at all, and that is not necessarily a lie — it is a different plant being sold under a familiar word.
 
-## Why the Confusion Survives
+## Why the confusion survives
 
 **Direct answer:** The two plants look alike from a distance, both grow in still water, and both carry a long association with calm and beauty — enough overlap for a single English word to cover them in ordinary speech.
 
@@ -52,7 +52,7 @@ English uses "lotus" loosely. The sacred lotus of Asian art, the blue waterlily 
 
 This is the same pattern that runs through incense naming more broadly: one word, several materials, and a market that benefits from the ambiguity. The useful habit is to ask for the scientific name whenever a product's identity matters. A seller who can give it is describing a plant; a seller who cannot is describing a mood.
 
-## What the Flower Actually Smells Like
+## What the flower actually smells like
 
 **Direct answer:** A living lotus bloom gives off a thin, sweet, slightly green scent with a watery edge — closer to clean air than to perfume, and never strong enough to fill a room.
 
@@ -68,7 +68,7 @@ Zhou Dunyi's Song-dynasty essay 《爱莲说》 supplies the canonical phrasing:
 
 The gap this opens is worth noticing. A flower can be culturally central and commercially marginal at the same time. The lotus is everywhere in art and almost absent from the old incense manuals. Symbol and material travel on separate tracks — the symbol lasts for centuries, while the scent dies the moment you apply heat. Incense borrows the symbol because the symbol is what people recognise.
 
-## Why the Classical Canon Skips the Flower
+## Why the classical canon skips the flower
 
 **Direct answer:** The traditional Chinese incense books are built around woods and resins — agarwood, sandalwood, frankincense, myrrh — and the lotus never joined that list because its fresh scent does not survive burning well and the genuine concentrate is scarce.
 
@@ -76,7 +76,7 @@ The canon's logic is material. A wood or a resin holds aromatic compounds that r
 
 What follows for a modern buyer is a category distinction. "Lotus incense" is not a weak version of agarwood incense. It is a different product type: a scent idea applied to a burnable base, where the flower supplies the name and the top note while something else supplies the body.
 
-## Four Words on a Label
+## Four words on a label
 
 **Direct answer:** The ingredient line usually says more than the front of the box, and four words cover most of what a lotus product can be: absolute, extract, essential oil, or fragrance.
 
@@ -89,7 +89,7 @@ What follows for a modern buyer is a category distinction. "Lotus incense" is no
 
 None of these terms is a quality grade on its own. An absolute can be badly handled; a fragrance can be beautifully built. The term tells you what kind of material you are dealing with, not how well it was used. A label that names the category honestly has already done the buyer a service.
 
-## The Economics Behind the Substitution
+## The economics behind the substitution
 
 **Direct answer:** A scarce floral concentrate cannot supply a mass market at a mass price, so the note is rebuilt from other materials — and that substitution is the normal state of the category, not an exception.
 
@@ -97,7 +97,7 @@ The arithmetic is simple. If the genuine concentrate is limited and expensive, a
 
 For a buyer, this reframes the question. The interesting issue is not "is there a floral in this stick" — there usually is — but "does the seller say so." A disclosed composition is an honest product. A composition presented as the genuine flower is the thing to walk away from.
 
-## Where the Note Sits in a Blend
+## Where the note sits in a blend
 
 **Direct answer:** Lotus functions as a top or heart note, never a base; it opens the composition and then hands the session over to whatever sits underneath.
 
@@ -105,7 +105,7 @@ Follow the chain: the floral molecules are the lightest fraction in the blend �
 
 A maker who understands the placement builds accordingly. The lotus gets the first two or three minutes and a supporting role through the middle; sandalwood, a soft resin or a neutral wood carries the duration. A stick that smells strongly of lotus for an hour is not a better stick — it is a stick whose floral fraction has been built to hold, which usually means a synthetic with a high tenacity.
 
-## How a Lotus Stick Spends Its Burn
+## How a lotus stick spends its burn
 
 **Direct answer:** The burn has three phases, and the flower is only present in the first; judging the product by its opening minute is judging the least representative part of it.
 
@@ -121,7 +121,7 @@ Smoke is not neutral. It carries a roasted, slightly acrid character that sits a
 
 This is one place where an indirect-heat setup earns its keep. Warming the material instead of burning it removes the combustion layer and lets a faint floral be judged on its own terms — see [隔火焚香](/blog/gehuo-fenxiang-setup/) for the method. The same stick can smell entirely different across the two routes, and that difference is information about the product, not a trick.
 
-## A Home Comparison Worth Running
+## A home comparison worth running
 
 **Direct answer:** The cheapest way to understand what a lotus product actually contains is to run two sticks from different price points through the same three-minute test and compare how each one ends.
 
@@ -131,7 +131,7 @@ Run the same comparison once more with a warmed chip if you have an indirect-hea
 
 Keep the notes. Three or four comparisons will teach you more about this category than any single review, because the category's central problem is not quality — it is that the word "lotus" describes a promise rather than an ingredient.
 
-## Buying Signals, Read Together
+## Buying signals, read together
 
 **Direct answer:** Price, label language and the behaviour of the opening note are three independent signals, and they are more reliable together than any one of them alone.
 
@@ -145,7 +145,7 @@ Keep the notes. Three or four comparisons will teach you more about this categor
 
 The signals can disagree, and the disagreement is the useful part. A cheap stick with a faint opening is more likely a light natural blend than an expensive fake. A costly stick with an hour-long floral is more likely a strong composition with a markup. Reading all five rows together gives a picture; reading one row gives a guess.
 
-## The Plant Outside the Incense Trade
+## The plant outside the incense trade
 
 **Direct answer:** The same lotus is a food crop and an ornamental plant, which is part of why the name carries so much familiarity before anyone encounters it as a fragrance.
 
@@ -153,20 +153,20 @@ The seeds (莲子) are eaten fresh, dried or sweetened; the rhizome (莲藕) is 
 
 That familiarity does real work in the market. The name arrives with a store of pleasant associations — summer, water, cleanliness, restraint — and a product can borrow them without containing any of the plant. The borrowing is not dishonest by itself. It becomes dishonest when the association is used to imply an ingredient that is not there.
 
-## The Compliance Line
+## The compliance line
 
 **Direct answer:** Lotus and "blue lotus" attract a large amount of wellness and esoteric marketing, and none of it is repeated here; the plant is treated as a botanical and cultural subject.
 
 Claims about spiritual awakening, a third eye, lucid dreaming, calm or anxiety relief belong to a different kind of page. This one describes a flower, a scent profile, a naming problem and a market. Scent can be pleasant and a ritual can be meaningful without either being a treatment, and the distinction is not a technicality — it is the difference between describing an experience and promising an outcome.
 
-## Four Misreadings Worth Correcting
+## Four misreadings worth correcting
 
 1. **"Blue lotus is a lotus."** It is *Nymphaea caerulea*, a waterlily in a different family.
 2. **"Lotus incense contains lotus flowers."** Most of it contains a composed floral; a genuine concentrate is uncommon and expensive.
 3. **"The wellness language is part of the tradition."** The classical tradition is symbolism and craft, not a promise of mental or physical effects.
 4. **"A faint scent means a weak product."** Faintness is the nature of this flower; the base is what determines whether the product lasts.
 
-## An Author's Position
+## An author's position
 
 **Position:** "Lotus" in incense is mostly a story attached to a scent, and the story is older and more durable than any material the flower can supply.
 

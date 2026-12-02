@@ -23,7 +23,7 @@ author: "IncenseHub Editorial Team"
 - No fragrance has an established dose-response curve, so "more oil for a stronger effect" is the wrong model.
 - Scent delivered by burning adds particulate matter to the room, and that cost is separate from whatever the scent does.
 
-## The Short Road Into the Brain
+## The short road into the brain
 
 **Direct answer:** A molecule drifting into the nose is converted into a nerve impulse within a breath, and the first brain region to receive that impulse sits beside the tissue that files emotion and memory.
 
@@ -35,7 +35,7 @@ Two features of that route matter for everything that follows. First, it is shor
 
 A boundary worth stating plainly: a fast signal is not a strong drug. Speed of arrival says nothing about potency. The route explains why a smell feels immediate; it does not explain any therapeutic effect, because no such effect has been demonstrated at a defined dose.
 
-## Why the Feeling Arrives Before the Name
+## Why the feeling arrives before the name
 
 **Direct answer:** The emotional response can start before you have identified the smell, and that lag belongs to the wiring rather than to any hidden power in the oil.
 
@@ -43,7 +43,7 @@ Sight and sound are edited before they are felt. Their signals pass through rela
 
 The practical consequence: a scent is good at setting a tone and poor at carrying information. It can colour a moment faster than a word can, which is exactly why it works as ritual furniture and badly as a claim.
 
-## Association and Pharmacology Are Two Different Claims
+## Association and pharmacology are two different claims
 
 **Direct answer:** "This scent calms" mixes a learned association with a pharmacological assertion. The association is real and repeatable; the pharmacology is largely unproven.
 
@@ -51,7 +51,7 @@ Take lavender, the most overworked example in the category. Many people find the
 
 The verb is the tell. "A smell evokes calm" describes a learned cue firing. "A smell produces calm" describes a substance acting on the body. The first survives scrutiny. The second needs a dose, a measured outcome, and a control group, and fragrance research rarely supplies all three.
 
-## Cue Logic vs Dose Logic
+## Cue logic vs dose logic
 
 **Direct answer:** A cue gets stronger through repetition at a fixed moment; a dose gets stronger through quantity. Confusing the two produces the most common mistake in the whole subject.
 
@@ -65,7 +65,7 @@ The verb is the tell. "A smell evokes calm" describes a learned cue firing. "A s
 
 The table does work that a page of hedging cannot: the two columns are not the same argument at different strengths. They are different arguments. More oil cannot rescue a cue that was never trained, and a well-trained cue does not become a treatment because you bought a better bottle.
 
-## What Makes a Scent Stick as a Cue
+## What makes a scent stick as a cue
 
 **Direct answer:** Three conditions decide whether a fragrance becomes a reliable cue — distinctiveness, a fixed moment, and enough repetitions — and all three sit under the user's control.
 
@@ -73,7 +73,7 @@ Distinctiveness matters because a cue has to be separable from the background. I
 
 Failure is usually boring rather than mysterious. Two scents used interchangeably for one activity blur into each other. A scent introduced during a stressful period may carry that period with it. A scent chosen because a label promised an effect, rather than because the user likes it, tends to be abandoned before the pairing forms. None of those failures is about the oil being weak.
 
-## Testing the Cue Without Fooling Yourself
+## Testing the cue without fooling yourself
 
 **Direct answer:** You can test whether a scent is doing cue work without a laboratory, provided you separate the scent from your expectation of it.
 
@@ -85,7 +85,7 @@ What the test can show: whether one fragrance cues the state more reliably than 
 
 Most people who run this find that the scent they expected to win, wins. That is not a failure of the test; it is the test reporting expectation honestly. The useful version of the exercise reverses the scents and checks whether the result survives the swap.
 
-## Two Noses, Two Results
+## Two noses, two results
 
 **Direct answer:** People differ at the receptor level before memory or culture enters the picture, so "this scent works for everyone" is a claim about marketing rather than about biology.
 
@@ -95,7 +95,7 @@ The chain is short: inherited receptor variant → fewer functional receptors fo
 
 That is why universality is a red flag in fragrance writing. A blend can be well made and still land on one person and not another. The honest version of any recommendation is "this is what it did for me, in this context", not "this is what it will do".
 
-## When the Nose Changes Under You
+## When the nose changes under you
 
 **Direct answer:** Sensitivity to a scent is not fixed — congestion, age, and other ordinary states move it — and a cue that stops working may be a nose problem rather than a fragrance problem.
 
@@ -105,7 +105,7 @@ Age moves the threshold too. Average sensitivity declines over decades, and the 
 
 The practical rule: when a cue stops landing, check the nose before blaming the oil. Re-pair after the congestion clears rather than during it, because a pairing formed through a blocked nose is a pairing formed on a weaker signal.
 
-## Nose-Blindness and the Diffuser That Quits
+## Nose-Blindness and the diffuser that quits
 
 **Direct answer:** A constant smell stops registering because the receptors reduce their response to an unchanging stimulus, not because the oil has evaporated.
 
@@ -121,7 +121,7 @@ Chewing or sipping releases volatile compounds inside the mouth → they rise th
 
 The distinction explains a small oddity of diffuser use: a fragrance built around tea, citrus peel, or spice can pull up a kitchen memory when no food is present. It is borrowing the back door.
 
-## The Volatility Ladder
+## The volatility ladder
 
 **Direct answer:** A fragrance is a mixture sorted by evaporation speed, and that sorting is what a nose experiences as top, heart, and base — a sequence rather than a chord.
 
@@ -149,7 +149,7 @@ The third row is where honesty costs something. A stick of incense delivers the 
 
 Ventilation is not a detail to be traded against the pleasure of the scent. Both are real. A small room, a closed window, and a long burn is the combination that concentrates particulate matter; the same stick beside an open window is a different exposure.
 
-## Two Positions I Would Defend
+## Two positions I would defend
 
 **Direct answer:** Two editorial judgments follow from the evidence — judge a fragrance by whether it cues reliably, and treat expectation as real without paying a therapeutic premium for it.
 

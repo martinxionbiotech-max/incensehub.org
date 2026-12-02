@@ -30,7 +30,7 @@ Linalool carries the fresh-floral note of lavender; limonene carries citrus brig
 
 ---
 
-## Two Questions That Get Blended Together
+## Two questions that get blended together
 
 **Direct answer:** "What does this molecule smell like?" and "what does this molecule do to mood?" are different questions with different evidence standards, and almost every misleading aromatherapy claim comes from answering the first and implying the second.
 
@@ -40,7 +40,7 @@ The second question has a messy answer. Mood is a composite of physiology, expec
 
 ---
 
-## What a Structure Can and Cannot Tell You
+## What a structure can and cannot tell you
 
 **Direct answer:** A molecule explains a scent's character, its family, and often where else in the plant world that character turns up. That is a large and useful amount of information for anyone buying or blending incense.
 
@@ -77,7 +77,7 @@ Step four is the interesting one. Because the amygdala and hippocampus are reach
 
 ---
 
-## Sorting Scent Claims by Support Level
+## Sorting scent claims by support level
 
 **Direct answer:** Mood claims sit at very different levels of support, and sorting them by level is the fastest way to read a label critically.
 
@@ -93,7 +93,7 @@ Nothing in the fourth row is a scandal. Small studies are how a field starts. Th
 
 ---
 
-## Repetition, the Only Lever That Works
+## Repetition, the only lever that works
 
 **Direct answer:** If you want a scent to do something for you, the dependable route is repetition, because associative learning is robust and does not require the molecule to be special.
 
@@ -110,7 +110,7 @@ The corollary is worth stating plainly: a scent that "works" for someone else ma
 
 ---
 
-## Perception Is Not Universal
+## Perception is not universal
 
 **Direct answer:** Two people can smell the same stick and describe different things, because receptor genes vary between individuals and because attention and context shape what reaches awareness.
 
@@ -133,7 +133,7 @@ None of this makes the products worthless. It makes the claims uninformative, wh
 
 ---
 
-## What This Means for How You Burn
+## What this means for how you burn
 
 **Direct answer:** Buy for odour character, engineer the cue yourself, and give your attention to the smoke, which is the only part of the experience with a measurable cost.
 
@@ -145,7 +145,7 @@ If you want the wider frame for how scent and state get discussed in this field,
 
 ---
 
-## Where the Claim Usually Breaks
+## Where the claim usually breaks
 
 **Direct answer:** It breaks where a verified fact about odour gets used to imply an unverified fact about feeling.
 

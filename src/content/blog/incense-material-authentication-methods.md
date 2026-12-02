@@ -186,7 +186,7 @@ For instruments, the rational approach is outsourcing with a specification: name
 
 The fix for all five is procedural, not technical: write the claim, sample properly, specify the method, interpret within scope, and attach a commercial consequence.
 
-## The Author's Take
+## The author's take
 
 **Position:** I think most incense buyers should spend less on laboratory testing and more on cutting materials open in front of the supplier — because the fraud that costs them money is visible at the cut, and the tests they are paying for answer questions they never asked.
 

@@ -248,7 +248,7 @@ The most common failure is scope mismatch: a genuine certificate for the wrong m
 
 Ask what happens when a batch fails your incoming check. A supplier with a real quality system will describe a return process, a credit, and a root-cause conversation. A trader will describe a discount. Ask for the last three lot numbers and their measured oil content. A supplier who cannot produce them is not tracking the variable that determines your product. Ask how the material was stored before it reached you. The answer predicts mould, pests, and scent loss more reliably than any grade word.
 
-## The Author's Take
+## The author's take
 
 **Position:** I think the incense trade's obsession with "natural" is a distraction from the only question that changes outcomes — identity — and buyers who keep asking "is it natural?" will keep being sold blends as single materials.
 

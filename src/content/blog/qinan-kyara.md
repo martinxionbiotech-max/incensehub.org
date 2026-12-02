@@ -32,7 +32,7 @@ author: "IncenseHub Editorial Team"
 
 ---
 
-## A State of Matter, Not a Species
+## A state of matter, not a species
 
 **Direct answer:** 奇楠 belongs on top of the agarwood grade ladder rather than beside it in the botany books — it is *Aquilaria* wood pushed to its most resin-charged extreme, not a parallel plant.
 
@@ -44,7 +44,7 @@ A warning worth flagging early: the colour names people drape over 奇楠 — �
 
 ---
 
-## Why the Classic Tests Resist Forgery
+## Why the classic tests resist forgery
 
 **Direct answer:** The traditional fingerprint of 奇楠 — it shaves into curls, kneads into a pellet, and smells while unheated — resists fakery because all three behaviours depend on resin lodged *inside* the cell walls, where a surface treatment cannot reach.
 
@@ -65,7 +65,7 @@ Neither test is unbeatable alone — pressure injection can push oil deeper — 
 
 ---
 
-## How the Name Travelled West
+## How the name travelled west
 
 **Direct answer:** The English word "kyara" is the Japanese reading (伽羅) of 奇楠, and it entered Western vocabulary first because kōdō writing reached English audiences before the Chinese incense tradition was widely studied.
 
@@ -91,7 +91,7 @@ The table folds down to one axis: **resin depth.** Genuine 奇楠 is resin edge 
 
 ---
 
-## When the Name Stops Meaning Anything
+## When the name stops meaning anything
 
 **Direct answer:** The word 奇楠 earns its keep only while it points at the saturated grade — the instant it is used to dress up ordinary or treated wood, it quits being a grade and becomes a marketing term.
 
@@ -103,7 +103,7 @@ The practical significance for a collector: most of what is marketed as 奇楠 i
 
 ---
 
-## Reading the Grade Without a Lab
+## Reading the grade without a lab
 
 **Direct answer:** For most buyers the honest path is not one magic test but a seller who can be held to account, backed by the physical checks only where the value justifies them.
 

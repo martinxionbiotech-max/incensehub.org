@@ -36,7 +36,7 @@ author: "IncenseHub Editorial Team"
 - Both grading vocabularies are inherited frameworks. Neither is a laboratory result or a map reference.
 - Smoke is smoke. Nothing here is a health claim, and refined methods reduce exposure without removing it.
 
-## One Name, Two Practices
+## One name, two practices
 
 **Direct answer:** The same two characters name a wide field in one language and a bounded discipline in the other. That gap in scope is where the comparison starts.
 
@@ -48,7 +48,7 @@ What follows is a difference in what the practitioner is *for*. In the Chinese f
 
 Both roles are demanding, and neither is a lesser version of the other. The confusion arises only when the shared characters are read as a shared job description.
 
-## How the Influence Actually Ran
+## How the influence actually ran
 
 **Direct answer:** The paper trail leans in a single direction. Chinese texts describe the refined method long before Japan gives that method a name, and it seems to have moved along the routes that carried monastic traffic and tea.
 
@@ -64,7 +64,7 @@ One more Chinese frame is worth carrying across. 吴自牧's 梦粱录 sets ince
 
 Dynasty-level detail sits in the [history of Chinese incense](/blog/history-of-chinese-incense/), which follows the thread in both directions.
 
-## Why Burying the Charcoal Changes the Art
+## Why burying the charcoal changes the art
 
 **Direct answer:** Covering a live coal with ash is a temperature instrument, not a safety measure. Everything else about the aesthetic — the low smoke, the staged release, the long quiet session — descends from that one arrangement.
 
@@ -76,7 +76,7 @@ The hardware follows from the physics. Sift the ash so the bed is even, press it
 
 There is one beginner's error worth naming. A bare coal with material dropped on it is not a shortcut to this practice — it is a different event. The wood chars, the lightest compounds die first, and what reaches the nose is scorch. The ash bed is not decoration around the technique. It is the technique.
 
-## The Heating Window and Its Two Edges
+## The heating window and its two edges
 
 **Direct answer:** Aromatic wood gives its best between two failures. Too little heat and nothing arrives; too much and the wood is ruined before it can speak.
 
@@ -131,7 +131,7 @@ On the Japanese side the categories are sensory and literary. Rikkoku gomi sorts
 
 The gaps in the table are the argument. A density test has no counterpart in a tasting vocabulary, and a verb of reception has no counterpart in a vocabulary of proportions. Force one system to answer the other's question and both come out wrong. For the material itself, two pages go further: [agarwood grading](/blog/agarwood-grading-guide/) and the pairing of [qínán with kyara](/blog/qinan-kyara/).
 
-## What the Comparing Games Prove
+## What the comparing games prove
 
 **Direct answer:** A scored smelling game is a philosophical statement. It says the nose can be trained, that its performance can be measured, and that a wrong answer is possible. Chinese practice never needed to make that claim.
 
@@ -141,7 +141,7 @@ Strip away the literary layer and what remains is an examination. The point is n
 
 Compare the Chinese testing tradition. It tested material: sink or float, resinous or dry, soft or hard, top grade or ordinary. The tester was an instrument measuring an object. In the Japanese game the object is fixed and the tester is measured. Two different directions of scrutiny, and the difference explains why kōdō developed pedagogy around perception while Chinese practice developed manuals around processing.
 
-## The Tool Set as a Syllabus
+## The tool set as a syllabus
 
 **Direct answer:** Kōdō ships its method as objects. Press, chopsticks, plate, burner — each one removes a decision from the sitter's hands and fixes it in metal, bamboo, or ceramic.
 
@@ -151,7 +151,7 @@ Chinese practice put its method in text. A manual states proportions, describes 
 
 The result is two different kinds of entry barrier. A reader can begin Chinese practice alone with a book and a stick. A kōdō beginner needs a teacher or at least a kit and a demonstration, because a kit without a demonstration is just a box of tools. Neither barrier is a virtue in itself. They simply follow from where each tradition decided to store its knowledge.
 
-## The Two Practices Side by Side
+## The two practices side by side
 
 **Direct answer:** Read down the columns and the traditions stop looking like rivals; read across the rows and each choice looks like a consequence of the one above it.
 
@@ -167,7 +167,7 @@ The result is two different kinds of entry barrier. A reader can begin Chinese p
 
 The rows are ordered by dependency, which is the point of the table. A practice that finishes its work at the bench will store its knowledge in recipes and price itself on judgement. A practice that finishes its work at the burner will store its knowledge in tools and price itself on material. Each of the lower rows follows from the first one.
 
-## Reading a Box by the Question It Asks
+## Reading a box by the question it asks
 
 **Direct answer:** Labels lie less than people think, provided you read them for the question they answer rather than the impression they create.
 
@@ -194,7 +194,7 @@ Follow the consequence. Because value concentrates in the material, kōdō is ex
 
 The boundary worth stating: **"more refined" is not a price ranking, and "more expensive" is not a quality ranking.** They measure different scarcities. A collector who understands that stops asking which tradition is worth more and starts asking which scarcity they are willing to fund.
 
-## Why Neither Tradition Won
+## Why neither tradition won
 
 **Direct answer:** They were never in the same contest. One optimised for reach, the other for depth, and each optimisation produced the market it now has.
 
@@ -206,7 +206,7 @@ The two now overlap on the shelf. A Chinese studio may sell a single-wood chip a
 
 What survives the overlap is the question each tradition asks. Ask what a blend is made of and how it was processed, and you are reading the Chinese side. Ask which wood, which grade, and how it is heated, and you are reading the Japanese side. Products have converged; the questions have not.
 
-## Where the Comparison Usually Goes Wrong
+## Where the comparison usually goes wrong
 
 **Direct answer:** Most errors in this comparison come from agreeing too quickly — either collapsing the two traditions into one, or ranking them on a single ladder that neither uses.
 
@@ -222,7 +222,7 @@ Five habits worth breaking.
 
 **Assuming shared vocabulary means shared practice.** 香道 is the same two characters on both sides. What sits under them is a different training, a different economy, and a different idea of what a good session is.
 
-## Choosing a Starting Point
+## Choosing a starting point
 
 **Direct answer:** Pick the question you want to spend a year on, not the tradition that sounds more serious. Everything else — budget, kit, reading — follows from that choice.
 
@@ -236,7 +236,7 @@ Five habits worth breaking.
 
 The order is deliberately asymmetric. Starting on the assembled side is cheaper and gives faster feedback, which is why most beginners do it; starting on the receptive side teaches patience faster, because there is nothing to hide behind. Neither order is wrong. What is wrong is assuming that one year of sticks teaches you what a chip feels like, or that one year of chips teaches you how a formula is built.
 
-## A First Session, Either Way
+## A first session, either way
 
 **Direct answer:** One evening with a stick and one with a chip will teach the difference better than another thousand words about it. The trick is to write down what happened before you decide what you think.
 
@@ -246,7 +246,7 @@ For the chip: start cooler than you think you should, and raise the heat in smal
 
 Then put the two pages side by side. The stick gave you a structure someone else designed; the chip gave you a sequence you had to find. That contrast — designed versus discovered — is the comparison in miniature, and it is more convincing than any table in this article.
 
-## Reading the Evidence, Not the Marketing
+## Reading the evidence, not the marketing
 
 **Direct answer:** Most claims attached to incense are inherited rather than tested, and the useful skill is telling the two apart without becoming a bore about it.
 
@@ -260,7 +260,7 @@ A practical test for any write-up, including this one: count how many sentences 
 
 There is one claim this page refuses outright. Nothing here suggests that burning or heating aromatic material improves health. Smoke is an exposure, refined methods lower it without removing it, and a reader with respiratory sensitivity should treat every session as something to ventilate rather than something to benefit from.
 
-## What to Do With the Comparison Afterwards
+## What to do with the comparison afterwards
 
 **Direct answer:** Keep the comparison as a diagnostic, not as an allegiance. It is most useful when a product or a session confuses you and you need a question to ask next.
 

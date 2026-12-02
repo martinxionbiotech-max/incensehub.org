@@ -27,7 +27,7 @@ author: "IncenseHub Editorial Team"
 - Drying and resting are invisible at retail and decisive in the burn.
 - Repeatability comes from records, not from a lucky sample.
 
-## Four Operations, in a Fixed Order
+## Four operations, in a fixed order
 
 **Direct answer:** Milling, compounding, agglomeration, and dehydration happen in that sequence, and the sequence cannot be reordered without changing the product.
 
@@ -53,7 +53,7 @@ The aromatic load gets all the marketing attention. The structural fuel is where
 
 Species is the question buyers ask first and it is rarely the decisive one. The decisive one is whether aroma travels inside the body as milled plant matter or arrives as a compound painted onto a blank. Everything downstream — burn behaviour, how the scent develops, what the label can honestly claim — forks at that point. That fork is the entire argument of [the natural question](/blog/what-makes-incense-natural/).
 
-## Why the Binding Agent Counts as Fuel
+## Why the binding agent counts as fuel
 
 **Direct answer:** The traditional binding agent is a combustible wood flour, so it both holds the wet mass together and feeds the ember once the stick is lit.
 
@@ -61,7 +61,7 @@ Newcomers hear the word binder and picture glue. That picture is wrong in a way 
 
 This is the cleanest available test of whether a manufacturer understands the craft. A maker who describes the binder as glue is describing a different product. The longer argument lives in [makko and wood-flour binders](/blog/makko-natural-binders/).
 
-## Reading Grade From the Binder Slot
+## Reading grade from the binder slot
 
 **Direct answer:** Whatever fills the binding slot predicts the burn better than the most persuasive note description on the carton.
 
@@ -84,7 +84,7 @@ Two things go wrong when milling is treated as a commodity step. The first is un
 
 Fineness itself trades one property against another. A finer particulate packs more tightly, which slows the front and can cool the burn; a coarser grind packs loosely, burns hotter and faster, and releases more aggressively. Neither is better in the abstract. What matters is that the choice is deliberate and repeated, because the same nominal recipe milled two different ways yields two different products. Grinding has enough failure modes to fill a page of its own: [grinding and sieving](/blog/how-incense-powder-is-made/).
 
-## Assigned Roles, Not Ratios
+## Assigned roles, not ratios
 
 **Direct answer:** Formulation is ranking and dosing: who leads, who supports, who colours, who merely enables — written in Chinese practice as 君臣佐使, chief, minister, assistant, guide.
 
@@ -97,7 +97,7 @@ The scheme is not decoration. It answers a practical question every formulator f
 
 What follows from the structure is that exact ratios are the craft, not the marketing. No serious workshop publishes them. A page like this one can describe the framework and the reasoning behind it; it cannot hand over a recipe, and any page that claims to is describing something else. The ranking scheme gets its own long treatment at [how a formula is composed](/blog/hexiang-blending-system/).
 
-## Pressing, Rolling, Winding
+## Pressing, rolling, winding
 
 **Direct answer:** Agglomeration is where a wet mass acquires its final geometry, and the equipment used here splits the market into hand-formed and machine-formed goods.
 
@@ -124,7 +124,7 @@ Curing is a different process with a different purpose. Freshly dried sticks hol
 
 For a buyer, neither stage is visible at the point of sale, which is exactly why both are worth asking about. A stick that burns evenly and smells integrated has almost certainly been dried slowly and rested; a stick that smells raw at the top and thin at the bottom usually has not. Both have a page of their own: [drying and resting](/blog/how-incense-is-dried-and-cured/).
 
-## The Water in the Dough
+## The water in the dough
 
 **Direct answer:** How much water the dough carries when it is formed is the number nobody advertises and every later defect refers back to.
 
@@ -139,7 +139,7 @@ The mechanism in the second case is worth spelling out, because it explains a de
 
 *Process analysis, not a tolerance specification; limits are set per workshop.*
 
-## Tooling and the Numbers a Workshop Actually Watches
+## Tooling and the numbers a workshop actually watches
 
 **Direct answer:** The equipment is simple and the measurements are simpler — diameter, mass, moisture, and time — and the discipline lives in taking them often enough to see drift.
 
@@ -149,7 +149,7 @@ The tooling itself wears in ways that show up as product variation. A die plate 
 
 None of this is exotic, and none of it requires a laboratory. It requires someone to write down what the press was set to, what the caliper said at the start and end of the run, and when the die was last changed. A workshop without those notes is not necessarily making bad incense; it simply cannot tell you whether today's batch matches last month's, and neither can you.
 
-## How a Batch Is Actually Verified
+## How a batch is actually verified
 
 **Direct answer:** Verification is a set of checkpoints across production, not a certificate stapled to a carton, and each checkpoint answers a different question.
 
@@ -159,7 +159,7 @@ The distinction that matters for a buyer is between a claim and a record. A supp
 
 Nothing in this framework requires a laboratory. It requires someone to have decided, before production, what the batch is supposed to be, and to have written down what actually happened. Elsewhere on this site, [the factory checklist](/blog/incense-manufacturing-quality-control/) covers process, and [the authentication database](/blog/incense-authentication-database/) covers identity — including [qinan](/blog/qinan-buying-authentication/), the case that defeats most buyers.
 
-## What a Sample Can and Cannot Prove
+## What a sample can and cannot prove
 
 **Direct answer:** A sample proves that one batch with certain properties existed; it cannot prove that the next shipment will match, so a buyer has to test the process rather than the object.
 
@@ -176,7 +176,7 @@ The way around this is procedural rather than rhetorical. Ask for the sample to 
 
 A sealed reference per lot is the same idea from the factory side: records outlive claims. The purchasing checklist in [the factory checklist](/blog/incense-manufacturing-quality-control/) is arranged to test exactly that difference.
 
-## The Workshop as a Sequence of Rooms
+## The workshop as a sequence of rooms
 
 **Direct answer:** A working incense shop is laid out as a one-way path — dry storage, milling, mixing, forming, drying, resting, packing — and the geometry of that path is itself a quality control.
 
@@ -188,7 +188,7 @@ Two practical consequences follow. First, a workshop's output ceiling is usually
 
 *Process reasoning, not a description of any named facility.*
 
-## What Changes at Larger Batch Sizes
+## What changes at larger batch sizes
 
 **Direct answer:** Scaling a formula up is not a matter of multiplying the recipe, because mixing uniformity, drying gradients, and tooling wear all behave differently at volume.
 
@@ -202,7 +202,7 @@ The failure that appears first at scale is uneven hydration. Water added to a la
 
 The failure that appears second is drying, because a bigger rack is a bigger humidity gradient. The pieces nearest the air inlet dry first and shrink first; the pieces in the middle of the stack stay damp longer. In a small batch this is a nuisance. In a large one it is a source of complaints, and it is invisible in a sample.
 
-## A Failure Map You Can Read Backwards
+## A failure map you can read backwards
 
 **Direct answer:** Each operation fails in a characteristic way, which makes the finished stick a record of its own manufacture.
 
@@ -215,7 +215,7 @@ The failure that appears second is drying, because a bigger rack is a bigger hum
 
 Read backwards, the table turns a customer complaint into a diagnosis. A stick that crumbles is not a bad scent; it is a binder calculation that went wrong. A stick that cracks is not old; it dried too fast. A stick that burns down one side was formed with uneven pressure. Separating these from material problems is the difference between fixing a process and blaming a supplier.
 
-## Three Complaints, Three Diagnoses
+## Three complaints, three diagnoses
 
 **Direct answer:** Most finished-product complaints resolve to a single upstream operation, and working three typical cases shows how the reasoning runs.
 
@@ -227,7 +227,7 @@ Read backwards, the table turns a customer complaint into a diagnosis. A stick t
 
 The pattern across all three: the complaint names a symptom at the point of use, and the answer lives one or two operations earlier. Reading backwards is a learnable skill, and it is the practical payoff of the operation map rather than a rhetorical flourish.
 
-## What Happens at the Coal
+## What happens at the coal
 
 **Direct answer:** Nothing is alight in the ordinary sense. The glowing tip is a smoulder: a slow, low-oxygen front that heats the material in front of it until the aromatic compounds escape as vapour, long before anything catches fire.
 
@@ -239,7 +239,7 @@ The ash tells a related story. A stick that holds its ash in a curl burned with 
 
 *Qualitative description; no emission measurement is claimed.*
 
-## Same Recipe, Different Stick
+## Same recipe, different stick
 
 **Direct answer:** The ingredient list names inputs; it says nothing about the handling between them, and handling is where two batches with identical formulas diverge.
 
@@ -249,7 +249,7 @@ So the ingredient panel and the quality question are not the same question, and 
 
 *Editorial framing of process variance; the operations themselves are standard.*
 
-## Where Cost Lands, and What Price Does Not Tell You
+## Where cost lands, and what price does not tell you
 
 **Direct answer:** Cost pools in the aromatic load and in the time spent drying and resting, so a cheap stick is usually cheap in one of those two places rather than in every place equally.
 
@@ -257,7 +257,7 @@ Think of a stick's cost as three buckets: material, labour, and calendar time. B
 
 Price is therefore informative but not decisive. An expensive stick can be expensive because it uses a costly wood, or because it is sold in small volumes with heavy packaging. A cheap stick can be cheap because it is machine-formed with oil, or because a workshop is efficient and buys material well. The distinction matters for a buyer deciding what to trust: if the price is being justified by material, ask which material and in what role; if it is being justified by craft, ask how long the batch rested.
 
-## Smoke Is Not a Side Issue
+## Smoke is not a side issue
 
 **Direct answer:** Any burning incense produces smoke and particulate, and a well-made stick changes the character of that smoke rather than removing it.
 
@@ -265,7 +265,7 @@ Anything that smoulders releases fine particulate and combustion gases into the 
 
 Material quality shifts the profile of the burn — wood flour and botanical load do not combust the way a fragrance-loaded blank does — while leaving the fact of combustion untouched. Anyone selling incense as harm-free is selling something other than information.
 
-## Regional Routes Through the Same Operations
+## Regional routes through the same operations
 
 **Direct answer:** The four operations are universal, but different traditions weight them differently, which is why the same category of product can feel unlike itself from one country to the next.
 
@@ -281,7 +281,7 @@ Read across these four and the lesson is that "how incense is made" has one gram
 
 *Editorial comparison of documented traditions; workshop practice varies.*
 
-## How a Tasting Panel Would Judge a Batch
+## How a tasting panel would judge a batch
 
 **Direct answer:** Sensory evaluation of incense is comparative and blind, and the protocol matters more than the vocabulary, because a nose tires within minutes and expectations leak into every description.
 
@@ -297,7 +297,7 @@ What this buys a buyer is a defence against two common errors: judging a stick b
 
 *Editorial protocol based on general sensory practice; no incense standard is invoked.*
 
-## How Geometry Changes the Smoke
+## How geometry changes the smoke
 
 **Direct answer:** The same dough produces very different smoke depending on whether it is a vertical rod, a flat spiral, or a cone, because geometry sets where air reaches the front and how long the plume has to cool.
 
@@ -309,7 +309,7 @@ The material constant across all three is total mass burned. Geometry redistribu
 
 *Qualitative account; concentrations depend on volume, ventilation, and mass.*
 
-## How Corners Get Cut, and How to Notice
+## How corners get cut, and how to notice
 
 **Direct answer:** Most quality losses in this trade are not frauds; they are small substitutions made under schedule pressure, and each one leaves a detectable trace.
 
@@ -325,7 +325,7 @@ The material constant across all three is total mass burned. Geometry redistribu
 
 None of these requires a laboratory to catch. Each has a sensory or dimensional signature, and each signature is cheaper to check than a lab test.
 
-## One Stick, Read in Order
+## One stick, read in order
 
 **Direct answer:** A single stick can be examined in about ten minutes, and the sequence is fixed: look, weigh, flex, light, watch, smell at three points, then read the ash.
 
@@ -339,7 +339,7 @@ Smell three times: at the start, at the middle, at the end. Look for development
 
 Read the ash last. A coherent curl or a clean grey column is structural evidence; a scatter of fragments is not a defect in itself, but it does suggest a looser pack.
 
-## Where a Buyer's Reading Goes Wrong
+## Where a buyer's reading goes wrong
 
 **Direct answer:** Most bad judgments about incense come from four confounds — sample size, season, storage history, and batch drift — and each has a cheap correction.
 
@@ -353,7 +353,7 @@ Read the ash last. A coherent curl or a clean grey column is structural evidence
 
 Sort these four and the remaining signal is usually the one worth acting on: an actual change in materials or method.
 
-## The Vocabulary of a Bad Burn
+## The vocabulary of a bad burn
 
 **Direct answer:** Burn faults have names in the trade, and using them shortens every conversation about a defect.
 
@@ -367,7 +367,7 @@ Sort these four and the remaining signal is usually the one worth acting on: an 
 
 Naming the fault is half the diagnosis; the other half is knowing which operation produced it.
 
-## Misconceptions Worth Retiring
+## Misconceptions worth retiring
 
 1. **"It is just wood."** It is a formulated composite: aromatic particulate, structural fuel, water, sometimes a core.
 2. **"Binder means glue."** Traditional binder is wood flour and burns as part of the product.
@@ -376,7 +376,7 @@ Naming the fault is half the diagnosis; the other half is knowing which operatio
 5. **"A good sample means a good supplier."** A sample proves one batch existed. Only a verification process proves the next one will match.
 6. **"Stronger smell means more material."** It can mean more oil, which is the opposite conclusion.
 
-## The Author's Take
+## The author's take
 
 **Position:** The useful question is not "how is incense made" but "which of the four operations was compromised" — the only version of the question a finished stick can answer.
 
@@ -387,7 +387,7 @@ Naming the fault is half the diagnosis; the other half is knowing which operatio
 
 *Editorial view, not a verified specification.*
 
-## What the Trade Calls Things
+## What the trade calls things
 
 **Direct answer:** The same object travels under several names depending on the market it is sold into, and the names carry information about construction as well as language.
 
@@ -399,7 +399,7 @@ The trap is treating a regional term as a quality grade. Joss stick does not mea
 
 *Editorial mapping; regional usage varies and no ranking is implied.*
 
-## Reading a Supplier's Claim Sheet
+## Reading a supplier's claim sheet
 
 **Direct answer:** Claims are only as useful as the evidence behind them, and most claim sheets can be sorted into what is checkable, what is merely descriptive, and what is decoration.
 
@@ -413,7 +413,7 @@ The practical move is to convert tier two into tier one where you can. "Aged" be
 
 A supplier who answers those conversions precisely, including the parts where the answer is unflattering, is telling you something more useful than any claim on the sheet.
 
-## Workshop, Repacker, or Trading House
+## Workshop, repacker, or trading house
 
 **Direct answer:** Three kinds of supplier sell incense, they control different parts of the chain, and the questions worth asking depend on which one you are talking to.
 

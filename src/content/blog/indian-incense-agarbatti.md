@@ -32,7 +32,7 @@ author: "IncenseHub Editorial Team"
 - Indian sticks are voiced loud on purpose, for rooms with stone floors and moving air.
 - This page makes no health claim either way: burning solid material produces smoke and fine particles, which is a fact about combustion rather than a defect in a brand.
 
-## One Word, Several Objects
+## One word, several objects
 
 **Direct answer:** Three constructions share the agarbatti shelf, and each burns according to the skeleton beneath it.
 
@@ -46,7 +46,7 @@ A masala stick and a dipped stick can sit in identical boxes, carry the same pri
 
 A reed gives the burning front a fixed path, so the coal advances along a known line and the stick can stand in a holder or be carried during a lamp offering. A coreless mass has no such path; the coal works through thickness instead of length, which is the whole reason dhoop behaves differently.
 
-## Why Agar Is in the Name and Not in the Stick
+## Why agar is in the name and not in the stick
 
 **Direct answer:** The label honours a wood the stick probably does not contain, and that gap explains both the price ladder and most buyer disappointment.
 
@@ -89,7 +89,7 @@ That construction predicts nearly everything about the product:
 
 None of this makes a dipped stick dishonest. It is a different product with a different cost structure: quick to produce, cheap to ship, predictable to burn. Strong and steady does not mean high grade, and earthy and uneven does not mean weak. The useful question is whether the stick suits the job it was bought for.
 
-## Two Burn Profiles
+## Two burn profiles
 
 **Direct answer:** A paste body releases in stages; a film releases in one gesture. That single difference explains most of what buyers describe as depth or flatness.
 
@@ -97,7 +97,7 @@ Follow both cases. In the paste case, heat penetrates a porous solid and volatil
 
 The mechanism has a testable implication. If you sniff a stick at one-third of its burn and again at two-thirds, the paste product should sound different at each point while the film product should sound the same. That is a cheap experiment, and it settles the question without a label.
 
-## Field Checks Before Trusting a Label
+## Field checks before trusting a label
 
 **Direct answer:** No photograph certifies a grade, but a handful of physical checks separate the two routes more reliably than packaging copy does.
 
@@ -118,7 +118,7 @@ These are workshop and buyer checks, not laboratory assays. Hybrid builds exist 
 
 **For a buyer:** open one stick before committing to a box. A single stick burned to halfway tells you more than the front panel, and the unlit smell of a good masala stick is often faint and dusty — the lit smell is where the price gets justified.
 
-## Why It Is Built Loud
+## Why it is built loud
 
 **Direct answer:** Indian incense is composed for rooms with people, doorways and moving air, and the form was tuned to register in that setting.
 
@@ -136,7 +136,7 @@ The classic palette runs sandalwood as the sweet-woody spine, jasmine and rose a
 
 Read the last column before the third. Grading agarbatti on Japanese terms marks it down for the exact property it was built to deliver — a category error rather than a quality finding. The [Chinese versus Indian comparison](/blog/chinese-vs-indian-incense/) and the guide to [what Chinese incense is](/blog/what-is-chinese-incense/) show the same split from the other side of the map.
 
-## Ritual Setting, and What It Explains
+## Ritual setting, and what it explains
 
 **Direct answer:** The stick's job in *puja* and *aarti* explains its loudness, its smoke, and its cost relative to other schools.
 
@@ -146,7 +146,7 @@ Cost follows from the use. The stick has to be cheap enough to burn daily and by
 
 **Cultural note:** the smoke is often understood as rising toward the deity, and the act of offering is the point rather than the fragrance as an aesthetic object. That is a traditional belief within the practice; this page describes it and makes no spiritual claim about it.
 
-## Choosing Between the Routes
+## Choosing between the routes
 
 **Direct answer:** Choose by job rather than by prestige — daily volume, ceremonial centrepiece and scent exploration want different sticks.
 
@@ -161,7 +161,7 @@ Cost follows from the use. The stick has to be cheap enough to burn daily and by
 
 **Editorial judgment:** first-time buyers tend to overpay for the wrong object — a decorated dipped stick priced like a masala — and underpay for the plain masala that would show them what the tradition can do. Spending a little more on one honest masala pack teaches more than a shelf of gift boxes.
 
-## Where the Grade Story Breaks Down
+## Where the grade story breaks down
 
 **Direct answer:** Masala versus dipped is the most useful single distinction in the category, and it is not a complete quality system.
 
@@ -186,7 +186,7 @@ Cost follows from the use. The stick has to be cheap enough to burn daily and by
 
 Two practical notes. State the method in the purchase document before the numbers, because the numbers follow from it. And when the price quoted is masala-level while the sample behaves like a film, ask which product will actually ship — the question is cheap and the answer is informative.
 
-## Smoke, Air, and the Honest Limits
+## Smoke, air, and the honest limits
 
 **Direct answer:** Every stick on this page produces smoke and fine particulate when it burns, and managing that matters more than the grade debate.
 
@@ -196,7 +196,7 @@ Practical limits: ventilate the room, since an open window or a running extracto
 
 "Low smoke" describes a formulation goal, not a safety rating. A thin coreless stick emits less than a thick masala stick, but less is not none.
 
-## Storage, and Why the Box Matters
+## Storage, and why the box matters
 
 **Direct answer:** These are dried aromatic solids, and they keep taking on the room around them long after the pack is opened.
 

@@ -20,7 +20,7 @@ A pyramid puts a wide apron of paste under the glow, so it spends itself faster 
 
 ---
 
-## Geometry Does the Work, Not the Recipe
+## Geometry does the work, not the recipe
 
 **Direct answer:** The paste can be identical. What changes is how much of it meets the ember at once: a rod offers a narrow cross-section, a cone a wide one.
 
@@ -32,7 +32,7 @@ One caution, because "same dough" is easy to over-read. **Shared recipe, not sha
 
 ---
 
-## Why the Cone Accelerates Toward Its Tip
+## Why the cone accelerates toward its tip
 
 **Direct answer:** A cone is the one format whose burning face changes shape mid-burn. It tapers as it climbs, so the ember's contact area shrinks, less paste remains to absorb heat, and the last third can seem to vanish in a rush.
 
@@ -85,7 +85,7 @@ The matrix exposes a quiet truth: the rod is the generalist, the cone the specia
 
 ---
 
-## When Each Fits
+## When each fits
 
 **Direct answer:** Take a rod for anything timed and unhurried — meditation, desk work, scent that should simply persist — and a cone for a brief burst or a visual flourish.
 
@@ -107,7 +107,7 @@ So the deal involves two objects, and the denser output asks more of the room th
 
 ---
 
-## Reading a Cone Before You Light It
+## Reading a cone before you light it
 
 **Direct answer:** Two visible checks — an even base and an intact, centred point — predict most of what a cone will do before a match is struck.
 
@@ -141,7 +141,7 @@ A rod that varies in thickness burns unevenly and may gutter; a cone with a holl
 
 ---
 
-## Four Misreads, Corrected
+## Four misreads, corrected
 
 **Direct answer:** Most format mistakes are not taste mistakes. Four misreads recur, and each one treats a delivery variable as a quality variable.
 
@@ -156,7 +156,7 @@ The root is shared: speed, tradition, appearance and density are all delivery va
 
 ---
 
-## Thickness and Density Are Dials, Not Grades
+## Thickness and density are dials, not grades
 
 **Direct answer:** A thick stick is not a better stick. Thickness changes burn rate and smoke output; the recipe changes the scent, and the two decisions should be made separately.
 
@@ -166,7 +166,7 @@ Set thickness from the space and the sitting: slender in a small shut room, stou
 
 ---
 
-## The Coreless Question, With a Boundary
+## The coreless question, with a boundary
 
 **Direct answer:** Coreless rods are often sold as cleaner, and the claim holds for smoke — but not for burn reliability. A bamboo core stabilizes a long stick, and that is the trade.
 
@@ -186,7 +186,7 @@ A rod snuffed at the halfway mark gives a different second half. A cone, short b
 
 ---
 
-## The Ash and the Ember as a Readout
+## The ash and the ember as a readout
 
 **Direct answer:** Falling ash is a live report on the paste. A tidy, self-supporting curl signals a well-bound mix; crumbly ash signals uneven mixing or too little binder.
 
@@ -194,7 +194,7 @@ The chain runs: a well-bound paste holds its ash in a long curl → the ash clin
 
 ---
 
-## What the Binder Does to Sound and Burn
+## What the binder does to sound and burn
 
 **Direct answer:** The snap and crackle some sticks make comes from the binder, not the aromatic. It is the combustible glue that holds the paste together, and cones rely on the same family of materials.
 
@@ -235,7 +235,7 @@ The table is a field guide, not a ranking; each school optimizes for its own cer
 
 ---
 
-## How the Two Shapes Dry
+## How the two shapes dry
 
 **Direct answer:** Rods and cones dry on different schedules because they hold water differently, and that difference is why they fail in different ways before they ever burn.
 
@@ -245,7 +245,7 @@ This is the drying mirror of the burn difference: the geometry that makes a cone
 
 ---
 
-## A Session Table
+## A session table
 
 **Direct answer:** Start from the session rather than the product. Its length and intensity point at a format almost by themselves.
 
@@ -261,7 +261,7 @@ The inversion is the point: describe the sitting honestly and the shape follows.
 
 ---
 
-## A Room Table
+## A room table
 
 **Direct answer:** The same stick and cone behave differently depending on the room, and the room is the variable most buyers leave out of the decision.
 
@@ -276,7 +276,7 @@ The product is half the equation and the room is the other half. A cone that is 
 
 ---
 
-## Scent Vocabulary for Comparing the Two
+## Scent vocabulary for comparing the two
 
 **Direct answer:** Describing a burn accurately takes a small shared vocabulary, and the same words mean the same thing for both shapes, which is what makes comparison possible without ranking.
 

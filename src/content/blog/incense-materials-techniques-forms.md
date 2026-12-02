@@ -30,7 +30,7 @@ The counts are 15 materials, 12 techniques, and 12 forms, served as JSON from `d
 
 ---
 
-## Three Questions That Separate One Craft
+## Three questions that separate one craft
 
 **Direct answer:** A single flat list of incense words mixes three different kinds of answer, and separating them is what makes the vocabulary usable.
 
@@ -76,7 +76,7 @@ The stick family alone carries a real split. A coreless rod is paste throughout 
 
 Cakes, plaques, low-smoke, and smokeless carry "details unverified" markers that mirror the datasets' own flags. That is a documentation gap, not a verdict — the terms are indexed because a reader will meet them, and the flag invites independent checking. For the shape decision, see [which incense format](/blog/which-incense-format/); the stick-versus-cone trade-off is in [incense stick vs cone](/blog/incense-stick-vs-cone/).
 
-## One Stick, End to End
+## One stick, end to end
 
 **Direct answer:** Trace a natural sandalwood stick from log to shelf and the three layers appear in order, which is the clearest evidence that they describe one process rather than three topics.
 
@@ -86,7 +86,7 @@ That trace doubles as a checklist. "Is this a natural stick" decomposes into thr
 
 The classical case follows the same three slots: cypress seed for 柏子香 is the substance, honey-binding and shaping are the methods, and the finished pellet is the shape. Background sits on the [cypress seed entity](/ingredients/cypress-seed/) and in the [baizi recipe](/blog/baizi-incense-recipe/). One trace is enough to learn the template.
 
-## Placing a Word in the Right Slot
+## Placing a word in the right slot
 
 **Direct answer:** When a word's layer is ambiguous, run it through three yes/no slots; most terms land in exactly one, and the slot tells you which question the word answers.
 
@@ -103,7 +103,7 @@ The lesson is directional. "Sandalwood powder" is not a contradiction — it is 
 
 The table also catches a common category error: reading a process word as if it were a product. 隔火焚香 is not a kind of incense you can buy in a box; it is a way of warming something you already have. Likewise 合香 is not an ingredient but an arrangement. Once the slot is clear, the shopping question changes from "which one is this" to "which layer am I still missing".
 
-## Binder Logic, Natural and Otherwise
+## Binder logic, natural and otherwise
 
 **Direct answer:** The binder is the fastest natural-versus-synthetic signal in the taxonomy, because it sits at the join between the material layer and the technique layer.
 
@@ -119,7 +119,7 @@ The mechanism is causal, not cosmetic. A plant binder burns alongside real wood 
 
 One boundary is worth stating plainly. A plant binder does not certify the grade of the wood it carries. Makko on an ingredient list tells you how the stick was built, not that the sandalwood is old, well sourced, or even the species named. That distinction matters whenever a seller uses "natural binder" as a proxy for quality — the binder answers a construction question, and the wood answers a different one. *Editorial view, not a verified fact.*
 
-## Reading a Burn Before You Light It
+## Reading a burn before you light it
 
 **Direct answer:** Each layer carries a physical consequence that the next one inherits, so the taxonomy forecasts behaviour rather than merely naming it.
 
@@ -131,7 +131,7 @@ The first bullet explains a common disappointment. A reader who loves sandalwood
 
 That is why a broken link in a product description is diagnostic. A missing technique often hides a synthetic base, and a form that contradicts the description often signals a material substitution upstream. Read a product as a chain and the omissions show up as gaps in the chain rather than as vague suspicion.
 
-## The Edge of What a List Can Say
+## The edge of what a list can say
 
 **Direct answer:** The lists say what a thing is, how it was worked, and what shape it takes; they do not say whether the material is good, the work careful, or the result pleasant to burn.
 
@@ -141,7 +141,7 @@ There is a third gap that matters more to collectors than to shoppers: the recor
 
 My view: use the three layers as a grammar for sharper questions, not as a set of answers. A description that fills all three slots is legible; one that refuses all three is a warning in itself. *Editorial view, not a verified fact.*
 
-## Chinese Labels as Layer Clues
+## Chinese labels as layer clues
 
 **Direct answer:** Chinese incense vocabulary clusters by layer, and the characters in a compound usually tell you which slot you are looking at before you know the individual word.
 
@@ -149,13 +149,13 @@ Form words share 香: 线香 (stick), 盘香 (coil), 塔香 (cone). Material wor
 
 This is a reading aid, not a translation key. Characters combine and shift between contexts, and a term you cannot parse is a term to check rather than guess at. The value of the layer markers is that they let you place an unfamiliar word in the system — is this a thing, a method, or a shape — even when the dictionary is silent. *Editorial note, not a linguistic authority.*
 
-## The Open Data Behind the Lists
+## The open data behind the lists
 
 **Direct answer:** All three taxonomies ship as machine-readable JSON — materials, techniques, forms — served from `data.incensehub.org`, with a static mirror under the main site.
 
 Counts live in three files: fifteen materials, twelve techniques, twelve forms. Each is typed as a Schema.org Dataset and DefinedTerm record, hosted at `data.incensehub.org/datasets/` and mirrored on the main site, so a raw entry can be pulled and checked rather than taken on trust. The knowledge map indexes the full eight-dataset set. Filenames and addresses sit under Sources. A record is built from a stable `termCode`, a `name`, a Chinese `alternateName`, a definition, and typed `additionalProperty` entries for Type, Source, Processing, and Burning behaviour. All three files carry CC BY-SA 4.0. The [knowledge map](/blog/incensehub-knowledge-map/) indexes the other five datasets in the set.
 
-## A Blender Works the Layers in Reverse
+## A blender works the layers in reverse
 
 **Direct answer:** A reader moves from material toward form; a blender starts with the shape the product must take and works back through technique to the materials that can survive it.
 
@@ -175,7 +175,7 @@ A shopper searching for "which incense format" and a reader browsing the forms t
 
 The practical value of settling the word is small but real: it stops a reader from treating "format" as a separate category with separate rules. One fewer false distinction is one fewer place to get lost. *Editorial note.*
 
-## What a Glossary Cannot Do
+## What a glossary cannot do
 
 **Direct answer:** A glossary defines a word in isolation; the taxonomy places it, and placement is what lets a reader reason about an unfamiliar product.
 

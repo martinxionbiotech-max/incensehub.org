@@ -29,7 +29,7 @@ A mill turns one block into many small bodies, and every fresh face lets scent l
 - Grains are audited with measurements; pieces are audited with the eye and the nose before heat is applied.
 - Milling erases the surface evidence that identifies a wood, which is why substitution is easier in grains and why a trial batch matters.
 
-## Two Ways to Buy the Same Tree
+## Two ways to buy the same tree
 
 **Direct answer:** Aromatic wood reaches a buyer by two routes — through a mill or through a saw — and the route determines what the buyer can check, how the material behaves, and what it costs to be wrong.
 
@@ -51,7 +51,7 @@ The lesson is not that one channel is cleaner. It is that the two channels selec
 
 When the same log contains both good and poor material, the cutting channel tends to skim the good part and the milling channel absorbs the rest. That is a structural fact of the trade, and it explains why a very cheap bag of grains and a very cheap bag of pieces are not equivalent risks. The grains hide more, so the discount has to be larger to be honest.
 
-## What Changes When a Block Becomes Grains
+## What changes when a block becomes grains
 
 **Direct answer:** Milling converts one object into thousands, and the conversion changes how fast scent leaves, how evenly a batch behaves, and how much of the material's identity survives.
 
@@ -63,7 +63,7 @@ Follow the third chain, which explains the failure mode. Fine particles pack clo
 
 None of this is visible in a photograph. It is visible in a specification and in a trial batch, which is why milled stock is a paperwork product as much as a sensory one.
 
-## The Milling Chain, Stage by Stage
+## The milling chain, stage by stage
 
 **Direct answer:** Milling is not a single act but a sequence — clean, dry, grind, screen, blend, store — and every stage changes the material in a way the buyer eventually smells.
 
@@ -81,7 +81,7 @@ None of this is visible in a photograph. It is visible in a specification and in
 
 Read the sequence as a chain: cleaning removes what should not burn → drying fixes the water band → grinding sets the particle spread → screening separates the bands → blending averages the lots → storage starts the oxidation clock. Each stage is a decision, and the buyer inherits all of them in a single scoop.
 
-## What a Whole Piece Preserves
+## What a whole piece preserves
 
 **Direct answer:** Cutting keeps the architecture of the wood intact, and that architecture is what produces a sequence of notes rather than a single impression.
 
@@ -91,7 +91,7 @@ The piece also preserves evidence. Resin distribution follows the grain; sapwood
 
 There is a cost to the buyer in the other direction. A whole piece may be uneven — rich at one end, poor at the other — and the buyer carries that variance. Milled stock averages it out. For a production line, averaging is a feature. For someone tasting a single tree, averaging is the loss of the very thing they wanted to taste.
 
-## The Buying Decision, in Order
+## The buying decision, in order
 
 **Direct answer:** Decide what you are doing before you decide what to buy; the form follows from the task, and the task is usually one of four.
 
@@ -106,7 +106,7 @@ The order matters. Buyers often start with price, then discover the form does no
 
 There is a legitimate middle: buy cut stock and mill it yourself, in small batches, when you want freshness and control. That route trades convenience for a closer relationship with the material, and it is covered below.
 
-## Auditing Milled Stock
+## Auditing milled stock
 
 **Direct answer:** Milled stock is checked by specification and by trial, because the material no longer carries visible proof; the audit is a sequence of questions and one small batch.
 
@@ -118,7 +118,7 @@ Finally, run a pilot batch at the ratio you actually use. Note how much water th
 
 Keep a retained sample of every lot you accept. It is the only way to prove, six months later, that the delivery changed. If you form sticks, the [makko binder guide](/blog/makko-natural-binders/) explains how binder choice meets the particle range.
 
-## Auditing Cut Stock
+## Auditing cut stock
 
 **Direct answer:** Cut stock is checked with the eyes first and heat second; the surface carries evidence that the mill destroys.
 
@@ -128,7 +128,7 @@ Then look at the wood. Resin shows as darker, denser bands following the grain, 
 
 Heat is the final check. Warm a sliver rather than a chunk, note how long the first scent takes, what it does at its peak, and what remains after the piece cools. A fast arrival and quick fade suggests a thin, surface-rich piece. A slow arrival with a long tail suggests density. Neither is automatically better; they suit different lengths of sitting.
 
-## A Grading Heuristic for Pieces
+## A grading heuristic for pieces
 
 **Direct answer:** A three-band reading — resin-rich, mixed, sapwood-heavy — is a faster first filter than a single glance at colour, and it is a working heuristic rather than an industry standard.
 
@@ -162,7 +162,7 @@ For pieces, moisture is mostly a storage question. A damp piece can grow mould i
 
 There is a sensory angle too. Water suppresses the perception of aroma, so a damp sample can read weaker than the same material after a day in a dry room. Judging a supplier on a sample that arrived in the rain is a mistake that has cost buyers good material.
 
-## What Goes Wrong, and What It Implies
+## What goes wrong, and what it implies
 
 **Direct answer:** Each form fails in its own way, and the symptom usually points to a cause that is cheaper to fix than to replace.
 
@@ -177,7 +177,7 @@ There is a sensory angle too. Water suppresses the perception of aroma, so a dam
 
 Read the table as an order of checks, not a menu. Change one variable at a time. Add ash and swap the piece in the same session and you will learn nothing about either.
 
-## Two Tests You Can Run Today
+## Two tests you can run today
 
 **Direct answer:** A break test and a warm test will tell you more about a piece than any label, and both cost nothing but a few minutes.
 
@@ -191,7 +191,7 @@ The paired test: warm two pieces side by side, one you know and one you are judg
 
 For milled stock, the equivalent is a spoon test. Warm a small, thin layer in a dish, smell at thirty seconds and again at two minutes, and note whether the note turns acrid. A grain that scorches at low heat is telling you about its milling history or its purity, not about the species.
 
-## A Procurement Checklist
+## A procurement checklist
 
 **Direct answer:** A short written checklist turns a vague purchase into a comparable one, and it works for either form.
 
@@ -207,7 +207,7 @@ For milled stock, the equivalent is a spoon test. Warm a small, thin layer in a 
 
 The checklist is deliberately boring. Its value is that it makes two offers comparable on the same axes, so the decision stops being a choice between adjectives. Price enters last, after the specification is on the table, because a price without a specification is not a number you can compare.
 
-## Packaging, Transit and What Arrives
+## Packaging, transit and what arrives
 
 **Direct answer:** The bag that reaches you is the end of a journey, and the form determines what the journey does to the material before you open it.
 
@@ -219,7 +219,7 @@ Moisture is the third variable. A sealed barrier bag protects against a humid wa
 
 There is a commercial consequence. Grains that compact and pieces that abrade both lose value in transit, and the loss is uneven across the bag. A buyer who samples only the top of a sack is sampling the part that travelled best.
 
-## What the Form Does to the Air
+## What the form does to the air
 
 **Direct answer:** Burning and smouldering both put material into the air, and the form changes how much and how fast — but no form makes indoor smoke a neutral presence.
 
@@ -227,7 +227,7 @@ A lit stick is a small combustion source: material oxidises, and fine particles 
 
 For the indoor-air side, the [EPA](https://www.epa.gov/indoor-air-quality-iaq) and the [American Lung Association](https://www.lung.org/clean-air/indoor-air/indoor-air-pollutants) are the starting points. The practical rules are short: ventilate, keep sessions finite, use a heat-safe base, and never leave a live ember unattended. The form decides how the scent arrives; it does not decide whether the air is safe.
 
-## When to Mill Your Own
+## When to mill your own
 
 **Direct answer:** Milling at home makes sense when freshness and grading matter more than time, and it introduces two problems a factory manages for you: heat from the grinder and a much faster oxidation clock.
 
@@ -239,7 +239,7 @@ Small batches matter more than any other habit. Grinding multiplies surface → 
 
 The economics are worth stating plainly. Home milling costs time and loses a little material to dust and retention. It buys freshness, control over the screen, and the ability to test a piece before committing it to powder. For a small maker, that trade is often worth it. For someone producing at volume, it is a distraction from the line.
 
-## Ten Technical Words, Translated
+## Ten technical words, translated
 
 **Direct answer:** Specification sheets use a small vocabulary that sounds forbidding and is not; knowing it lets you read a supplier's document without guessing.
 
@@ -247,7 +247,7 @@ The economics are worth stating plainly. Home milling costs time and loses a lit
 
 None of these words is a grade. They describe behaviour, and behaviour is what you can test. A supplier who uses them precisely is easier to audit than one who uses adjectives, because each term points to something measurable.
 
-## The Trade's Vocabulary
+## The trade's vocabulary
 
 **Direct answer:** Much of the confusion is lexical, because the trade uses separate words for the material, the product and the method, and English collapses them.
 
@@ -260,7 +260,7 @@ None of these words is a grade. They describe behaviour, and behaviour is what y
 
 English adds ambiguity of its own. "Powder" can mean raw milled wood or a finished loose blend that already contains binder and fragrance. "Chips" can mean sandalwood offcuts, agarwood nuggets, or the dust at the bottom of a bag. When the difference matters, ask for the species and the size band rather than the category word.
 
-## What a Retail Label Can and Cannot Tell You
+## What a retail label can and cannot tell you
 
 **Direct answer:** A retail label is a starting filter, not a specification: it usually names the category and the weight, and almost never names the things that decide how the product behaves.
 
@@ -270,7 +270,7 @@ Certain phrases deserve a second look. "Natural" describes a source, not a purit
 
 The chain runs like this: vague label → no comparable attributes → price becomes the only visible difference → the cheapest offer wins → suppliers who invest in grading lose the sale. That is how a category drifts away from specification and toward adjectives. The buyer's counter-move is simple and slightly awkward: ask for the technical sheet behind the label, and treat a refusal as data.
 
-## The Cost of a Session, Not a Gram
+## The cost of a session, not a gram
 
 **Direct answer:** Price per gram flatters the wrong form; the useful unit is the session, because a small resin-rich piece and a scoop of grains do not deliver the same number of sittings.
 
@@ -282,7 +282,7 @@ This does not mean expensive material always wins. A costly piece that is mostly
 
 There is a practical boundary: session counting only works if you control the heat. A piece scorched on a hot plate is consumed as surely as a stick. The form sets the potential; the method decides whether you realise it.
 
-## An Author's Position
+## An author's position
 
 **Position:** The question is not which form is better but which form lets you check the claim you are paying for, and the answer changes with the buyer's position.
 

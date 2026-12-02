@@ -34,7 +34,7 @@ The dose table on this page is a practice-based starting point, not a measured s
 
 ---
 
-## What Changes When the Room Shrinks
+## What changes when the room shrinks
 
 **Direct answer:** A smaller room holds less air, so the same burn produces a higher concentration of scent and smoke, and the correction is to cut the dose and the duration rather than the ritual.
 
@@ -48,7 +48,7 @@ The arithmetic is blunt: concentration is particles divided by air. Shrink the d
 
 ---
 
-## Formats Ranked by Smoke Cost
+## Formats ranked by smoke cost
 
 **Direct answer:** Rank the options by smoke released per minute and by how long they run. The electric heater wins on both counts, thin coreless sticks come next, and thick sticks and coils sit at the bottom.
 
@@ -77,7 +77,7 @@ The same total load arrives from a low rate over a long time as from a high rate
 
 ---
 
-## Burn Length and Dose
+## Burn length and dose
 
 **Direct answer:** Shorter burns suit smaller rooms, and the dose that scents a studio will swamp a closet, so scale both the material and the minutes to the air you have.
 
@@ -125,7 +125,7 @@ Doors decide as much as windows. A door open to a larger hall drains a small roo
 
 ---
 
-## Particles That Outlast the Flame
+## Particles that outlast the flame
 
 **Direct answer:** Incense smoke is a mixture of sizes, and the fine fraction stays airborne long after the visible plume is gone, which is why a small room can still feel smoky when nothing appears to be burning.
 
@@ -137,7 +137,7 @@ So "the stick is out" is not "the air is clear." The practical consequence: air 
 
 ---
 
-## Your Nose Adapts Before the Room Does
+## Your nose adapts before the room does
 
 **Direct answer:** The person burning the incense is usually the worst judge of how strong it has become, because repeated exposure dulls the receptors within minutes — a newcomer reads the room more accurately than you do.
 
@@ -147,7 +147,7 @@ The fix is a reset, not a stronger stick. Step into another room for a minute, t
 
 ---
 
-## Geometry, Humidity, and Temperature
+## Geometry, humidity, and temperature
 
 **Direct answer:** Floor area is a poor proxy for air volume — ceiling height and opening placement change how smoke pools — and warmth and humidity change how long the plume hangs.
 
@@ -169,7 +169,7 @@ The same confusion shows up in the air itself. A pleasant note is not evidence o
 
 ---
 
-## Choosing by Activity, Not Just by Floor Area
+## Choosing by activity, not just by floor area
 
 **Direct answer:** The same small room wants different formats for work, sleep, and a quick refresh, because each activity is willing to pay a different cost in smoke, time, or ritual.
 
@@ -184,7 +184,7 @@ Room size sets the budget; the activity sets the priority. A sleeper wants the l
 
 ---
 
-## What People Get Wrong
+## What people get wrong
 
 **Direct answer:** Three habits cause most of the trouble: using the living-room stick everywhere, trusting a pleasant smell as proof of clean air, and burning continuously in a space too small to absorb it.
 

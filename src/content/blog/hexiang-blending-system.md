@@ -32,7 +32,7 @@ author: "IncenseHub Editorial Team"
 
 Two rules follow. A material is picked for its job inside the arrangement, not for how it smells alone. And the arrangement is judged on whether the four jobs are filled, a different test from whether the ingredients are precious.
 
-## What the Word Commits You To
+## What the word commits you to
 
 **Direct answer:** 合香 names a method, not a smell. Two formulas can share no materials at all and still belong to the same craft, because what they hold in common is the way the parts get chosen.
 
@@ -42,7 +42,7 @@ That shift is why the classical manuals read as cookbooks. The 香谱 collection
 
 English incense writing has a vocabulary problem here. The market sorts products by material name, one word to one smell — sandalwood, lavender, patchouli — which quietly assumes the material is the unit of meaning. 合香 breaks the assumption. A reader trained on single-note names has no slot for "sandalwood is the minister," so the compound collapses into "sandalwood incense" and the structure vanishes in translation. The practical cost is a buyer who sorts a compound by its most expensive ingredient — the one thing the old makers never did. Cost and rank run on different axes, and this page keeps returning to that disagreement.
 
-## Four Jobs and the Question Each One Answers
+## Four jobs and the question each one answers
 
 **Direct answer:** Read a formula one role at a time, and each role reduces to a question. Chief: what carries it? Minister: what holds its edges? Assistant: what names it? Guide: what makes it burnable and keeps it stable?
 
@@ -57,7 +57,7 @@ The four roles form a hierarchy, yet it is not a ranking of quality. The ministe
 
 The guide deserves a second look, because beginners skip it. A guide can be honey binding powder into pills, musk fixing volatile material, or 甲香, the sea-snail operculum used as a fixative. It can also be nothing weighable: a steaming step, a rest, a coat of dried flowers on a pill. That last case is the useful shock — a role need not be an ingredient.
 
-## The Doses Do the Sorting
+## The doses do the sorting
 
 **Direct answer:** Roles are not labels pasted on after the fact. They fall out of proportion, which means a formula can be read as a weight ladder before it is read as a story.
 
@@ -67,7 +67,7 @@ The doses do the sorting; the names only record it. Two formulas with the same f
 
 It also settles whether the chief must be the costly material. It does not, and the assumption damages how compounds get judged. Rank is a statement about proportion and function; price is a statement about scarcity and trade. A precious resin can be a trace minister and a humble wood can carry the compound. Confuse the axes and the buyer pays for the label while the nose gets a formula nobody built that way.
 
-## What the Guide Does to a Burn
+## What the guide does to a burn
 
 **Direct answer:** The guide decides whether the compound survives contact with heat. A binder sets the physical shape, a fixative slows the escape of the volatile fraction, and a process step changes the material before a flame is ever involved.
 
@@ -79,7 +79,7 @@ Fixatives work differently. Musk, 甲香 and amber sit in the guide position bec
 
 Process steps are the third kind of guide, and the hardest to see. Steaming, coating and the long rest written as 久窨 add no material; they change its condition. A rest lets moisture equilibrate through the mass, so a hygroscopic powder behaves the same on the day it is extruded and the day it is lit. What else may happen inside the jar is a question this page leaves open.
 
-## Three Formulas, Opened Up
+## Three formulas, opened up
 
 **Direct answer:** Three worked examples — one classical, one Song-attributed, one modern — show the same four jobs filled by different materials, and show that the assistant, not the chief, is the line that supplies the name.
 
@@ -101,7 +101,7 @@ Read the structure, not the gram count, and treat the examples below as cultural
 
 **The assistant can be split.** In the third formula frankincense opens the scent while amber settles it — two halves of one job pulling in opposite directions. A role is a function, not a headcount.
 
-## Units Before Numbers
+## Units before numbers
 
 **Direct answer:** The unit words carry more information than the digits. They tell you whether a material was weighed, counted, or never put on the scale at all.
 
@@ -111,7 +111,7 @@ Chain that forward and the unit becomes a sorting signal: the unit word is read 
 
 The gram question is where modern readers get stuck. The 两 drifted across dynasties — roughly 30–40 g in the later ones, with about 37 g usually cited for the Song–Ming period — so the figure is a convention, not a certificate. What crosses intact is the relationship: one 两 of agarwood against one 钱 of sandalwood is a 10:1 ratio, and that ratio is the recipe's meaning. The ink is not the message; the proportion is the argument.
 
-## Reading a Formula You Cannot Translate
+## Reading a formula you cannot translate
 
 **Direct answer:** The language is not the barrier it looks like. Four moves get most of the way: find the largest number, find the smallest distinctive line, find anything that is a step rather than a material, and compare a second surviving version.
 
@@ -121,7 +121,7 @@ The fourth move separates reading from guessing. Classical formulas survive in s
 
 One caution about names. Old texts use literary and trade terms that do not map cleanly onto a supplier's list; a word that meant one grade in one century can mean another later, or a different material. A reader who finds nothing under a name has not necessarily mistranslated it. Naming instability is a feature of this material culture, not a failure of the dictionary.
 
-## Component Family to Likely Role
+## Component family to likely role
 
 **Direct answer:** Component families map onto roles in a repeating pattern: woods lead, resins round, bright things name, binders hold. The pattern is a heuristic and it earns its keep because it fails in instructive ways.
 
@@ -137,7 +137,7 @@ The heuristic cuts both ways. Given a role to fill, you can guess the shelf: a c
 
 Where it fails, it fails informatively. A resin can lead a resin-led compound, since frankincense and myrrh will carry a scent if the maker wants them to. A flower can be dosed as an assistant and still be the only thing anyone remembers. The pattern describes the common case, not a law, and a formula that breaks it is usually making a point.
 
-## The Inventory a Formula Draws From
+## The inventory a formula draws from
 
 **Direct answer:** The materials fall into six families, and the family predicts the job far more reliably than the individual scent does. Function comes before fragrance when a line is chosen.
 
@@ -171,7 +171,7 @@ Where it fails, it fails informatively. A resin can lead a resin-led compound, s
 
 Read the far-right column and the pattern appears: the deep, slow materials sit at the top of the ladder, the bright and volatile ones supply identity, and the sticky or inert ones hold the shape. A maker shopping for a formula is really shopping for four behaviours, not four smells; the [ingredients glossary](/blog/incense-ingredients-glossary/) covers the same shelf material by material.
 
-## Where the Scheme Came From, and Where It Stops
+## Where the scheme came from, and where it stops
 
 **Direct answer:** 君臣佐使 is not an incense invention. It came from herbal compounding, and incense borrowed the organising logic while keeping a different purpose.
 
@@ -189,7 +189,7 @@ Single-material practice centres on grading and on heat. A chip of agarwood is j
 
 The two poles are also two questions, and confusing them is the most common misread in the whole subject. 单方 asks: how good is this material? 复方 asks: how well is this compound built? A reader who only owns the first question will judge a compound by its most expensive line and miss everything the compound is doing. Learning to ask the second question is the actual work of this page.
 
-## Adjusting a Formula Without Breaking It
+## Adjusting a formula without breaking it
 
 **Direct answer:** Change one line at a time, and change it in the direction the role allows. Raising the chief thickens the base; raising the assistant renames the compound; changing the guide alters how it burns, not what it smells like.
 
@@ -219,7 +219,7 @@ Keep the ledger in ratios rather than grams. A ledger entry that says "chief 10,
 
 The test is not whether the label is poetic. A short list that names a wood, a resin, and a binder, and says which is which, tells a reader more than a paragraph of atmosphere. The word 合香 describes a method, and a method leaves traces a buyer can check. A product that keeps the word and drops the traces is using the vocabulary of composition to sell a single note.
 
-## Six Ways Readers Misread a Formula
+## Six ways readers misread a formula
 
 **Direct answer:** The four roles attract four specific mistakes, and two more come from the numbers. A table is the fastest way to unlearn them.
 
@@ -234,7 +234,7 @@ The test is not whether the label is poetic. A short list that names a wood, a r
 
 Two of those mistakes come from reading a composition as a collection, which rewards adding more and paying more. A composition rewards neither. The title mistake is the expensive one: a compound called "plum blossom" takes its name from the bright assistant while a plain wood does the carrying, so weighing the plum heavy produces a different design that keeps the name and loses the structure.
 
-## Checks Before You Buy a Compound
+## Checks before you buy a compound
 
 **Direct answer:** Six questions separate a formula from a fragrance with a story attached, and none of them requires expertise.
 
@@ -249,7 +249,7 @@ Two of those mistakes come from reading a composition as a collection, which rew
 
 The pattern in the middle column is disclosure. A seller who has built a compound knows what carries it, because the carrying material is the expensive decision; a seller who has bought a scented base and packaged it does not, and the language slides toward atmosphere. The three questions that matter most — carrier, signature, binder — are also the three the four roles already asked, which is the practical payoff of learning the scheme: it turns into a shopping script without anyone having to mention 君臣佐使 at the counter.
 
-## Why Two Readers Disagree About the Same Recipe
+## Why two readers disagree about the same recipe
 
 **Direct answer:** The recipe is stable; the reading is not. Units, editions, material names, and sensory vocabulary all introduce variation, and knowing which one is causing a disagreement usually settles it.
 
@@ -261,7 +261,7 @@ Material names drift as well. A term that meant one grade of wood in one century
 
 Sensory vocabulary is the least tractable source. "Cool", "sweet", "deep", "bright" are comparatives, not measurements; two noses trained on different material will rank one compound differently along those axes. Such disputes yield to side-by-side tasting against a shared reference, never to argument.
 
-## What the Four Questions Cannot Tell You
+## What the four questions cannot tell you
 
 **Direct answer:** The scheme reads architecture, and architecture is not quality. A well-built arrangement of mediocre material still smells of mediocre material, and no amount of role-reading will change that.
 
@@ -275,7 +275,7 @@ The third is air. A formula tells you nothing about how much particulate it thro
 
 The fourth is effect. The four questions sort a composition. They do not predict what it does to a body, and this page has no interest in pretending otherwise. That is the boundary, and it holds in both directions: a compound being well organised does not make it therapeutic, and a compound being therapeutic is not what the roles were for.
 
-## Storage, Rest, and the Limits of Ageing
+## Storage, rest, and the limits of ageing
 
 **Direct answer:** The rest written into old recipes is a real instruction with a modest, practical effect, and the claims made for long ageing are mostly tradition rather than measurement.
 
@@ -287,7 +287,7 @@ What storage actually asks of you is unglamorous. Keep the batch in a sealed jar
 
 The test is worth running once. Split one batch into two small portions, burn one now and one after a few weeks, and compare them side by side rather than from memory. Whatever the tradition says about patience, that comparison is the only evidence you will have about your own material, in your own room, at your own humidity.
 
-## A First Attempt Worth Making
+## A first attempt worth making
 
 **Direct answer:** Start with three materials and one variable. The first blend is a lesson in adjusting one thing at a time, and a large first project teaches nothing except how to hide mistakes.
 
