@@ -15,14 +15,14 @@ author: "IncenseHub Editorial Team"
 
 ## Key facts
 
-- Incense has no fixed expiry date; decline follows conditions, not a calendar — and water is the cruelest enemy because it blocks ignition rather than rotting the material.
+- Incense has no fixed expiry date; decline follows conditions, not a calendar, and water is the cruelest enemy because it blocks ignition rather than rotting the material.
 - Sealing does two jobs (keeps moisture and odours out, keeps the contents from children and pets) and a plain container in a good location beats an expensive one in a bad one.
 
 ---
 
 ## The Four Forces, and the Single Countermove
 
-**Direct answer:** Damp, warmth, light, and stray odours attack different properties of the material, and one response answers all four — a shut container in a cool, shaded spot.
+**Direct answer:** Damp, warmth, light, and stray odours attack different properties of the material, and one response answers all four: a shut container in a cool, shaded spot.
 
 | Force | What it does to the incense |
 |---|---|
@@ -37,7 +37,7 @@ The four breakdowns feel unrelated but share one origin: an unsealed environment
 
 ## Why Dampness Is the Cruelest Force
 
-**Direct answer:** Damp ruins incense by blocking ignition, not by rotting it — trapped water has to boil away before the fuel can burn, so a wet stick smoulders feebly or never lights.
+**Direct answer:** Damp ruins incense by blocking ignition, not by rotting it: trapped water has to boil away before the fuel can burn, so a wet stick smoulders feebly or never lights.
 
 Run the chain: water seeps into the material → it must turn to vapour before the dough reaches combustion temperature → the flame spends its energy drying the stick instead of igniting it → the burn comes out weak, patchy, or dead. The same water carries odour molecules and leaves the humid surface mould needs, so a mildewed stick is both reluctant to light and unpleasant once it does. That is why the bathroom cupboard (warm, steamy, and sealed tight) is the fastest way to kill a decent stick.
 
@@ -61,10 +61,10 @@ No expiry date is stamped on any of them. Decline is gradual and keyed to condit
 
 **Direct answer:** Seal it, keep it cool and shaded, split strong scents apart, add a desiccant where the air is humid, and park it out of reach of children and animals.
 
-1. **Seal it** — a jar, tin, or zip bag bars moisture and rival odours.
-2. **Keep it cool and shaded** — a cupboard or drawer, not a windowsill or the ledge above a heater.
-3. **Split strong scents apart** — a dozen open fragrances stored loose together trade notes.
-4. **Keep it dry** — a desiccant sachet inside the container helps where the air is damp.
+1. **Seal it:** a jar, tin, or zip bag bars moisture and rival odours.
+2. **Keep it cool and shaded:** a cupboard or drawer, not a windowsill or the ledge above a heater.
+3. **Split strong scents apart:** a dozen open fragrances stored loose together trade notes.
+4. **Keep it dry:** a desiccant sachet inside the container helps where the air is damp.
 5. **Out of reach of children and animals.**
 
 The first rule pulls double duty. Sealing is as much about holding the incense *in* as holding moisture and odour *out*, and that dual purpose makes a shut container the single most useful storage choice rather than a frill.
@@ -81,9 +81,9 @@ The mechanism translates cleanly. Dampness at scale → moisture barriers and de
 
 ## The judgment boundary
 
-**Direct answer:** Most "expiry" questions are storage questions in disguise — people ask *when* incense goes bad when they should ask *where* it has been sitting.
+**Direct answer:** Most "expiry" questions are storage questions in disguise: people ask *when* incense goes bad when they should ask *where* it has been sitting.
 
-There is no expiry date, only an expiry environment. The identical stick that fades in a month on a sunny windowsill lasts years in a sealed jar in a cool drawer. "Old" means "bad" only under exposure — warmth, light, damp, or open air. That reframing swaps the advice from "buy fresh stock" to "store it well and stop watching the calendar." *The author's view, not a verified fact.*
+There is no expiry date, only an expiry environment. The identical stick that fades in a month on a sunny windowsill lasts years in a sealed jar in a cool drawer. "Old" means "bad" only under exposure: warmth, light, damp, or open air. That reframing swaps the advice from "buy fresh stock" to "store it well and stop watching the calendar." *The author's view, not a verified fact.*
 
 ---
 
@@ -113,7 +113,7 @@ The paper sleeve deserves emphasis: the package incense ships in is retail displ
 
 ## The Refrigerator Is the Worst "Clever" Idea
 
-**Direct answer:** The refrigerator is the worst clever storage idea — it fixes warmth and adds moisture, and moisture is the one force that actively ruins a stick rather than merely fading it.
+**Direct answer:** The refrigerator is the worst clever storage idea: it fixes warmth and adds moisture, and moisture is the one force that actively ruins a stick rather than merely fading it.
 
 The boundary: **cold helps only when it comes without condensation, and a household fridge never does.** Open a cold jar in a warm room and the air inside drops below its dew point → water condenses on the incense → the stick drinks it in → it turns damp, reluctant to light, and a mould candidate. The same logic applies to a basement or garage that cycles between cool nights and warm days. Cool and *dry* are a package deal: a dry warm cupboard beats a damp cold fridge, and freezing is worse than chilling once the container comes out to sweat.
 
@@ -121,7 +121,7 @@ The boundary: **cold helps only when it comes without condensation, and a househ
 
 ## Humidity Cycles: Why a "Dry" Room Can Still Wreck a Stick
 
-**Direct answer:** A room can read as dry and still wreck incense, because the cycling matters more than any single reading — a space that swings between damp nights and dry days pushes moisture in and out of the material repeatedly.
+**Direct answer:** A room can read as dry and still wreck incense, because the cycling matters more than any single reading: a space that swings between damp nights and dry days pushes moisture in and out of the material repeatedly.
 
 Run the chain: warm daytime air holds more water → the material dries and its surface opens → night air cools and relative humidity rises → the material reabsorbs water → repeated swell-and-shrink stresses the structure → fine cracks and a dulled, washed-out surface follow. The damage comes from the *swing*, not from one mid-afternoon hygrometer reading, which is why rooms near kitchens, bathrooms, or exterior walls are the worst spots.
 
@@ -129,7 +129,7 @@ Run the chain: warm daytime air holds more water → the material dries and its 
 
 ## Odor Absorption Is a Two-Way Street
 
-**Direct answer:** Incense absorbs stray smells, and it also releases its own into the container — a sealed box is a tiny shared atmosphere where every stick is both source and sink.
+**Direct answer:** Incense absorbs stray smells, and it also releases its own into the container: a sealed box is a tiny shared atmosphere where every stick is both source and sink.
 
 Run the chain: each stick gives off volatile molecules even unlit → in a sealed container those molecules have nowhere to go → the headspace reaches equilibrium → sticks of different scents swap notes until they blur → a strong stick dominates and a delicate one disappears into it. One stick per container is the practical answer, and it is why careful storage separates not just by scent family but by *intensity*, keeping loud resins away from quiet florals.
 
@@ -137,9 +137,9 @@ Run the chain: each stick gives off volatile molecules even unlit → in a seale
 
 ## The "Buy Fresh" Advice Is Backwards
 
-**Direct answer:** Chasing the freshest stock is backwards for incense — because decline is set by conditions, a well-stored older stick can outlast a "fresh" stick that has sat in a hot shop window.
+**Direct answer:** Chasing the freshest stock is backwards for incense: because decline is set by conditions, a well-stored older stick can outlast a "fresh" stick that has sat in a hot shop window.
 
-The boundary: **"fresh" is a marketing label, not a storage fact.** A stick that left the maker a year ago but sat sealed and cool is in better condition than one made last month and displayed on a sunny counter. For a buyer, that means reading conditions instead of dates — the seller's storage matters more than the batch's birthday. Where you cannot see the conditions, a sealed, unopened package is the best available proxy for "well-kept." *The author's view, not a verified fact.*
+The boundary: **"fresh" is a marketing label, not a storage fact.** A stick that left the maker a year ago but sat sealed and cool is in better condition than one made last month and displayed on a sunny counter. For a buyer, that means reading conditions instead of dates: the seller's storage matters more than the batch's birthday. Where you cannot see the conditions, a sealed, unopened package is the best available proxy for "well-kept." *The author's view, not a verified fact.*
 
 ---
 
@@ -153,7 +153,7 @@ Run the chain: dry incense is hygroscopic → it trades water with the surroundi
 
 ## Storage Location Grading: Where the Jar Sits Matters
 
-**Direct answer:** The container matters less than where it lives, because a perfect jar in a bad spot still fails — grade the location, not only the vessel.
+**Direct answer:** The container matters less than where it lives, because a perfect jar in a bad spot still fails: grade the location, not only the vessel.
 
 | Location | Temperature | Humidity | Light | Grade |
 |---|---|---|---|---|
@@ -169,7 +169,7 @@ A mediocre tin in the best closet beats a perfect jar on the worst windowsill, b
 
 ## Resins do not improve forever
 
-**Direct answer:** The romantic idea that resins and woods "age like wine" has a grain of truth and a hard limit — some deep notes round out for a while, then oxidation flattens the profile, so ageing is a window rather than an endless ascent.
+**Direct answer:** The romantic idea that resins and woods "age like wine" has a grain of truth and a hard limit: some deep notes round out for a while, then oxidation flattens the profile, so ageing is a window rather than an endless ascent.
 
 The boundary: **ageing can mellow a sharp top note; it does not mean older is always better.** A fresh resin often carries a bright, sometimes harsh edge that a few months of cool, sealed rest softens. Push the same resin through years of warm, open storage and the top notes die while the base turns sour. Treat ageing as a short mellowing phase, not a collecting strategy: a resin peaks and then declines, with no date stamp to mark the turn.
 
@@ -191,11 +191,11 @@ Not the way food does. There is no stamped date after which a stick is "off"; in
 
 ### Q: How should I store incense?
 
-Sealed, cool, dry, and dark. A jar, tin, or zip bag blocks humidity and stops the incense absorbing smells from whatever sits beside it. Put the container in a cupboard or drawer — not a windowsill, not over a radiator, not the bathroom, all of which bundle warmth, light, and damp. In humid air, add a desiccant sachet, and keep the whole thing where children and animals cannot reach it. For a move, pad the container, seal each piece separately, and keep the box out of a hot car.
+Sealed, cool, dry, and dark. A jar, tin, or zip bag blocks humidity and stops the incense absorbing smells from whatever sits beside it. Put the container in a cupboard or drawer: not a windowsill, not over a radiator, not the bathroom, all of which bundle warmth, light, and damp. In humid air, add a desiccant sachet, and keep the whole thing where children and animals cannot reach it. For a move, pad the container, seal each piece separately, and keep the box out of a hot car.
 
 ### Q: Why did my incense stop burning well?
 
-Water is the usual culprit. A damp stick will not light easily and smoulders unevenly, because the moisture has to boil off before the material reaches combustion temperature — the flame spends its energy drying the stick instead of lighting it. Dry them slowly somewhere cool (never over direct heat), then store them sealed with a desiccant. If the scent has gone flat, the fragrance compounds have degraded instead.
+Water is the usual culprit. A damp stick will not light easily and smoulders unevenly, because the moisture has to boil off before the material reaches combustion temperature: the flame spends its energy drying the stick instead of lighting it. Dry them slowly somewhere cool (never over direct heat), then store them sealed with a desiccant. If the scent has gone flat, the fragrance compounds have degraded instead.
 
 ### Q: Can I store different scents together?
 
@@ -203,22 +203,22 @@ Only if you want them to trade notes. Incense absorbs whatever is in the air aro
 
 ### Q: Does charcoal or a desiccant belong in the storage jar?
 
-A desiccant helps in genuinely humid air, but it is blunt: it pulls moisture from the incense too, and an over-dried stick turns brittle and fast-burning. Use a small sachet, replaced regularly, not a jar of silica left to run. Charcoal has no place in fragrance storage — it adsorbs the scent molecules themselves, stripping the thing you are trying to keep. In normal indoor humidity, sealing alone is usually enough.
+A desiccant helps in genuinely humid air, but it is blunt: it pulls moisture from the incense too, and an over-dried stick turns brittle and fast-burning. Use a small sachet, replaced regularly, not a jar of silica left to run. Charcoal has no place in fragrance storage; it adsorbs the scent molecules themselves, stripping the thing you are trying to keep. In normal indoor humidity, sealing alone is usually enough.
 
 ## Sources
 
 - Editorial synthesis of established incense-storage practice (cool, dry, dark; resin versus stick longevity).
 - General materials guidance; no specific lab data asserted.
-- [EPA indoor air quality](https://www.epa.gov/indoor-air-quality-iaq) — background on combustion and indoor air.
-- [American Lung Association indoor air pollutants](https://www.lung.org/clean-air/indoor-air/indoor-air-pollutants) — on particulate matter and indoor burning.
+- [EPA indoor air quality](https://www.epa.gov/indoor-air-quality-iaq): background on combustion and indoor air.
+- [American Lung Association indoor air pollutants](https://www.lung.org/clean-air/indoor-air/indoor-air-pollutants): on particulate matter and indoor burning.
 
 ## Related Resources
 
-- [Incense Safety Guide](/blog/incense-safety-guide/) — household handling and storage safety.
-- [What Makes Incense "Natural"](/blog/what-makes-incense-natural/) — what the ingredients actually are.
-- [How Incense Is Made](/blog/how-incense-is-made/) — the formats behind the storage differences.
+- [Incense Safety Guide](/blog/incense-safety-guide/): household handling and storage safety.
+- [What Makes Incense "Natural"](/blog/what-makes-incense-natural/): what the ingredients actually are.
+- [How Incense Is Made](/blog/how-incense-is-made/): the formats behind the storage differences.
 
-**Natural next step:** understand what you are storing — read [what makes incense "natural"](/blog/what-makes-incense-natural/), or how it is made in [how incense is made](/blog/how-incense-is-made/).
+**Natural next step:** understand what you are storing: read [what makes incense "natural"](/blog/what-makes-incense-natural/), or how it is made in [how incense is made](/blog/how-incense-is-made/).
 
 ---
 
@@ -227,4 +227,4 @@ A desiccant helps in genuinely humid air, but it is blunt: it pulls moisture fro
 - The four forces are damp, warmth, light, and stray odours; one cure (sealed, cool, shaded) answers all of them.
 - Dampness blocks ignition rather than rotting the material.
 - Resins endure longest; dipped fragrance-oil sticks fade fastest once opened.
-- There is no fixed expiry date — decline is a condition problem, not a calendar one.
+- There is no fixed expiry date: decline is a condition problem, not a calendar one.
