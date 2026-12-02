@@ -11,7 +11,7 @@ brand: "\"IncenseHub\""
 author: "IncenseHub Editorial Team"
 ---
 
-**Direct answer:** Agarwood forms when an *Aquilaria* tree is wounded, microbes colonise the wound, and the tree deposits resin into the surrounding heartwood. The genus has 21 accepted species, and the resin is a stress response rather than a normal growth product — which is why healthy wood is pale, light, and nearly scentless.
+**Direct answer:** Agarwood forms when an *Aquilaria* tree is wounded, microbes colonise the wound, and the tree deposits resin into the surrounding heartwood. The genus has 21 accepted species, and the resin is a stress response rather than a normal growth product, which is why healthy wood is pale, light, and nearly scentless.
 
 ## Key facts
 
@@ -88,10 +88,10 @@ A nomenclatural trap: *Aquilaria agallocha* appears in older literature and trad
 
 **Direct answer:** 生结, 熟结, 虫漏, and 脱落 describe how and where resin formed. They are descriptive categories, not a quality ranking.
 
-- **生结 (shēng jié)** — resin in a living tree. The tree is harvested while the resin is still being deposited. Most plantation wood is 生结.
-- **熟结 (shú jié)** — resin in a dead or fallen tree. The wood has weathered in the forest, and the resin has concentrated. Wild 熟结 is the scarce, expensive category.
-- **虫漏 (chóng lòu)** — resin formed around insect borings. The wound geometry is small and repeated, and the resin can be concentrated in pockets.
-- **脱落 (tuō luò)** — resin formed at an external break or where a branch has fallen away.
+- **生结 (shēng jié):** resin in a living tree. The tree is harvested while the resin is still being deposited. Most plantation wood is 生结.
+- **熟结 (shú jié):** resin in a dead or fallen tree. The wood has weathered in the forest, and the resin has concentrated. Wild 熟结 is the scarce, expensive category.
+- **虫漏 (chóng lòu):** resin formed around insect borings. The wound geometry is small and repeated, and the resin can be concentrated in pockets.
+- **脱落 (tuō luò):** resin formed at an external break or where a branch has fallen away.
 
 The categories are useful for reading a seller's story, but they are not testable from a photograph. A piece sold as 熟结 should come with a forest origin and a plausible chain; otherwise the word is doing marketing work. The [agarwood grading guide](/blog/agarwood-grading-guide/) explains how these categories interact with the water test and the 奇楠 distinction.
 
@@ -144,7 +144,7 @@ Appendix II is often misunderstood. It does not ban trade. It requires that expo
 
 - Which species is declared?
 - Which country issued the export permit?
-- Does the permit cover the form of material — chips, powder, oil, or finished product?
+- Does the permit cover the form of material: chips, powder, oil, or finished product?
 - Can the seller connect the permit to this batch?
 
 A "CITES-certified" badge on a website answers none of those. A permit number and a matching shipment description answer most of them. The [buying guide for incense manufacturing](/blog/how-to-buy-agarwood-for-incense-manufacturing/) applies the same logic to bulk lots.
@@ -159,7 +159,7 @@ A short sequence:
 2. **Ask for the formation type.** 生结 or 熟结, wild or plantation. Listen for a specific answer rather than a mood.
 3. **Ask for the year and region.** Resin maturation is time-dependent; a harvest year is a basic fact.
 4. **Ask what was done after harvest.** Drying, storing, and any treatment. This is where oil loading and dyeing enter.
-5. **Then inspect.** Use the [authentication ladder](/agarwood-sandalwood/) — story, surface, water, heat, cut.
+5. **Then inspect.** Use the [authentication ladder](/agarwood-sandalwood/): story, surface, water, heat, cut.
 
 The sequence is deliberately boring. It filters out the suppliers who are selling a word, and it leaves the ones who are selling a material.
 
@@ -173,21 +173,21 @@ The sequence is deliberately boring. It filters out the suppliers who are sellin
 
 ## Related reading
 
-- [Agarwood and sandalwood: the pillar guide](/agarwood-sandalwood/) — species, price, legality, and the authentication ladder.
-- [Agarwood grading](/blog/agarwood-grading-guide/) — the two-gauge system and the water test.
-- [Qinan buying and authentication](/blog/qinan-buying-authentication/) — the top-grade traps.
-- [Qinan and kyara](/blog/qinan-kyara/) — the Chinese and Japanese terminology.
-- [Agarwood powder vs chips](/blog/agarwood-powder-vs-chips/) — what processing removes.
-- [Agarwood incense](/blog/agarwood-incense/) — wood-based versus oil-based sticks.
-- [Agarwood vs sandalwood](/blog/agarwood-vs-sandalwood/) — the full comparison.
-- [Agarwood vs frankincense](/blog/agarwood-vs-frankincense/) — resin wood versus gum resin.
-- [How to buy agarwood for incense manufacturing](/blog/how-to-buy-agarwood-for-incense-manufacturing/) — bulk buying.
-- [Woody aroma family](/blog/woody-aroma-family/) — where agarwood sits in a scent map.
-- [Incense material comparison matrix](/blog/incense-material-comparison-matrix/) — cross-material reference.
-- [Incense authentication database](/blog/incense-authentication-database/) — the collected checks.
-- [How incense is made](/blog/how-incense-is-made/) — where resin grade enters production.
-- [Agarwood ingredient page](/ingredients/agarwood/) — the entity record.
-- [Sandalwood ingredient page](/ingredients/sandalwood/) — the neighbouring material.
+- [Agarwood and sandalwood: the pillar guide](/agarwood-sandalwood/): species, price, legality, and the authentication ladder.
+- [Agarwood grading](/blog/agarwood-grading-guide/): the two-gauge system and the water test.
+- [Qinan buying and authentication](/blog/qinan-buying-authentication/): the top-grade traps.
+- [Qinan and kyara](/blog/qinan-kyara/): the Chinese and Japanese terminology.
+- [Agarwood powder vs chips](/blog/agarwood-powder-vs-chips/): what processing removes.
+- [Agarwood incense](/blog/agarwood-incense/): wood-based versus oil-based sticks.
+- [Agarwood vs sandalwood](/blog/agarwood-vs-sandalwood/): the full comparison.
+- [Agarwood vs frankincense](/blog/agarwood-vs-frankincense/): resin wood versus gum resin.
+- [How to buy agarwood for incense manufacturing](/blog/how-to-buy-agarwood-for-incense-manufacturing/): bulk buying.
+- [Woody aroma family](/blog/woody-aroma-family/): where agarwood sits in a scent map.
+- [Incense material comparison matrix](/blog/incense-material-comparison-matrix/): cross-material reference.
+- [Incense authentication database](/blog/incense-authentication-database/): the collected checks.
+- [How incense is made](/blog/how-incense-is-made/): where resin grade enters production.
+- [Agarwood ingredient page](/ingredients/agarwood/): the entity record.
+- [Sandalwood ingredient page](/ingredients/sandalwood/): the neighbouring material.
 
 ## Sources
 
