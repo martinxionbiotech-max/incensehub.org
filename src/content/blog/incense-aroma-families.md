@@ -13,7 +13,7 @@ author: "IncenseHub Editorial Team"
 
 
 
-**Direct answer:** Ten tags organize the 150 botanical materials catalogued in this reference: woody, resinous, sweet, herbal, spicy, floral, citrus, earthy, smoky, balsamic. A tag names a shared smell character rather than a plant group, which is why one material can carry several and one tag can gather woods, resins, blossoms, and roots together. Membership is published as a machine-readable dataset; what follows is the readable version of it.
+**Direct answer:** Ten tags organise the 150 botanical materials catalogued in this reference: woody, resinous, sweet, herbal, spicy, floral, citrus, earthy, smoky, balsamic. A tag names a shared smell character rather than a plant group, which is why one material can carry several and one tag can gather woods, resins, blossoms, and roots together. Membership is published as a machine-readable dataset; what follows is the readable version of it.
 
 ## Key facts
 
@@ -42,7 +42,7 @@ Membership lives in `aroma.json`, a Schema.org `Dataset` on `data.incensehub.org
 | **Smoky** | 烟香 | charred, burnt-wood | 1 | vetiver |
 | **Balsamic** | 香脂香 | sweet-resinous, vanilla-amber | 5 | benzoin, myrrh, patchouli, pine-resin, sweetgum |
 
-Read the count column before the member column. Nine woody entries against one smoky entry tells you something about the tradition's center of gravity: aromatic wood is where Chinese incense spent most of its attention. The short lists are not afterthoughts — they mark characters that one material carries so distinctly that adding a second would blur the tag.
+Read the count column before the member column. Nine woody entries against one smoky entry tells you something about the tradition's centre of gravity: aromatic wood is where Chinese incense spent most of its attention. The short lists are not afterthoughts — they mark characters that one material carries so distinctly that adding a second would blur the tag.
 
 ## What a Family Measures
 

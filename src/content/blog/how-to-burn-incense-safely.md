@@ -39,7 +39,7 @@ Every shape fails in its own way, and the correct support exists to catch that s
 | Coil (盘香) | A stand or plate that will not shift | Hours of heat crawling over one small patch |
 | Resin / powder | A coal bedded in sand, or an electric heater | Heat from a glowing coal, which outruns any flame |
 
-The reasoning behind each row is a chain: format → ember behavior → the support that contains it. A cone collapses inward as it burns and scorches whatever is underneath; a stick sheds ash as it retreats; a coil crawls over the same patch for hours.
+The reasoning behind each row is a chain: format → ember behaviour → the support that contains it. A cone collapses inward as it burns and scorches whatever is underneath; a stick sheds ash as it retreats; a coil crawls over the same patch for hours.
 
 ---
 
@@ -57,7 +57,7 @@ The draft rule deserves more weight than it usually gets. A window breeze does t
 
 | Placement rule | The specific failure it blocks | The mistake it catches |
 |---|---|---|
-| Fireproof surface | Heat passing through a thin base | A scorch mark turning into a smolder |
+| Fireproof surface | Heat passing through a thin base | A scorch mark turning into a smoulder |
 | Stable position | The holder tipping under a bump | A lit stick falling to the floor |
 | Clear of flammables | The ember meeting a fuel | A curtain or paper catching |
 | Out of drafts | Ash and ember riding the wind | A spark landing downwind |
@@ -85,7 +85,7 @@ The practical version of this is a sequence you run before the match: open the w
 | Cone | Let it burn out on its dish, or smother it early |
 | Resin on charcoal | Leave the coal to go cold inside its heatproof vessel before you bin it |
 
-The rule behind all three is the same: an ember you cannot see is still an ember. A stick that looks "mostly out" can smolder for minutes, so in practice the safe habit is to act on it and then check before you leave the room.
+The rule behind all three is the same: an ember you cannot see is still an ember. A stick that looks "mostly out" can smoulder for minutes, so in practice the safe habit is to act on it and then check before you leave the room.
 
 ---
 
@@ -153,7 +153,7 @@ The practical consequence is a placement rule few people state. A stick in its f
 | Thick ceramic | Moderate | Non-combustible | Excellent — the default choice |
 | Metal | High | Non-combustible | Good with a foot or spacer; conducts straight down |
 | Glass | Low but brittle | Non-combustible | Fine if thick and set on felt |
-| Wood (any) | Low but combustible | Combustible | Reject — a scorch is a smolder waiting |
+| Wood (any) | Low but combustible | Combustible | Reject — a scorch is a smoulder waiting |
 | Plastic | Low, melts | Combustible | Reject — deforms and ignites |
 
 The metal row is the one that trips people. Metal never catches fire, so it reads as "safe," but it conducts heat straight through to whatever it sits on — a hot metal plate on a wooden table transfers the ember's heat directly into the wood. The fix is a spacer: metal wants an air gap or a heatproof pad underneath, which is why many metal holders come with a footed base or a felt underside. *The author's view, not a verified fact.*
@@ -170,7 +170,7 @@ The judgment boundary worth holding: **a holder is fire-safe only when it is bot
 
 ## Oxygen Is the Accelerator: Reading a Draft's Two Jobs
 
-**Direct answer:** A draft does not just relocate ash — it feeds the ember, and the oxygen it adds is the single fastest way to turn a slow smolder into a fast, ash-spitting burn.
+**Direct answer:** A draft does not just relocate ash — it feeds the ember, and the oxygen it adds is the single fastest way to turn a slow smoulder into a fast, ash-spitting burn.
 
 Run the chain: a still ember burns at the rate its own air supply allows → a breeze replaces that air faster → the ember gets more oxygen per second → combustion accelerates → the tip glows hotter and consumes the stick quicker → the faster burn sheds ash more aggressively → more airborne ash raises the odds a live spark lands on fuel. That is the mechanism behind "keep it out of the direct airflow." Ventilate the room, but do not aim moving air at the glowing tip, because the two jobs — clearing smoke and feeding fire — sit on opposite sides of the same moving column of air.
 
@@ -178,12 +178,12 @@ Run the chain: a still ember burns at the rate its own air supply allows → a b
 
 ## A Longer Stick Is a Different Physics Problem
 
-**Direct answer:** A long stick changes two things at once — more ash to catch over a longer span, and a higher center of gravity once the rod is seated — so the support should be sized to the burn it must survive, not to the stick's length alone.
+**Direct answer:** A long stick changes two things at once — more ash to catch over a longer span, and a higher centre of gravity once the rod is seated — so the support should be sized to the burn it must survive, not to the stick's length alone.
 
 | Signal | Short stick | Long stick |
 |---|---|---|
 | Ash volume | Small mound | Can out-produce a small tray |
-| Center of gravity | Low, stable | Higher, easier to tip |
+| Centre of gravity | Low, stable | Higher, easier to tip |
 | Socket demand | Shallow is fine | Deep socket wanted |
 | Base demand | Modest | Wide, heavy base |
 
@@ -200,7 +200,7 @@ Yes — more than the stick does. Each format fails in a way that only its match
 No. Dry potting mix is organic matter that smolders, the pot is rarely heatproof, and a stick pushed into soil has no tray underneath, so embers drop straight onto the shelf or floor. It feels safe because soil reads as dirt rather than fuel, which is exactly what makes it such a common mistake. Use a purpose-built holder on a fireproof, stable surface instead.
 
 ### Q: What is the right way to put out a stick?
-Make the ember stop, then confirm that it has. Snuff it, or snap the burning tip into a metal tin or a dish of sand. If a lit stick falls onto fabric, press a ceramic plate or a snuffer over the glowing tip before doing anything about the smoke, because a smolder spreads inside the fibres long before it shows a flame. A cone takes the same treatment if stopped early; a charcoal disc must cool fully in its vessel before disposal.
+Make the ember stop, then confirm that it has. Snuff it, or snap the burning tip into a metal tin or a dish of sand. If a lit stick falls onto fabric, press a ceramic plate or a snuffer over the glowing tip before doing anything about the smoke, because a smoulder spreads inside the fibres long before it shows a flame. A cone takes the same treatment if stopped early; a charcoal disc must cool fully in its vessel before disposal.
 
 ### Q: Can I fall asleep with a stick burning?
 No. Sleep is an unattended room with the lights off: you cannot watch the ember, right a tipped holder, or notice smoke accumulating. A glowing tip beside bedding is the setup fires are made of. Put the stick, cone or coil out before you lie down, and air the room if it was burning shortly before. For scent overnight, choose a format with no open ember.
@@ -212,7 +212,7 @@ Partly. The smoke problem shrinks outdoors because there is no sealed volume to 
 
 ## Evidence status
 
-This page is a handling guide, not an instrumented study. The fire reasoning — heat crossing a thin base, conduction along metal, oxygen accelerating a smolder — follows from ordinary combustion behaviour and from regulator guidance on clearances and unattended open flame. No holder here was tested, no surface temperature is asserted, and no incident data is claimed. Passages marked as the author's view are judgment calls built on that reasoning rather than findings. The safety rules are deliberately conservative, so they hold whether or not a particular holder has ever failed in practice.
+This page is a handling guide, not an instrumented study. The fire reasoning — heat crossing a thin base, conduction along metal, oxygen accelerating a smoulder — follows from ordinary combustion behaviour and from regulator guidance on clearances and unattended open flame. No holder here was tested, no surface temperature is asserted, and no incident data is claimed. Passages marked as the author's view are judgment calls built on that reasoning rather than findings. The safety rules are deliberately conservative, so they hold whether or not a particular holder has ever failed in practice.
 
 ## Summary
 

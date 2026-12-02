@@ -71,7 +71,7 @@ The verb matters. 和 (hé) means to harmonize or blend, not simply to glue, so 
 
 Read the instruction against what a modern specification would contain: the material, its grade, the ratio to the powder, the mixing order, the forming method, the drying schedule, and an acceptance test. The classical phrase supplies the material and implies the forming method. Everything else was tacit — held in the workshop, demonstrated hand to hand, and never written down because everyone in the room already knew it.
 
-That gap is where most modern misreadings happen. A reader who takes 以蜜和香 as a complete recipe will bind powders with whatever honey is in the kitchen, at whatever ratio looks right, and dry the result by whatever means are at hand. The phrase is satisfied; the incense is not. The old texts assume a level of craft knowledge that the sentence does not carry, and the honest way to read them is to treat the instruction as the start of a procedure rather than the whole of one. See [the hexiang blending system](/blog/hexiang-blending-system/) for how the rest of a formula is organized.
+That gap is where most modern misreadings happen. A reader who takes 以蜜和香 as a complete recipe will bind powders with whatever honey is in the kitchen, at whatever ratio looks right, and dry the result by whatever means are at hand. The phrase is satisfied; the incense is not. The old texts assume a level of craft knowledge that the sentence does not carry, and the honest way to read them is to treat the instruction as the start of a procedure rather than the whole of one. See [the hexiang blending system](/blog/hexiang-blending-system/) for how the rest of a formula is organised.
 
 ## 生蜜 and 炼蜜: the one specification that decides everything
 

@@ -20,7 +20,7 @@ author: "IncenseHub Editorial Team"
 
 - Agarwood comes from a wound response, and no single species owns it.
 - Buoyancy is a crude proxy for converted tissue, and it is simple to engineer.
-- 奇楠 names a structure: resin has softened the fiber itself.
+- 奇楠 names a structure: resin has softened the fibre itself.
 - Flame burns off the opening notes that justify the price.
 - Every common fake adds material to the outside; none rebuilds the inside.
 - A seller able to name species, harvest country, and cultivation method is worth more than a certificate with no issuer.
@@ -41,7 +41,7 @@ That point deserves holding on to. A label can be botanically vague and still ho
 
 The chain runs like this:
 
-injury arrives, whether a storm-snapped limb, a beetle gallery, or fungal entry → the host walls the breach off with resinous tissue → that tissue creeps outward into sound fiber → fresh wounds reopen the sequence, season after season → the darkened zone thickens and stiffens → harvest, either by felling or by collecting what died standing → the saw separates loaded wood from white sapwood.
+injury arrives, whether a storm-snapped limb, a beetle gallery, or fungal entry → the host walls the breach off with resinous tissue → that tissue creeps outward into sound fibre → fresh wounds reopen the sequence, season after season → the darkened zone thickens and stiffens → harvest, either by felling or by collecting what died standing → the saw separates loaded wood from white sapwood.
 
 Three consequences follow. The first is unevenness: one face can be black and the other cream, and cutting changes what you own. A seller who photographs the beautiful side is not automatically dishonest, but a photograph is not the object.
 
@@ -55,7 +55,7 @@ The third is that the words wild and cultivated describe a process, not a rank. 
 
 | Band | What the piece does | Reading |
 |---|---|---|
-| 沉水 | Settles to the bottom | Most of the fiber has converted; the heaviest load |
+| 沉水 | Settles to the bottom | Most of the fibre has converted; the heaviest load |
 | 半沉半浮 | Stays suspended, one part above the surface | A middle load |
 | 浮 | Rides on top | A light load; old texts give this as 黄熟香 |
 
@@ -75,13 +75,13 @@ Method note: a wide jar is useless for small chips, since a millilitre of rise v
 
 ## The Apex Grade
 
-**Direct answer:** 奇楠 is a separate condition of the material, not a higher step on the ordinary ladder. In it, resin has occupied the fiber rather than merely lining passages inside it.
+**Direct answer:** 奇楠 is a separate condition of the material, not a higher step on the ordinary ladder. In it, resin has occupied the fibre rather than merely lining passages inside it.
 
-Ordinary wood behaves like a hard board with dark threads running through it. Sellers name that 木包油 — oil held inside wood — and a sawn face shows the logic plainly: cream fiber with dark matter between. 奇楠 flips the arrangement. 油包木, wood held inside oil, points to material so completely taken over that the grain turns pliable. It peels into curls, presses into a pellet under the fingertip (削之成卷、捏之成丸), and gives scent with no heat at all.
+Ordinary wood behaves like a hard board with dark threads running through it. Sellers name that 木包油 — oil held inside wood — and a sawn face shows the logic plainly: cream fibre with dark matter between. 奇楠 flips the arrangement. 油包木, wood held inside oil, points to material so completely taken over that the grain turns pliable. It peels into curls, presses into a pellet under the fingertip (削之成卷、捏之成丸), and gives scent with no heat at all.
 
 As a screening rule, the physical difference is useful. Resistance under the thumbnail suggests ordinary stock; a little give plus a cold smell is worth a second look. Neither observation settles the grade, and a vendor who says it does is selling certainty he cannot have.
 
-Color supplies a second set of labels — white, green, purple, yellow, black. Whether the middle names mark distinct grades or merely stages as green material darkens remains argued, which leaves the ranking customary rather than fixed. Weight of evidence should come from the invoice and the permit, not from the adjective.
+Colour supplies a second set of labels — white, green, purple, yellow, black. Whether the middle names mark distinct grades or merely stages as green material darkens remains argued, which leaves the ranking customary rather than fixed. Weight of evidence should come from the invoice and the permit, not from the adjective.
 
 The name's origin is contested. One camp reads it from Sanskrit *kāla*, "black"; another from *tagara*, a scented plant; a third from liturgical usage. A minority argues *tagara* was a translator's error and that *agaru* — or *aguru* — came first. No derivation has won, and a vendor who presents one as settled is offering assurance in place of evidence.
 
@@ -133,7 +133,7 @@ The review cited under Sources describes a volatile fraction built mostly from s
 | *Gyrinops walla* | Sri Lanka | Walla patta in local trade |
 | *A. filaria* | New Guinea, Maluku | Remote-range species, rarely named at retail |
 
-Genus-level detail can be checked in the [Flora of China account](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=102387). Commercially, the useful fact is that botany and trade names drift apart. A parcel labeled "Cambodian" may be naming a port, a style, or a story.
+Genus-level detail can be checked in the [Flora of China account](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=102387). Commercially, the useful fact is that botany and trade names drift apart. A parcel labelled "Cambodian" may be naming a port, a style, or a story.
 
 Region shapes character the way soil shapes wine: broadly, never absolutely. Hainan, Koh Kong, Quang Nam, Terengganu, Kalimantan, Assam, and Palawan all carry reputations, and every one has been attached to stock that never grew there. Ask for the harvest country and the processing country separately. The reply shows whether the seller has thought about the difference.
 
@@ -143,7 +143,7 @@ Region shapes character the way soil shapes wine: broadly, never absolutely. Hai
 
 Wild stock comes from trees hurt by accident and left to accumulate for decades; legal wild material needs harvest documents, and the supply is small. Cultivated stock comes from planted trees wounded on purpose — by boring, cutting, or inoculation — then harvested after a grow-out period.
 
-The plantation sequence deserves attention, because every stage suggests a question for a supplier. Growers plant, then wait until a trunk can survive being hurt. Wounding follows: holes drilled, cuts opened, or a culture introduced to trigger the defense. Around those injuries the aromatic tissue builds over the next several years. At harvest, trunks are sectioned and sorted by eye, by heft, and by nose. Loaded lengths go to incense and carving; cream stock goes to the still, to powder, or to the bottom of the list.
+The plantation sequence deserves attention, because every stage suggests a question for a supplier. Growers plant, then wait until a trunk can survive being hurt. Wounding follows: holes drilled, cuts opened, or a culture introduced to trigger the defence. Around those injuries the aromatic tissue builds over the next several years. At harvest, trunks are sectioned and sorted by eye, by heft, and by nose. Loaded lengths go to incense and carving; cream stock goes to the still, to powder, or to the bottom of the list.
 
 Three questions follow. How long was the grow-out? Which induction method was used? How many grades does the operation sort into? A supplier who answers all three is close to production; one who answers none is a reseller with a story.
 
@@ -157,10 +157,10 @@ A short cycle gives light, deposit-poor stock. A long one costs the grower money
 |---|---|---|---|
 | Boiling in oil (煮油) | Cheap timber simmered until it drinks fat | Extra grams, plus a smell that sits on the outside | Tacky surface, fragrance that thins in days, sooty plume |
 | Forced impregnation (高压灌油) | Oil driven into pale stock under pressure | A block that goes under in water | Fat beads at a cut edge when warmed, one flat note |
-| Dyed and scented soak (泡药水) | Inert stock stained, then perfumed | Dark color and an immediate hit of scent | Color that never varies, chemical edge, tinted rinse water |
+| Dyed and scented soak (泡药水) | Inert stock stained, then perfumed | Dark colour and an immediate hit of scent | Colour that never varies, chemical edge, tinted rinse water |
 | Look-alike stock | Another genus dressed with aroma compounds | Plausible appearance at a bargain number | Grain running the wrong way, no resin threads, smells of scent rather than resin |
 
-The thread running through all four: every one of them works on the outside, and none builds deposit within the fiber. That is why bench observations about structure beat observations about smell — dark lines wandering through cream tissue are difficult to imitate, and a block that is uniformly black with no pale inclusions deserves suspicion.
+The thread running through all four: every one of them works on the outside, and none builds deposit within the fibre. That is why bench observations about structure beat observations about smell — dark lines wandering through cream tissue are difficult to imitate, and a block that is uniformly black with no pale inclusions deserves suspicion.
 
 The [authentication database](/blog/incense-authentication-database/) collects reference material for these checks, and the [grading guide](/blog/agarwood-grading-guide/) explains the grade vocabulary in more depth.
 
@@ -168,7 +168,7 @@ The [authentication database](/blog/incense-authentication-database/) collects r
 
 **Direct answer:** The useful tests are cheap, quick, and cumulative. No single one proves anything.
 
-1. **Read a fresh face.** Natural loading follows the grain, leaving cream fiber in the gaps. A new cut that is equally black edge to edge is a warning, not a bargain.
+1. **Read a fresh face.** Natural loading follows the grain, leaving cream fibre in the gaps. A new cut that is equally black edge to edge is a warning, not a bargain.
 2. **Heat a sliver.** Gentle warmth should unfold the smell in stages over several minutes. One flat note, a perfumed sharpness, or scorched timber all point the same way.
 3. **Watch what leaves the plate.** Old accounts describe pale smoke and a bead of oil sweating from sound stock; black soot argues for added oil or a doctored surface. Treat this as a rule of thumb, never as proof.
 4. **Weigh it in the hand.** Impregnated stock feels slick or sticky; aged stock feels dry with a faint waxiness. Weight means something only beside a piece of known size, and a sink result sorts a batch rather than certifying one item.
@@ -271,7 +271,7 @@ Spice cargo and agarwood rode the same water. For centuries the routes linking t
 
 European traders entered the same network and added vocabulary of their own. Words in older herbals and travel accounts — aloeswood, lign aloes, eaglewood, agalloch — are attempts to fit an unfamiliar material into a familiar frame. None implies a species, and several were applied to more than one wood.
 
-The pattern repeats today. A famous port becomes a style name, the style becomes a price band, and the band attracts stock from everywhere. That history is the best defense against a romantic origin story, because the story has been told for five hundred years and the material has always traveled further than its name.
+The pattern repeats today. A famous port becomes a style name, the style becomes a price band, and the band attracts stock from everywhere. That history is the best defence against a romantic origin story, because the story has been told for five hundred years and the material has always travelled further than its name.
 
 ## What the Formularies Recorded
 
@@ -297,7 +297,7 @@ For an individual buyer the question is smaller. A single piece carried in lugga
 
 **Deposit fraction.** The dominant variable. A fragment that sinks trades in a different market from one that floats.
 
-**Grade category.** 奇楠 sits apart, and within it color and behavior move the figure further.
+**Grade category.** 奇楠 sits apart, and within it colour and behaviour move the figure further.
 
 **Formation and age.** Old 熟结 stock commands more than fresh cultivated stock of similar density, when either can be documented.
 
@@ -339,11 +339,11 @@ Time alone does little damage, yet the lightest aromatic share — the one that 
 
 Four fields separate a real listing from a mood: name of species, country of harvest, planted or wild, and weight. A page of poetry with no species named is selling atmosphere.
 
-Look at photographs for scale and for both faces. A hand, ruler, or coin gives size; a single face gives the best angle. Warm light flatters color, and heavy contrast hides pale inclusions. A seller who shows the pale side is showing something a faker would hide.
+Look at photographs for scale and for both faces. A hand, ruler, or coin gives size; a single face gives the best angle. Warm light flatters colour, and heavy contrast hides pale inclusions. A seller who shows the pale side is showing something a faker would hide.
 
 Read the grade claim carefully. "Sinking" describes a test that can be repeated. "Super" and "king" are adjectives. "Wild" names a category that depends on paperwork. "Kyara-grade" is a comparison that means little without a reference in hand.
 
-Paper needs the same skepticism. A CITES permit shows that a consignment was declared and cleared for export; it says nothing about whether the boxes match the invoice, and it grades nothing. A laboratory sheet can name a species from a sample, but the sheet is only as good as three things: whether the sample was cut from the object in front of you, whether the laboratory can be identified, and whether the test covers one piece or a whole consignment. A certificate printed by the seller proves one thing only — that the seller owns a printer. Rank the evidence: legality first, independent species work second, the rest as support.
+Paper needs the same scepticism. A CITES permit shows that a consignment was declared and cleared for export; it says nothing about whether the boxes match the invoice, and it grades nothing. A laboratory sheet can name a species from a sample, but the sheet is only as good as three things: whether the sample was cut from the object in front of you, whether the laboratory can be identified, and whether the test covers one piece or a whole consignment. A certificate printed by the seller proves one thing only — that the seller owns a printer. Rank the evidence: legality first, independent species work second, the rest as support.
 
 ## Blind Tasting
 

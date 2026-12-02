@@ -32,7 +32,7 @@ last_reviewed: "2026-11-09"
 
 **Direct answer:** The assumption that 香道 began in Japan is understandable and wrong. China is the source; Japan systematised and preserved a practice it received.
 
-The confusion has a simple cause. Japan's incense ceremony is highly structured, widely taught, and explicitly framed as a "way." A newcomer encounters the polished Japanese form first and reasonably concludes that the polished form is the origin. The historical record points elsewhere: kōdō developed from the Song-era technique of heating aromatic material over a buried coal and a thin plate, a method that traveled to Japan alongside tea and other cultivated arts.
+The confusion has a simple cause. Japan's incense ceremony is highly structured, widely taught, and explicitly framed as a "way." A newcomer encounters the polished Japanese form first and reasonably concludes that the polished form is the origin. The historical record points elsewhere: kōdō developed from the Song-era technique of heating aromatic material over a buried coal and a thin plate, a method that travelled to Japan alongside tea and other cultivated arts.
 
 What Japan did was substantial. It turned a technique into a formal discipline with schools, grades, and a body of etiquette. What China did was originate the material culture and the blending system that made the technique worth formalising. Treating the two as rival inventions misses the relationship: one tradition grew out of the other, and the older root is Chinese.
 
@@ -306,7 +306,7 @@ Expect roughly thirty minutes from a slim coreless stick; a fat bamboo-core vers
 
 ### Q: Is 香道 Japanese or Chinese?
 
-Chinese in origin. The plate-heating method traveled to Japan with other Song-era arts, where it was organised into schools and a formal etiquette. Calling the whole tradition Japanese mistakes the descendant for the source. Japan preserved and systematised a great deal; China supplied the technique, the materials, and the blending theory. [The Japanese incense guide](/blog/japanese-incense-kodo/) follows the branch.
+Chinese in origin. The plate-heating method travelled to Japan with other Song-era arts, where it was organised into schools and a formal etiquette. Calling the whole tradition Japanese mistakes the descendant for the source. Japan preserved and systematised a great deal; China supplied the technique, the materials, and the blending theory. [The Japanese incense guide](/blog/japanese-incense-kodo/) follows the branch.
 
 ### Q: What do the four roles in 合香 mean?
 

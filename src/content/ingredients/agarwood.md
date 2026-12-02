@@ -34,7 +34,7 @@ related: ["sandalwood", "frankincense"]
 
 ## The definition that prevents most mistakes
 
-The useful correction is negative. Everyday speech says "agarwood trees," which suggests a species you could plant and harvest like teak. The botanical reality is stranger: an untouched *Aquilaria* trunk looks like ordinary light hardwood and smells like nothing much. The substance buyers pay for is the tree's defense response, accumulated in the heartwood after a wound, a fungal invasion, or both.
+The useful correction is negative. Everyday speech says "agarwood trees," which suggests a species you could plant and harvest like teak. The botanical reality is stranger: an untouched *Aquilaria* trunk looks like ordinary light hardwood and smells like nothing much. The substance buyers pay for is the tree's defence response, accumulated in the heartwood after a wound, a fungal invasion, or both.
 
 That distinction is not academic. It explains why supply cannot be expanded on demand, why the same species can produce material of wildly different density, and why the word "agarwood" on a label identifies a family of outcomes rather than a fixed grade. Two pieces from the same plantation, even the same tree, can differ by an order of magnitude in value.
 
@@ -42,15 +42,15 @@ The Chinese name records the oldest field test. 沉 means "to sink," 香 means "
 
 ## How a wound becomes agarwood
 
-> **Direct answer:** Injury or fungal attack triggers a defense cascade in the heartwood; resin accumulates around the damaged zone; years of accumulation darken and densify the wood; the result is agarwood.
+> **Direct answer:** Injury or fungal attack triggers a defence cascade in the heartwood; resin accumulates around the damaged zone; years of accumulation darken and densify the wood; the result is agarwood.
 
 The sequence matters because every quality argument later on the page traces back to it:
 
-**wound or fungal cue → defense signaling rises in the wood → sesquiterpene and chromone production switches on → resin fills the damaged vessels and fibers → the zone darkens, hardens, and gains scent → density and aroma increase with the years of accumulation.**
+**wound or fungal cue → defence signaling rises in the wood → sesquiterpene and chromone production switches on → resin fills the damaged vessels and fibres → the zone darkens, hardens, and gains scent → density and aroma increase with the years of accumulation.**
 
 A tree does not resinify on command. The response is local, uneven, and slow. A branch wound may produce a pocket of dark wood; a trunk wound may produce a larger column; an insect gallery may produce a thin resinous trace along the tunnel. This is why whole logs are not uniformly valuable and why carvers prize pieces with a visible resin pattern: the pattern is a map of where the tree was hurt.
 
-The classical Chinese literature already organized formation by cause rather than by species. 香乘 (Xiang Cheng, compiled by 周嘉胄 in 1641) records four types: 熟结 (ripe-formed, where resin condenses and the surrounding wood decays away), 生结 (live-formed, where resin gathers after the tree is cut or wounded), 脱落 (fallen, where resin forms as dead wood decays), and 虫漏 (insect-bored, where resin forms inside insect tunnels). The four are not botanical categories. They are descriptions of the pathway that produced the resin, and they map onto what a modern buyer sees: wound-initiated material, decay-associated material, and insect-path material.
+The classical Chinese literature already organised formation by cause rather than by species. 香乘 (Xiang Cheng, compiled by 周嘉胄 in 1641) records four types: 熟结 (ripe-formed, where resin condenses and the surrounding wood decays away), 生结 (live-formed, where resin gathers after the tree is cut or wounded), 脱落 (fallen, where resin forms as dead wood decays), and 虫漏 (insect-bored, where resin forms inside insect tunnels). The four are not botanical categories. They are descriptions of the pathway that produced the resin, and they map onto what a modern buyer sees: wound-initiated material, decay-associated material, and insect-path material.
 
 Age enters here. Resin-bearing wood is typically found in trees older than about twenty years, and the most dense material is associated with decades of accumulation rather than a single season. Plantation growers shorten the wait by wounding or inoculating farmed trees deliberately, which produces legal and renewable material but does not reproduce the slow, patchy history of an old wild tree. The difference is one reason wild and cultivated material occupy different price worlds.
 
@@ -60,11 +60,11 @@ Age enters here. Resin-bearing wood is typically found in trees older than about
 
 > **Direct answer:** Agarwood's fragrance comes from two large chemical families — sesquiterpenes and 2-(2-phenylethyl)chromones — whose molecules volatilize at different temperatures, so the scent unfolds in sequence rather than arriving as one note.
 
-When the tree is stressed, defense hormones such as jasmonates rise and a battery of biosynthetic genes switches on. The mevalonate pathway supplies farnesyl diphosphate, which sesquiterpene synthases convert into a family of fifteen-carbon compounds; names that recur in the analytical literature include agarospirol, agarofuran, guaiene, and eudesmane derivatives. A parallel phenylpropanoid route produces the chromones, the ring compounds associated with the deep, lasting, sometimes medicinal-sweet heart of fine material.
+When the tree is stressed, defence hormones such as jasmonates rise and a battery of biosynthetic genes switches on. The mevalonate pathway supplies farnesyl diphosphate, which sesquiterpene synthases convert into a family of fifteen-carbon compounds; names that recur in the analytical literature include agarospirol, agarofuran, guaiene, and eudesmane derivatives. A parallel phenylpropanoid route produces the chromones, the ring compounds associated with the deep, lasting, sometimes medicinal-sweet heart of fine material.
 
 The physical consequence is a boiling-point ladder. Small, light sesquiterpenes leave the wood at low warmth and read as the opening note. Mid-weight compounds follow as the temperature climbs and form the body. The heaviest fraction, including much of the chromone content, lingers and returns as the dry-down. A single chip therefore behaves like a small, slow composition rather than a scent sample.
 
-That chemistry also explains why the material is easy to fake superficially and hard to fake well. Dye can imitate color; oil can add weight and a top-note smell; neither creates the spread of compounds that produces a staged dry-down. A fake often smells strongest at the start and then flattens, while genuine wood tends to open, deepen, and leave a residue of scent after the heat is removed.
+That chemistry also explains why the material is easy to fake superficially and hard to fake well. Dye can imitate colour; oil can add weight and a top-note smell; neither creates the spread of compounds that produces a staged dry-down. A fake often smells strongest at the start and then flattens, while genuine wood tends to open, deepen, and leave a residue of scent after the heat is removed.
 
 The same logic sets the practical limit of any home test. A burn test or a water test observes the consequences of chemistry, not the chemistry itself. It can catch crude fraud and it can flag a suspicious lot, but it cannot certify species or origin. Laboratory analysis, where it is used, looks for marker compounds and for the absence of adulterant signatures; that is a different level of evidence from anything a buyer can do at a counter.
 
@@ -114,23 +114,23 @@ Plantation supply changed the market's shape. Inoculation lets growers induce re
 
 The textual anchor is 香乘, which quotes earlier material: the knot in the heartwood that sinks when placed in water is called 沉水; the half-sinking grade is 栈香; the non-sinking grade is 黄熟香; and the classes number three — 沉, 栈, 黄熟. The passage is a grading system, not a chemical assay, and it has survived because density is easy to observe and hard to argue with.
 
-Hard to argue with, not impossible to fake. Specific gravity can be engineered by soaking, injecting, or loading low-grade wood with resin or oil. A treated piece can sink while containing little of the compound range that makes good agarwood smell good. The water test is therefore a first screen and a ranking aid; it is not a certificate. The same caution applies to color: dark wood can be dyed, and pale wood can be genuinely aromatic.
+Hard to argue with, not impossible to fake. Specific gravity can be engineered by soaking, injecting, or loading low-grade wood with resin or oil. A treated piece can sink while containing little of the compound range that makes good agarwood smell good. The water test is therefore a first screen and a ranking aid; it is not a certificate. The same caution applies to colour: dark wood can be dyed, and pale wood can be genuinely aromatic.
 
-Beyond density, the trade also sorts by origin, by resin color (green, black, yellow, and other tones), and by aroma character. These are market conventions rather than a single standardized system, and they overlap imperfectly. A piece can be sinking grade and still smell thin; a floating piece can be sweet and complex. That is why experienced buyers treat the water test as one column in a ledger, not as the verdict.
+Beyond density, the trade also sorts by origin, by resin colour (green, black, yellow, and other tones), and by aroma character. These are market conventions rather than a single standardized system, and they overlap imperfectly. A piece can be sinking grade and still smell thin; a floating piece can be sweet and complex. That is why experienced buyers treat the water test as one column in a ledger, not as the verdict.
 
 > **Direct answer:** Sinking is a useful first question, never the last one; a dense fake is still a fake.
 
 ## 奇楠: the structural exception
 
-> **Direct answer:** 奇楠 (qínán) is the top grade because its structure differs, not merely because its scent is better: the fiber is so saturated with resin that it turns soft, pliable, and fragrant at room temperature.
+> **Direct answer:** 奇楠 (qínán) is the top grade because its structure differs, not merely because its scent is better: the fibre is so saturated with resin that it turns soft, pliable, and fragrant at room temperature.
 
-Ordinary agarwood is described in the trade as 木包油 — "wood wraps oil" — hard wood carrying veins of resin. 奇楠 is 油包木 — "oil wraps wood" — the fiber itself is transformed until it can be shaved into curls and kneaded into pellets (削之成卷、捏之成丸). A good piece smells sweet even before heat is applied, which is one reason it is handled and displayed as much as it is burned.
+Ordinary agarwood is described in the trade as 木包油 — "wood wraps oil" — hard wood carrying veins of resin. 奇楠 is 油包木 — "oil wraps wood" — the fibre itself is transformed until it can be shaved into curls and kneaded into pellets (削之成卷、捏之成丸). A good piece smells sweet even before heat is applied, which is one reason it is handled and displayed as much as it is burned.
 
-The grade is subdivided by color into white, green, purple, yellow, and black. The ranking among those colors is disputed: some sources treat them as distinct grades, others as stages of aging or variation within one grade. The etymology of "qínán" is also uncertain. These are genuine open questions, not marketing mysteries, and a page that pretends otherwise is overselling its certainty.
+The grade is subdivided by colour into white, green, purple, yellow, and black. The ranking among those colours is disputed: some sources treat them as distinct grades, others as stages of ageing or variation within one grade. The etymology of "qínán" is also uncertain. These are genuine open questions, not marketing mysteries, and a page that pretends otherwise is overselling its certainty.
 
-For a buyer, the structural definition is more useful than the color hierarchy. Softness, pliability, the curl when shaved, and room-temperature scent are observable properties; a color name on a tag is not. The grade is rare enough that most material described as 奇楠 in casual trade is either mislabeled or a lesser piece promoted by association. Authentication at this tier deserves its own procedure, and the safe assumption is that the word is a claim to be tested rather than a fact to be accepted.
+For a buyer, the structural definition is more useful than the colour hierarchy. Softness, pliability, the curl when shaved, and room-temperature scent are observable properties; a colour name on a tag is not. The grade is rare enough that most material described as 奇楠 in casual trade is either mislabeled or a lesser piece promoted by association. Authentication at this tier deserves its own procedure, and the safe assumption is that the word is a claim to be tested rather than a fact to be accepted.
 
-> **Direct answer:** 奇楠 is defined by transformed structure — soft, pliable, fragrant unheated — and the color ranking around it remains contested market language.
+> **Direct answer:** 奇楠 is defined by transformed structure — soft, pliable, fragrant unheated — and the colour ranking around it remains contested market language.
 
 ## Forms, processing, and what changes
 
@@ -147,7 +147,7 @@ Processing starts with separation. Resin-bearing heartwood is cut away from pale
 
 Powder buyers face two variables that rarely appear on a label. Particle size changes how the powder packs, how air moves through a stick, and how the material releases scent during combustion. Moisture changes how it grinds, how it stores, and how a finished stick dries. Neither has one correct value: the right target depends on the binder, the other ingredients, and the production line. A mesh figure that works in one factory is not transferable to another, which is why a sample run against your own formula is worth more than a nominal grade.
 
-Processing also changes aroma. Grinding exposes fresh surfaces and can lose light volatiles; heating during forming can shift the top note; aging after production can round the edges. A buyer who approves a raw chip has approved the raw chip, not the finished stick. The sensible sequence is to approve the raw material, then the blend, then the finished batch, because each stage can move the scent.
+Processing also changes aroma. Grinding exposes fresh surfaces and can lose light volatiles; heating during forming can shift the top note; ageing after production can round the edges. A buyer who approves a raw chip has approved the raw chip, not the finished stick. The sensible sequence is to approve the raw material, then the blend, then the finished batch, because each stage can move the scent.
 
 > **Direct answer:** The form is a functional choice, not a quality ranking, but powder and oil add variables — mesh, moisture, distillation — that the wood form does not have.
 
@@ -159,7 +159,7 @@ The factors are easy to list and hard to weigh. A workable order, offered as edi
 
 | Factor | Why it matters | How it misleads |
 |---|---|---|
-| Resin content | Sets density, scent strength, and burn/warm behavior | Density can be engineered; high resin does not guarantee fine aroma |
+| Resin content | Sets density, scent strength, and burn/warm behaviour | Density can be engineered; high resin does not guarantee fine aroma |
 | Species and origin | Predicts the general scent family and legal status | A famous origin can be claimed for anonymous wood |
 | Formation history | Wild, plantation, wound type, and age shape complexity | "Wild" is a story until documented; plantation can be excellent |
 | Aroma character | Sweetness, complexity, and endurance decide enjoyment | A strong opening can hide a short, flat dry-down |
@@ -182,22 +182,22 @@ Batch consistency is the factor most often left out of buying guides because it 
 
 | Fake family | How it is made | What it exploits | First check that catches it |
 |---|---|---|---|
-| Dyed white wood | Non-resinous *Aquilaria* wood soaked in oil and dyed dark | The assumption that dark color means resin | Cut or scrape a corner; color should follow resin veins, not coat the surface |
-| Foreign wood | Unrelated timber (for example from Lauraceae or Burseraceae) scented with fragrance oil | The buyer's inability to identify species | Species documentation; heat behavior; burn residue |
+| Dyed white wood | Non-resinous *Aquilaria* wood soaked in oil and dyed dark | The assumption that dark colour means resin | Cut or scrape a corner; colour should follow resin veins, not coat the surface |
+| Foreign wood | Unrelated timber (for example from Lauraceae or Burseraceae) scented with fragrance oil | The buyer's inability to identify species | Species documentation; heat behaviour; burn residue |
 | Oil-injected or boiled | Low-grade wood loaded with resin or oil to add weight | The water test and the price-per-gram calculation | Density that is too uniform; oil weeping; a flat, perfumed smell |
 | Grade inflation | Genuine but lower-grade wood sold as sinking or 奇楠 | The prestige of a grade name | Structural checks for 奇楠; density measured on a clean piece |
 
-The dye family is the crudest and still works, because color is the first thing a buyer sees. Genuine resin darkens the wood along veins and vessel lines; dye tends to sit on the surface and in cracks. A fresh cut is more informative than the display face. The same logic applies to oil: genuine resin is integrated into the fiber, while added oil can bleed, feel greasy, or smell strongest at the surface.
+The dye family is the crudest and still works, because colour is the first thing a buyer sees. Genuine resin darkens the wood along veins and vessel lines; dye tends to sit on the surface and in cracks. A fresh cut is more informative than the display face. The same logic applies to oil: genuine resin is integrated into the fibre, while added oil can bleed, feel greasy, or smell strongest at the surface.
 
 The foreign-wood family is harder because the material may be sold as chips or powder, where species is invisible. A burn test helps: genuine agarwood tends to give white smoke with visible oil seepage and a sweet, resinous smell, while treated substitutes often give black smoke and a sharp "burnt wood" or perfume note. The test is practical screening, not laboratory proof, and it should be run on a small piece in a ventilated space.
 
 The injection family defeats the water test directly. Loading low-grade wood with resin or oil raises density until it sinks, which is why a sinking result alone should never be treated as authentication. The tell is often uniformity: genuine pieces vary internally, while injected pieces can feel and look too even. Weight that seems high for the visible resin pattern is a reason to slow down, not a reason to celebrate.
 
-Grade inflation is the quietest family. The wood may be genuine, the species may be correct, and the only lie is the tier. Sinking grade, wild origin, and 奇楠 are all claims that carry a price premium, and all three can be applied to material that does not meet the definition. The defense is structural and documentary: measure density on a clean piece, inspect 奇楠 for softness and pliability, and ask for the paperwork that supports a wild-origin claim.
+Grade inflation is the quietest family. The wood may be genuine, the species may be correct, and the only lie is the tier. Sinking grade, wild origin, and 奇楠 are all claims that carry a price premium, and all three can be applied to material that does not meet the definition. The defence is structural and documentary: measure density on a clean piece, inspect 奇楠 for softness and pliability, and ask for the paperwork that supports a wild-origin claim.
 
 None of these checks is sufficient alone. A lot that fails one may still be genuine; a lot that fails two is a reject. That rule is a heuristic, not a law, but it prevents the common mistake of building a purchase on a single reassuring signal.
 
-> **Direct answer:** The four fake families exploit four different assumptions — color, species, density, and grade — so a serious check has to test more than one of them.
+> **Direct answer:** The four fake families exploit four different assumptions — colour, species, density, and grade — so a serious check has to test more than one of them.
 
 ## A buying sequence that fails safe
 
@@ -233,15 +233,15 @@ This is why the refined Chinese method is 隔火焚香 (géhuǒ fénxiāng), "in
 
 An electric heater does the same job with a dial. It is less atmospheric and more repeatable, which makes it the better tool for evaluation and the more convenient one for a small room. The mistake to avoid is turning the dial up to get "more scent." Excess heat drives the material toward pyrolysis and produces the same burnt note as a flame, only more gradually.
 
-Combustion is not wrong; it is a different use. Many people want a stick or a cone that burns and fills a room, and agarwood powder can serve that role in a blend. The point is to match the method to the material. A rare chip deserves gentle heat; an ordinary powder can go into a stick. Burning a top-grade piece is not a moral failure, but it spends a material designed for slow release in a format that hides its best behavior.
+Combustion is not wrong; it is a different use. Many people want a stick or a cone that burns and fills a room, and agarwood powder can serve that role in a blend. The point is to match the method to the material. A rare chip deserves gentle heat; an ordinary powder can go into a stick. Burning a top-grade piece is not a moral failure, but it spends a material designed for slow release in a format that hides its best behaviour.
 
-> **Direct answer:** Heat control is the difference between analyzing a scent and destroying it; the same chip can give a clean progression or a burnt smear depending on the temperature curve.
+> **Direct answer:** Heat control is the difference between analysing a scent and destroying it; the same chip can give a clean progression or a burnt smear depending on the temperature curve.
 
 ## Agarwood in a blend: the 君 seat
 
 > **Direct answer:** In the classical 君臣佐使 framework, agarwood usually takes the 君 (chief) role — it sets the identity of the blend — while supporting materials lift, round, and carry it.
 
-Chinese compound incense, 合香 (héxiāng), was organized on a four-role scheme borrowed from pharmacy: 君 (jūn, chief), 臣 (chén, minister), 佐 (zuǒ, assistant), and 使 (shǐ, guide). The chief ingredient defines the composition; the minister supports it; the assistant corrects or modulates; the guide directs the effect or carries the fragrance. The scheme is a design language, not a recipe, and different manuals apply it with different degrees of literalism.
+Chinese compound incense, 合香 (héxiāng), was organised on a four-role scheme borrowed from pharmacy: 君 (jūn, chief), 臣 (chén, minister), 佐 (zuǒ, assistant), and 使 (shǐ, guide). The chief ingredient defines the composition; the minister supports it; the assistant corrects or modulates; the guide directs the effect or carries the fragrance. The scheme is a design language, not a recipe, and different manuals apply it with different degrees of literalism.
 
 Agarwood in the 君 seat supplies a deep, resinous backbone. A small amount of sandalwood can act as 臣, softening the edges and adding creaminess. A spice such as clove can act as 佐, brightening the opening. A resin or a binder can act as 使, holding the blend together or carrying the scent through combustion. The proportions are formula-specific; there is no universal percentage, and any page that offers one without knowing the binder and the base is guessing.
 
@@ -275,7 +275,7 @@ The substitution risk differs in kind. Agarwood is faked by adding something to 
 
 > **Direct answer:** Chinese materia medica describes agarwood in traditional language such as "moving qi and relieving pain" (行气止痛) and "warming the middle" (温中). That is historical terminology, not modern clinical evidence, and burning incense is not a medical treatment.
 
-The classical record matters for two reasons. It explains why agarwood carries so much cultural weight, and it explains why so many product pages drift into health claims. The traditional descriptions are part of the material's history; they are not findings from controlled trials, and they should be labeled as traditional belief when they are mentioned at all.
+The classical record matters for two reasons. It explains why agarwood carries so much cultural weight, and it explains why so many product pages drift into health claims. The traditional descriptions are part of the material's history; they are not findings from controlled trials, and they should be labelled as traditional belief when they are mentioned at all.
 
 What can be said without overreach: agarwood has a long record as a high-ranking aromatic in Chinese incense manuals; the sinking test is documented trade practice; and the resin's chemistry — sesquiterpenes and chromones — is an active subject of study. What cannot be said: that burning agarwood treats, cures, or prevents any condition. The smoke is also a respiratory irritant for some people, which is a reason for ventilation, not a reason for a health claim.
 
@@ -297,17 +297,17 @@ There is an uncomfortable economic point underneath the sustainability story. Th
 
 > **Direct answer:** The renewable option exists, but it does not dissolve the quality question; plantation is a supply category, and the buyer still has to verify the lot.
 
-## Storage and aging
+## Storage and ageing
 
-> **Direct answer:** Store agarwood cool, dry, dark, and away from strong odors; sealed glass or food-grade containers work well, and slow aging can round the scent, though improvement is not guaranteed.
+> **Direct answer:** Store agarwood cool, dry, dark, and away from strong odors; sealed glass or food-grade containers work well, and slow ageing can round the scent, though improvement is not guaranteed.
 
 The storage rules follow from the material. Resin-rich wood is porous enough to absorb neighboring smells and sensitive enough to lose light volatiles when exposed to heat and light. Sunlight, humidity, and a spice cabinet are all bad neighbors. A sealed glass jar in a cool cupboard is sufficient for most pieces; a food-grade polymer container is acceptable if the material is fully dry. Refrigeration is usually a mistake because condensation during temperature swings does more harm than the cold prevents.
 
-Aging is the interesting part. Freshly cut or freshly dried material can smell green or closed. Over months and years, slow oxidation can soften harsh top notes and deepen the base, which is why collectors speak of letting a piece "settle." The mechanism is plausible — oxygen reacts with some of the resin compounds, and the lighter fractions gradually change — but the outcome is not guaranteed. Some pieces improve; some hold steady; some lose a little brightness. The honest claim is that aging can change the scent, not that it always improves it.
+Ageing is the interesting part. Freshly cut or freshly dried material can smell green or closed. Over months and years, slow oxidation can soften harsh top notes and deepen the base, which is why collectors speak of letting a piece "settle." The mechanism is plausible — oxygen reacts with some of the resin compounds, and the lighter fractions gradually change — but the outcome is not guaranteed. Some pieces improve; some hold steady; some lose a little brightness. The honest claim is that ageing can change the scent, not that it always improves it.
 
 Storage also affects the evaluation. A piece stored with a strong-smelling material may pick up that odor and read as more complex than it is. A piece stored too dry may crack. A piece stored in a hot place may lose its top note. When a sample arrives, let it rest in a clean container for a day or two before judging, so the smell of the packaging or the journey is not mistaken for the material.
 
-> **Direct answer:** Good storage is boring and protective; aging is a real but uncertain process, and no container can turn ordinary wood into a top grade.
+> **Direct answer:** Good storage is boring and protective; ageing is a real but uncertain process, and no container can turn ordinary wood into a top grade.
 
 ## What manufacturers actually need
 
@@ -315,11 +315,11 @@ Storage also affects the evaluation. A piece stored with a strong-smelling mater
 
 The factory view is different from the collector view. A collector can buy one beautiful piece and be satisfied. A manufacturer has to make the next batch taste like the last one, which turns every purchase into a specification problem. The relevant questions are not "is this the best agarwood in the world" but "does this lot match the approved sample, and will the next lot match this one?"
 
-Four variables carry most of the weight. Aroma consistency decides whether the finished product changes character between runs. Particle size decides how the powder packs, how the stick draws air, and how the material releases scent. Moisture decides how the powder grinds, how it stores, and how the formed stick dries. Contamination — dust, foreign wood, mold, or residual oil — decides whether the batch is saleable at all. None of these is visible in a photograph, and none is captured by a grade name.
+Four variables carry most of the weight. Aroma consistency decides whether the finished product changes character between runs. Particle size decides how the powder packs, how the stick draws air, and how the material releases scent. Moisture decides how the powder grinds, how it stores, and how the formed stick dries. Contamination — dust, foreign wood, mould, or residual oil — decides whether the batch is saleable at all. None of these is visible in a photograph, and none is captured by a grade name.
 
 The practical tool is a batch record. For each incoming lot, record the supplier, species, origin, wild or cultivated status, density result, mesh, moisture, aroma notes for the top, body, and dry-down, and the date. Keep a retained sample. When a new lot arrives, compare it against the retained sample and the record, not against memory. A drift in one field is a prompt to retest; a drift in several is a reason to reject.
 
-The author's view, offered as editorial judgment: for most incense makers, a documented mid-grade lot with stable behavior is a better commercial base than an irreproducible top grade. The top grade belongs in small, special runs where the story and the scent justify the cost. The line that pays the bills is built on consistency.
+The author's view, offered as editorial judgment: for most incense makers, a documented mid-grade lot with stable behaviour is a better commercial base than an irreproducible top grade. The top grade belongs in small, special runs where the story and the scent justify the cost. The line that pays the bills is built on consistency.
 
 > **Direct answer:** Consistency is the manufacturer's version of quality; a lot that cannot be repeated is a sample, not a supply.
 
@@ -331,9 +331,9 @@ The density myth is the most expensive. The water test measures mass per volume,
 
 The wild-versus-sinking confusion is a category error. Sinking describes resin load; wild describes provenance. Plantation wood can sink if it is dense enough, and wild wood can float if its resin is thin. The two questions are independent, and a seller who conflates them is either confused or using one prestige word to borrow credibility from another.
 
-The color myth is the simplest to avoid. Dark wood is not necessarily agarwood, and agarwood is not necessarily dark. Dye is cheap, and many unrelated woods are naturally dark. Color belongs with the other surface signals, not above them.
+The colour myth is the simplest to avoid. Dark wood is not necessarily agarwood, and agarwood is not necessarily dark. Dye is cheap, and many unrelated woods are naturally dark. Colour belongs with the other surface signals, not above them.
 
-The origin myth is subtler. Hainan and Vietnam have produced celebrated material, and a genuine piece from either can be excellent. That does not mean every piece labeled with those names is excellent, or even from there. Origin is a category with a reputation; the piece in front of you still has to pass the density, heat, and burn checks.
+The origin myth is subtler. Hainan and Vietnam have produced celebrated material, and a genuine piece from either can be excellent. That does not mean every piece labelled with those names is excellent, or even from there. Origin is a category with a reputation; the piece in front of you still has to pass the density, heat, and burn checks.
 
 The common thread is the substitution of one easy signal for a cluster of harder ones. Good buying is boring: it asks for documents, warms a sample, cuts a corner, and records the result. The myths are attractive because they promise a shortcut. There is no shortcut that survives contact with a determined faker.
 
@@ -347,7 +347,7 @@ The Chinese record treats the wood as a luxury of the elite and a substance of r
 
 Japan inherited the practice through Buddhist channels and formalized it into kōdō, the "way of incense." A kōdō gathering is closer to a listening session than to a perfume demonstration: small pieces are warmed on a mica plate over charcoal in ash, and participants describe what they smell, sometimes identifying woods blind. The vocabulary is deliberately restrained. The point is not to overpower the room but to notice change — the first warmth, the middle, the last trace — and to compare one piece against another in a shared, quiet setting.
 
-The Arabic tradition took a different path. Oud became a cornerstone of perfumery, associated with hospitality, celebration, and personal adornment. The oil is worn on skin and cloth; the wood is burned in majlis settings; the market developed its own grading language and its own networks of traders. Where Chinese practice often favors indirect warmth and small pieces, Gulf perfumery embraces the oil and the richer, smokier presentation of the wood.
+The Arabic tradition took a different path. Oud became a cornerstone of perfumery, associated with hospitality, celebration, and personal adornment. The oil is worn on skin and cloth; the wood is burned in majlis settings; the market developed its own grading language and its own networks of traders. Where Chinese practice often favours indirect warmth and small pieces, Gulf perfumery embraces the oil and the richer, smokier presentation of the wood.
 
 Three traditions, one material, and three different ideas of what "good" means. A Chinese collector may prize a quiet, layered dry-down; a Japanese practitioner may value subtlety and repeatability across a session; a perfumer may look for projection and tenacity in an oil. None of these is wrong. The confusion starts when a word from one tradition is used as a grade in another — "kyara" as a synonym for "best," "oud" as a synonym for "wood," "sinking" as a synonym for "genuine." The cultural history explains the prestige; it does not simplify the grading.
 
@@ -365,9 +365,9 @@ The Southeast Asian mainland and archipelago tell a different story. Cambodia, L
 
 Assam and the eastern Himalaya mark the western limit of the range. The material is less discussed in Chinese trade literature than Hainan or Vietnam, but it exists, and it shares the general characteristics of the species complex rather than a single famous profile. Bangladesh and neighboring areas have their own histories of collection and trade.
 
-What a regional name cannot tell you is age, formation pathway, resin load, or handling. A piece labeled "Hainan" may be a genuine old wild specimen, a plantation piece from a different region, or a piece that passed through a trader who used the name loosely. The same is true of "Vietnamese." The reputation is a lead, not a finding. The practical response is to ask what the seller means by the name: species, region of harvest, or simply the style of scent the piece is supposed to resemble.
+What a regional name cannot tell you is age, formation pathway, resin load, or handling. A piece labelled "Hainan" may be a genuine old wild specimen, a plantation piece from a different region, or a piece that passed through a trader who used the name loosely. The same is true of "Vietnamese." The reputation is a lead, not a finding. The practical response is to ask what the seller means by the name: species, region of harvest, or simply the style of scent the piece is supposed to resemble.
 
-Regional reputation also changes with fashion. A origin that was celebrated in one century may be neglected in the next; plantation material from a region without a famous name can outperform a tired wild lot. The market is not a museum of reputations. It is a stream of lots, and each lot has to be judged on its own behavior under heat.
+Regional reputation also changes with fashion. A origin that was celebrated in one century may be neglected in the next; plantation material from a region without a famous name can outperform a tired wild lot. The market is not a museum of reputations. It is a stream of lots, and each lot has to be judged on its own behaviour under heat.
 
 > **Direct answer:** Use origin to generate questions, not to close them; the name on the label is a hypothesis, and the warmed chip is the test.
 
@@ -395,25 +395,25 @@ The home tests are screening tools. A water test measures density. A burn test o
 
 Analytical chemistry works differently. Gas chromatography can separate the volatile compounds in a sample and produce a fingerprint; mass spectrometry can help identify what the peaks represent. A laboratory can compare a sample against reference profiles and look for markers of a species or signs of an adulterant. The method is powerful, but it is not magic: the result depends on the reference library, the sample preparation, and the question being asked. A test designed to detect a specific adulterant will not necessarily detect a different one.
 
-DNA methods can, in principle, identify the species in a wood sample, but wood is a difficult material. Processing, aging, and mixing can degrade or remove the DNA, and a result from one fragment may not represent the whole lot. A species identification is also not a grade identification: knowing that a piece is *Aquilaria* does not tell you whether it is dense, wild, or old.
+DNA methods can, in principle, identify the species in a wood sample, but wood is a difficult material. Processing, ageing, and mixing can degrade or remove the DNA, and a result from one fragment may not represent the whole lot. A species identification is also not a grade identification: knowing that a piece is *Aquilaria* does not tell you whether it is dense, wild, or old.
 
 Documentation is a third kind of evidence, and it is often the most practical. CITES permits, supplier declarations, harvest records, and chain-of-custody documents do not prove that a specific piece is what the label says, but they establish that the seller is operating within a legal framework and is willing to be specific. A missing document is a signal; a consistent set of documents is a basis for trust, not a substitute for testing.
 
-The honest hierarchy runs from cheap and weak to expensive and strong: smell and density, then burn and heat behavior, then documentation, then laboratory analysis. Most buyers never need the last step. What they need is to know which step they are on and what it can support. A burn test that produces white smoke and a sweet residue supports "this is probably genuine wood." It does not support "this is wild Hainan sinking grade." The gap between those claims is where most disputes live.
+The honest hierarchy runs from cheap and weak to expensive and strong: smell and density, then burn and heat behaviour, then documentation, then laboratory analysis. Most buyers never need the last step. What they need is to know which step they are on and what it can support. A burn test that produces white smoke and a sweet residue supports "this is probably genuine wood." It does not support "this is wild Hainan sinking grade." The gap between those claims is where most disputes live.
 
 > **Direct answer:** Use the cheapest test that can answer your question, and do not let a laboratory result or a document carry a claim it was never designed to prove.
 
 ## How plantations produce resin
 
-> **Direct answer:** Plantation growers induce the same defense response by wounding or inoculating managed trees, then wait years for resin to accumulate; the method is legal and renewable, but it does not guarantee a particular grade.
+> **Direct answer:** Plantation growers induce the same defence response by wounding or inoculating managed trees, then wait years for resin to accumulate; the method is legal and renewable, but it does not guarantee a particular grade.
 
-The basic technique is deliberate injury. Growers may cut, drill, or partially girdle the trunk; they may insert a fungal culture or a prepared inoculum into the wound; they may use a combination of physical damage and biological stimulation. The goal is to trigger the tree's defense chemistry without killing it, so that resin accumulates in the damaged zone over a period of years.
+The basic technique is deliberate injury. Growers may cut, drill, or partially girdle the trunk; they may insert a fungal culture or a prepared inoculum into the wound; they may use a combination of physical damage and biological stimulation. The goal is to trigger the tree's defence chemistry without killing it, so that resin accumulates in the damaged zone over a period of years.
 
 The timing is the hard part. A tree needs to be old enough to have a substantial heartwood core, and the resin needs time to develop after treatment. Harvest too early and the wood is pale and lightly scented; wait too long and the tree may decline or the resin may be uneven. The best plantation material comes from mature trees, careful wounding, and a harvest schedule that respects the biology rather than the cash-flow calendar.
 
 Inoculation is not a single method. Different growers use different fungi, different wound patterns, and different waiting periods, and the results vary accordingly. Some operations produce dense, dark wood with a genuine staged scent; others produce material that looks the part but smells thin. The word "plantation" describes the origin of the wood, not its quality. A buyer who treats it as a grade is making the same mistake as a buyer who treats "wild" as a guarantee.
 
-Plantation supply has changed the economics of the middle market. It provides a legal, repeatable source that can be documented and shipped, which is valuable for manufacturers who need consistency. It also creates a new grading problem: how to distinguish a well-managed plantation lot from a poorly managed one when both carry the same species name. The answer is the same as for wild wood — density, heat behavior, aroma phases, and batch records — with the added question of whether the seller can describe the treatment and harvest schedule.
+Plantation supply has changed the economics of the middle market. It provides a legal, repeatable source that can be documented and shipped, which is valuable for manufacturers who need consistency. It also creates a new grading problem: how to distinguish a well-managed plantation lot from a poorly managed one when both carry the same species name. The answer is the same as for wild wood — density, heat behaviour, aroma phases, and batch records — with the added question of whether the seller can describe the treatment and harvest schedule.
 
 There is an environmental argument for plantation material, and it is not merely marketing. If the demand for agarwood can be met from managed trees, the pressure on wild stands falls. The argument is not perfect: plantation wood does not replace the oldest wild material, and demand for the top grade can still drive illegal collection. But for the ordinary and mid-grade market, plantation supply is the realistic renewable path, and a buyer who insists on wild material for everyday use is often paying for a story rather than a difference.
 
@@ -425,7 +425,7 @@ There is an environmental argument for plantation material, and it is not merely
 
 The chain begins with the producer. A plantation harvests treated trees; a licensed collector works wild concessions; a smallholder sells a few pieces from a family plot. The first sale is often local and informal, priced by eye and reputation rather than by a written specification. This is where a great piece can enter the market cheaply, and where a buyer without knowledge can be taken.
 
-The next link is grading and consolidation. A trader sorts pieces by density, color, shape, and scent, separates the carving-grade from the chip-grade, and assembles lots large enough for export. The grader's skill is the value added: a good grader finds the dense pieces in a mixed sack and prices them accordingly; a poor one lets them go at the average price. This step is also where substitution can occur, because the person doing the sorting knows more about the material than the person buying the lot.
+The next link is grading and consolidation. A trader sorts pieces by density, colour, shape, and scent, separates the carving-grade from the chip-grade, and assembles lots large enough for export. The grader's skill is the value added: a good grader finds the dense pieces in a mixed sack and prices them accordingly; a poor one lets them go at the average price. This step is also where substitution can occur, because the person doing the sorting knows more about the material than the person buying the lot.
 
 Distillation is a separate branch. Wood that is not suitable for carving or chips may be distilled for oil, and the oil market has its own buyers, its own grades, and its own adulteration problems. The yield matters: a low yield means many kilograms of wood for one kilogram of oil, which ties the oil price to the wood price. The distiller's skill affects the scent, and different customers want different profiles — a perfumer may want projection, an incense maker may want a softer, more resinous note.
 
@@ -433,7 +433,7 @@ Export and distribution add documentation. CITES permits, phytosanitary certific
 
 The retail end splits into three markets that barely overlap. The raw-wood market sells chips, powder, and whole pieces to incense makers and collectors. The oil market sells to perfumers and fragrance houses. The carving market sells beads, sculpture, and display pieces, where appearance can matter more than scent. A buyer who is expert in one market is not automatically expert in another; the grading language differs, the fraud patterns differ, and the price logic differs.
 
-The chain explains why provenance is so hard to verify. Each handoff is a chance for a label to drift, and the final seller may be several steps removed from the person who first graded the wood. The buyer's defense is documentation plus testing, and the manufacturer's defense is a batch record plus a retained sample. Neither is perfect, but both are better than a story.
+The chain explains why provenance is so hard to verify. Each handoff is a chance for a label to drift, and the final seller may be several steps removed from the person who first graded the wood. The buyer's defence is documentation plus testing, and the manufacturer's defence is a batch record plus a retained sample. Neither is perfect, but both are better than a story.
 
 > **Direct answer:** Value sits where knowledge is uneven, so the buyer's job is to move the uncertainty down the chain: ask for documents, test the lot, and record what arrived.
 
@@ -443,7 +443,7 @@ The chain explains why provenance is so hard to verify. Each handoff is a chance
 
 The safety issue is combustion, not agarwood specifically. Any material that smolders or burns releases a mixture of gases and particles, and fine particles are the fraction most often associated with respiratory irritation. A well-ventilated room, a source that is not directly under the nose, and a session that ends before the air becomes visibly hazy are reasonable precautions. People with asthma or other respiratory sensitivity should be especially careful, and no incense should be used as a substitute for medical care.
 
-Indirect warming changes the exposure profile. When the wood is heated on a plate rather than burned, the material does not combust, so the smoke and tar are greatly reduced. That does not make the practice risk-free — volatile organic compounds are still released — but it is a different kind of exposure from a smoldering stick. A collector who warms small chips for a few minutes is not in the same situation as someone burning coils in a closed room for hours.
+Indirect warming changes the exposure profile. When the wood is heated on a plate rather than burned, the material does not combust, so the smoke and tar are greatly reduced. That does not make the practice risk-free — volatile organic compounds are still released — but it is a different kind of exposure from a smouldering stick. A collector who warms small chips for a few minutes is not in the same situation as someone burning coils in a closed room for hours.
 
 The "natural" label is not a safety guarantee. A natural resin can still produce irritating smoke; a synthetic fragrance can be less irritating than a natural one in a particular formulation. The relevant questions are how much material is burning, how long, in what volume of air, and with what ventilation. Those questions apply to every incense material on this site, not just agarwood.
 
@@ -453,9 +453,9 @@ Storage safety is a separate topic. Dry wood and powder are combustible, and a b
 
 ## What the page is, and what it is not
 
-> **Direct answer:** This is a compiled editorial account built from botanical references, a classical Chinese source, and documented trade practice; it is not original laboratory research, and its uncertain points are labeled rather than smoothed over.
+> **Direct answer:** This is a compiled editorial account built from botanical references, a classical Chinese source, and documented trade practice; it is not original laboratory research, and its uncertain points are labelled rather than smoothed over.
 
-The page synthesizes three kinds of material. Botanical references establish the genus, the species, and the regulatory status. The classical Chinese source establishes the grading vocabulary and the formation categories. Trade practice supplies the adulteration patterns, the sensory language, and the commercial logic. Where these sources agree, the page states the point plainly. Where they conflict, it flags the conflict — the ranking of the 奇楠 color grades and the etymology of the name are the two clearest examples.
+The page synthesizes three kinds of material. Botanical references establish the genus, the species, and the regulatory status. The classical Chinese source establishes the grading vocabulary and the formation categories. Trade practice supplies the adulteration patterns, the sensory language, and the commercial logic. Where these sources agree, the page states the point plainly. Where they conflict, it flags the conflict — the ranking of the 奇楠 colour grades and the etymology of the name are the two clearest examples.
 
 The page does not claim to settle questions that the sources leave open. It does not offer a laboratory method as a home test, a price as a valuation, or a traditional use as a medical claim. It does not pretend that a single photograph can authenticate a piece, or that a seller's reputation can substitute for a document. Those limits are not hedging; they are the difference between a useful reference and a sales pitch.
 
@@ -496,7 +496,7 @@ The same wood, cut or ground. Chips are for warming, where the whole surface rel
 ## Related Resources
 
 - [Agarwood incense guide](/blog/agarwood-incense/) — how the wood behaves in a censer, a stick, and a cone.
-- [Agarwood grading guide](/blog/agarwood-grading-guide/) — the density, color, and origin vocabulary in full.
+- [Agarwood grading guide](/blog/agarwood-grading-guide/) — the density, colour, and origin vocabulary in full.
 - [Qínán / kyara](/blog/qinan-kyara/) — the top grade and its Japanese terminology.
 - [Buying qínán without being misled](/blog/qinan-buying-authentication/) — authentication for the summit tier.
 - [Incense powder & resin](/blog/incense-powder-resin/) — how wood powder packs, burns, and releases scent.
@@ -517,14 +517,14 @@ The same wood, cut or ground. Chips are for warming, where the whole surface rel
 - [Aquilaria in the CITES species checklist](https://checklist.cites.org/#/en/search?output_layout=alphabetical&scientific_name=Aquilaria%20malaccensis) — regulated trade status of the genus.
 - [香乘 (Xiang Cheng) full text on Wikisource](https://zh.wikisource.org/wiki/香乘) — classical grading and formation terminology.
 
-*Sources: this page synthesizes Chinese-language trade and specialist sources on 奇楠 grading and adulteration with botanical references for *Aquilaria*. The etymology of "qínán" and the ranking of the 奇楠 color grades remain disputed and are flagged as such. This is editorial knowledge content, not medical or investment advice.*
+*Sources: this page synthesizes Chinese-language trade and specialist sources on 奇楠 grading and adulteration with botanical references for *Aquilaria*. The etymology of "qínán" and the ranking of the 奇楠 colour grades remain disputed and are flagged as such. This is editorial knowledge content, not medical or investment advice.*
 
 ## Summary
 
 > **Direct answer:** Agarwood is resin-saturated heartwood formed by injury in *Aquilaria* trees, graded by density and structure, crowned by 奇楠, and surrounded by enough fraud that authentication belongs in every buying decision.
 
-The material is a condition, not a species: a tree is wounded, defense chemistry switches on, resin accumulates over years, and the heartwood darkens, densifies, and gains a scent that opens in stages under heat. Chinese practice grades the result by density — sinking, half-sinking, floating — and treats the soft, pliable, room-temperature-fragrant 奇楠 as a structural exception above the ordinary scale. Chemistry explains both the appeal and the difficulty: a wide spread of sesquiterpenes and chromones produces the layered scent, and the same complexity is hard to fake convincingly.
+The material is a condition, not a species: a tree is wounded, defence chemistry switches on, resin accumulates over years, and the heartwood darkens, densifies, and gains a scent that opens in stages under heat. Chinese practice grades the result by density — sinking, half-sinking, floating — and treats the soft, pliable, room-temperature-fragrant 奇楠 as a structural exception above the ordinary scale. Chemistry explains both the appeal and the difficulty: a wide spread of sesquiterpenes and chromones produces the layered scent, and the same complexity is hard to fake convincingly.
 
-The market adds a second layer of difficulty. Wild supply is depleted and CITES-listed, plantation material is the renewable mainstream but varies widely, and the price premium on rare grades supports a persistent counterfeit trade. The buyer's defense is procedural rather than magical: ask for species and origin, test density on a clean piece, warm a sample and judge the phases, burn a small chip, and record the lot so a reorder can be compared. Sinking grade is a first question; it is never the last.
+The market adds a second layer of difficulty. Wild supply is depleted and CITES-listed, plantation material is the renewable mainstream but varies widely, and the price premium on rare grades supports a persistent counterfeit trade. The buyer's defence is procedural rather than magical: ask for species and origin, test density on a clean piece, warm a sample and judge the phases, burn a small chip, and record the lot so a reorder can be compared. Sinking grade is a first question; it is never the last.
 
 For incense use, agarwood is warmed rather than burned when the material deserves it, and used as a small, powerful fraction when it anchors a blend. The 君 role in 君臣佐使 explains why a little goes a long way. The commercial view is less romantic and more useful: consistency, documentation, and a repeatable sample beat a single exceptional piece. That is the difference between owning agarwood and building with it.

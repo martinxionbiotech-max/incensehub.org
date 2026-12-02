@@ -27,7 +27,7 @@ author: "IncenseHub Editorial Team"
 
 **Direct answer:** A molecule drifting into the nose is converted into a nerve impulse within a breath, and the first brain region to receive that impulse sits beside the tissue that files emotion and memory.
 
-The conversion happens in the olfactory epithelium, a patch of tissue high in the nasal cavity. Odorant molecules dissolve into the mucus layer, reach the cilia of sensory neurons, and lock onto receptor proteins there. Binding trips a G-protein cascade inside the cell, the neuron depolarizes, and an impulse runs along its axon into the olfactory bulb. There the incoming fibers sort into clusters called glomeruli, which act as a pattern map rather than a set of labeled smells. From the bulb, projections carry the sorted signal to the amygdala, the hippocampus, and a thin path to the orbitofrontal cortex.
+The conversion happens in the olfactory epithelium, a patch of tissue high in the nasal cavity. Odorant molecules dissolve into the mucus layer, reach the cilia of sensory neurons, and lock onto receptor proteins there. Binding trips a G-protein cascade inside the cell, the neuron depolarizes, and an impulse runs along its axon into the olfactory bulb. There the incoming fibres sort into clusters called glomeruli, which act as a pattern map rather than a set of labelled smells. From the bulb, projections carry the sorted signal to the amygdala, the hippocampus, and a thin path to the orbitofrontal cortex.
 
 Written as a chain: molecule dissolves in mucus → receptor protein binds → intracellular cascade fires → neuron sends an impulse → glomeruli sort the pattern → amygdala and hippocampus receive it.
 
@@ -41,7 +41,7 @@ A boundary worth stating plainly: a fast signal is not a strong drug. Speed of a
 
 Sight and sound are edited before they are felt. Their signals pass through relay stations that compare the input with expectation, so conscious recognition usually arrives first. The olfactory signal takes a leaner path, which lets the body react while the cortex is still working out what it is smelling. This is the ordinary experience of walking into a room and feeling something before you can say why.
 
-The practical consequence: a scent is good at setting a tone and poor at carrying information. It can color a moment faster than a word can, which is exactly why it works as ritual furniture and badly as a claim.
+The practical consequence: a scent is good at setting a tone and poor at carrying information. It can colour a moment faster than a word can, which is exactly why it works as ritual furniture and badly as a claim.
 
 ## Association and Pharmacology Are Two Different Claims
 
@@ -189,7 +189,7 @@ Olfactory adaptation. The receptors reduce their response to a constant stimulus
 - Olfactory neuroscience literature on the bulb-to-limbic projection — the anatomical basis for scent-linked emotion and memory.
 - [American Lung Association, indoor air pollutants](https://www.lung.org/clean-air/indoor-air/indoor-air-pollutants) — what a flame adds to indoor air when the delivery method is combustion.
 - [Incense burning and indoor PM10 (DOI)](https://doi.org/10.1034/j.1600-0668.2003.00197.x) — a peer-reviewed measurement of the PM10 released by burning sticks.
-- Where this page separates association from pharmacology, the split is an editorial position held to the evidence; early-stage findings are labeled as such.
+- Where this page separates association from pharmacology, the split is an editorial position held to the evidence; early-stage findings are labelled as such.
 
 ## Related Resources
 

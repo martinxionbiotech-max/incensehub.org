@@ -339,7 +339,7 @@ The pillar is the grammar; these pages are the vocabulary. Each cluster takes on
 - Kew Plants of the World Online. [*Aquilaria*](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30003372-2) and [*Santalum*](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30003372-2). Accessed November 2026.
 - CITES. [Appendices I, II and III](https://cites.org/eng/app/appendices.php). Accessed November 2026.
 - IUCN Red List. [*Santalum album*](https://www.iucnredlist.org/species/31861/9644938). Accessed November 2026.
-- International Organization for Standardization. ISO 3518, *Oil of sandalwood (Santalum album L.)*. Geneva: ISO.
+- International Organisation for Standardization. ISO 3518, *Oil of sandalwood (Santalum album L.)*. Geneva: ISO.
 - Chinese Pharmacopoeia Commission. *Pharmacopoeia of the People's Republic of China*, 2020 edition. Beijing: China Medical Science Press.
 - 周嘉胄. 《香乘》. [Wikisource](https://zh.wikisource.org/wiki/香乘).
 

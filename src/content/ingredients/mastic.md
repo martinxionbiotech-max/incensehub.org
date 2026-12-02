@@ -49,7 +49,7 @@ This is why tears vary so much. Each one formed at a different wound, in differe
 | Setting | Outer skin hardens first | Interior stays softer and stickier |
 | Collection | Tears are lifted from bark and ground | Dirt and bark may cling |
 | Cleaning | Debris is removed by hand or sieve | Sorting begins |
-| Grading | Tears are separated by size and color | The lot becomes a product |
+| Grading | Tears are separated by size and colour | The lot becomes a product |
 
 The tear's shape carries information. A round, clear, pale tear formed on a clean surface and set slowly. A dark, angular, bark-flecked tear formed close to soil or was collected late. Neither is a different species; they are different histories, and the market prices them accordingly.
 
@@ -81,7 +81,7 @@ This is the single most important disambiguation on the page, because the two re
 | Genus | *Pistacia* | *Boswellia* |
 | Family | Anacardiaceae | Burseraceae |
 | Tear look | Pale, slightly cloudy, often irregular | Pale to amber, often larger and more brittle |
-| Behavior in the hand | Softens with warmth, chews | Stays brittle, fractures |
+| Behaviour in the hand | Softens with warmth, chews | Stays brittle, fractures |
 | Smell | Pine, balsam, lemon, cedar | Citrus, sweet resin, faint pepper |
 | Burn character | Bright, quick, astringent | Slower, sweeter, more smoke-heavy |
 | Chinese name | 玛蹄脂 / 洋乳香 | 乳香 |
@@ -100,7 +100,7 @@ The plant is a common component of Mediterranean scrub. It tolerates poor soil, 
 
 Chios is a Greek island close to the Anatolian coast, and its mastic has been a commercial material for centuries. The island's production is not simply a matter of a different tree; it is a set of practices — how the ground is prepared, how the bark is scored, when the tears are collected, how they are cleaned — that have been refined around a single place. That combination is what the protected designation recognizes.
 
-The wider Mediterranean supply is less documented and less standardized. Resin from other regions may be the same species and still differ in color, cleanliness, and aroma because the harvesting and cleaning practices differ. A buyer who needs consistency should ask where the lot came from and how it was sorted, not just which species it is.
+The wider Mediterranean supply is less documented and less standardized. Resin from other regions may be the same species and still differ in colour, cleanliness, and aroma because the harvesting and cleaning practices differ. A buyer who needs consistency should ask where the lot came from and how it was sorted, not just which species it is.
 
 | Origin type | What it usually means | What to check |
 |---|---|---|
@@ -109,7 +109,7 @@ The wider Mediterranean supply is less documented and less standardized. Resin f
 | North African / Levantine | Wider supply, variable handling | Debris, moisture, storage history |
 | Unstated | Unknown | Treat as unidentified until proven |
 
-Origin is not a guarantee of quality on its own. A Chios-labeled box can contain poorly stored tears, and a resin from elsewhere can be clean and fresh. The label tells you where and how it was made; the sample tells you what happened afterwards.
+Origin is not a guarantee of quality on its own. A Chios-labelled box can contain poorly stored tears, and a resin from elsewhere can be clean and fresh. The label tells you where and how it was made; the sample tells you what happened afterwards.
 
 ## Chios and the meaning of a protected name
 
@@ -148,13 +148,13 @@ Cleaning follows. Larger pieces of bark and soil are picked out, and the tears a
 | Setting time | Too short or too long | Smearing or darkening |
 | Collection | Contamination with soil | Earthy note, opaque patches |
 | Cleaning | Surface damage | Cloudy, dull appearance |
-| Drying | Trapped moisture | Mold risk in storage |
+| Drying | Trapped moisture | Mould risk in storage |
 
 The process explains why "tear" is the right word and "lump" is not. A good tear is a small, distinct, translucent piece with a clean surface and a shape that formed naturally. A lump suggests tears that melted together in storage, which is a different and less desirable state.
 
 ## Sorting and the working grades
 
-> **Direct answer:** Mastic is graded by eye: size, color, clarity, and freedom from bark. There is no universal numbered ladder, and different buyers use different words. The durable distinctions are large pale tears, small pale tears, dark or dirty tears, and material that has fused into a mass.
+> **Direct answer:** Mastic is graded by eye: size, colour, clarity, and freedom from bark. There is no universal numbered ladder, and different buyers use different words. The durable distinctions are large pale tears, small pale tears, dark or dirty tears, and material that has fused into a mass.
 
 Sorting is the step that turns a harvest into a product. The same tree can produce first-quality tears and dirty fragments in the same season, and the sorter's job is to separate them so that each finds the right buyer.
 
@@ -168,7 +168,7 @@ Sorting is the step that turns a harvest into a product. The same tree can produ
 
 The grade names are working language, not standards. A supplier's "first grade" may be another supplier's "second." The way to make the words mean something is to tie them to a sample: keep a reference lot, photograph it, and compare each delivery against it.
 
-There is a sensory limit to visual grading. A pale, clean tear can still be stale, and a slightly cloudy tear can smell excellent. Color and clarity predict handling; the nose predicts freshness. Both checks belong in the same inspection.
+There is a sensory limit to visual grading. A pale, clean tear can still be stale, and a slightly cloudy tear can smell excellent. Colour and clarity predict handling; the nose predicts freshness. Both checks belong in the same inspection.
 
 ## What mastic smells like
 
@@ -216,7 +216,7 @@ There is also a cultural placement to respect. In Chinese usage mastic is an imp
 
 Combustion is brutal on delicate aromatics. The heat at the coal front is far above the point at which the resin's volatile fraction leaves, so the brightest part of mastic's profile arrives almost immediately. What follows is the slower burn of the less volatile resin and the materials around it.
 
-That behavior has a practical consequence for evaluation. A mastic blend should be judged in the first third of the burn, where the resin is doing its work. Judging it at the end is judging the base, not the mastic.
+That behaviour has a practical consequence for evaluation. A mastic blend should be judged in the first third of the burn, where the resin is doing its work. Judging it at the end is judging the base, not the mastic.
 
 The chain is short and unforgiving: a light resin releases its volatiles early → the opening is bright → the middle loses brightness → the base has to carry the tail → adding more mastic only makes the collapse louder.
 
@@ -239,10 +239,10 @@ Moisture changes the picture. A damp tear or a damp powder produces steam inside
 |---|---|---|---|
 | Tears | Tapped and cleaned | Incense blending, display, chewing | Must be milled; varies piece to piece |
 | Powder | Tears milled and sieved | Sticks, cones, loose blends | Loses aroma; can clump |
-| Resin extract | Solvent extraction | Fragrance, flavor, fine blends | Changes the material's behavior |
+| Resin extract | Solvent extraction | Fragrance, flavor, fine blends | Changes the material's behaviour |
 | Oil | Distillation | Perfumery, flavor | No resin body; tiny doses |
 
-The form decision is a decision about control. Tears give the buyer the most information: color, clarity, smell, and the behavior in the hand are all available. Powder gives convenience and takes away information, because the piece-to-piece variation is averaged into a lot and the aroma clock starts at the mill.
+The form decision is a decision about control. Tears give the buyer the most information: colour, clarity, smell, and the behaviour in the hand are all available. Powder gives convenience and takes away information, because the piece-to-piece variation is averaged into a lot and the aroma clock starts at the mill.
 
 Extracts and oils are different materials in practical terms. They carry the aromatic idea without the resin's physical body, so they cannot simply replace tears in a formula that depends on how the resin packs, melts, or burns. A formulator who wants the smell without the body is making a different product.
 
@@ -303,17 +303,17 @@ The paperwork tells matter as much. A supplier who cannot name the genus is not 
 
 There is a limit to what a buyer can check without a laboratory. Species adulteration at low levels is hard to detect by eye, and a compounded product can be designed to smell right. The practical response is to buy from a supplier who provides traceability and to keep a reference sample, not to attempt a field test that the material does not support.
 
-## Storage and aging
+## Storage and ageing
 
-> **Direct answer:** Mastic keeps best cool, dry, and sealed, away from heat and strong odors. Warm storage softens and fuses the tears; air and light dull the surface; moisture invites mold. The aroma declines slowly compared with a powder, but it does decline.
+> **Direct answer:** Mastic keeps best cool, dry, and sealed, away from heat and strong odors. Warm storage softens and fuses the tears; air and light dull the surface; moisture invites mould. The aroma declines slowly compared with a powder, but it does decline.
 
 The tear's own skin is a decent barrier. That is why whole tears outlast powder by a wide margin: the interior is protected until the piece is broken or milled. Storage strategy should preserve that barrier for as long as possible.
 
 | Condition | Effect on mastic | Prevention |
 |---|---|---|
 | Warm room | Softens, fuses, loses shape | Cool, stable storage |
-| High humidity | Surface dullness, mold risk | Sealed container with dry environment |
-| Strong light | Surface oxidation, color change | Opaque or dark container |
+| High humidity | Surface dullness, mould risk | Sealed container with dry environment |
+| Strong light | Surface oxidation, colour change | Opaque or dark container |
 | Strong odors | Absorption of foreign smells | Separate from camphor, spices, smoke |
 | Physical pressure | Tears pressed into a mass | Shallow, loose packing |
 
@@ -329,7 +329,7 @@ Mediterranean cultures used mastic as an aromatic resin, a chewing material, and
 
 In Chinese sources, mastic appears as a foreign aromatic under names that borrow the frankincense vocabulary. The 洋 in 洋乳香 is the tell: this is an imported material, not a native one. Its role was correspondingly modest, and it never became a classical Chinese incense staple in the way agarwood or sandalwood did.
 
-The medicinal record exists and should be read carefully. Traditional sources describe uses for mastic, as they do for many resins. This page does not repeat those uses as recommendations and makes no medical claims. The documented, non-medical facts are the botanical identity, the family placement, the resin's physical behavior, and the Chios provenance.
+The medicinal record exists and should be read carefully. Traditional sources describe uses for mastic, as they do for many resins. This page does not repeat those uses as recommendations and makes no medical claims. The documented, non-medical facts are the botanical identity, the family placement, the resin's physical behaviour, and the Chios provenance.
 
 | Layer | Status | Note |
 |---|---|---|
@@ -366,7 +366,7 @@ The sequence is a filter, not a checklist to run in any order. Identity comes fi
 | Step | Question | Evidence | Failure if skipped |
 |---|---|---|---|
 | 1. Identity | Is it *Pistacia lentiscus*? | Binomial on label, supplier confirmation | Frankincense or pine resin |
-| 2. Form | Tears, powder, extract, or oil? | Physical inspection | Wrong behavior in the blend |
+| 2. Form | Tears, powder, extract, or oil? | Physical inspection | Wrong behaviour in the blend |
 | 3. Grade | Pale, clean, sorted? | Sample, reference lot | Debris, dark tears, off-notes |
 | 4. Provenance | Where and how was it made? | PDO paperwork, origin statement | Unknown handling |
 | 5. Lot | Is this delivery fresh and clean? | Smell, moisture, storage history | Stale or fused material |

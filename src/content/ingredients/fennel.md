@@ -64,7 +64,7 @@ The Flora of China description is worth keeping at hand because it gives a buyer
 
 [Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200015555) records the species as cultivated and adventive in China at 200–2600 m. [GBIF](https://www.gbif.org/species/3034922) holds the global occurrence record. Neither source grades the material for incense, and neither would: fennel is an agricultural crop, and its quality language comes from the spice trade.
 
-One botanical point deserves emphasis because it explains a processing behavior. The aromatic compounds sit in oil ducts in the fruit wall, not in a free pool of oil. The fruit has to be crushed, chewed, or heated for those ducts to release their contents. That is why whole fennel smells mild in the bag and strong between the fingers, and why grinding changes the material's behavior so sharply.
+One botanical point deserves emphasis because it explains a processing behaviour. The aromatic compounds sit in oil ducts in the fruit wall, not in a free pool of oil. The fruit has to be crushed, chewed, or heated for those ducts to release their contents. That is why whole fennel smells mild in the bag and strong between the fingers, and why grinding changes the material's behaviour so sharply.
 
 ## Supply: a spice before it is an aromatic
 
@@ -80,11 +80,11 @@ Origin matters less than it does for resins. Mediterranean fennel and Chinese-gr
 
 > **Direct answer:** Fennel's sweetness is driven mainly by anethole, the same compound that dominates anise and star anise. The three plants are unrelated; they converged on the same molecule, which is why they smell like relatives and why their names overlap.
 
-Anethole is a small aromatic ether with a distinctly sweet, licorice-like character. It is volatile — it leaves the plant material at room temperature, slowly at first and quickly once the oil ducts are broken. That single property explains most of fennel's commercial behavior: fresh whole fruit keeps its smell for a long time, ground fennel does not, and heat drives the note off rather than fixing it.
+Anethole is a small aromatic ether with a distinctly sweet, licorice-like character. It is volatile — it leaves the plant material at room temperature, slowly at first and quickly once the oil ducts are broken. That single property explains most of fennel's commercial behaviour: fresh whole fruit keeps its smell for a long time, ground fennel does not, and heat drives the note off rather than fixing it.
 
 Fennel's aroma is not pure anethole, though. The fruit carries related aromatic compounds in smaller amounts, and those minor fractions are what give fennel its green, slightly herbaceous edge — the quality that separates it from the blunter sweetness of star anise. A taster who pays attention can usually place fennel as "anise plus hay" and star anise as "anise plus heat."
 
-There is a useful correction here. The licorice note in fennel does not come from licorice root (甘草, *Glycyrrhiza*), and the two materials are not interchangeable. Licorice is sweet because of glycyrrhizin, a completely different molecule with a different kind of sweetness and a different behavior in blends. A formulator who substitutes one for the other because both are "sweet" will get a blend that tastes wrong in a way that is hard to diagnose.
+There is a useful correction here. The licorice note in fennel does not come from licorice root (甘草, *Glycyrrhiza*), and the two materials are not interchangeable. Licorice is sweet because of glycyrrhizin, a completely different molecule with a different kind of sweetness and a different behaviour in blends. A formulator who substitutes one for the other because both are "sweet" will get a blend that tastes wrong in a way that is hard to diagnose.
 
 ## The classical paper trail
 
@@ -115,13 +115,13 @@ The failure mode is predictable. A formulator who likes the smell of fennel in t
 
 > **Direct answer:** Fennel is harvested when the fruit is ripe, dried, cleaned, and either sold whole or milled to powder. There is no extraction step in the whole-fruit and powder forms; the milling decision is the one that changes the material most.
 
-The harvest window follows the plant's cycle: flowering in late spring, fruit ripening through summer. Growers cut the umbels when the fruit has colored but before it shatters, then dry them and thresh the fruit free of stem and flower debris. Cleaning removes dust, stem fragments, and lightweight chaff.
+The harvest window follows the plant's cycle: flowering in late spring, fruit ripening through summer. Growers cut the umbels when the fruit has coloured but before it shatters, then dry them and thresh the fruit free of stem and flower debris. Cleaning removes dust, stem fragments, and lightweight chaff.
 
 Milling is where the material changes character. Grinding ruptures the oil ducts across a much larger surface area, so the aromatic fraction becomes available immediately — and leaves immediately. A freshly ground fennel powder smells louder than the whole fruit and loses that intensity faster. The trade-off is not a defect; it is the physics of a volatile aromatic.
 
-For incense work, the powder's particle size and moisture content matter as much as its smell. A coarse grind packs loosely and burns unevenly; a fine grind can choke a stick if the binder cannot hold the mix open. Moisture affects how the binder hydrates and how the stick dries. None of these targets can be set from a table, because they depend on the binder, the other ingredients, and the forming method. The general mechanics are covered in [how incense is made](/blog/how-incense-is-made/), and the behavior of seed and resin powders in [incense powder & resin](/blog/incense-powder-resin/).
+For incense work, the powder's particle size and moisture content matter as much as its smell. A coarse grind packs loosely and burns unevenly; a fine grind can choke a stick if the binder cannot hold the mix open. Moisture affects how the binder hydrates and how the stick dries. None of these targets can be set from a table, because they depend on the binder, the other ingredients, and the forming method. The general mechanics are covered in [how incense is made](/blog/how-incense-is-made/), and the behaviour of seed and resin powders in [incense powder & resin](/blog/incense-powder-resin/).
 
-A distilled fennel oil also exists in the flavour and fragrance trade. It is a different material: concentrated, liquid, and dosed by weight in tiny fractions. It is not a drop-in replacement for ground fruit in a stick, because the oil carries no fiber, no bulk, and no burn behavior of its own.
+A distilled fennel oil also exists in the flavour and fragrance trade. It is a different material: concentrated, liquid, and dosed by weight in tiny fractions. It is not a drop-in replacement for ground fruit in a stick, because the oil carries no fibre, no bulk, and no burn behaviour of its own.
 
 ## Whole, ground, distilled
 
@@ -142,7 +142,7 @@ The form decision is usually made for the wrong reason. A workshop buys powder b
 A practical incoming inspection runs in this order:
 
 1. **Look at the shape.** Whole fruit should be intact halves, 4–6 mm, with five ridges and a flat face. Broken dust suggests handling damage or an old lot.
-2. **Look at the color.** Fresh material is green-brown to grey-green. Uniform dull brown usually means age or heat exposure; black specks mean debris or mold.
+2. **Look at the colour.** Fresh material is green-brown to grey-green. Uniform dull brown usually means age or heat exposure; black specks mean debris or mould.
 3. **Crush a pinch.** The smell should arrive immediately: sweet, anise-like, slightly green. Hay, dust, or a faint cardboard note means the volatiles are gone.
 4. **Check the cut.** Stem pieces, sand, and chaff should be minimal. A sack that is half stem is a sack priced wrong.
 5. **Squeeze the powder, if buying powder.** Powder that clumps has taken on moisture; powder that flows freely but smells flat has lost its top note.
@@ -152,9 +152,9 @@ A practical incoming inspection runs in this order:
 |---|---|---|
 | Pale, uniform, no smell when crushed | Old crop or heat-damaged storage | Adds bulk, not aroma; reject |
 | Strong smell that fades in minutes | Freshly ground, high volatiles | Good material, but use quickly |
-| Musty or cellar smell | Moisture uptake, possible mold | Reject; do not blend |
+| Musty or cellar smell | Moisture uptake, possible mould | Reject; do not blend |
 | Gritty powder | Poor cleaning or worn milling equipment | Wear on equipment, uneven burn |
-| Very dark color | Oxidation or roasting | Aroma shifted; test before use |
+| Very dark colour | Oxidation or roasting | Aroma shifted; test before use |
 
 The limit of these checks is that they cannot detect a blend that has been stretched with a similar-looking material. Fennel is cheap enough that stretching is rarely worth the effort, which is one reason the material is low-risk. The real risk is not adulteration but staleness sold as fresh.
 
@@ -173,14 +173,14 @@ These are working distinctions, not standards, and a supplier may use the same w
 
 ## Five ways fennel ruins a blend
 
-> **Direct answer:** Fennel fails in four predictable ways: overdose turns the blend candy-sweet, pre-ground material loses its top note, coarse powder burns unevenly, and moisture creates mold and draw problems. Each has a visible symptom in the finished stick.
+> **Direct answer:** Fennel fails in four predictable ways: overdose turns the blend candy-sweet, pre-ground material loses its top note, coarse powder burns unevenly, and moisture creates mould and draw problems. Each has a visible symptom in the finished stick.
 
 | Failure | Mechanism | What you notice | Fix |
 |---|---|---|---|
 | Overdose | Anethole dominates the top notes | Blend smells of anise candy; woods vanish | Cut dose, rebuild the middle with resin |
 | Stale powder | Volatiles left the ruptured oil ducts | Stick smells sweet in the box, flat when burned | Grind to order, buy smaller lots |
 | Coarse grind | Uneven packing and hot spots | Stick burns down one side, spits | Match particle size to binder and format |
-| Moisture | Binder hydrates unevenly; mold risk | Sticks crack, go out, or smell musty | Dry the powder, control storage humidity |
+| Moisture | Binder hydrates unevenly; mould risk | Sticks crack, go out, or smell musty | Dry the powder, control storage humidity |
 | Star anise doubled | Two anethole sources stack | Harsh, penetrating licorice; loses fennel's green edge | Use one anise source per blend |
 
 The overdose failure deserves a longer look because it is the most common. Fennel's aroma is pleasant in isolation, and a formulator testing a blend by smell from the jar will underestimate how much the note grows when burned. Combustion drives off the light fractions and concentrates the sweet-spice impression. A dose that seems timid in the mixing bowl can be assertive in the finished stick.
@@ -271,8 +271,8 @@ The absence of an official grade is not an excuse for a vague purchase order. It
 | Plant part | Confirms fruit, not leaf or stem | Dried fruit / seed | "fennel herb" for a powder order |
 | Origin | Explains the supply route | Region and crop year | No origin at all |
 | Crop year | Predicts volatile freshness | Recent, stated | "Current stock" with no year |
-| Form and mesh | Determines burn behavior | Mesh range for powder | "Fine powder" with no range |
-| Moisture | Affects binder and mold risk | Measured, within your limit | No measurement |
+| Form and mesh | Determines burn behaviour | Mesh range for powder | "Fine powder" with no range |
+| Moisture | Affects binder and mould risk | Measured, within your limit | No measurement |
 | Foreign matter | Cleanliness | Stated limit and method | "Cleaned" with no figure |
 | Grinding date | The real start of shelf life | Date on the lot | Unknown |
 | Lot number | Traceability | Unique per batch | Reused or absent |
@@ -369,7 +369,7 @@ A cone burns hotter at its core and pulls air through the centre. The result is 
 
 A coil is the slowest format: a long, thin spiral that smoulders for a long time. Fennel's contribution is spread thin, and the note tends to disappear into the background unless the formula gives it structural support. A coil is a poor showcase for a volatile top note and a good one for the resins that surround it.
 
-| Format | Heat and airflow | Fennel's behavior | Practical adjustment |
+| Format | Heat and airflow | Fennel's behaviour | Practical adjustment |
 |---|---|---|---|
 | Loose on coal | Direct, hot, uncontrolled | Loud, brief, immediate | Use for evaluation, not production judgment |
 | Stick | Insulated, steady | Longer window, accumulates | Match powder mesh to binder |
@@ -393,7 +393,7 @@ A workshop has different tolerances. There is no fat to carry the aroma and no l
 | Salt or mineral grit | Low, but masked by other ingredients | None; shows as ash and spitting |
 | Surface oil | Acceptable in fat-based cooking | Risk of rancidity and staining |
 | Coarse grind | Often desirable | Can cause uneven burn |
-| High moisture | Tolerated in wet cooking | Causes cracking and mold risk |
+| High moisture | Tolerated in wet cooking | Causes cracking and mould risk |
 | Age | Masked by salt, fat, and heat | Reads immediately as flatness |
 | Stem and chaff | Cosmetic in a stew | Dust and uneven packing |
 
@@ -502,7 +502,7 @@ The commercial risks are ordinary ones. Naming confusion can put star anise in a
 - [Clove](/ingredients/clove/) — the warm spice that shares the 寿阳公主梅花香 formula.
 - [Dill](/ingredients/dill/) and [fenugreek](/ingredients/fenugreek/) — neighbouring seed materials with different sweetness.
 - [Shouyang princess plum recipe](/blog/shouyang-princess-plum-recipe/) — the formula in which 茴香 is documented.
-- [How incense is made](/blog/how-incense-is-made/) and [incense powder & resin](/blog/incense-powder-resin/) — milling, binding, and powder behavior.
+- [How incense is made](/blog/how-incense-is-made/) and [incense powder & resin](/blog/incense-powder-resin/) — milling, binding, and powder behaviour.
 - [Hexiang blending system](/blog/hexiang-blending-system/) — how 君臣佐使 is applied in practice.
 - [Incense material comparison matrix](/blog/incense-material-comparison-matrix/) and the [scent guide](/blog/scent-guide/) — cross-material reference.
 - [Safety guide](/safety/) — smoke, ventilation, and combustion safety.

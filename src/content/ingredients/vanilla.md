@@ -62,7 +62,7 @@ green pod → heat treatment stops growth and kills tissue → warm, moist holdi
 
 Each arrow is a control point. Too little heat and the tissue stays alive, resisting the cure. Too much heat and the enzymes are destroyed before they can work. Too fast a dry and the centre stays wet while the surface hardens. Too slow a dry and mould moves in. The difference between a great bean and a mediocre one is often a matter of hours and humidity, not a difference in species.
 
-This is why the word "fresh" behaves oddly around vanilla. A fresh pod is not the best pod. A fresh bean, in the trade, means a recently cured one. The raw fruit is an intermediate, not a finished aromatic. The same logic applies to 陈皮 (aged tangerine peel), where aging transforms the peel; vanilla is a New World cousin of that idea, not a Chinese one, but the pattern is familiar to anyone who works with aged plant materials.
+This is why the word "fresh" behaves oddly around vanilla. A fresh pod is not the best pod. A fresh bean, in the trade, means a recently cured one. The raw fruit is an intermediate, not a finished aromatic. The same logic applies to 陈皮 (aged tangerine peel), where ageing transforms the peel; vanilla is a New World cousin of that idea, not a Chinese one, but the pattern is familiar to anyone who works with aged plant materials.
 
 ## Curing, step by step
 

@@ -69,7 +69,7 @@ There is no price list in this industry, and a supplier who offers one is either
 
 **Quantity.** Setup cost is spread across the run. Doubling quantity rarely doubles price, which is why the per-unit figure falls and why minimums exist at all.
 
-**Destination and compliance.** Different markets ask for different documentation, labeling languages, and restricted-substance declarations. A quotation that ignores the destination is a quotation that will be renegotiated at shipment.
+**Destination and compliance.** Different markets ask for different documentation, labelling languages, and restricted-substance declarations. A quotation that ignores the destination is a quotation that will be renegotiated at shipment.
 
 **Freight and terms.** Incoterms decide who pays for what between the factory gate and your warehouse. Two quotes for the same product can differ by a third purely because one is ex-works and the other is delivered.
 
@@ -366,7 +366,7 @@ Settling ownership after the product succeeds. Once a product is selling, the fa
 ## Sources
 
 - Standard contract-manufacturing usage of "OEM" and "private label" as commercial terms.
-- The [World Intellectual Property Organization](https://www.wipo.int/) publishes background on how manufacturing and licensing agreements treat intellectual property.
+- The [World Intellectual Property Organisation](https://www.wipo.int/) publishes background on how manufacturing and licensing agreements treat intellectual property.
 - The [US Patent and Trademark Office](https://www.uspto.gov/) explains trademark registration, which is what protects the name on the box.
 - [International Trade Administration — export solutions](https://www.trade.gov/export-solutions) sets out official U.S. guidance on vetting overseas suppliers and assembling trade documentation.
 

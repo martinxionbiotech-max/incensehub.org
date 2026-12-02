@@ -35,7 +35,7 @@ Agarwood is heartwood changed by resin inside the *Aquilaria* genus (Thymelaeace
 
 These two materials occupy opposite ends of the question "how does a tree become aromatic":
 
-- **沉香 (agarwood)** is a *condition*, not a species. Undamaged *Aquilaria* heartwood is pale, light, and close to odorless. The fragrance appears only after the tree is hurt — by burrowing insects, storm damage, or a deliberate cut — and answers with resin. The causal sequence: bark breached → the tree secretes resin as a defense → the resin seeps into nearby heartwood → over years or decades the timber darkens, densifies, and turns aromatic → "agarwood" names that altered tissue, not the tree that made it. The botanical background sits on the [agarwood entity page](/ingredients/agarwood/).
+- **沉香 (agarwood)** is a *condition*, not a species. Undamaged *Aquilaria* heartwood is pale, light, and close to odorless. The fragrance appears only after the tree is hurt — by burrowing insects, storm damage, or a deliberate cut — and answers with resin. The causal sequence: bark breached → the tree secretes resin as a defence → the resin seeps into nearby heartwood → over years or decades the timber darkens, densifies, and turns aromatic → "agarwood" names that altered tissue, not the tree that made it. The botanical background sits on the [agarwood entity page](/ingredients/agarwood/).
 - **檀香 (sandalwood)** is fragrant *heartwood* in a living tree. The scent is already present in the mature core of *Santalum*, with no wounding step. The tree is **hemiparasitic** — it attaches to host-plant roots to feed — which partly explains its slow growth and the high cost of establishing it. Species detail for the other wood is on the [sandalwood entity page](/ingredients/sandalwood/).
 
 That single contrast explains nearly everything downstream. Grading, pricing, and the two separate counterfeiting channels all trace back to "scar product" versus "born-scented core."
@@ -47,7 +47,7 @@ That single contrast explains nearly everything downstream. Grading, pricing, an
 - **沉香 (chénxiāng)** — "sinking fragrance." The name points at the density screen: top-grade agarwood is dense enough to sink in water, the traditional first filter for resin content.
 - **檀香 (tánxiāng)** — "sandalwood fragrance," a plain label for the wood.
 
-The trap is the character 檀, which does double duty. 檀香 (sandalwood) is easily confused with 紫檀 (*Pterocarpus santalinus*), "red sandalwood" — a crimson dye wood prized for color rather than aroma, and a completely different plant. The shared character keeps the two names tangled in English and Chinese alike. The dye wood has its own entry under [red sandalwood](/ingredients/red-sandalwood/).
+The trap is the character 檀, which does double duty. 檀香 (sandalwood) is easily confused with 紫檀 (*Pterocarpus santalinus*), "red sandalwood" — a crimson dye wood prized for colour rather than aroma, and a completely different plant. The shared character keeps the two names tangled in English and Chinese alike. The dye wood has its own entry under [red sandalwood](/ingredients/red-sandalwood/).
 
 Botanically the two sources part cleanly:
 
@@ -76,7 +76,7 @@ My editorial read: the "which is better" framing most people bring to this compa
 - **Agarwood** is traditionally warmed over indirect heat (隔火焚香), chips resting on a plate above charcoal buried in ash so the aroma releases without combusting. A direct flame burns off the delicate top notes before they reach the nose.
 - **Sandalwood** smolders steadily on its own — it *can* burn as a wood, unlike a resin — but still rewards slow heat over a harsh flame, which draws out a long, deep, slightly cooked wood character.
 
-The mechanism behind the difference is structural. Sandalwood's fibers hold together under a slow burn → its volatile oils escape gradually → the scent stays even across the session. Agarwood's value is concentrated in volatiles destroyed at flame temperature → overheating collapses the aroma into char → the staged experience never happens. That is why the two are warmed for opposite-seeming reasons that both resolve to "keep the heat low."
+The mechanism behind the difference is structural. Sandalwood's fibres hold together under a slow burn → its volatile oils escape gradually → the scent stays even across the session. Agarwood's value is concentrated in volatiles destroyed at flame temperature → overheating collapses the aroma into char → the staged experience never happens. That is why the two are warmed for opposite-seeming reasons that both resolve to "keep the heat low."
 
 ## Two Different Grading Ladders
 

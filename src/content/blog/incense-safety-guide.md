@@ -66,7 +66,7 @@ On the fifth line I take the firmest position on the page: "never leave it unatt
 | Rule | The failure it prevents | What happens if you skip it |
 |---|---|---|
 | Matched holder | The ember or ash reaching a fuel | A tipped stick lands on something that burns |
-| Fireproof surface | Heat transferring through the support | A scorch mark, then a smolder, on wood or paper |
+| Fireproof surface | Heat transferring through the support | A scorch mark, then a smoulder, on wood or paper |
 | Clear radius | A draft carrying ash or ember sideways | A stray spark lands downwind |
 | Air moving | Particles building to a high concentration | A shut room climbs toward its exposure ceiling |
 | Present until cold | An unwatched ember finding fuel | A fire starting in an empty house |

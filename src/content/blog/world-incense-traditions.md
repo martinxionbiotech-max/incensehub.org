@@ -73,7 +73,7 @@ Masala sticks are made by rolling a paste of ground aromatic material onto bambo
 | Cost driver | Material cost | Fragrance cost |
 | What to check on the box | Ingredient list, paste weight | Fragrance disclosure, solvent smell |
 
-The split matters because a "sandalwood" dipped stick may contain little or no sandalwood; the name describes the fragrance, not the material. Masala does not guarantee quality either — a thin paste with filler smells flat — but the label at least points at materials rather than at a bottle. Dhoop is the coreless cousin of agarbatti: a thicker molded stick without bamboo, closer in build to the Tibetan rod than to its own shelf neighbors.
+The split matters because a "sandalwood" dipped stick may contain little or no sandalwood; the name describes the fragrance, not the material. Masala does not guarantee quality either — a thin paste with filler smells flat — but the label at least points at materials rather than at a bottle. Dhoop is the coreless cousin of agarbatti: a thicker moulded stick without bamboo, closer in build to the Tibetan rod than to its own shelf neighbors.
 
 ## Tibet: the recipe is the unit
 

@@ -59,7 +59,7 @@ The candle runs a circle:
 
 the flame melts a shallow pool → the wick lifts liquid wax by capillary action → heat vaporizes the wax at the wick's tip → the vapor burns and releases heat → that heat melts more wax → the pool replenishes what the flame consumes.
 
-This loop can continue for hours because the fuel is stored, not laid out in a line. It also explains why a candle's behavior changes with wick length, wax type, and room temperature. The loop has more adjustable parts than a stick does.
+This loop can continue for hours because the fuel is stored, not laid out in a line. It also explains why a candle's behaviour changes with wick length, wax type, and room temperature. The loop has more adjustable parts than a stick does.
 
 The practical result: comparing "how long does it last" across the two formats is a category mistake unless you also compare use pattern. A stick is one sitting. A candle is a supply that can be paused, relit, and spent across many evenings.
 
@@ -73,7 +73,7 @@ In a stick, combustion is incomplete by design. The ember does not have enough o
 
 In a candle, most of the wax converts to carbon dioxide and water vapor when the burn is healthy. The fraction that escapes unburned becomes soot, a fine carbon dust that can settle on a jar or a wall. A short, well-trimmed wick usually keeps that fraction small. A long wick or a draft disturbs the flame and raises it.
 
-The residue is a diagnostic, not a moral verdict. Gray ash says plant fuel. A black smudge says incomplete candle combustion. A clean jar says the candle burned efficiently, not that the room stayed particle-free.
+The residue is a diagnostic, not a moral verdict. Grey ash says plant fuel. A black smudge says incomplete candle combustion. A clean jar says the candle burned efficiently, not that the room stayed particle-free.
 
 ## Fire Risk Without a False Ranking
 
@@ -81,7 +81,7 @@ The residue is a diagnostic, not a moral verdict. Gray ash says plant fuel. A bl
 
 A candle fails when it tips, when its holder is unstable, or when something flammable drifts into the flame. Curtains, paper, and loose sleeves are the usual offenders. A candle also keeps a pool of hot wax at the top, and a cracked or overheating container can fail at the base.
 
-A stick fails when it leans, when the holder is too light, or when the burning end drops into fabric or paper. The ember is small, but it is hot enough to scorch a tabletop or start a smolder in cloth. Ash falls continuously while the stick burns, and each fleck carries heat for a moment after it separates.
+A stick fails when it leans, when the holder is too light, or when the burning end drops into fabric or paper. The ember is small, but it is hot enough to scorch a tabletop or start a smoulder in cloth. Ash falls continuously while the stick burns, and each fleck carries heat for a moment after it separates.
 
 Both formats submit to the same three rules: a stable, heatproof surface; clear space around the burn; and no unattended flame or ember. The hardware differs, the discipline does not. A candle holder must contain the flame and catch drips. A stick holder must keep the ember elevated and sit over a tray that catches ash. The [safety guide](/blog/incense-safety-guide/) walks through both setups.
 
@@ -95,7 +95,7 @@ A wick that is too long feeds more melted wax than the flame can consume. The su
 
 long wick → excess liquid fuel → incomplete combustion → carbon particles → visible smoke and jar smudge → a shorter wick restores the balance.
 
-A wick that is too small for the jar creates the opposite problem. The flame melts a pool narrower than the vessel, so the outer wax never liquefies. The candle then tunnels down its center, leaving a ring of unused wax against the glass. The cause is geometry, not wax quality. A first burn long enough to carry the pool to the edge establishes the full diameter for later sessions.
+A wick that is too small for the jar creates the opposite problem. The flame melts a pool narrower than the vessel, so the outer wax never liquefies. The candle then tunnels down its centre, leaving a ring of unused wax against the glass. The cause is geometry, not wax quality. A first burn long enough to carry the pool to the edge establishes the full diameter for later sessions.
 
 Blowing out a candle produces a brief white plume. That plume is wax vapor, not soot: the wick stays hot for a second or two after the flame dies and keeps releasing vapor with nothing left to burn it. The plume is short-lived, and it is a reminder that a candle burns gas, not solid wax.
 
@@ -135,7 +135,7 @@ The judgment boundary is precise: "less visible" does not mean "absent." Anyone 
 
 **Direct answer:** An ember is not a flame, but it ignites fuel just the same. Treating it as automatically safe is how sticks end up propped on bookshelves.
 
-People rank a glowing tip below an open flame because it lacks the visual cue of fire. That instinct is misleading. A stick that falls into paper or cloth can smolder and ignite; a stick left on a plastic surface can scar it. The ember's danger is lower in profile, not lower in kind.
+People rank a glowing tip below an open flame because it lacks the visual cue of fire. That instinct is misleading. A stick that falls into paper or cloth can smoulder and ignite; a stick left on a plastic surface can scar it. The ember's danger is lower in profile, not lower in kind.
 
 The useful question is not "which is safer" but "what does each need to fail safely." A candle needs a tip-resistant holder on a clear surface. A stick needs a weighted holder over a heatproof tray, with nothing flammable within the fall zone. Both need a person present. *This is the author's judgment, not a measured safety rating.*
 
@@ -162,7 +162,7 @@ For a wider view of the three-way choice, see [incense vs candles vs diffusers](
 
 | Check | Candle | Stick |
 |---|---|---|
-| Wick or core | Centered, trimmed, not mushroomed | Straight, evenly coated, core appropriate to the style |
+| Wick or core | Centred, trimmed, not mushroomed | Straight, evenly coated, core appropriate to the style |
 | Surface | Smooth, no cracks or leaning | Unbroken paste, no loose powder |
 | Cold scent | Faint and natural | Botanical, not sharp like perfume |
 | Container or holder | Stable, heatproof, wide enough for drips | Weighted, with a tray beneath |
@@ -185,7 +185,7 @@ Yes, though it is often hard to see. A burning candle emits soot and fine partic
 
 ### Q: Why does my candle tunnel down the middle?
 
-The wick is too small for the jar's diameter, or the first burn was too short. Either way, the melt pool never reaches the outer wax, so the ring stays solid while the center burns away. Use a wick sized to the vessel, and on the first light let the pool spread to the edge before extinguishing. A stick cannot tunnel because it has no reservoir and no wick.
+The wick is too small for the jar's diameter, or the first burn was too short. Either way, the melt pool never reaches the outer wax, so the ring stays solid while the centre burns away. Use a wick sized to the vessel, and on the first light let the pool spread to the edge before extinguishing. A stick cannot tunnel because it has no reservoir and no wick.
 
 ### Q: Can I burn a stick and a candle together?
 

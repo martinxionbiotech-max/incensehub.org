@@ -28,7 +28,7 @@ These sticks run thicker than Indian agarbatti and carry no bamboo splint, becau
 
 ## Why the Thick, Coreless Shape Follows from the Recipe
 
-**Direct answer:** The fat, coreless body of a Tibetan stick is a consequence of the recipe, not a stylistic choice — a dough dense with ground herbs needs a solid rod to hold together and to smolder slowly without a bamboo splint.
+**Direct answer:** The fat, coreless body of a Tibetan stick is a consequence of the recipe, not a stylistic choice — a dough dense with ground herbs needs a solid rod to hold together and to smoulder slowly without a bamboo splint.
 
 Most incense traditions begin from one signature material and build outward. Tibetan incense begins from a compound. A formula that blends juniper, sandalwood, clove, nutmeg, and a long tail of further botanicals produces a paste that behaves differently from a thin floral dough. Grind those ingredients fine → mix them with water and a natural binder into a stiff paste → roll the paste into a thick rod with no splint → the rod must carry its own weight and its own burn, so it ends up fatter and denser than a bamboo-cored stick.
 
@@ -89,7 +89,7 @@ The practical question is not "which is most expensive" but "which costs are act
 | Sandalwood | Sweet-woody anchor | A warm, creamy floor |
 | Clove | Warm spice accent | A sharp, clove-like lift |
 | Nutmeg | Warm spice accent | A nutty, rounded warmth |
-| Saffron | Precious lift | A subtle top note and color |
+| Saffron | Precious lift | A subtle top note and colour |
 | Rhododendron | Mountain green note | Extra depth in the green register |
 
 The table is a reading aid, not a recipe. Its point is that a Tibetan stick is built the way a compound perfume is built — several materials each doing one job — and that structure is what a single-name "Tibetan scent" fails to capture.
@@ -152,7 +152,7 @@ None of these is a guarantee of quality, but together they are a far better guid
 
 **Direct answer:** Tibetan incense is made by grinding dried botanicals, mixing them into a paste with water and a natural binder, and hand-forming the paste into a thick, solid, coreless stick — the making itself is part of the tradition.
 
-The sequence is straightforward in outline: dried plants are ground, combined into a paste, and rolled or pressed by hand into a thick rod that dries without a bamboo support. In a monastery, the same labor can double as a meditative or ritual task, and the recipes get handed down as specific, often closely held formulas. That secrecy has a buyer-facing consequence: a "Tibetan" label on a commercial product does not guarantee a monastery recipe. Commercial Tibetan-style incense now exists across a wide quality range, and the label alone tells you almost nothing about what is inside.
+The sequence is straightforward in outline: dried plants are ground, combined into a paste, and rolled or pressed by hand into a thick rod that dries without a bamboo support. In a monastery, the same labour can double as a meditative or ritual task, and the recipes get handed down as specific, often closely held formulas. That secrecy has a buyer-facing consequence: a "Tibetan" label on a commercial product does not guarantee a monastery recipe. Commercial Tibetan-style incense now exists across a wide quality range, and the label alone tells you almost nothing about what is inside.
 
 ## Reading a Label Without Being Misled
 

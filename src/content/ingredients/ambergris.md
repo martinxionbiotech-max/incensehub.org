@@ -43,7 +43,7 @@ That wait is the root of the material's economics and its mythology. A substance
 
 ## Why time changes the smell
 
-> **Direct answer:** Fresh ambergris is dominated by large, heavy molecules that barely evaporate. Oxidation breaks those molecules into smaller, more volatile ones, and the smaller ones carry the sweet amber note. Aging is therefore a chemical fragmentation process, not a simple drying.
+> **Direct answer:** Fresh ambergris is dominated by large, heavy molecules that barely evaporate. Oxidation breaks those molecules into smaller, more volatile ones, and the smaller ones carry the sweet amber note. Ageing is therefore a chemical fragmentation process, not a simple drying.
 
 Ambrein is the starting point. It is a triterpene alcohol: large, fat-soluble and not very mobile. Left alone, it does not fill a room with scent. Exposed to oxygen, light and salt water, it undergoes cleavage and rearrangement, producing a family of smaller compounds. Ambrox is the best known of these, and it is the molecule most often associated with the dry, woody, amber-amber note of aged ambergris.
 

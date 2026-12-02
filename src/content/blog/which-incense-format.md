@@ -82,7 +82,7 @@ One boundary: "a cone is shorter" holds for typical retail sizes, but not every 
 
 ## The Backflow Cone Is a Different Purchase Entirely
 
-**Direct answer:** A backflow cone is not a stronger cone. It is the same ten-to-fifteen-minute cone with a hollow channel through its center, bought for the smoke waterfall rather than for the scent.
+**Direct answer:** A backflow cone is not a stronger cone. It is the same ten-to-fifteen-minute cone with a hollow channel through its centre, bought for the smoke waterfall rather than for the scent.
 
 That channel redirects smoke; the recipe stays the same. Light one and the core chills the plume → chilled smoke is heavier than room air → it drops through the base opening → and pours down the outside of a burner built to receive it. Set the same cone on a flat plate and nothing happens, since there is no drop to fall through. So the purchase includes a matched burner, and the thicker plume turns ventilation from a preference into a requirement. See [backflow cones](/blog/backflow-cones/).
 
@@ -138,7 +138,7 @@ Change the shape and keep the material: one sandalwood batch can be extruded int
 
 Begin with the clock. Hours of coil suit a temple, a long rite, a room with open windows and someone present. In a shut bedroom the same spiral is smoke gathering unwatched. Length only counts once air and attention are secured; the setting decides, not the figure.
 
-Now the picture. Catalogues open with the falling smoke and the tidy spiral, and neither image shows its price: the backflow wants its own burner and puts out more particulate, the coil wants hours of company. An ordinary rod photographs badly and handles the most ordinary job better than either. Weigh burn behavior and material first; let appearance settle only a draw. *The author's view, not a verified fact.*
+Now the picture. Catalogues open with the falling smoke and the tidy spiral, and neither image shows its price: the backflow wants its own burner and puts out more particulate, the coil wants hours of company. An ordinary rod photographs badly and handles the most ordinary job better than either. Weigh burn behaviour and material first; let appearance settle only a draw. *The author's view, not a verified fact.*
 
 ---
 
@@ -206,7 +206,7 @@ The table exists to stop a name from hiding a format. Buy "dhoop" expecting a sl
 
 **Direct answer:** A burning format reports on its own health through the ash and the glow point, and the first five minutes of a new box tell you more than any shelf photo.
 
-Treat the session as a running diagnostic. A well-packed stick drops ash in a clean gray-white column that holds its shape → crumbly, dark or sputtering ash points to a loose pack, a damp core or too much binder → the ember should advance as a steady glow rather than flaring and dimming. A cone that caves inward is behaving; one that splits and falls sideways was packed unevenly. A coil whose glow races ahead on one ring was dried non-uniformly.
+Treat the session as a running diagnostic. A well-packed stick drops ash in a clean grey-white column that holds its shape → crumbly, dark or sputtering ash points to a loose pack, a damp core or too much binder → the ember should advance as a steady glow rather than flaring and dimming. A cone that caves inward is behaving; one that splits and falls sideways was packed unevenly. A coil whose glow races ahead on one ring was dried non-uniformly.
 
 Then run a fixed routine on a fresh box. Hold the flame to the tip three seconds → a sound stick catches and settles, a damp one sputters and needs relighting. Watch the first centimeter of ash. Sniff at one minute → the opening note should arrive clean and then move, not flare like perfume and collapse. Five minutes, a lighter, a holder and a nose; you learn whether the maker's process control is real before buying a shelf of it.
 

@@ -169,9 +169,9 @@ A mediocre tin in the best closet beats a perfect jar on the worst windowsill, b
 
 ## Resins Do Not Improve Forever
 
-**Direct answer:** The romantic idea that resins and woods "age like wine" has a grain of truth and a hard limit — some deep notes round out for a while, then oxidation flattens the profile, so aging is a window rather than an endless ascent.
+**Direct answer:** The romantic idea that resins and woods "age like wine" has a grain of truth and a hard limit — some deep notes round out for a while, then oxidation flattens the profile, so ageing is a window rather than an endless ascent.
 
-The boundary: **aging can mellow a sharp top note; it does not mean older is always better.** A fresh resin often carries a bright, sometimes harsh edge that a few months of cool, sealed rest softens. Push the same resin through years of warm, open storage and the top notes die while the base turns sour. Treat aging as a short mellowing phase, not a collecting strategy: a resin peaks and then declines, with no date stamp to mark the turn.
+The boundary: **ageing can mellow a sharp top note; it does not mean older is always better.** A fresh resin often carries a bright, sometimes harsh edge that a few months of cool, sealed rest softens. Push the same resin through years of warm, open storage and the top notes die while the base turns sour. Treat ageing as a short mellowing phase, not a collecting strategy: a resin peaks and then declines, with no date stamp to mark the turn.
 
 ---
 

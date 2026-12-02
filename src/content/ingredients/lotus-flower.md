@@ -220,18 +220,18 @@ The accord should be judged in the burn, not in the bottle. A blend that smells 
 
 ## Processing real petals
 
-> **Direct answer:** Fresh petals are picked, kept cool, and used quickly, or dried gently for storage. Drying preserves color and structure but takes much of the scent with it. Powdered petals are convenient and even fainter, and a true absolute is a different, costly product.
+> **Direct answer:** Fresh petals are picked, kept cool, and used quickly, or dried gently for storage. Drying preserves colour and structure but takes much of the scent with it. Powdered petals are convenient and even fainter, and a true absolute is a different, costly product.
 
 The first hours after picking decide most of the quality. A petal kept cool and damp retains its scent longer than one left in a warm basket. A petal left in the sun wilts, browns at the edges, and loses the fresh note that made it worth picking.
 
-Drying is a compromise. Fast drying with warmth preserves color and reduces mold risk, but it drives off the volatile fraction. Slow drying in shade preserves more of the delicate note but invites browning and, in humid conditions, mold. Commercial dried petals are usually traded on appearance first, which is why the prettiest lot is not always the best-smelling one.
+Drying is a compromise. Fast drying with warmth preserves colour and reduces mould risk, but it drives off the volatile fraction. Slow drying in shade preserves more of the delicate note but invites browning and, in humid conditions, mould. Commercial dried petals are usually traded on appearance first, which is why the prettiest lot is not always the best-smelling one.
 
 The loss follows a predictable path: petals are mostly water → drying removes the water → volatile aromatics leave with it → the dried tissue keeps its colour but not its scent → the accord has to rebuild the note from other materials. A dried petal is a memory of the flower, not a concentrate of it.
 
-| Method | Effect on color | Effect on scent | Risk |
+| Method | Effect on colour | Effect on scent | Risk |
 |---|---|---|---|
-| Used fresh | Full color | Closest to the living flower | Wilts within hours |
-| Shade dried | Good color | Some sweetness retained | Mold in humid air |
+| Used fresh | Full colour | Closest to the living flower | Wilts within hours |
+| Shade dried | Good colour | Some sweetness retained | Mould in humid air |
 | Warm dried | Pale, stable | Much reduced | Loss of top notes |
 | Powdered | Uniform | Faint, fades fast | Absorbs moisture and odors |
 | Solvent extracted | Not visible | Concentrated, different | Cost and solvent residues |
@@ -249,7 +249,7 @@ An absolute is not simply a stronger petal. Solvent extraction changes the mater
 | Fresh petals | Living plant material | Seasonal blends, ritual, display | Water content, short life |
 | Dried petals | Preserved botanical | Loose incense, decorative blends | Faint, hay-like scent |
 | Petal powder | Milled dried petals | Small fraction in sticks or cones | Very faint, clumps |
-| Absolute / concrete | Solvent extract | Fine fragrance, high-end blends | Cost, dosage, color |
+| Absolute / concrete | Solvent extract | Fine fragrance, high-end blends | Cost, dosage, colour |
 | Accord | A blend of other materials | Mass-market incense, consistent products | Contains no lotus |
 
 The form decision is really a decision about what the buyer is paying for. Fresh petals are paying for the living plant. Dried petals are paying for the botanical presence. An absolute is paying for concentration. An accord is paying for a reliable impression.
@@ -258,9 +258,9 @@ A label that says "lotus" without naming the form leaves the buyer unable to tel
 
 ## What counts as quality
 
-> **Direct answer:** For real petals, quality means clean, well-colored, fragrant material of the right species. For an accord, quality means balance, freshness, and a burn that does not turn soapy. The two standards are different because the products are different.
+> **Direct answer:** For real petals, quality means clean, well-coloured, fragrant material of the right species. For an accord, quality means balance, freshness, and a burn that does not turn soapy. The two standards are different because the products are different.
 
-Real petals are judged like any botanical: color, cleanliness, absence of mold or browning, and a scent that is faint but clean. A musty or dusty smell is a defect, not a character note. The species should be confirmed, because water lily petals are sometimes sold in the same channels.
+Real petals are judged like any botanical: colour, cleanliness, absence of mould or browning, and a scent that is faint but clean. A musty or dusty smell is a defect, not a character note. The species should be confirmed, because water lily petals are sometimes sold in the same channels.
 
 An accord is judged like a fragrance: does the opening read fresh, does the middle hold, does the base support it, and does the whole thing avoid soapiness or candy sweetness. The standard is functional, not botanical. A good accord can contain no lotus at all and still be a good product.
 
@@ -268,16 +268,16 @@ An accord is judged like a fragrance: does the opening read fresh, does the midd
 |---|---|---|
 | Identity | *Nelumbo nucifera* | Declared formula, if any |
 | Freshness | Clean, faint sweetness | Bright opening, no stale note |
-| Color | Natural pink or white, not browned | Uniform, appropriate to the theme |
+| Colour | Natural pink or white, not browned | Uniform, appropriate to the theme |
 | Moisture | Dry, no clumping | Consistent, no cracking in the stick |
-| Burn behavior | Not applicable alone | Even, no soapy or acrid edge |
+| Burn behaviour | Not applicable alone | Even, no soapy or acrid edge |
 | Storage | Cool, dark, sealed | Cool, dark, sealed |
 
 The trap is applying one standard to the other. A buyer who judges an accord by asking "how much lotus is in it" is asking a question the product was never designed to answer. A buyer who judges real petals by how strongly they smell is asking a fresh flower to behave like a perfume.
 
 ## Failure modes
 
-> **Direct answer:** Lotus products fail in five recognizable ways: the accord turns soapy, the clove dominates, the blend is over-sweetened, the "lotus" is a water lily, or real petals mold in storage. Each has a signature, and each has a fix.
+> **Direct answer:** Lotus products fail in five recognizable ways: the accord turns soapy, the clove dominates, the blend is over-sweetened, the "lotus" is a water lily, or real petals mould in storage. Each has a signature, and each has a fix.
 
 | Failure | Cause | Signature | Fix |
 |---|---|---|---|
@@ -285,7 +285,7 @@ The trap is applying one standard to the other. A buyer who judges an accord by 
 | Clove dominance | Too much warm spice in the accord | Medicinal, numbing edge | Cut clove, rebuild with softer spice |
 | Over-sweet | Too much tonka, vanilla, or balsam | Dessert-like, cloying | Reduce sweets, raise woody base |
 | Wrong species | Water lily sold as lotus | Different petal shape, no lotus pod | Confirm *Nelumbo nucifera* |
-| Mold in petals | Damp storage | Musty, grey patches | Reject; improve drying and storage |
+| Mould in petals | Damp storage | Musty, grey patches | Reject; improve drying and storage |
 | Hollow tail | Top note with no support | Bright opening, empty finish | Add a slower resin or wood |
 
 The soapy failure is the most common in commercial "lotus" incense because it is easy to create and hard to notice in a scented room. A sharp citrus top over a creamy but fatty base reads clean at first and then turns to detergent as the top fades. The fix is a softer transition, not more perfume.
@@ -298,7 +298,7 @@ The wrong-species failure is a naming problem, not a scent problem. Water lily p
 
 > **Direct answer:** A lotus note is fragile in every format, but the format changes how long it lasts and how it fails. Loose incense gives a brief impression, a stick stretches it, a cone sharpens it, and a coil loses it.
 
-| Format | Behavior of a lotus note | Best use | Risk |
+| Format | Behaviour of a lotus note | Best use | Risk |
 |---|---|---|---|
 | Loose on coal | Immediate, faint, gone quickly | Ritual, seasonal, evaluation | Scorched petals, thin smoke |
 | Stick | Longer window, more body | Consumer products, daily use | Soapy middle if unbalanced |
@@ -315,7 +315,7 @@ A cone concentrates heat and produces a sharp opening. A lotus accord in a cone 
 
 > **Direct answer:** Dried lotus petals are hygroscopic and absorb odors, so they need a sealed, dark, cool container. An accord should be stored like any incense, away from heat and light. An absolute is best kept cool and tightly closed.
 
-Petals are a dried botanical, and dried botanicals are thirsty. They take up moisture from the air, which invites mold and dulls the scent. They also absorb smells from their surroundings, so a bag of petals stored next to spices will smell of the spices within weeks.
+Petals are a dried botanical, and dried botanicals are thirsty. They take up moisture from the air, which invites mould and dulls the scent. They also absorb smells from their surroundings, so a bag of petals stored next to spices will smell of the spices within weeks.
 
 | Material | Main risk | Storage |
 |---|---|---|
@@ -333,7 +333,7 @@ The practical rule is the same as for any aromatic botanical: buy the amount you
 
 The comparison is useful because it shows that "floral" is a range, not a category. A formulator who treats lotus like jasmine will be disappointed: the same dose produces a fraction of the scent, and the heat destroys what little is there.
 
-| Material | Strength | Character | Behavior in heat | Usual approach |
+| Material | Strength | Character | Behaviour in heat | Usual approach |
 |---|---|---|---|---|
 | Lotus | Very faint | Watery, fresh, green-sweet | Mostly lost | Accord, or a rare absolute |
 | Plum blossom | Faint | Cool, thin, slightly bitter | Lost | Evoked with woods and spices |

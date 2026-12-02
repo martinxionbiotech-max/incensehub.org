@@ -56,7 +56,7 @@ None of that is a claim about the body. Knowing why the note is creamy tells you
 
 **Direct answer:** The shelf holds four different products under one word, and most stand-ins come from inside the family — which makes them quieter and harder to spot than the outright fakes that plague the resin woods.
 
-| Purchase | Contents | Behavior on heat | What the mistake costs |
+| Purchase | Contents | Behaviour on heat | What the mistake costs |
 |---|---|---|---|
 | Milled solid | Ground inner wood, nothing added | Opens slowly, keeps going | Solid prices paid for pale outer wood |
 | Bound stick | Powder plus binder, sometimes a core | Binder and smoke join the smell | The tree judged by the binder |
@@ -139,7 +139,7 @@ That explains two things for a buyer. Powder can cost less than chips by weight 
 
 **Direct answer:** Sandalwood keeps better than most aromatic material, but heat, light and moisture still take a toll — and a sealed box is not a paused product: the stick keeps drying and the note keeps shifting for weeks.
 
-The aging chain is slow. Volatile material is always trying to escape → warmth speeds that escape → a tin left on a sunny shelf flattens within a season → moisture clumps powder and dulls the surface of chips → air oxidizes oils and turns the note slightly waxy. What survives longest is the heavy middle, which is why an old lot can still smell recognizably of the wood while feeling thinner than it once did.
+The ageing chain is slow. Volatile material is always trying to escape → warmth speeds that escape → a tin left on a sunny shelf flattens within a season → moisture clumps powder and dulls the surface of chips → air oxidizes oils and turns the note slightly waxy. What survives longest is the heavy middle, which is why an old lot can still smell recognizably of the wood while feeling thinner than it once did.
 
 Inside a sealed box the same clock runs at a smaller scale. The first change is moisture: a stick packed slightly damp smells dull and burns reluctantly, and a few weeks in a dry cupboard will often rescue it — which is why a disappointing fresh delivery deserves a second trial rather than an immediate return. The second is the binder: plant gums continue to set, and a stick that was soft when new can firm up and burn more evenly a month later. The third is the aromatic fraction, which migrates slowly toward the surface and can make a young stick smell louder cold than it will ever smell warm.
 
@@ -256,7 +256,7 @@ So the practical rules are ordinary ones, and they belong inside the buying deci
 
 "Pure sandalwood." Pure relative to what? The line says nothing about plant or form, so it excludes only the obvious — that the product is not sandalwood at all. It is the weakest claim in the category, and the most common.
 
-"Aged wood." Aging is real and it matters, but the phrase carries no date, no duration and no method. Without those, "aged" is a mood.
+"Aged wood." Ageing is real and it matters, but the phrase carries no date, no duration and no method. Without those, "aged" is a mood.
 
 "Hand-rolled." A statement about labour, not material. Hand-rolling can be excellent and it can be a way to charge more for the same powder. Ask what was rolled, not who rolled it.
 

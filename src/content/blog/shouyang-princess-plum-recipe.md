@@ -48,7 +48,7 @@ Three verbs — roast, grind, seal — and two of them are the ones a modern mak
 | 佐 (assistant) | 白梅 and 牡丹皮 | Carries the tart-sweet signature the nose reads as plum |
 | 使 (guide) | 茴香, 丁皮, 降真香 | Binds the registers and lifts the top of the scent |
 
-The structure is not decoration. A chief at a full liǎng against ministers at half that weight tells you the intended balance before you smell anything: the wood is the body, the herbs are a shading layer, and the fruit is a signature that has to be loud enough to be recognized without displacing the wood. The guides sit at the edges — fennel and clove bark in full-liǎng doses, the rosewood at a fifth of that — where they act on the blend's surface rather than its center.
+The structure is not decoration. A chief at a full liǎng against ministers at half that weight tells you the intended balance before you smell anything: the wood is the body, the herbs are a shading layer, and the fruit is a signature that has to be loud enough to be recognized without displacing the wood. The guides sit at the edges — fennel and clove bark in full-liǎng doses, the rosewood at a fifth of that — where they act on the blend's surface rather than its centre.
 
 A reader who knows the ladder can predict what a change will do. Raise the sandalwood and the blend gets heavier and slower; raise the plum and the tart note sharpens but the wood recedes; cut the guides and the whole thing smells flatter at the top. That predictive use is the reason the classical manuals bother to name the roles at all.
 
@@ -76,7 +76,7 @@ The fruit is the exception to the whole system. A hundred plums is a count, not 
 
 **Direct answer:** The scent called "plum" here is a construction with two moving parts: a stable fruit note standing in for a flower that cannot survive heat, and a tart-over-warm contrast that the nose reads as blossom.
 
-**Chain one — why the flower gives way to the fruit.** Fresh plum blossom carries a faint, heat-labile fragrance → nothing in that fragrance survives a smoldering ember → a recipe built on petals would smell of nothing by the time it reached the room → the manual reaches instead for 白梅, a dried or pickled plum whose tart, slightly savory character holds through combustion → a stable fruit note becomes the recognizable plum signal. The fruit is not a compromise for lack of flowers; it is the version of "plum" that can be burned.
+**Chain one — why the flower gives way to the fruit.** Fresh plum blossom carries a faint, heat-labile fragrance → nothing in that fragrance survives a smouldering ember → a recipe built on petals would smell of nothing by the time it reached the room → the manual reaches instead for 白梅, a dried or pickled plum whose tart, slightly savory character holds through combustion → a stable fruit note becomes the recognizable plum signal. The fruit is not a compromise for lack of flowers; it is the version of "plum" that can be burned.
 
 **Chain two — how a tart note becomes a blossom.** Sandalwood lays a warm, slightly creamy floor → the herbal ministers add a green, faintly bitter layer that keeps the wood from turning sweet → the plum and peony bark place a cool, tart accent above that floor → a cool note set against a warm ground reads to the nose as freshness rather than as fruit, the same trick a painter uses with colour → fennel and clove bark lift the surface so the contrast arrives immediately rather than unfolding slowly. The "plum" is a relationship between two registers, not a substance.
 
@@ -98,7 +98,7 @@ The sandalwood is the harder case. The weight table marks 檀香 as 不见火 �
 
 The rationale is equilibration rather than chemistry. Freshly ground particles each release their own volatiles at their own rate → in a closed jar those volatiles distribute through the headspace and re-adsorb across the whole mass → the sharper materials lose their isolation and the blend begins to smell like one thing → after a month, the first impression on opening the jar is the accord rather than the individual herbs. Grinding coarsely, as the text specifies, leaves enough particle structure for that exchange to happen without turning the blend into dust.
 
-In practice the step costs nothing but patience and a labeled jar. Keep it closed, keep it out of heat and light, and resist opening it weekly to check progress — each opening vents the headspace the blend is trying to build. The one-month figure is a rule of thumb from the manual rather than a threshold where something switches on; a blend left longer will not spoil, and one opened early will simply smell more separated.
+In practice the step costs nothing but patience and a labelled jar. Keep it closed, keep it out of heat and light, and resist opening it weekly to check progress — each opening vents the headspace the blend is trying to build. The one-month figure is a rule of thumb from the manual rather than a threshold where something switches on; a blend left longer will not spoil, and one opened early will simply smell more separated.
 
 ## One Idea, Several Recipes
 
@@ -138,7 +138,7 @@ A classical plum-blossom compound incense from 香乘 卷十八, attributed by t
 
 ### Q: Does the recipe use real plum flowers?
 
-No, and the omission is deliberate. Plum blossom fragrance is faint even on the branch and does not survive a smoldering ember, so the manual uses 白梅 — dried or pickled white plum — for the tart note and peony bark for the dry edge that makes it read as blossom. The result smells of plum because the contrast is engineered, not because a flower was included.
+No, and the omission is deliberate. Plum blossom fragrance is faint even on the branch and does not survive a smouldering ember, so the manual uses 白梅 — dried or pickled white plum — for the tart note and peony bark for the dry edge that makes it read as blossom. The result smells of plum because the contrast is engineered, not because a flower was included.
 
 ### Q: Why does the manual keep several 梅花香 recipes?
 
@@ -150,7 +150,7 @@ There is no evidence that she did. 寿阳公主 is remembered for the 梅花妆 
 
 ### Q: How would I scale the formula down for a test batch?
 
-Divide the weighed materials by the same factor and keep every ratio intact — the four half-liǎng herbs stay at half the weight of the three full-liǎng ones, and the rosewood stays at a fifth of that. The plums are the awkward part, since the text counts them rather than weighing them; halve the count, then adjust by eye until the fruit reads clearly against the wood. Scale the aging time only loosely: a smaller batch equilibrates faster, and a month remains a safe upper bound rather than a requirement.
+Divide the weighed materials by the same factor and keep every ratio intact — the four half-liǎng herbs stay at half the weight of the three full-liǎng ones, and the rosewood stays at a fifth of that. The plums are the awkward part, since the text counts them rather than weighing them; halve the count, then adjust by eye until the fruit reads clearly against the wood. Scale the ageing time only loosely: a smaller batch equilibrates faster, and a month remains a safe upper bound rather than a requirement.
 
 ## Evidence status
 

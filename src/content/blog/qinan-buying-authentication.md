@@ -25,7 +25,7 @@ author: "IncenseHub Editorial Team"
 
 - **Identity:** the most resin-rich grade of *Aquilaria* wood, pliable under a blade and often aromatic without heat.
 - **Market position:** priced orders of magnitude above ordinary agarwood, which is why fakes cluster here; the bands quoted below give the rough spread.
-- **Weak checks:** density, color, and a loud cold smell can all be manufactured.
+- **Weak checks:** density, colour, and a loud cold smell can all be manufactured.
 - **Stronger path:** species-and-grade answers from an accountable seller, aroma under gentle heat, batch-linked papers, and lab work when the sum warrants it.
 
 ## The Price Gap Explains the Fakes
@@ -44,19 +44,19 @@ Put the first question in plain words: which *Aquilaria* species is this, where 
 
 ## Why the Familiar Tests Fail
 
-**Direct answer:** The sink test, the color check, and the cold-aroma check each measure something a forger can add to cheap wood, while none measures the resin distribution that makes the grade what it is.
+**Direct answer:** The sink test, the colour check, and the cold-aroma check each measure something a forger can add to cheap wood, while none measures the resin distribution that makes the grade what it is.
 
 Take the sink test first. A forger injects oil into porous wood under pressure → the oil adds mass and darkens the piece → the piece sinks → the buyer reads density as resin content → the test confirms weight, not grade. The chain is deliberate: the fake is built to pass the check that buyers trust most.
 
-Color fails for a similar reason. Dye can place any of the traditional color names on a piece in an afternoon → the five-color hierarchy is itself disputed, with sources disagreeing over whether some colors are separate grades or stages of one material → a color word is a vocabulary item, not a measurement. Traditional belief surrounds the ladder; it does not certify the rung. The treatments have names in the trade — oil-boiling, pressure injection, and chemical soaks — and each one targets a different signal: weight, color, or cold scent.
+Colour fails for a similar reason. Dye can place any of the traditional colour names on a piece in an afternoon → the five-colour hierarchy is itself disputed, with sources disagreeing over whether some colours are separate grades or stages of one material → a colour word is a vocabulary item, not a measurement. Traditional belief surrounds the ladder; it does not certify the rung. The treatments have names in the trade — oil-boiling, pressure injection, and chemical soaks — and each one targets a different signal: weight, colour, or cold scent.
 
-Cold aroma is the subtlest failure. Genuine material can smell at room temperature because aromatic material sits throughout the fiber → the cold scent is soft, layered, and slow to open. A surface fragrance is already fully "on" when the jar is opened → it reads loud and one-note → strength, not quality, is what the buyer notices. The two can both be fragrant cold, so the check has to read the *shape* of the smell, not its volume.
+Cold aroma is the subtlest failure. Genuine material can smell at room temperature because aromatic material sits throughout the fibre → the cold scent is soft, layered, and slow to open. A surface fragrance is already fully "on" when the jar is opened → it reads loud and one-note → strength, not quality, is what the buyer notices. The two can both be fragrant cold, so the check has to read the *shape* of the smell, not its volume.
 
 ## The Limits of a Visual Check
 
 **Direct answer:** A camera records surfaces. Species, resin load, and whether the aroma is natural are not surface properties, so no photograph or in-person glance can settle them.
 
-The gap is categorical. Eyes receive color, texture, and shape; the defining properties are botanical and chemical. A dyed piece and a genuine piece can be made to look alike → a visual inspection treats them as equivalent → the claim survives the look but not a test. Visual checks retain a narrow use: uniform color that reads painted, texture that reads compressed, grain that looks foreign. A ten-power loupe, a steady lamp, and a written checklist expose more than a confident story does. Run a fingertip along the cut edge; a waxy drag is worth noting, though it settles nothing. Those are triage signals for obviously wrong material.
+The gap is categorical. Eyes receive colour, texture, and shape; the defining properties are botanical and chemical. A dyed piece and a genuine piece can be made to look alike → a visual inspection treats them as equivalent → the claim survives the look but not a test. Visual checks retain a narrow use: uniform colour that reads painted, texture that reads compressed, grain that looks foreign. A ten-power loupe, a steady lamp, and a written checklist expose more than a confident story does. Run a fingertip along the cut edge; a waxy drag is worth noting, though it settles nothing. Those are triage signals for obviously wrong material.
 
 What follows is awkward for anyone who prefers to buy on appearance. At these prices, buying on appearance alone is structurally exposed, because every visible property can be imitated while the decisive ones stay invisible. A clean photograph is not evidence of authenticity; it is evidence that the seller owns a camera.
 
@@ -102,9 +102,9 @@ Begin with the questions. Put three requests to the seller: a species name, a pl
 
 Then handle the material. Saturated wood is softer than ordinary agarwood, and a thin shaving may curl rather than snap; the grain should look fine and interwoven rather than open and uniform. These are consistency signals, not proof, because a surface treatment can soften and scent a cheap core. Ask for paperwork next, and check that the report names your batch. Finally, compare price to claim. A piece that clears every earlier step and then carries a bargain price has not passed; it has contradicted itself at the last gate.
 
-## The Color Names, Held Loosely
+## The Colour Names, Held Loosely
 
-**Direct answer:** 奇楠 is traditionally described in five colors — white, green, purple, yellow, and black — and the names are useful for conversation but unreliable as a ranking, because sources disagree on whether some are separate grades or stages of one material.
+**Direct answer:** 奇楠 is traditionally described in five colours — white, green, purple, yellow, and black — and the names are useful for conversation but unreliable as a ranking, because sources disagree on whether some are separate grades or stages of one material.
 
 | Name | Chinese | Traditional reading |
 |---|---|---|
@@ -114,7 +114,7 @@ Then handle the material. Saturated wood is softer than ordinary agarwood, and a
 | Yellow 奇楠 | 黄奇楠 | Warmer and thinner in some accounts; also disputed |
 | Black 奇楠 | 黑奇楠 | Denser and darker; sometimes grouped with ordinary agarwood |
 
-This ladder is traditional belief, not a settled classification, and color is the easiest property for a forger to add. Use the names to understand what a seller is claiming, then verify the claim through species, warmth, and paperwork. A color name belongs to description, not to proof.
+This ladder is traditional belief, not a settled classification, and colour is the easiest property for a forger to add. Use the names to understand what a seller is claiming, then verify the claim through species, warmth, and paperwork. A colour name belongs to description, not to proof.
 
 ## What a Lab Can and Cannot Decide
 
@@ -170,7 +170,7 @@ Put the money into a grade that can be verified rather than a label that cannot.
 
 ### Q: Why is the supply so thin?
 
-Scarcity is structural. The grade requires wood that has become saturated enough to turn soft, pliable, and aromatic without heat; that outcome is uncommon and slow, and not every tree produces it. Demand is global and supply is limited further by CITES rules around agarwood trade. The result is a price floor in the thousands of RMB per gram and a ceiling far above it for the top color grades.
+Scarcity is structural. The grade requires wood that has become saturated enough to turn soft, pliable, and aromatic without heat; that outcome is uncommon and slow, and not every tree produces it. Demand is global and supply is limited further by CITES rules around agarwood trade. The result is a price floor in the thousands of RMB per gram and a ceiling far above it for the top colour grades.
 
 ### Q: Is cost any evidence at all?
 

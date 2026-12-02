@@ -97,7 +97,7 @@ Three questions settle it:
 
 1. Flame or no flame? That separates the candle off right away.
 2. Do you tolerate smoke? That divides incense from the diffuser.
-3. Will it run unattended? That favors the diffuser, or a long-burning incense under supervision.
+3. Will it run unattended? That favours the diffuser, or a long-burning incense under supervision.
 
 Answer those three and "which is best" dissolves, because each answer points to a different product.
 

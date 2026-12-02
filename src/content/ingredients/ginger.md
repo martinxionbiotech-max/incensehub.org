@@ -87,7 +87,7 @@ The classical Chinese blending grammar runs on 君臣佐使: a *chief* (君) tha
 
 > **Direct answer:** Dried ginger is produced by drying the fresh rhizome — peeled or unpeeled — to a hard, shelf-stable state, and that drying step is what converts part of the gingerol into shogaol. Afterward it is used whole, sliced, or ground.
 
-The decisive step is drying: the fresh rhizome is **dried** to a hard, shelf-stable state, and that drying is what turns part of its gingerol into the sharper shogaol. Afterward the material goes out whole, in slices, or ground. For powder, the same practical variables as any rhizome powder apply: **particle size and moisture** govern how the material packs, burns, and lets go of its aroma, and the correct target **hinges on the formula**. The grinding mechanics sit within the wider [how incense is made](/blog/how-incense-is-made/) process, and rhizome-powder behavior is covered in [incense powder & resin](/blog/incense-powder-resin/).
+The decisive step is drying: the fresh rhizome is **dried** to a hard, shelf-stable state, and that drying is what turns part of its gingerol into the sharper shogaol. Afterward the material goes out whole, in slices, or ground. For powder, the same practical variables as any rhizome powder apply: **particle size and moisture** govern how the material packs, burns, and lets go of its aroma, and the correct target **hinges on the formula**. The grinding mechanics sit within the wider [how incense is made](/blog/how-incense-is-made/) process, and rhizome-powder behaviour is covered in [incense powder & resin](/blog/incense-powder-resin/).
 
 ## Drying methods compared
 
@@ -102,7 +102,7 @@ Drying is not one process but a family of them, and they do not produce identica
 | Hot-air kiln | Warm, controlled, faster | Stronger gingerol-to-shogaol conversion; hotter product |
 | High-heat oven | Hot, fast | Maximum conversion but risks scorching and oil loss |
 
-The trade-off runs through the whole table: **more heat and speed → more gingerol converted to shogaol → a hotter, sharper rhizome, but also more volatile oil lost.** A buyer who wants a sharp, penetrating heat favors the warmer methods; a buyer who wants the fresher, citrusy top favors the gentler ones. The method is rarely stated on a label, which is exactly why a pungency check at purchase matters more than the nominal name.
+The trade-off runs through the whole table: **more heat and speed → more gingerol converted to shogaol → a hotter, sharper rhizome, but also more volatile oil lost.** A buyer who wants a sharp, penetrating heat favours the warmer methods; a buyer who wants the fresher, citrusy top favours the gentler ones. The method is rarely stated on a label, which is exactly why a pungency check at purchase matters more than the nominal name.
 
 ## The ginger family, mapped
 
@@ -115,14 +115,14 @@ Five members of the ginger family illustrate the spread:
 | Dried ginger 干姜 | *Zingiber officinale*, Zingiberaceae | Warm, pungent, slightly citrusy | Gingerol/shogaol; zingiberene |
 | Galangal 高良姜 | *Alpinia officinarum*, Zingiberaceae | Sharp, camphoraceous, woody | Galangin; 1'-acetoxychavicol acetate |
 | Sand ginger 山柰 | *Kaempferia galanga*, Zingiberaceae | Milder, more aromatic | Ethyl cinnamate; ethyl p-methoxycinnamate |
-| Turmeric | *Curcuma longa*, Zingiberaceae | Earthy, bitter, coloring | Curcuminoids |
+| Turmeric | *Curcuma longa*, Zingiberaceae | Earthy, bitter, colouring | Curcuminoids |
 | Cardamom | *Elettaria cardamomum*, Zingiberaceae | Sweet, eucalyptus-cool | 1,8-cineole; α-terpinyl acetate |
 
 They are distinct species in one family. See [galangal](/ingredients/galangal/), [sand ginger](/ingredients/sand-ginger/), and the [material comparison matrix](/blog/incense-material-comparison-matrix/) for the general logic.
 
 ## The chemistry of the ginger family
 
-> **Direct answer:** The ginger family's aromas rest on a few chemical families — the pungent gingerols and shogaols of ginger, the coloring curcuminoids of turmeric, the cinnamates of sand ginger, and the cineole of cardamom — and naming those families is how a buyer tells the relatives apart.
+> **Direct answer:** The ginger family's aromas rest on a few chemical families — the pungent gingerols and shogaols of ginger, the colouring curcuminoids of turmeric, the cinnamates of sand ginger, and the cineole of cardamom — and naming those families is how a buyer tells the relatives apart.
 
 Each relative leans on a different molecule. Ginger's signature is the pungent pair **gingerol** and **shogaol**, backed by the essential oil **zingiberene** with its companions β-sesquiphellandrene and ar-curcumene. Turmeric's is **curcumin** and its curcuminoid relatives, which stain everything they touch yellow-orange and read earthy rather than hot. Sand ginger's is the **cinnamates** — ethyl cinnamate and ethyl p-methoxycinnamate — which give it a sweet, aromatic lift unlike ginger's heat. Cardamom's is **1,8-cineole** with α-terpinyl acetate, a cool, eucalyptus-like sweetness carried in the seed pods rather than the rhizome. Galangal's is **galangin** and 1'-acetoxychavicol acetate, sharp and camphoraceous. These are established chemistries, not trade lore, and they are what a lab report would actually show.
 
@@ -140,7 +140,7 @@ The practical quality factors, in rough order:
 
 1. **Scent and bite** — a clean, sharp, warm aroma; the leading indicator, since the heat compounds are volatile.
 2. **Density and firmness** — a firm, dense rhizome holds its aromatics better than a soft, spongy one.
-3. **Freedom from defects** — no mold, no soil, no foreign matter.
+3. **Freedom from defects** — no mould, no soil, no foreign matter.
 4. **For powder** — even particle size and moisture, measured against the specific formula.
 
 Ginger carries no standardized numerical grading, which is itself a clue to its standing as a commodity spice rather than a specialty aromatic.
@@ -155,7 +155,7 @@ For a purchaser building a repeatable specification, the checks are:
 2. **Processing state** — the dried form (干姜), since drying changes the heat chemistry.
 3. **Pungency** — hot and aromatic when cut or warmed; stale ginger has lost its heat.
 4. **Condition** — firm, dense, clean rhizome; consistent particle size for powder.
-5. **Moisture** — low enough to resist molding in storage, checked against the formula.
+5. **Moisture** — low enough to resist moulding in storage, checked against the formula.
 
 ## A sensory-evaluation method
 
@@ -185,7 +185,7 @@ The framework folds into four gates, applied in order:
 
 > **Direct answer:** Dried ginger keeps its heat longest when stored dry, cool, dark, and sealed, because its pungent compounds are volatile and degrade with moisture, warmth, light, and air — and a stale, faded rhizome is a rhizome whose whole point is gone.
 
-The pungent chemistry of ginger is fugitive: gingerol and shogaol are volatile and degrade over time, and moisture, warmth, light, and air exchange all speed the loss. The practical rules are dry, cool, dark, and sealed — low humidity to prevent mold, low temperature to slow degradation, darkness to limit oxidation, and an airtight container to hold the volatile oil. There is no published shelf-life figure for dried ginger [need-source]; the observable signal is the pungency itself, which fades long before the material looks spoiled.
+The pungent chemistry of ginger is fugitive: gingerol and shogaol are volatile and degrade over time, and moisture, warmth, light, and air exchange all speed the loss. The practical rules are dry, cool, dark, and sealed — low humidity to prevent mould, low temperature to slow degradation, darkness to limit oxidation, and an airtight container to hold the volatile oil. There is no published shelf-life figure for dried ginger [need-source]; the observable signal is the pungency itself, which fades long before the material looks spoiled.
 
 ## Supply chain and economics
 
@@ -211,17 +211,17 @@ Dried ginger is best sourced where it moves fastest: a spice supplier with high 
 
 The distinction is functional, not a quality statement. See [incense powder & resin](/blog/incense-powder-resin/) for how rhizome powder behaves in practice.
 
-## Turmeric, the coloring cousin
+## Turmeric, the colouring cousin
 
 > **Direct answer:** Turmeric — *Curcuma longa*, a fellow Zingiberaceae — is ginger's earthy, bitter, staining relative, valued for its yellow curcuminoid pigments rather than for heat, and the two are frequently confused by newcomers even though their roles diverge completely.
 
-The family tie is real but the characters are opposites. Turmeric's rhizome is orange-yellow inside, dense, and built around **curcuminoids** — curcumin, demethoxycurcumin, and bisdemethoxycurcumin — the compounds that stain fingers, cloth, and curries yellow-orange. Its flavor runs earthy, bitter, and astringent rather than hot, because it carries almost none of the gingerol that gives ginger its bite. Where dried ginger supplies a dry, penetrating heat, turmeric supplies color and a musky, rooty depth. For an incense blender the practical point is the dye: a turmeric-heavy formula will tint a pale base yellow, a property dried ginger does not share.
+The family tie is real but the characters are opposites. Turmeric's rhizome is orange-yellow inside, dense, and built around **curcuminoids** — curcumin, demethoxycurcumin, and bisdemethoxycurcumin — the compounds that stain fingers, cloth, and curries yellow-orange. Its flavor runs earthy, bitter, and astringent rather than hot, because it carries almost none of the gingerol that gives ginger its bite. Where dried ginger supplies a dry, penetrating heat, turmeric supplies colour and a musky, rooty depth. For an incense blender the practical point is the dye: a turmeric-heavy formula will tint a pale base yellow, a property dried ginger does not share.
 
 ## Cardamom, the cool cousin
 
 > **Direct answer:** Cardamom — the seed pods of *Elettaria cardamomum* — is ginger's cool, sweet, eucalyptus-scented relative, and its aroma comes from 1,8-cineole and α-terpinyl acetate, a profile utterly unlike ginger's pungent heat.
 
-Cardamom turns the family chemistry in a different direction. Green cardamom is sold as small, papery pods holding clusters of dark seeds; the aroma lives in the seeds and is dominated by **1,8-cineole** and **α-terpinyl acetate**, which together read sweet, cool, and slightly eucalyptus-like. There is no gingerol heat and no pungency, which is why cardamom lands in sweet and floral blends while dried ginger lands in warm, spice-forward ones. Black cardamom (*Amomum subulatum*) is a different species again, dried over open fire to a smoky, camphoraceous character. The trio — ginger's heat, turmeric's color, cardamom's cool sweetness — shows how one family can cover three opposite corners of the spice world.
+Cardamom turns the family chemistry in a different direction. Green cardamom is sold as small, papery pods holding clusters of dark seeds; the aroma lives in the seeds and is dominated by **1,8-cineole** and **α-terpinyl acetate**, which together read sweet, cool, and slightly eucalyptus-like. There is no gingerol heat and no pungency, which is why cardamom lands in sweet and floral blends while dried ginger lands in warm, spice-forward ones. Black cardamom (*Amomum subulatum*) is a different species again, dried over open fire to a smoky, camphoraceous character. The trio — ginger's heat, turmeric's colour, cardamom's cool sweetness — shows how one family can cover three opposite corners of the spice world.
 
 ## The global ginger trade
 
@@ -320,7 +320,7 @@ Perfumery's terms transfer cleanly. The *top note* is the first, volatile impres
 
 > **Direct answer:** Ginger is dried much as its relatives are — sun, shade, kiln, or smoke — but the method that suits each rhizome differs, and the smoke-drying used for black cardamom shows how drying can be a flavor in its own right.
 
-The drying choice is a flavor choice across the whole spice family. Turmeric is often boiled or steamed first, then sun-dried to set its color; galangal is sliced and sun- or kiln-dried like ginger; sand ginger is dried gently to preserve its delicate cinnamate aroma. Black cardamom is the instructive extreme: its pods are dried over an open fire, and the smoke becomes part of the spice's character — proof that drying is never neutral. For dried ginger, the lesson is that "dried" is an underspecified word: the method sets the pungency, the oil retention, and the price, and a buyer who knows the method knows more than one who knows only the name.
+The drying choice is a flavor choice across the whole spice family. Turmeric is often boiled or steamed first, then sun-dried to set its colour; galangal is sliced and sun- or kiln-dried like ginger; sand ginger is dried gently to preserve its delicate cinnamate aroma. Black cardamom is the instructive extreme: its pods are dried over an open fire, and the smoke becomes part of the spice's character — proof that drying is never neutral. For dried ginger, the lesson is that "dried" is an underspecified word: the method sets the pungency, the oil retention, and the price, and a buyer who knows the method knows more than one who knows only the name.
 
 ## What this material is not
 
@@ -359,7 +359,7 @@ The glossary's value is diagnostic: a nose that can separate the citral lift fro
 
 ## The spice routes and their ports
 
-> **Direct answer:** Ginger traveled the Indian Ocean spice routes long before it was an incense ingredient — from the Malabar coast of India westward through the Red Sea and the Persian Gulf to Alexandria and Venice — and that seaborne history is why it became a settled crop across southern China rather than a local curiosity.
+> **Direct answer:** Ginger travelled the Indian Ocean spice routes long before it was an incense ingredient — from the Malabar coast of India westward through the Red Sea and the Persian Gulf to Alexandria and Venice — and that seaborne history is why it became a settled crop across southern China rather than a local curiosity.
 
 The route shaped the crop. Indian Ocean trade ran on the monsoon winds, whose seasonal reversal let sailing ships shuttle between the Malabar coast, the Arabian ports, and the Red Sea, feeding ginger and its kin westward to Alexandria and Venice. Ginger was among the spices that made those routes profitable, and its value in Europe kept it moving for centuries. The consequence for this page is indirect but real: a plant whose native origin is unrecorded, distributed by a millennia-old spice trade, arrives in the incense market as a settled, abundant commodity — a history that explains its low price and its food-market grading better than any incense-specific story could.
 
@@ -397,7 +397,7 @@ The oil has a life outside incense. Steam-distilled ginger oil flavors **ginger 
 
 > **Direct answer:** Dried ginger degrades through oxidation — its terpenes and pungent compounds slowly reacting with air — and that chemistry is why dry, cool, dark, sealed storage preserves the heat that warmth, light, and oxygen quietly destroy.
 
-The degradation is chemical, not merely cosmetic. The terpenes that carry the aroma — zingiberene, citral — oxidize on contact with air, turning from bright and warm toward stale and flat; the pungent gingerol and shogaol are likewise vulnerable, losing their bite over time. Moisture invites mold, warmth speeds every reaction, and light drives photochemical breakdown. The four-part storage rule — dry, cool, dark, sealed — is therefore a direct answer to four specific enemies, and a buyer who stores ginger correctly is simply slowing the oxidation that otherwise spends the very compounds the purchase was meant to secure.
+The degradation is chemical, not merely cosmetic. The terpenes that carry the aroma — zingiberene, citral — oxidize on contact with air, turning from bright and warm toward stale and flat; the pungent gingerol and shogaol are likewise vulnerable, losing their bite over time. Moisture invites mould, warmth speeds every reaction, and light drives photochemical breakdown. The four-part storage rule — dry, cool, dark, sealed — is therefore a direct answer to four specific enemies, and a buyer who stores ginger correctly is simply slowing the oxidation that otherwise spends the very compounds the purchase was meant to secure.
 
 ## Crystallized and candied ginger, and why they differ
 
@@ -413,7 +413,7 @@ The discrimination is trainable. Ginger's signature is a warm, faintly lemon-tin
 
 ## The etymology of "ginger"
 
-> **Direct answer:** The English word "ginger" descends a long chain — from Sanskrit śṛṅgavera through Greek zingiberis and Latin zingiber — and the scientific genus *Zingiber* preserves that ancient root, a reminder that the plant's name traveled the same routes as its rhizome.
+> **Direct answer:** The English word "ginger" descends a long chain — from Sanskrit śṛṅgavera through Greek zingiberis and Latin zingiber — and the scientific genus *Zingiber* preserves that ancient root, a reminder that the plant's name travelled the same routes as its rhizome.
 
 The name is a fossil of the trade. "Ginger" reaches English by way of Middle English and Old French, from Medieval Latin *gingiber*, which itself came from Latin *zingiberi* and Greek *zingiberis*; the trail ends at Sanskrit **śṛṅgavera**, traditionally glossed as "horn-shaped," a nod to the rhizome's knobby silhouette. The scientific genus *Zingiber* keeps that root in plain sight. The etymology matters only lightly here, but it is a tidy reminder that ginger's words, like its spice, moved along the old routes from South Asia westward — the same routes the trade section above describes.
 
@@ -443,9 +443,9 @@ The epithet is a badge, not a description. In botanical naming, *officinale* (or
 
 ## Water activity and how drying preserves
 
-> **Direct answer:** Drying preserves ginger by lowering its water activity — the fraction of water actually available to microbes — below the threshold where mold and bacteria can grow, and that threshold, not dryness to the touch, is the real measure of shelf stability.
+> **Direct answer:** Drying preserves ginger by lowering its water activity — the fraction of water actually available to microbes — below the threshold where mould and bacteria can grow, and that threshold, not dryness to the touch, is the real measure of shelf stability.
 
-Preservation is a question of *water activity* (written a<sub>w</sub>), not merely wetness. Even a material that feels dry can hold enough free water for microbes if its water activity is too high; the practical thresholds are that most bacteria need an a<sub>w</sub> above roughly 0.91, most yeasts above about 0.88, and most molds above about 0.70. Drying a rhizome pushes its water activity down through those ranges, and below the mold threshold the material stops spoiling and becomes the shelf-stable 干姜 of the spice trade. The concept explains why drying is the defining step for ginger — it is not the removal of moisture for convenience but the removal of the free water that would otherwise let the rhizome rot.
+Preservation is a question of *water activity* (written a<sub>w</sub>), not merely wetness. Even a material that feels dry can hold enough free water for microbes if its water activity is too high; the practical thresholds are that most bacteria need an a<sub>w</sub> above roughly 0.91, most yeasts above about 0.88, and most moulds above about 0.70. Drying a rhizome pushes its water activity down through those ranges, and below the mould threshold the material stops spoiling and becomes the shelf-stable 干姜 of the spice trade. The concept explains why drying is the defining step for ginger — it is not the removal of moisture for convenience but the removal of the free water that would otherwise let the rhizome rot.
 
 ## The autoxidation problem in stored spices
 

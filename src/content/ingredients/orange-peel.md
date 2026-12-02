@@ -82,7 +82,7 @@ The three-way cut is not decoration. Sections that dry at an even rate keep thei
 
 Nothing is distilled, extracted, or concentrated. The whole rind is the product, pith included, and the storage step is where the value sits. Methods vary between workshops — some turn the stock, some keep it sealed, some use breathable containers — so a declared age describes a process in general terms rather than a fixed protocol.
 
-## What Aging Does to the Material
+## What Ageing Does to the Material
 
 **Direct answer:** Storage drives off part of the light citrus fraction, concentrates what is left, and lets browning darken the rind. The result smells lower, sweeter, and more like tea than like fruit.
 
@@ -249,7 +249,7 @@ The implication is blunt. Very cheap "old" chenpi is a contradiction — either 
 
 **Infuse briefly.** A short steep in hot water releases the middle layer — the bittersweet citrus that defines the material. Taste for depth and length: a good peel leaves a lingering, clean finish, while a poor one goes flat quickly or turns bitter in the wrong way.
 
-**Compare.** The method is most useful as a comparison between two or three samples, not as an absolute judgment. Set a young Xinhui peel beside an older one and the direction of aging becomes obvious; set a Xinhui peel beside an unknown-origin peel and the origin difference shows in the middle layer.
+**Compare.** The method is most useful as a comparison between two or three samples, not as an absolute judgment. Set a young Xinhui peel beside an older one and the direction of ageing becomes obvious; set a Xinhui peel beside an unknown-origin peel and the origin difference shows in the middle layer.
 
 ## In the Kitchen and the Teacup
 
@@ -329,7 +329,7 @@ The container question returns here. A sealed jar protects against humid air and
 
 ## Chenpi Beside Other Aged Products
 
-**Direct answer:** Chenpi belongs to a family of foods whose value comes from controlled time — aged pu-erh, aged vinegar, cured meat — and the comparison shows what aging can and cannot do.
+**Direct answer:** Chenpi belongs to a family of foods whose value comes from controlled time — aged pu-erh, aged vinegar, cured meat — and the comparison shows what ageing can and cannot do.
 
 | Product | What time changes | What time cannot fix |
 |---|---|---|
@@ -338,9 +338,9 @@ The container question returns here. A sealed jar protects against humid air and
 | Aged vinegar | Acidity mellows; colour and body deepen | A flawed fermentation |
 | Cured meat | Salt and drying firm the texture | Poor hygiene or a bad cure |
 
-The shared logic is that time is a processing step, not a delay. A young pu-erh is not an inferior version of an old one; it is a different drink, and the same holds for chenpi. Aging changes balance and adds depth, and it does not rescue weak starting material.
+The shared logic is that time is a processing step, not a delay. A young pu-erh is not an inferior version of an old one; it is a different drink, and the same holds for chenpi. Ageing changes balance and adds depth, and it does not rescue weak starting material.
 
-The difference lies in what changes. Tea aging is driven largely by microbial and enzymatic activity, which is why humidity and air matter so much. Rind aging is closer to slow drying and oxidation: water leaves, volatiles evaporate, browning proceeds, and the remainder concentrates. That is why chenpi tolerates dry storage better than tea does, and tolerates damp far worse.
+The difference lies in what changes. Tea ageing is driven largely by microbial and enzymatic activity, which is why humidity and air matter so much. Rind ageing is closer to slow drying and oxidation: water leaves, volatiles evaporate, browning proceeds, and the remainder concentrates. That is why chenpi tolerates dry storage better than tea does, and tolerates damp far worse.
 
 ## Building a Blend Around a Modest Note
 
@@ -571,7 +571,7 @@ The direction matters because it gives a buyer a way to check an age claim. A pi
 
 A household that cooks with chenpi a few times a month will use a handful of pieces in a year. A tea drinker who brews it weekly will use more, but still in pieces rather than kilos. A blender uses grams at a time. The quantities are small because the material is concentrated: a thumbnail-sized piece can carry a pot, and a teaspoon of powder can carry a blend.
 
-That has two consequences for buying. First, a large quantity of a single lot is usually a mistake unless the lot has been tasted and trusted; variety matters more than volume. Second, storage capacity should set the purchase size. Rind that sits in a warm cupboard for years is not aging well; it is deteriorating slowly, and buying more than can be stored properly simply accelerates the loss.
+That has two consequences for buying. First, a large quantity of a single lot is usually a mistake unless the lot has been tasted and trusted; variety matters more than volume. Second, storage capacity should set the purchase size. Rind that sits in a warm cupboard for years is not ageing well; it is deteriorating slowly, and buying more than can be stored properly simply accelerates the loss.
 
 The pace of use also shapes what to buy. Someone who cooks with it weekly can justify a larger quantity of a mid-age lot; someone who opens the jar twice a year is better served by small quantities of several ages, bought fresh as needed. The material rewards attention more than inventory.
 

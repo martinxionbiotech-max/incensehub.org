@@ -108,7 +108,7 @@ Cost per session is a separate axis from unit price, and it is where most buying
 
 The chain: **aromatic powder + binder + water → kneaded dough → extrusion or hand-rolling → cutting to length → controlled drying → bundling and storage.** Powder carries the scent, binder carries cohesion and often part of the burn, water makes the mix workable. Proportions are formula-specific: too much binder and the stick smells of paste, too little and it crumbles or goes out.
 
-Drying is where more batches fail than anywhere else. A stick that dries too fast cracks at the surface while the core is still wet → the crack runs deeper as the core shrinks → the stick sheds powder when handled. A stick that dries too slowly in still, warm air can mold. The window between the two is narrow, which is why commercial drying corridors are controlled for both temperature and airflow rather than heat alone.
+Drying is where more batches fail than anywhere else. A stick that dries too fast cracks at the surface while the core is still wet → the crack runs deeper as the core shrinks → the stick sheds powder when handled. A stick that dries too slowly in still, warm air can mould. The window between the two is narrow, which is why commercial drying corridors are controlled for both temperature and airflow rather than heat alone.
 
 A bamboo core adds a fifth element: the splint. Dough is applied around it, which gives the stick strength and a straight axis. Coreless sticks are pressed from dough alone, so they are thinner and more fragile. That is a manufacturing choice with sensory consequences, not a quality hierarchy — the core buys durability and adds a neutral woody note; its absence buys purity and costs strength.
 

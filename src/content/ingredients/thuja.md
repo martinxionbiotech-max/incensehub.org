@@ -56,7 +56,7 @@ The name does real work: 崖 flags the cliff habitat, and 柏 marks the cypress/
 Three conifer materials overlap in Chinese naming and blur with ease:
 
 - **崖柏** (*Thuja sutchuenensis*) — a southwest-China conifer that grows nowhere else; the aromatic timber. This page.
-- **Cedar (雪松)** — the *Cedrus* genus, though shop-labeled "cedarwood" frequently points at *Juniperus virginiana*; covered on its own page.
+- **Cedar (雪松)** — the *Cedrus* genus, though shop-labelled "cedarwood" frequently points at *Juniperus virginiana*; covered on its own page.
 - **Cypress seed (柏子)** — the seeds taken from *Platycladus orientalis*, a longstanding incense ingredient; covered on its own page.
 
 All three are conifers with woody aromas, but they are **distinct species used for distinct parts**. This page describes 崖柏 = *Thuja sutchuenensis* timber. When a source says 雪松 or 柏子, it is discussing a different material. See [cedar](/ingredients/cedar/) and [cypress-seed](/ingredients/cypress-seed/).
@@ -109,7 +109,7 @@ Handled as timber, 崖柏 goes through drying and cutting, never tapping or dist
 
 ## Working with thuja in practice (traditional practice, not measured data)
 
-> **Direct answer:** Working knowledge of 崖柏 comes from traditional incense craft and marketplace observation, not from measured data. The timber is warmed softly instead of burned hard, added in a small ratio as a supporting evergreen note beside sandalwood or agarwood, and usually favored once seasoned rather than freshly cut — none of which rests on published numbers, and all of which this page records as practice rather than verified fact.
+> **Direct answer:** Working knowledge of 崖柏 comes from traditional incense craft and marketplace observation, not from measured data. The timber is warmed softly instead of burned hard, added in a small ratio as a supporting evergreen note beside sandalwood or agarwood, and usually favoured once seasoned rather than freshly cut — none of which rests on published numbers, and all of which this page records as practice rather than verified fact.
 
 ### Heat and temperature
 
@@ -126,7 +126,7 @@ These pairings are compositional habits of the modern trade rather than classica
 
 ### Fresh versus seasoned material
 
-Marketplace observation draws a line between newly cut 崖柏 and stock that has been seasoned or aged: the fresh timber reads greener and more biting, with a turpentine snap, whereas the seasoned material reads smoother, carrying a richer balsam-like depth. Sellers frequently favor the aged or seasoned stock for warming. This is marketplace observation, not measured data, and there is neither an agreed aging schedule nor a published age-versus-aroma comparison — so treat any specific "aged" assertion as a provenance claim to check, never as measured quality.
+Marketplace observation draws a line between newly cut 崖柏 and stock that has been seasoned or aged: the fresh timber reads greener and more biting, with a turpentine snap, whereas the seasoned material reads smoother, carrying a richer balsam-like depth. Sellers frequently favour the aged or seasoned stock for warming. This is marketplace observation, not measured data, and there is neither an agreed ageing schedule nor a published age-versus-aroma comparison — so treat any specific "aged" assertion as a provenance claim to check, never as measured quality.
 
 The seasoning chain, as it is understood in practice: **fresh-cut timber → moisture evaporates over months → oxidative and enzymatic change in the resin fraction → the greener turpentine notes mellow into deeper balsamic tones.** That is a working model, not a published measurement.
 
@@ -238,11 +238,11 @@ A supplier who answers these flatly is more valuable than one who retells the "l
 
 > **Direct answer:** Conifer woods enter Chinese aromatic history by degrees — cypress-family materials appear in classical compendia as seeds and resins, while 崖柏 itself arrives only in the modern era as a rediscovered timber. The history explains why the material carries no classical lineage.
 
-Chinese incense literature stretches from the Song-dynasty manuals — 香谱 ("incense registers") and 陈氏香谱 — to the Ming-era 香乘, the great compendium that catalogs hundreds of materials, formulas, and practices. Those texts are thick with woods, resins, seeds, flowers, and barks, and they devote real attention to the cypress family: cypress seed (柏子) and various 柏-adjacent materials appear in classical formulas. But 崖柏 is absent from those pages for a plain botanical reason — the tree was unknown to the classical compilers, having been collected once in the 19th century and then lost. Its entry into the incense vocabulary is therefore a late, modern development that rides on the rediscovery story rather than on any documented classical use.
+Chinese incense literature stretches from the Song-dynasty manuals — 香谱 ("incense registers") and 陈氏香谱 — to the Ming-era 香乘, the great compendium that catalogues hundreds of materials, formulas, and practices. Those texts are thick with woods, resins, seeds, flowers, and barks, and they devote real attention to the cypress family: cypress seed (柏子) and various 柏-adjacent materials appear in classical formulas. But 崖柏 is absent from those pages for a plain botanical reason — the tree was unknown to the classical compilers, having been collected once in the 19th century and then lost. Its entry into the incense vocabulary is therefore a late, modern development that rides on the rediscovery story rather than on any documented classical use.
 
 This matters to a buyer because "classical" is a value signal in the incense trade. A material with a 香乘 pedigree carries heritage weight; a material without one is a modern construction. 崖柏 belongs firmly in the second group, which is neither praise nor dismissal — it is a classification that keeps the price conversation honest.
 
-The literati culture of the Song and Ming dynasties burned incense in studies and tea rooms, and their taste favored woods and resins with deep, layered profiles — agarwood, sandalwood, camphor, borneol. A clean, dry conifer timber like 崖柏 would have read as a supporting player even then, which is consistent with its modern role as an accent rather than a lead.
+The literati culture of the Song and Ming dynasties burned incense in studies and tea rooms, and their taste favoured woods and resins with deep, layered profiles — agarwood, sandalwood, camphor, borneol. A clean, dry conifer timber like 崖柏 would have read as a supporting player even then, which is consistent with its modern role as an accent rather than a lead.
 
 ## The wood under a microscope
 
@@ -256,7 +256,7 @@ The distribution of those canals also explains a practical grading point. Timber
 
 > **Direct answer:** A lab report on a conifer essential oil lists compounds by their retention times and relative percentages — monoterpenes up front, sesquiterpenes behind — and the shape of that list, more than any single number, tells you whether the wood is fresh, cedar-like, or degraded.
 
-If a supplier hands over a gas-chromatography report, the useful reading goes like this. The instrument separates the oil's components and plots them as peaks along a time axis; each peak corresponds to a compound, and its area approximates how much of that compound is present. The earliest peaks are the light monoterpenes — the α-pinene, β-pinene, sabinene, and δ-3-carene that deliver the sharp evergreen lift. The later peaks are the heavier sesquiterpenes and oxygenated compounds — cedrene, thujopsene, cuparene, cedrol — that deliver the woody-resinous body. A report whose area is concentrated in the early, light fraction describes a fresh, green, volatile oil; one concentrated in the later, heavier fraction describes a deeper, more cedar-like oil; and one that shows a smear of oxidized artifacts describes a stale or poorly stored oil.
+If a supplier hands over a gas-chromatography report, the useful reading goes like this. The instrument separates the oil's components and plots them as peaks along a time axis; each peak corresponds to a compound, and its area approximates how much of that compound is present. The earliest peaks are the light monoterpenes — the α-pinene, β-pinene, sabinene, and δ-3-carene that deliver the sharp evergreen lift. The later peaks are the heavier sesquiterpenes and oxygenated compounds — cedrene, thujopsene, cuparene, cedrol — that deliver the woody-resinous body. A report whose area is concentrated in the early, light fraction describes a fresh, green, volatile oil; one concentrated in the later, heavier fraction describes a deeper, more cedar-like oil; and one that shows a smear of oxidized artefacts describes a stale or poorly stored oil.
 
 The caveat is that a chromatogram identifies compounds, not provenance. A substitute conifer can produce a superficially similar pattern, so the lab report complements, rather than replaces, the species and legality checks. And because no published GC-MS profile for *T. sutchuenensis* specifically is cited here, this reading is general chemistry applied to the material, not a claim about any particular lot [need-source for a published GC-MS profile of this exact species].
 
@@ -300,7 +300,7 @@ Conifer aromatics are common property across cultures, but the reasons differ. J
 
 > **Direct answer:** As a physical input to a stick or cone, 崖柏 behaves by its density, particle-size distribution, and burn rate — properties that determine how a powder packs, lights, and combusts, and that a formulator must control before the aroma even matters.
 
-Set the fragrance aside for a moment and the wood becomes an engineering material. Its *density* and *specific gravity* set how much mass a given volume contributes to a formula; its *particle-size distribution* — the spread of grain sizes after grinding — controls how the powder packs into a stick and how evenly it burns; its *moisture content* affects storage stability and combustion. A coarse grind lights poorly and burns unevenly; an over-fine grind smothers airflow and can make a stick self-extinguish; a damp batch clumps and molds. None of these properties has anything to do with the aroma, yet each one can ruin a blend before the scent is ever evaluated.
+Set the fragrance aside for a moment and the wood becomes an engineering material. Its *density* and *specific gravity* set how much mass a given volume contributes to a formula; its *particle-size distribution* — the spread of grain sizes after grinding — controls how the powder packs into a stick and how evenly it burns; its *moisture content* affects storage stability and combustion. A coarse grind lights poorly and burns unevenly; an over-fine grind smothers airflow and can make a stick self-extinguish; a damp batch clumps and moulds. None of these properties has anything to do with the aroma, yet each one can ruin a blend before the scent is ever evaluated.
 
 For a formulator, the takeaway is that 崖柏 powder must be specified the way any powder is: a target mesh or micron range, a moisture ceiling, and a burn test against the finished formula. Treating it as "some nice wood powder" instead of as a set of measurable inputs is how a repeatable product quietly becomes a batch-by-batch lottery.
 
@@ -310,7 +310,7 @@ For a formulator, the takeaway is that 崖柏 powder must be specified the way a
 
 Economics gives a clean name to what is happening. A *scarcity premium* is the portion of price that reflects limited supply rather than underlying utility; 崖柏's aromatic utility is a pleasant conifer note, while its premium reflects rarity and the rediscovery narrative. Where such a gap opens, *substitutes* enter: other conifer timbers sold under the 崖柏 name capture part of the premium at a fraction of the cost. That is classic *arbitrage* — profiting from the difference between the name's price and the wood's cost — and it works because of *information asymmetry*: the seller knows what the wood really is, the buyer often cannot tell, and the gap is the seller's margin.
 
-For a manufacturer, the arithmetic is unforgiving. A repeatable product cannot carry an input whose price rides on a story it cannot verify at scale; the premium must either be justified by a real aromatic contribution, which it largely is not, or it must be refused in favor of a documented cultivated conifer of known species. Rarity, in other words, is a reason to buy cautiously, not a reason to pay more.
+For a manufacturer, the arithmetic is unforgiving. A repeatable product cannot carry an input whose price rides on a story it cannot verify at scale; the premium must either be justified by a real aromatic contribution, which it largely is not, or it must be refused in favour of a documented cultivated conifer of known species. Rarity, in other words, is a reason to buy cautiously, not a reason to pay more.
 
 ## Building a repeatable specification
 
@@ -418,7 +418,7 @@ A buyer or maker needs none of the ceremony to use the technique. The essential 
 
 > **Direct answer:** The aromatic-wood trade grades by density, aroma intensity, and resin content rather than by a single scale, and 崖柏's grading is complicated by the fact that its scarcity pushes identity and legality ahead of all three.
 
-Aromatic woods are traditionally graded by how they perform rather than by any universal standard. For agarwood, the famous tests weigh density (whether a piece sinks), aroma depth, and resin concentration; for sandalwood, the grade tracks oil content and the color and density of the heartwood; for a conifer timber like 崖柏, the analogous signals would be resin richness, aroma freshness, and the age of the wood. Yet 崖柏's grading is distorted by its scarcity: the first two questions a buyer must answer — identity and legality — sit above any aroma tier, which is why this page's checklists lead with species and provenance rather than with a grade.
+Aromatic woods are traditionally graded by how they perform rather than by any universal standard. For agarwood, the famous tests weigh density (whether a piece sinks), aroma depth, and resin concentration; for sandalwood, the grade tracks oil content and the colour and density of the heartwood; for a conifer timber like 崖柏, the analogous signals would be resin richness, aroma freshness, and the age of the wood. Yet 崖柏's grading is distorted by its scarcity: the first two questions a buyer must answer — identity and legality — sit above any aroma tier, which is why this page's checklists lead with species and provenance rather than with a grade.
 
 The takeaway is that "premium 崖柏" is a claim to verify, not a tier to trust. A grade name without a species name and a cultivated-origin statement is marketing, and the whole grading apparatus collapses if the wood is a substitute.
 
@@ -504,7 +504,7 @@ The great incense compilations are scholar's books. 洪刍's 香谱 and 陈氏�
 
 > **Direct answer:** A rare, protected, slow-growing timber behaves like a fixed-supply good: its price is set by scarcity rent rather than cost of production, and that rent is exactly what substitutes are built to capture.
 
-Economic logic sharpens the sourcing picture. A commodity priced by its cost of production can be undercut by any cheaper producer; a good priced by scarcity — whose supply cannot expand to meet demand — earns a *scarcity rent*, a price premium that reflects limited quantity rather than effort. 崖柏 sits in the second camp: its wild supply is fixed by law and geography, its cultivated supply grows slowly, and its price therefore floats on rent. Where rent exists, imitators enter, because selling a cheaper conifer under the 崖柏 name captures part of the rent at a fraction of the cost. The buyer's defense is not to bargain but to verify: identity and legality, checked against paper, are the only tools that distinguish rent-earning wood from rent-stealing substitute.
+Economic logic sharpens the sourcing picture. A commodity priced by its cost of production can be undercut by any cheaper producer; a good priced by scarcity — whose supply cannot expand to meet demand — earns a *scarcity rent*, a price premium that reflects limited quantity rather than effort. 崖柏 sits in the second camp: its wild supply is fixed by law and geography, its cultivated supply grows slowly, and its price therefore floats on rent. Where rent exists, imitators enter, because selling a cheaper conifer under the 崖柏 name captures part of the rent at a fraction of the cost. The buyer's defence is not to bargain but to verify: identity and legality, checked against paper, are the only tools that distinguish rent-earning wood from rent-stealing substitute.
 
 ## How a nose learns the note
 
@@ -555,10 +555,10 @@ Two editorial judgments stand out.
 The scented timber of *Thuja sutchuenensis*, a Cupressaceae conifer native only to the highlands of Sichuan and Chongqing in southwest China. It is a woody, cedar-toned, lightly smoked aromatic used in Chinese incense as an evergreen-wood accent. The plant is scarce and legally shielded: presumed gone from the wild for decades, it turned up again in the late 1990s inside its narrow home range.
 
 ### Q: How does 崖柏 differ from cedar and cypress seed?
-They are unrelated species yielding unrelated parts. 崖柏 is the timber of *Thuja sutchuenensis*; cedar (雪松) belongs to genus *Cedrus* — though shop-labeled "cedarwood" frequently means *Juniperus virginiana*; cypress seed (柏子) is the seed of *Platycladus orientalis*. Each is a conifer with a woody scent, yet each is its own material with a dedicated page in this encyclopedia.
+They are unrelated species yielding unrelated parts. 崖柏 is the timber of *Thuja sutchuenensis*; cedar (雪松) belongs to genus *Cedrus* — though shop-labelled "cedarwood" frequently means *Juniperus virginiana*; cypress seed (柏子) is the seed of *Platycladus orientalis*. Each is a conifer with a woody scent, yet each is its own material with a dedicated page in this encyclopedia.
 
 ### Q: What does 崖柏 smell like?
-Cedar-toned and woody at the center, carrying a clean resinous bite and a soft smoked depth that only shows under gentle warmth. It reads as a fresh, mildly austere green-wood register with a faint balsamic tail — nothing like sandalwood's soft, milky sweetness or agarwood's heavy, dark richness.
+Cedar-toned and woody at the centre, carrying a clean resinous bite and a soft smoked depth that only shows under gentle warmth. It reads as a fresh, mildly austere green-wood register with a faint balsamic tail — nothing like sandalwood's soft, milky sweetness or agarwood's heavy, dark richness.
 
 ### Q: Why is 崖柏 expensive and hard to source?
 Because the plant is genuinely scarce and legally shielded. *Thuja sutchuenensis* occupies a tiny native pocket straddling Sichuan and Chongqing and was presumed gone from the wild before its late-1990s rediscovery. Collecting wild stock is barred, so genuine material stays limited, and a large part of what trades under the name is farm-grown wood or lookalike conifers. Check the species and the legal origin before buying.
@@ -587,4 +587,4 @@ These two references document the botanical identity and distribution of *Thuja 
 
 ## Summary
 
-崖柏 (*Thuja sutchuenensis*) is the scented timber of a narrowly endemic conifer that hugs the Sichuan–Chongqing border country, presumed gone for a century before a late-1990s find returned it to the record. It is a bright, cedar-toned, lightly smoked evergreen note — a modern incense favorite rather than a classical 香乘 ingredient — and its scarcity plus protected standing push species identity and legal origin to the front of any buyer's checklist, since lookalike conifer timber circulates under the name. The premium the market assigns it tracks the vanish-and-return tale more than any aromatic originality, a distinction that matters as much to a purchasing agent as to a manufacturer assembling a repeatable product line.
+崖柏 (*Thuja sutchuenensis*) is the scented timber of a narrowly endemic conifer that hugs the Sichuan–Chongqing border country, presumed gone for a century before a late-1990s find returned it to the record. It is a bright, cedar-toned, lightly smoked evergreen note — a modern incense favourite rather than a classical 香乘 ingredient — and its scarcity plus protected standing push species identity and legal origin to the front of any buyer's checklist, since lookalike conifer timber circulates under the name. The premium the market assigns it tracks the vanish-and-return tale more than any aromatic originality, a distinction that matters as much to a purchasing agent as to a manufacturer assembling a repeatable product line.

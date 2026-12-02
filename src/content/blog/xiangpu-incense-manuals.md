@@ -96,7 +96,7 @@ That is why careful descriptions say "most complete known" rather than "complete
 
 **Direct answer:** A 合香 formula is a structure with assigned roles, and the manuals record the structure, not just the shopping list.
 
-The organizing principle is 君臣佐使 — chief, minister, assistant, guide. The chief material carries the blend's main character. The minister supports and reinforces it. The assistant rounds out or corrects the composition. The guide harmonizes the whole and directs the scent. Proportions decide how loudly each role speaks.
+The organising principle is 君臣佐使 — chief, minister, assistant, guide. The chief material carries the blend's main character. The minister supports and reinforces it. The assistant rounds out or corrects the composition. The guide harmonizes the whole and directs the scent. Proportions decide how loudly each role speaks.
 
 Once you see the roles, a formula stops looking like a random pile. The same materials can build a dozen different blends because the roles and their weights change. The manuals preserve hundreds of such arrangements, which is why reading one means reading a design rather than a list. The wider logic is set out in [the blending system](/blog/hexiang-blending-system/).
 

@@ -20,8 +20,9 @@ const cleanPath = Astro.url.pathname.replace(/\/+$/, '');
 const mdHref = cleanPath === '' ? '/index.md' : `${cleanPath}.md`;
 const isErrorPage = cleanPath === '/404';
 const metaTitle = title.length > 60 ? `${title.slice(0, 57).trimEnd()}…` : title;
+// Leave room for HTML entity expansion (quotes/apostrophes) in the attribute.
 const metaDescription =
-  description.length > 160 ? `${description.slice(0, 157).trimEnd()}…` : description;
+  description.length > 145 ? `${description.slice(0, 142).trimEnd()}…` : description;
 
 const navItems = [
   { href: '/', label: 'Home', exact: true },

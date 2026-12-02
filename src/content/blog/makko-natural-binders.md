@@ -26,7 +26,7 @@ author: "IncenseHub Editorial Team"
 
 ## The Tree Behind the Powder
 
-**Direct answer:** Makko is not a generic wood dust but the bark of one named species, and the powder's usefulness follows from three properties that species happens to supply: fineness, pale color, and a nearly silent scent.
+**Direct answer:** Makko is not a generic wood dust but the bark of one named species, and the powder's usefulness follows from three properties that species happens to supply: fineness, pale colour, and a nearly silent scent.
 
 *Machilus thunbergii* is an evergreen laurel of East Asian forests, and its inner bark — the living layer just under the cork — is what gets harvested, dried, and milled. The outer bark is not the product. Once ground and sieved, the material is a light, soft powder that disperses readily through a dough and leaves almost no aromatic signature of its own.
 
@@ -44,7 +44,7 @@ This is why the word "combustible" carries so much weight in the definition. The
 
 ## From Paste to Ember: Four Stages
 
-**Direct answer:** The binder's behavior runs through mixing, forming, drying, and burning, and a fault at any stage usually announces itself later as a crack, a bow, or an uneven burn.
+**Direct answer:** The binder's behaviour runs through mixing, forming, drying, and burning, and a fault at any stage usually announces itself later as a crack, a bow, or an uneven burn.
 
 | Phase | Binder's role | Variable under the maker's hand |
 |---|---|---|
@@ -67,9 +67,9 @@ This explains a confusion that recurs among buyers: why an expensive, fragrance-
 
 **Direct answer:** Particle size and moisture are the two adjustments that decide whether the binder disperses evenly and whether the dough holds, and neither has a universal correct value.
 
-Grind sets the burn's texture. A fine, uniform powder disperses through the dough evenly → the ember meets consistent fuel at every point → the burn holds a steady pace. A coarse or poorly sieved powder leaves uneven smolder paths → the ember speeds up and slows down → the stick stutters. The same weight of binder can behave differently at two grinds, which is why "how much" is only half the question.
+Grind sets the burn's texture. A fine, uniform powder disperses through the dough evenly → the ember meets consistent fuel at every point → the burn holds a steady pace. A coarse or poorly sieved powder leaves uneven smoulder paths → the ember speeds up and slows down → the stick stutters. The same weight of binder can behave differently at two grinds, which is why "how much" is only half the question.
 
-Water sets the working window. Too much and the form sags under its own weight, dries slowly, and risks mold; too little and the paste crumbles instead of binding. The window is narrow and shifts with the weather, because the air pulls moisture from the dough at different rates on a dry day and a humid one. That is why experienced makers adjust water by feel and by batch, not by a printed percentage. The honest evidence of control is not a magic number but a record: sieved powder, measured moisture, and batches that repeat.
+Water sets the working window. Too much and the form sags under its own weight, dries slowly, and risks mould; too little and the paste crumbles instead of binding. The window is narrow and shifts with the weather, because the air pulls moisture from the dough at different rates on a dry day and a humid one. That is why experienced makers adjust water by feel and by batch, not by a printed percentage. The honest evidence of control is not a magic number but a record: sieved powder, measured moisture, and batches that repeat.
 
 ## Natural and Synthetic: What the Label Can Say
 
@@ -91,7 +91,7 @@ A named wood powder is evidence of a choice, not proof of quality. A synthetic b
 | Signal | Natural wood-powder binder | Synthetic or charcoal-heavy base |
 |---|---|---|
 | Surface | Matte, slightly fibrous | Glossy, smooth, or chalky |
-| Color | Warm off-white to tan | Bright white, black, or dyed |
+| Colour | Warm off-white to tan | Bright white, black, or dyed |
 | Snap | Short, clean break | Bends, crumbles, or gives plastically |
 | Cold smell | Quiet, faintly woody | Loud perfume before lighting |
 | Ash | Pale, fine, falls apart | Dark, hard, clumped |
@@ -110,7 +110,7 @@ The logic is straightforward: the binder is plant material, so a stick built on 
 | Gum arabic | *Acacia* resin | Pressed and moulded blends | Sticky, water-soluble, less about fuel |
 | Beeswax | Wax | Pressed or kneaded blends | Holds by setting, melts before it burns |
 
-The last column is the one that matters. A binder chosen for silence keeps the fragrance legible; a binder with its own voice competes with it. Makko and joss powder are valued for staying quiet; gums are valued for stickiness in forms that do not rely on a long smolder; wax suits shapes that are pressed rather than extruded. "Natural binder" names a category, not a material, and a label that names the plant has said more than one that names only the category.
+The last column is the one that matters. A binder chosen for silence keeps the fragrance legible; a binder with its own voice competes with it. Makko and joss powder are valued for staying quiet; gums are valued for stickiness in forms that do not rely on a long smoulder; wax suits shapes that are pressed rather than extruded. "Natural binder" names a category, not a material, and a label that names the plant has said more than one that names only the category.
 
 ## The Filler Misconception
 
@@ -134,10 +134,10 @@ So the useful question about any binder is not "is it natural?" but "what does i
 
 | Symptom | Likely cause | What it says |
 |---|---|---|
-| Lengthwise crack while drying | Dough too dry or drying too uneven | The fiber could not absorb the shrinkage |
+| Lengthwise crack while drying | Dough too dry or drying too uneven | The fibre could not absorb the shrinkage |
 | Bow or curve after curing | One side lost water faster | Uneven drying around the form |
 | Tunneling or repeated flame-out | Binder share or grind leaves gaps in the fuel | The ember ran out of material |
-| Acrid, burnt smell | Binder or filler charring instead of smoldering | Material choice or ratio |
+| Acrid, burnt smell | Binder or filler charring instead of smouldering | Material choice or ratio |
 | Crumbling before forming | Too little water, or a coarse powder | The paste never cohered |
 
 The habit that follows: when a batch misbehaves, inspect the binder and the dough before reformulating the fragrance. A scent that smells fine in the jar and burnt in the stick is often reporting a combustion problem, not a perfumery problem.
@@ -197,7 +197,7 @@ Read the burn and the residue. A natural wood-powder binder tends to leave pale,
 
 ### Q: Why does my stick crack while drying?
 
-Most often because the dough was too dry to accommodate shrinkage, or because one side dried faster than the other and pulled the form. The binder's fiber is what absorbs that contraction; when it has too little water or dries unevenly, the surface tears. The fix is usually in the mixing and drying stages rather than the fragrance — slightly more water, more even airflow, and a slower cure. A crack is a report about the binder's behavior, not a verdict on the scent.
+Most often because the dough was too dry to accommodate shrinkage, or because one side dried faster than the other and pulled the form. The binder's fibre is what absorbs that contraction; when it has too little water or dries unevenly, the surface tears. The fix is usually in the mixing and drying stages rather than the fragrance — slightly more water, more even airflow, and a slower cure. A crack is a report about the binder's behaviour, not a verdict on the scent.
 
 ## Sources
 

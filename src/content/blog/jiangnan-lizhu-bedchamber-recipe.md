@@ -50,7 +50,7 @@ Every instruction closes a failure path. Filling without sealing lets steam floo
 | 君 chief | 沉香 agarwood | The resinous body the whole formula exists to carry |
 | 臣 minister | 檀香 sandalwood, one tenth of the agarwood | Warmth and roundness at the edges, without competing |
 | 佐 assistant | 鹅梨 goose pear | A clean, sweet top note delivered through the juice |
-| 使 guide | Steaming and aging | The process that moves the fruit into the wood and settles it |
+| 使 guide | Steaming and ageing | The process that moves the fruit into the wood and settles it |
 
 君臣佐使 describes function, not price. A cheap material can be an assistant if its job is to shape the top note; an expensive one can be a minister if its job is to support without leading. This formula makes the logic visible because nobody can mistake a pear for a precious wood. The pear is present for one reason, does one thing, and is dosed accordingly.
 
@@ -60,11 +60,11 @@ That visibility is the teaching value. When every component is a rare resin, the
 
 **Direct answer:** Steaming is a transfer process, not a ritual flourish — heat and water carry the pear's juice into the agarwood's pore structure, and three passes are how the recipe reaches depth without scorching the wood.
 
-Follow the transfer. Steam surrounds the sealed pear and heats it through → the fruit's juice, mostly water with dissolved sugars and faint aromatic compounds, thins and begins to move → the warm liquid wets the agarwood particles packed inside the cavity → sugars and volatiles diffuse from the wet surface into the resin-rich fibers along a concentration gradient → as the pear cools between passes, the wood draws the liquid inward by capillary action.
+Follow the transfer. Steam surrounds the sealed pear and heats it through → the fruit's juice, mostly water with dissolved sugars and faint aromatic compounds, thins and begins to move → the warm liquid wets the agarwood particles packed inside the cavity → sugars and volatiles diffuse from the wet surface into the resin-rich fibres along a concentration gradient → as the pear cools between passes, the wood draws the liquid inward by capillary action.
 
 One pass saturates the surface. A second re-wets the material and pushes the front deeper; a third extends it further. Cycling is the point — each heating opens the structure, each cooling pulls the liquid in. A single long steam is not equivalent, because continuous heat keeps the interior expanded and resistant to uptake, while cycling lets the material contract and draw.
 
-The peel comes off afterward because it has given up its juice. Leaving it in would add spent fruit fiber to the burn and a flat, cooked note in place of the clean sweetness the fruit was there to provide.
+The peel comes off afterward because it has given up its juice. Leaving it in would add spent fruit fibre to the burn and a flat, cooked note in place of the clean sweetness the fruit was there to provide.
 
 ## The Ten-to-One Discipline
 
@@ -74,7 +74,7 @@ Run the balance as a chain. Agarwood supplies the dark, resinous spine → sanda
 
 Ten to one is not a magic number, and the text makes no claim that it is optimal in any measurable sense. It is a discipline expressed numerically: the minister exists to support, and at a tenth of the weight it can support without speaking over the chief. The same pattern runs through the classical corpus, where the chief's share dominates and the supporting materials divide a much smaller remainder.
 
-For a modern blender, the practical consequence is direct. If a substitution pushes the sandalwood share upward — because the available agarwood is thin or the sandalwood unusually loud — balance is the first thing lost, and aging will not restore a chief that was dosed too low.
+For a modern blender, the practical consequence is direct. If a substitution pushes the sandalwood share upward — because the available agarwood is thin or the sandalwood unusually loud — balance is the first thing lost, and ageing will not restore a chief that was dosed too low.
 
 ## Three Versions, Three Deliveries
 
@@ -109,11 +109,11 @@ Use those figures to orient yourself, not to dose. Two manuscripts separated by 
 
 So the instruction worth carrying forward is a proportion, not a weight: ten parts chief to one part minister. Anyone scaling a batch keeps the design intact that way. Following a single dynasty's gram figure instead reproduces one manuscript's copy of the recipe, with its own local measures baked in.
 
-## Aging, and the Hundred-Day Variant
+## Ageing, and the Hundred-Day Variant
 
 **Direct answer:** 久窨 — prolonged sealing and rest — lets infused volatiles redistribute, and the storax variant shows the same principle stretched over months instead of days.
 
-Aging works quietly. After steaming, the fruit's sugars and aromatic compounds sit unevenly through the agarwood, concentrated where the liquid entered → sealed in a container, those compounds keep migrating along the gradient → the sharp, freshly steamed edges soften as surface and interior equilibrate → the blend reads unified rather than layered in patches. Mixing works between particles; diffusion works within them.
+Ageing works quietly. After steaming, the fruit's sugars and aromatic compounds sit unevenly through the agarwood, concentrated where the liquid entered → sealed in a container, those compounds keep migrating along the gradient → the sharp, freshly steamed edges soften as surface and interior equilibrate → the blend reads unified rather than layered in patches. Mixing works between particles; diffusion works within them.
 
 The hundred-day soak is the same mechanism at a different clock speed. Storax oil surrounds the wood → its aromatic compounds migrate into the resin channels over weeks → the wood's own resin softens and blends with the incoming material → a rose-water finish adds a bright floral top note. Steam drives a water-based carrier in fast and shallow; oil soaks slowly and deep. The manual keeps both because they answer one question at different timescales.
 
@@ -137,7 +137,7 @@ The same restraint applies to the pear. 鹅梨 names an old variety, likely rela
 
 The setting constrains the formula. A curtained bed is small and poorly ventilated → a strong resin-heavy smoke would overwhelm it → the agarwood is softened with fruit and a trace of sandalwood → the result reads gently at close range. The same chief wood, designed for a temple hall, would be dosed and supported differently, with more smoke and less top note.
 
-Reading the name as a specification explains choices that otherwise look arbitrary. The pear is not there to make the incense poetic; it lifts a heavy base into a range that works in a confined space. The low sandalwood dose keeps the blend from thickening the air. Even the aging step fits: a settled scent is less aggressive at close range than a freshly blended one.
+Reading the name as a specification explains choices that otherwise look arbitrary. The pear is not there to make the incense poetic; it lifts a heavy base into a range that works in a confined space. The low sandalwood dose keeps the blend from thickening the air. Even the ageing step fits: a settled scent is less aggressive at close range than a freshly blended one.
 
 ## Reconstructing It Today
 
@@ -149,7 +149,7 @@ What cannot be matched is the material. Old-growth agarwood with dense resin is 
 
 ## Evidence status
 
-What the page reports is a manuscript tradition, not a test result. The formula, the three steamings, and the aging step are recorded in the 香乘 and repeated in later compilations; that makes them documented practice, not proof that the original materials behaved as described. The explanation of steaming as a transfer process is physical reasoning about heat, water, and capillary uptake, not a measurement taken on a reconstructed batch. The gram values attached to 两, 钱, and 分 are period estimates, which is why the page doses by proportion. The attribution to Li Yu is traditional and unverified, and the pear cultivar cannot be identified with certainty. No health claim is made for the blend, and any smoke it produces is an exposure to ventilate rather than a benefit.
+What the page reports is a manuscript tradition, not a test result. The formula, the three steamings, and the ageing step are recorded in the 香乘 and repeated in later compilations; that makes them documented practice, not proof that the original materials behaved as described. The explanation of steaming as a transfer process is physical reasoning about heat, water, and capillary uptake, not a measurement taken on a reconstructed batch. The gram values attached to 两, 钱, and 分 are period estimates, which is why the page doses by proportion. The attribution to Li Yu is traditional and unverified, and the pear cultivar cannot be identified with certainty. No health claim is made for the blend, and any smoke it produces is an exposure to ventilate rather than a benefit.
 
 ## FAQ
 

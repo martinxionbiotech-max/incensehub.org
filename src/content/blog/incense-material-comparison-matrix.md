@@ -70,7 +70,7 @@ The tier model prevents a common mistake: comparing materials as if price were a
 | Distillation | Borneol, agarwood oil | Steam or water distillation of resinous material | Synthetic substitution, yield claims |
 | Picking | Clove | Harvests and dries flower buds | Stems, exhausted buds, clove-bark substitution |
 
-The route shapes price and fraud together. Wound-based material is slow and unpredictable, so its top grade is scarce and its price volatile; tapped resin renews each season and stays steadier; distillation is tied to the yield of the still; picking follows the harvest calendar. Fraud runs along the same lines: added weight and color in agarwood, grade mixing and debris in the gum resins, a synthetic-versus-natural claim for borneol, stems and clove bark (丁皮) in place of buds.
+The route shapes price and fraud together. Wound-based material is slow and unpredictable, so its top grade is scarce and its price volatile; tapped resin renews each season and stays steadier; distillation is tied to the yield of the still; picking follows the harvest calendar. Fraud runs along the same lines: added weight and colour in agarwood, grade mixing and debris in the gum resins, a synthetic-versus-natural claim for borneol, stems and clove bark (丁皮) in place of buds.
 
 ## Where faking concentrates
 
@@ -110,7 +110,7 @@ Ask for the route in writing. A supplier who can name the still, the species, an
 
 Benzoin is the classic fixative in this set. Its resin is heavy and slow to release, and it gives a blend a sweet, vanilla-warm base that lingers. Agarwood and sandalwood also act as fixatives in practice, because their own scent is tenacious and their molecular weight is high. Clove can fix in a different way: its eugenol content is strong and persistent, and a small amount can anchor a spice accord.
 
-The mechanism is physical. A fragrance is a mixture of molecules with different vapor pressures. The light molecules leave first, which is why a top note is bright and brief. A fixative adds heavier molecules that remain in the mixture longer, and it can also slow the diffusion of the lighter ones by changing the mixture's overall behavior. The result is a longer dry-down and a smoother transition from opening to base.
+The mechanism is physical. A fragrance is a mixture of molecules with different vapor pressures. The light molecules leave first, which is why a top note is bright and brief. A fixative adds heavier molecules that remain in the mixture longer, and it can also slow the diffusion of the lighter ones by changing the mixture's overall behaviour. The result is a longer dry-down and a smoother transition from opening to base.
 
 The practical mistake is to add too much fixative. A blend with a heavy benzoin base can smell syrupy and flat; a blend with too much clove can taste medicinal. The fixative should support the structure, not dominate it. This is where the 君臣佐使 logic is useful: the fixative is often a 佐 or 使, not the 君.
 
@@ -148,7 +148,7 @@ Different compounds, similar sensation. Borneol has its own structure and suppli
 
 ### Q: Where is fraud most likely?
 
-At the top of the price scale. Agarwood attracts dye, oil, injection, and unrelated woods because the gap between genuine and fake is wide. Sandalwood attracts species substitution and scented substitutes. Borneol attracts a labeling problem rather than a fake molecule. The lower-priced resins are usually what they claim to be, though grade mixing still happens.
+At the top of the price scale. Agarwood attracts dye, oil, injection, and unrelated woods because the gap between genuine and fake is wide. Sandalwood attracts species substitution and scented substitutes. Borneol attracts a labelling problem rather than a fake molecule. The lower-priced resins are usually what they claim to be, though grade mixing still happens.
 
 ### Q: Siam versus Sumatra benzoin?
 

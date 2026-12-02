@@ -33,9 +33,9 @@ author: "IncenseHub Editorial Team"
 
 **Direct answer:** 香 declines the split English makes between an effect and an object, which is why Chinese texts can grade, store, and heat a piece of agarwood without once mentioning a stick.
 
-English keeps two words in play: "fragrance" for what you notice, "incense" for what you buy. 香 runs them together. A manual can therefore weigh 沉香 agarwood as stock with a grade, a shelf life, and a known behaviour under heat, and the question "which product is it?" never comes up. Reading a material culture through product categories is the first place an English-speaking reader loses the thread.
+English keeps two words in play: "fragrance" for what you notice, "incense" for what you buy. 香 runs them together. A manual can therefore treat 沉香 agarwood as stock with a grade, a shelf life, and a known behaviour under heat, and the question "which product is it?" never comes up. Reading a material culture through product categories is the first place an English-speaking reader loses the thread.
 
-Diviners of the Shang period (c. 1600–1046 BCE) cut the graph into oracle bones among offering records, where aromatic matter travels toward a spirit rather than into a room. By the Han (206 BCE–220 CE) the ritual side is past argument, and the object that settles it is the 博山炉 (bóshān lú): bronze, lidded, the lid modelled as a range of hills with vents at the summits, so vapour creeps out between the ridgelines. Somebody engineered a vessel to make smoke mimic weather. No culture does that for air freshener.
+Diviners of the Shang period (c. 1600–1046 BCE) inscribed the graph on oracle bones among offering records, where aromatic matter travels toward a spirit rather than into a room. By the Han (206 BCE–220 CE) the ritual side is past argument, and the object that settles it is the 博山炉 (bóshān lú): bronze, lidded, the lid modelled as a range of hills with vents at the summits, so vapour creeps out between the ridgelines. Somebody engineered a vessel to make smoke mimic weather. No culture does that for air freshener.
 
 Four words then organise the field, and each points at a different kind of thing: a composition, a practice, a literature, a social setting. Keep them apart and the rest of the subject stays legible.
 
@@ -74,7 +74,7 @@ That is the answer to the question beginners ask first: why bother heating incen
 | Electric heater | Regulated radiant heat | Repeatability; no coal to manage | Some of the ritual, and the faint radiant character of coal |
 | Warm plate, no coal | Gentle conduction | The quietest possible opening | Low intensity; suits a small room and a short sitting |
 
-None of those rows is a rank in a hierarchy of taste. A coil burning in a temple courtyard is not a failed scholar's session; it is a different job done with the same material. What matters is that the buyer knows which operation the material is meant for, because a wood chosen for the plate and a stick chosen for the room are not interchangeable.
+None of those rows is a ranking in a hierarchy of taste. A coil burning in a temple courtyard is not a failed scholar's session; it is a different job done with the same material. What matters is that the buyer knows which operation the material is meant for, because a wood chosen for the plate and a stick chosen for the room are not interchangeable.
 
 ## Five ways to deliver the same material
 

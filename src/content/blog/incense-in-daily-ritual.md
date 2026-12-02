@@ -179,7 +179,7 @@ Airflow is the variable to adjust first. A window, a door or an extractor change
 
 ## Evidence status
 
-The anatomy described here — receptors, bulb, amygdala, hippocampus — is standard textbook material, included to explain why a repeated scent can act as a cue, not to suggest that incense has been tested as a therapy. The burn windows are typical manufacturer ranges rather than results from a controlled trial, and they vary with format, airflow, and material. Statements about an association forming over weeks are behavioral reasoning from pairing and repetition; the page cites no clinical study and makes no claim about treating anxiety, insomnia, or any other condition. The ritual frame is a practice, not a prescription.
+The anatomy described here — receptors, bulb, amygdala, hippocampus — is standard textbook material, included to explain why a repeated scent can act as a cue, not to suggest that incense has been tested as a therapy. The burn windows are typical manufacturer ranges rather than results from a controlled trial, and they vary with format, airflow, and material. Statements about an association forming over weeks are behavioural reasoning from pairing and repetition; the page cites no clinical study and makes no claim about treating anxiety, insomnia, or any other condition. The ritual frame is a practice, not a prescription.
 
 ## FAQ
 

@@ -37,7 +37,7 @@ That is why this guide orders the work the way a border does: what the goods are
 
 The rules are shorthand for a division of tasks: who books the carriage, who pays for it, who insures, and where the buyer takes over. EXW leaves the goods at the seller's premises and puts almost everything on the buyer. FOB passes risk when the cargo is on board the vessel at the named port. CIF adds the seller's cost of freight and insurance to the destination port, but the risk still passes at loading, which is the part buyers misread. DAP carries the seller further, to a named place, while import clearance usually stays with the buyer.
 
-The trap is assuming that a delivery term also assigns compliance duties. It does not. A CIF sale does not make the seller the importer of record, and a DAP delivery does not transfer the destination's labeling law to the carrier. Those obligations follow from the roles of importer, exporter, and carrier, and from the law of the importing country, not from the three-letter code on the invoice.
+The trap is assuming that a delivery term also assigns compliance duties. It does not. A CIF sale does not make the seller the importer of record, and a DAP delivery does not transfer the destination's labelling law to the carrier. Those obligations follow from the roles of importer, exporter, and carrier, and from the law of the importing country, not from the three-letter code on the invoice.
 
 Follow the failure path. The term is agreed loosely in email → the invoice shows one term and the booking shows another → each party assumes the other bought insurance → the container is damaged in transit → the claim fails because the party holding the risk never held a policy. The fix is unglamorous: name the term, name the place, and state in the contract who insures and who clears. A term without a place is an argument waiting to happen.
 
@@ -101,7 +101,7 @@ The general lesson is that "incense" is a consumer word, not a customs word. Cus
 
 **Direct answer:** The harmonized system gives every traded good a heading, but the correct code depends on the product, the destination, and the current schedule, so it is confirmed rather than remembered.
 
-The HS is a nested classification maintained through the [World Customs Organization](https://www.wcoomd.org/): chapters, headings, and subheadings, with national extensions below them. Two exporters can both ship "incense sticks" and land in different subheadings because one product is a prepared aromatic preparation and the other is essentially a wooden article. The difference is not academic; duty rates and restrictive measures attach to the code.
+The HS is a nested classification maintained through the [World Customs Organisation](https://www.wcoomd.org/): chapters, headings, and subheadings, with national extensions below them. Two exporters can both ship "incense sticks" and land in different subheadings because one product is a prepared aromatic preparation and the other is essentially a wooden article. The difference is not academic; duty rates and restrictive measures attach to the code.
 
 Misclassification has a second life. A wrong code can clear once and be discovered on a later shipment, at which point the importer faces a retroactive assessment covering the earlier entries as well. The penalty is rarely limited to the duty difference. That is why the code belongs in a written record with the reasoning behind it, not in a broker's memory.
 
@@ -109,9 +109,9 @@ For U.S. imports, the reference is the [Harmonized Tariff Schedule search](https
 
 For general export mechanics — licensing, market entry, and trade finance — the [International Trade Administration's export solutions](https://www.trade.gov/export-solutions) is a starting point rather than a substitute for the destination's own customs authority.
 
-## Labeling: the destination writes the label
+## Labelling: the destination writes the label
 
-**Direct answer:** Labeling is set by the importing market, and the requirements that trip exporters are ingredient disclosure, origin marking, language, and combustion warnings.
+**Direct answer:** Labelling is set by the importing market, and the requirements that trip exporters are ingredient disclosure, origin marking, language, and combustion warnings.
 
 | Label element | Why a border or market authority cares | The gap that causes rejection |
 |---|---|---|
@@ -124,7 +124,7 @@ For general export mechanics — licensing, market entry, and trade finance — 
 
 The combustion warning deserves its own line. Incense burns, produces smoke, and leaves ash; a label that presents the product as ambient fragrance without a fire-safety caution is incomplete in markets that regulate consumer goods. The same is true of ventilation advice: it belongs on the pack, not only in a listing description.
 
-Labeling is also where a private-label order can fail before the first unit ships. The buyer supplies artwork, the factory prints it, and the mismatch is discovered when the importer's compliance reviewer sees an ingredient panel that does not match the formula. Confirming the label before the print run is cheaper than reprinting cartons, and it is the only version of the check that happens while the fix is still cheap.
+Labelling is also where a private-label order can fail before the first unit ships. The buyer supplies artwork, the factory prints it, and the mismatch is discovered when the importer's compliance reviewer sees an ingredient panel that does not match the formula. Confirming the label before the print run is cheaper than reprinting cartons, and it is the only version of the check that happens while the fix is still cheap.
 
 ## Packaging: three jobs pulling in different directions
 
@@ -198,7 +198,7 @@ None of those failures is a manufacturing defect. Each one is a missing confirma
 
 **"The supplier handles compliance."** The supplier may handle the export side in the origin country. The importer still owns the entry declaration, the duty, and the accuracy of the value. Responsibility is split by role, not transferred by a sentence in a purchase order. A buyer who assumes otherwise discovers the gap when the broker asks for a document nobody obtained.
 
-**"It is not CITES-listed, so there is no paperwork."** Species controls are one track. Plant-health certificates, wood-packaging rules, labeling law, and classification apply to unlisted material as well. The absence of one control never means the absence of all of them.
+**"It is not CITES-listed, so there is no paperwork."** Species controls are one track. Plant-health certificates, wood-packaging rules, labelling law, and classification apply to unlisted material as well. The absence of one control never means the absence of all of them.
 
 **"Copy the last shipment's file."** Reusing the previous documents copies the previous errors forward. The checklist is reusable; the filled-in invoice is not. A code that was wrong last quarter is still wrong, and it now has a history.
 
@@ -244,7 +244,7 @@ Responsibility follows the role, not the relationship. The exporter owns the ori
 ## Sources
 
 - [CITES species checklist](https://checklist.cites.org/) — the authoritative database of species regulated in international trade.
-- [World Customs Organization](https://www.wcoomd.org/) — the body that maintains the harmonized system.
+- [World Customs Organisation](https://www.wcoomd.org/) — the body that maintains the harmonized system.
 - [Harmonized Tariff Schedule search, USITC](https://hts.usitc.gov/) — the U.S. tariff classification reference.
 - [International Trade Administration, export solutions](https://www.trade.gov/export-solutions) — U.S. government guidance on export mechanics.
 

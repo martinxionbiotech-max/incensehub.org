@@ -187,4 +187,4 @@ Jasmine and osmanthus both are, and that is a separate craft from incense. Fresh
 - The family is sweet and honeyed at its core, with jasmine's headiness and chrysanthemum's bitter-herbal edge as the two poles.
 - Cost is driven by the absolute, not the flower, which is why rebuilt accords dominate the market.
 - Floral is a top note by nature: it opens a burn and leaves early, so it belongs over a base rather than under one.
-- A labeled accord is honest work; an unlabeled one sold at absolute prices is not.
+- A labelled accord is honest work; an unlabeled one sold at absolute prices is not.

@@ -131,7 +131,7 @@ Drying is the whole processing story for this material, which makes it unusually
 
 **Mechanism:** fresh foliage → high moisture → slow drying at ambient temperature → enzymes and oxygen remain active longer → chlorophyll degrades and green volatiles oxidize → hay-like, dusty aroma. The same leaf dried fast in shade → moisture leaves before the volatiles do → green note retained → bright, conifer smell.
 
-That is why "shade-dried" is a meaningful phrase in a supplier's description, and why "sun-dried" is not automatically a compliment for a leafy aromatic. Sun drying is fast and cheap; for a leaf whose value is its fresh green note, fast is not the same as good. The exception is a climate so humid that shade drying invites mold — in which case a gentle artificial heat is the lesser evil, and the result is still better than a spoiled batch.
+That is why "shade-dried" is a meaningful phrase in a supplier's description, and why "sun-dried" is not automatically a compliment for a leafy aromatic. Sun drying is fast and cheap; for a leaf whose value is its fresh green note, fast is not the same as good. The exception is a climate so humid that shade drying invites mould — in which case a gentle artificial heat is the lesser evil, and the result is still better than a spoiled batch.
 
 Storage continues the process. A well-dried leaf packed in an opaque, sealed container holds its note for a season or so. A clear bag on a sunny shelf loses it in weeks. The practical test at purchase is simple: open the bag and smell. A green, resinous lift means the drying and storage were adequate. A hay-like or dusty smell means the material is old, and no blending trick will restore it.
 
@@ -145,11 +145,11 @@ The practical decision is about proportion, not a calendar date. A spring flush 
 
 Three handling rules matter more than timing:
 
-- **Gather dry.** Foliage collected wet, or before the dew has lifted, carries surface water into the drying bed and invites mold.
+- **Gather dry.** Foliage collected wet, or before the dew has lifted, carries surface water into the drying bed and invites mould.
 - **Dry promptly.** A sack of fresh foliage is a living, respiring mass. Left packed, it heats, sweats, and develops a musty note before it ever reaches a drying rack.
 - **Do not strip the branch.** Removing all the foliage from a branch damages the tree and removes the structure that makes the sprays easy to handle and dry evenly.
 
-**Mechanism:** wet foliage → packed in a closed sack → respiration raises temperature and humidity → condensation on the leaves → mold spores germinate → musty, sour note that survives drying. The defect is created in the first few hours, not in the drying room, which is why the fix is at harvest and not at the oven.
+**Mechanism:** wet foliage → packed in a closed sack → respiration raises temperature and humidity → condensation on the leaves → mould spores germinate → musty, sour note that survives drying. The defect is created in the first few hours, not in the drying room, which is why the fix is at harvest and not at the oven.
 
 The same logic explains why a small grower can outperform a large one on this material. The window between cutting and drying is short, and it rewards attention more than equipment.
 
@@ -164,9 +164,9 @@ The same logic explains why a small grower can outperform a large one on this ma
 | Fresh top-grade | Even green, flat sprays intact, not shattered | Bright green, resinous, clear | Minimal stem; no dust | Sachet, accent blending |
 | Sound commercial | Mostly green, some brown edges | Green but quieter | Some stem; little dust | General blending |
 | Faded | Yellow-green to brown, brittle | Hay, dust, weak tea | High stem proportion | Not for aroma-led use |
-| Contaminated | Dull, patchy, visible mold or grit | Musty, sour | Grit, fiber, other leaves | Reject |
+| Contaminated | Dull, patchy, visible mould or grit | Musty, sour | Grit, fibre, other leaves | Reject |
 
-Three notes on reading the table. First, color is a proxy, not a proof: a leaf can be green and still smell flat if it was dried hot and stored badly. Second, "intact" is relative — a properly dried leaf is brittle enough to crumble, so the test is whether it shatters into dust or breaks into recognizable pieces. Third, the bottom row is a rejection, not a discount grade. Mold in a dried herb is not something to blend around.
+Three notes on reading the table. First, colour is a proxy, not a proof: a leaf can be green and still smell flat if it was dried hot and stored badly. Second, "intact" is relative — a properly dried leaf is brittle enough to crumble, so the test is whether it shatters into dust or breaks into recognizable pieces. Third, the bottom row is a rejection, not a discount grade. Mould in a dried herb is not something to blend around.
 
 ### The part-identity check
 
@@ -266,7 +266,7 @@ What the record contains, stated carefully:
 
 The distinction between "the text records X" and "X is true" is the whole discipline of reading historical materia medica. A classical text is excellent evidence for what was believed, traded, and used. It is not a modern trial, and it should not be cited as one.
 
-**Editorial position:** the materia-medica record is worth preserving as cultural and botanical history. It is not a prescribing guide. A reader who wants medical guidance should consult a qualified practitioner, and a reader who wants incense guidance should judge the leaf by its aroma and its behavior on heat.
+**Editorial position:** the materia-medica record is worth preserving as cultural and botanical history. It is not a prescribing guide. A reader who wants medical guidance should consult a qualified practitioner, and a reader who wants incense guidance should judge the leaf by its aroma and its behaviour on heat.
 
 ---
 
@@ -274,7 +274,7 @@ The distinction between "the text records X" and "X is true" is the whole discip
 
 **Direct answer:** Green conifer materials share a register but differ in sharpness, sweetness, and persistence. Placing 侧柏叶 beside pine, cedar, juniper, and thuja shows what is distinctive about it — and why it rarely leads a blend.
 
-| Material | Part used | Aroma register | Burn behavior | Best role |
+| Material | Part used | Aroma register | Burn behaviour | Best role |
 |---|---|---|---|---|
 | 侧柏叶 (arborvitae leaf) | Leafy branchlets | Green, woody, slightly resinous | Quick, thin, short finish | Accent, sachet |
 | Pine needles (松针) | Needles | Sharp, resinous, citrus-pine | Fast, bright, little base | Top-note accent |
@@ -313,7 +313,7 @@ The practical consequence is a buying rule: buy the quantity you will use in the
 **Direct answer:** The safety considerations are the ordinary ones for burning plant material, plus the caution that a dried herb is not a food or a medicine.
 
 - **Smoke and particulates.** Incense combustion produces smoke and fine particles. Burn in a well-ventilated space, avoid inhaling concentrated smoke, and keep the burner away from children and pets.
-- **Mold.** Dried leaf that has been stored damp can carry mold. Discard musty material rather than blending it; the smell is a warning, not a flavor.
+- **Mould.** Dried leaf that has been stored damp can carry mould. Discard musty material rather than blending it; the smell is a warning, not a flavor.
 - **Sensitization.** Conifer volatiles irritate some people. If handling the dried leaf causes skin or respiratory irritation, stop handling it.
 - **Not for ingestion.** This page describes an aromatic and materia-medica material. It is not a food ingredient, and nothing here is a recommendation to ingest it.
 - **Fire safety.** Dried leaf catches quickly. Keep it away from open flame except in a proper burner, and never leave a burning preparation unattended.
@@ -336,7 +336,7 @@ The site's [safety guide](/safety/) covers the general case for incense combusti
 
 **How is 侧柏叶 different from pine needles?** Both are green conifer foliage, but pine needles are sharper, more resinous, and more citrus-like, while arborvitae leaf is softer, woodier, and quieter. Pine reads as a top note; 侧柏叶 reads as a background modifier. They are different genera, and they are not interchangeable in a formula even though both belong to the same broad aromatic register.
 
-**How do I buy the right part?** Name the part and the species: 侧柏叶 of *Platycladus orientalis* for the foliage, or 柏子 for the seed. Then check freshness — a bright green, resinous smell for the leaf — and inspect the bag for stem, dust, and mold. If the binomial is not stated, ask for it.
+**How do I buy the right part?** Name the part and the species: 侧柏叶 of *Platycladus orientalis* for the foliage, or 柏子 for the seed. Then check freshness — a bright green, resinous smell for the leaf — and inspect the bag for stem, dust, and mould. If the binomial is not stated, ask for it.
 
 ---
 

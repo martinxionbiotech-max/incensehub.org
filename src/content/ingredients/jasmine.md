@@ -46,7 +46,7 @@ The naming problem is worse than it looks. True jasmines are *Jasminum* species 
 
 Two rows in that table are true jasmines. The other three are name collisions, and the collisions matter commercially because a buyer may price a product by the word rather than the species. A tea buyer needs 茉莉; a perfumery buyer usually needs 素馨 or a specific absolute; a garden buyer may want any of the ornamentals. These are separate markets that happen to share a label.
 
-There is a further layer: 茉莉 is generally understood as a loanword rather than a descriptive coinage, while 素馨 reads as a native descriptive name. The etymology is a reminder that the tea flower traveled along trade and religious routes before it became a Chinese garden staple. The plant was cultivated long before the modern tea industry, and the name settled into the language while the botanical identity remained a single species.
+There is a further layer: 茉莉 is generally understood as a loanword rather than a descriptive coinage, while 素馨 reads as a native descriptive name. The etymology is a reminder that the tea flower travelled along trade and religious routes before it became a Chinese garden staple. The plant was cultivated long before the modern tea industry, and the name settled into the language while the botanical identity remained a single species.
 
 ## Buying fresh flowers
 
@@ -58,7 +58,7 @@ Then look at the surface. Bruised petals turn brown and release a heavier, dulle
 
 sealed warm bag → condensation on petals → microbial growth → sour and cooked notes → the tea absorbs them → the batch is spoiled
 
-Handling at the receiving end is simple and easy to get wrong. Keep the flowers shallow and cool, do not compress them, and use them the same day. A deep pile generates heat in the center even in a cool room. A plastic bag tied shut holds the moisture in. The flower is still alive and still respiring; it needs air and a little space.
+Handling at the receiving end is simple and easy to get wrong. Keep the flowers shallow and cool, do not compress them, and use them the same day. A deep pile generates heat in the centre even in a cool room. A plastic bag tied shut holds the moisture in. The flower is still alive and still respiring; it needs air and a little space.
 
 Drying is a different product, not a way to keep fresh flowers. A dried jasmine blossom loses most of its volatile top and takes on a hay-like, soft floral character. That can be pleasant in a sachet or a blend, but it is not the material that scents tea. A buyer who expects dried buds to behave like fresh flowers will be disappointed by the result.
 
@@ -72,7 +72,7 @@ Concentration changes perception. A jasmine absolute sniffed from the bottle can
 
 *J. sambac* and *J. grandiflorum* sit at different points on that spectrum. Sambac is greener, fresher, and more tea-like, with a sweetness that reads almost like a flower floating in hot water. Grandiflorum is broader and heavier, with a waxy, fruity, indolic depth that survives dilution and gives perfume its "body." A blend built on sambac will feel airy; one built on grandiflorum will feel upholstered.
 
-Commercial "jasmine" notes are usually neither. They are accords built from a small set of aroma materials that reproduce the recognizable floral idea at a fraction of the cost. That is not automatically dishonest: an accord can be consistent, stable, and clearly labeled. The problem begins when an accord is presented as a natural absolute.
+Commercial "jasmine" notes are usually neither. They are accords built from a small set of aroma materials that reproduce the recognizable floral idea at a fraction of the cost. That is not automatically dishonest: an accord can be consistent, stable, and clearly labelled. The problem begins when an accord is presented as a natural absolute.
 
 ## Where jasmine sits among the white florals
 
@@ -122,7 +122,7 @@ The details of the craft sit in the control of moisture and heat. Fresh flowers 
 
 Removing the spent flowers is not cosmetic. A dead flower is a decaying flower, and decay brings sour, vegetal, and fermented notes. The traditional practice of removing them after each pass protects the tea from exactly that. Some finished teas include a few dried blossoms for appearance, and those blossoms contribute little to the smell; the aroma was laid down by earlier charges that are no longer in the box.
 
-The number of passes is the usual grade signal. More passes mean more flower material, more labor, and more opportunities for failure, so a heavily scented tea costs more to make. That does not mean the pass count alone defines quality: the base tea, the freshness of the flowers, and the drying and storage after scenting all matter. A high pass count on a poor base tea is an expensive way to make a mediocre product.
+The number of passes is the usual grade signal. More passes mean more flower material, more labour, and more opportunities for failure, so a heavily scented tea costs more to make. That does not mean the pass count alone defines quality: the base tea, the freshness of the flowers, and the drying and storage after scenting all matter. A high pass count on a poor base tea is an expensive way to make a mediocre product.
 
 ## Reading a jasmine tea grade
 
@@ -179,7 +179,7 @@ fresh flowers → solvent extraction → concrete (wax plus volatiles) → alcoh
 
 Each step loses material. The concrete contains the flower's waxes along with its aroma, and the absolute is the alcohol-soluble fraction that remains after the wax is stripped. What is left is intensely aromatic but no longer smells exactly like a flower on the bush; it smells like a concentrated, slightly transformed version of it.
 
-The harvest side is just as demanding. The flowers are picked by hand at night, before opening, and they begin to deteriorate soon after picking. A producer cannot stockpile them for a convenient processing run. The equipment has to be close to the field, and the flowers have to move through extraction while they are still fresh. That combination of hand labor, nocturnal timing, and perishable input is why genuine jasmine absolute is expensive and why cheap "jasmine absolute" deserves a question.
+The harvest side is just as demanding. The flowers are picked by hand at night, before opening, and they begin to deteriorate soon after picking. A producer cannot stockpile them for a convenient processing run. The equipment has to be close to the field, and the flowers have to move through extraction while they are still fresh. That combination of hand labour, nocturnal timing, and perishable input is why genuine jasmine absolute is expensive and why cheap "jasmine absolute" deserves a question.
 
 A retail confusion sits on top of this. "Jasmine oil" in a shopping listing often means a fragrance oil diluted in a carrier, not a botanical extract. True jasmine oil from steam distillation is a specialty item, and most of the jasmine material in perfumery is absolute. A buyer who wants the botanical should look for the word "absolute" or "concrete" and a species name, not the generic word "oil."
 
@@ -187,11 +187,11 @@ A retail confusion sits on top of this. "Jasmine oil" in a shopping listing ofte
 
 **Direct answer:** Jasmine absolute is a thick, intensely aromatic material that needs gentle warming and a solvent to work with. It is not a drop-in liquid perfume, and treating it like one wastes material and distorts the smell.
 
-The physical behavior surprises first-time users. Concrete is waxy at room temperature, and absolute can range from a thick liquid to a semi-solid depending on the batch and the weather. A cold bottle may need to sit in a warm room for a while before it can be poured. Direct heat is a bad idea: it drives off the volatile top and can scorch the material, leaving a cooked note that no later step removes.
+The physical behaviour surprises first-time users. Concrete is waxy at room temperature, and absolute can range from a thick liquid to a semi-solid depending on the batch and the weather. A cold bottle may need to sit in a warm room for a while before it can be poured. Direct heat is a bad idea: it drives off the volatile top and can scorch the material, leaving a cooked note that no later step removes.
 
 Absolute dissolves in alcohol, not in water. A formulator usually makes a dilution in ethanol or another suitable solvent, then doses that dilution into the blend. The dilution is not a compromise; it is a handling necessity, because the pure material is too concentrated to measure accurately by drop. A good dilution also makes the material easier to smell without nose fatigue.
 
-Staining and discoloration are practical concerns. Jasmine absolute is dark and can mark paper, fabric, and light-colored wax. A finished product may darken over time, especially if it is exposed to light and air. That does not necessarily mean the smell has failed, but it does mean a maker should test the material in the intended base rather than assume the absolute will behave like a clear synthetic.
+Staining and discoloration are practical concerns. Jasmine absolute is dark and can mark paper, fabric, and light-coloured wax. A finished product may darken over time, especially if it is exposed to light and air. That does not necessarily mean the smell has failed, but it does mean a maker should test the material in the intended base rather than assume the absolute will behave like a clear synthetic.
 
 Storage follows the same logic as the flower: cool, dark, sealed, and not opened more than necessary. A bottle that is half full holds air, and air plus time oxidizes the aromatic fraction. Decanting into a smaller container, or displacing the headspace with an inert gas if the scale justifies it, slows the decline. For a small maker, the simpler discipline is to buy a quantity that will be used within a reasonable period.
 

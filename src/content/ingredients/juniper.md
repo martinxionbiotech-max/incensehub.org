@@ -369,7 +369,7 @@ Needles and chips are not interchangeable at the same weight: needles are thin a
 - [cedar (雪松)](/ingredients/cedar/) — the conifer most often confused with juniper in trade, and the place to start when a "cedarwood" label appears.
 - [thuja (崖柏)](/ingredients/thuja/) — a scarce endemic conifer whose sourcing and legality issues are the opposite of juniper's abundance.
 - [material comparison matrix](/blog/incense-material-comparison-matrix/) — the site's cross-material view of aroma, status, and sourcing risk.
-- [scent guide](/blog/scent-guide/) — how the woody and resinous families are organized, and where a bright conifer note fits.
+- [scent guide](/blog/scent-guide/) — how the woody and resinous families are organised, and where a bright conifer note fits.
 - [woody aroma family](/blog/woody-aroma-family/) — a closer look at the woods that surround juniper on the shelf.
 - [incense ingredients glossary](/blog/incense-ingredients-glossary/) — definitions for the botanical and trade terms used here.
 

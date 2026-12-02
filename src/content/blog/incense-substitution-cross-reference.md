@@ -246,7 +246,7 @@ Smell the dry-down. A reconstruction tends to stay linear and clean; a true dist
 - IUCN Red List. [*Santalum album*](https://www.iucnredlist.org/species/31861/9644938). Accessed November 2026.
 - Tanaka, S., and Ito, M. "DNA barcoding for identification of agarwood source species using trnL-trnF and matK DNA sequences." *Journal of Natural Medicines* 74 (2020): 42–50. [DOI](https://doi.org/10.1007/s11418-019-01338-z).
 - Huang, X., et al. "An integrated approach utilizing Raman spectroscopy and chemometrics for authentication and detection of adulteration of agarwood essential oils." *Frontiers in Chemistry* 10 (2022): 1036082. [DOI](https://doi.org/10.3389/fchem.2022.1036082).
-- International Organization for Standardization. ISO 3518, *Oil of sandalwood (Santalum album L.)*. Geneva: ISO.
+- International Organisation for Standardization. ISO 3518, *Oil of sandalwood (Santalum album L.)*. Geneva: ISO.
 - Chinese Pharmacopoeia Commission. *Pharmacopoeia of the People's Republic of China*, 2020 edition. Beijing: China Medical Science Press.
 - 周嘉胄. 《香乘》. [Wikisource](https://zh.wikisource.org/wiki/香乘).
 

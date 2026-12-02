@@ -43,7 +43,7 @@ Modern evidence — peer-reviewed research, botanical databases, government chec
 
 ### Step 6 — Label trade terminology
 
-Grading vocabulary, market names, and trade heuristics (沉水 "sinking", 奇楠 qínán, grade names, adulteration signals) are labeled as trade terminology. These are the practical language of the Chinese incense market, and they are useful — but they are industry convention, not laboratory measurement. We keep the two apart.
+Grading vocabulary, market names, and trade heuristics (沉水 "sinking", 奇楠 qínán, grade names, adulteration signals) are labelled as trade terminology. These are the practical language of the Chinese incense market, and they are useful — but they are industry convention, not laboratory measurement. We keep the two apart.
 
 ### Step 7 — Mark uncertain claims
 
@@ -51,12 +51,12 @@ Claims that cannot be verified, or that rest on conflicting sources, are marked 
 
 ### Step 8 — Review before publication
 
-A page is not published until it has passed a factual review: every claim is either sourced or labeled as traditional, editorial, or unverified; no statistic, certification, price, review, or customer case appears that cannot be traced; and the page satisfies a real question rather than padding a template.
+A page is not published until it has passed a factual review: every claim is either sourced or labelled as traditional, editorial, or unverified; no statistic, certification, price, review, or customer case appears that cannot be traced; and the page satisfies a real question rather than padding a template.
 
 The pre-publication checklist is explicit:
 
 1. **Source check** — every factual claim carries a source that resolves, lives on the allow-list (botanical databases, primary text repositories, government checklists), and actually supports the sentence it sits behind.
-2. **Evidence-tier check** — traditional knowledge, modern evidence, trade terminology, and uncertain claims are each labeled with their own tier; none is presented as another.
+2. **Evidence-tier check** — traditional knowledge, modern evidence, trade terminology, and uncertain claims are each labelled with their own tier; none is presented as another.
 3. **Dataset consistency** — mirrored counts, term codes, and records match the data-site datasets (ingredients.json, terminology.json, relationships.json).
 4. **Relationship integrity** — every related[] edge points at a live slug, and reciprocity is confirmed.
 5. **Commercial-claims check** — no fabricated MOQ, capacity, pricing, certification, or customer case; anything commercial is confirmed-per-inquiry.
@@ -75,8 +75,8 @@ The source policy follows the subject of the claim, with a strict preference ord
 - **Botanical** — botanical databases, peer-reviewed papers, authoritative botanical references, and herbarium or university sources.
 - **Historical** — academic publications, museum sources, the classical texts themselves, and university resources.
 - **Scientific** — peer-reviewed research, academic institutions, and scientific databases.
-- **Regulation** — government agencies, official regulatory bodies, and recognized standards organizations.
-- **Industry** — manufacturer and technical documentation, trade organizations, and industry publications.
+- **Regulation** — government agencies, official regulatory bodies, and recognized standards organisations.
+- **Industry** — manufacturer and technical documentation, trade organisations, and industry publications.
 
 Low-quality SEO content is not used as primary evidence, and a source is never cited merely because it ranks well. External links in our pages are restricted to an allow-list of authoritative hosts (botanical and taxonomic databases, primary text repositories, and government checklists), so a citation is always to a stable, checkable record.
 

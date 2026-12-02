@@ -23,7 +23,7 @@ author: "IncenseHub Editorial Team"
 ## Key Takeaways
 
 - Quality control is a **variance discipline**, not a beauty contest between individual sticks.
-- Five variables carry most of the risk: **material identity, particle-size distribution, moisture, density, and burn behavior**.
+- Five variables carry most of the risk: **material identity, particle-size distribution, moisture, density, and burn behaviour**.
 - A specification without a stated **test method** is an opinion with a number attached.
 - Certificates certify a **process or a submitted sample** — never the unopened carton in front of you.
 - Most batch failures announce themselves in a **sample burn** long before they appear in a document.
@@ -50,15 +50,15 @@ The editorial judgment that follows: **a maker who quotes only an average burn t
 
 ## A Control Map: Five Variables, Five Levers
 
-**Direct answer:** Each of the five variables controls a different part of the outcome, and each fails in a characteristic way. Knowing which lever moves which behavior is what turns a list of checks into a diagnostic tool.
+**Direct answer:** Each of the five variables controls a different part of the outcome, and each fails in a characteristic way. Knowing which lever moves which behaviour is what turns a list of checks into a diagnostic tool.
 
 | Variable | What it largely controls | How it drifts without a check | Cheapest evidence |
 |---|---|---|---|
-| Material identity | Scent family, resin load, ash color | Supplier substitution at the same price point | Retained reference sample compared side by side |
+| Material identity | Scent family, resin load, ash colour | Supplier substitution at the same price point | Retained reference sample compared side by side |
 | Particle-size distribution | Burn evenness, surface finish, smoke density | Sieve wear; fine fraction segregating in storage | Sieve record per lot, plus a shaken-sample photo |
-| Moisture | Forming behavior, burn speed, mold risk | Humidity swings between making and packing | Loss-on-drying result at forming and at packing |
+| Moisture | Forming behaviour, burn speed, mould risk | Humidity swings between making and packing | Loss-on-drying result at forming and at packing |
 | Density | Burn rate, mechanical strength, ash hold | Extrusion pressure drift; die wear; feed inconsistency | Weight per unit length, sampled across the run |
-| Burn behavior | The customer's actual experience | Nothing — it is the output, not an input | Timed burn of several sticks from one bundle |
+| Burn behaviour | The customer's actual experience | Nothing — it is the output, not an input | Timed burn of several sticks from one bundle |
 
 Read the table downward and a pattern appears: four of the five are inputs a factory can measure cheaply, and the fifth is the integrated result. A supplier who can only discuss the fifth is describing outcomes without owning causes. A supplier who can discuss the first four in sequence is describing a process.
 
@@ -74,7 +74,7 @@ The three axes, in the order they usually go wrong:
 - **Part.** Heartwood and sapwood differ in density and oil content; bark, leaf, and seed differ more. A switch from heartwood to a blend that includes sapwood keeps the label and changes the burn.
 - **Grade.** Within one species, grade usually tracks resin content, cleanliness, and the proportion of dark, dense material. A lower grade can carry the same label while behaving like a different material.
 
-The practical test is not a laboratory necessarily — it is a **retained reference**. Keep a sealed sample of the material you approved, labeled with species, part, supplier, and date. Every later lot gets compared against it by eye, by nose, and by burn. Where the material value justifies the cost, a laboratory check on a suspicious lot is money well spent; where it does not, the reference sample is the whole system.
+The practical test is not a laboratory necessarily — it is a **retained reference**. Keep a sealed sample of the material you approved, labelled with species, part, supplier, and date. Every later lot gets compared against it by eye, by nose, and by burn. Where the material value justifies the cost, a laboratory check on a suspicious lot is money well spent; where it does not, the reference sample is the whole system.
 
 **Mechanism:** substitute material → different resin and oil load → different heat release at the coal → different pyrolysis products → a scent that starts similar and finishes wrong. The finish is where substitution gives itself away.
 
@@ -84,7 +84,7 @@ That is why the most diagnostic question in this section is not "is it real?" bu
 
 ## Particle Size: Read the Distribution, Not the Number
 
-**Direct answer:** Particle size is usually quoted as a single figure — "80 mesh" — but the behavior is governed by the spread around that figure. A powder with a narrow distribution packs and burns predictably; a powder with a wide one separates, packs unevenly, and burns in fits.
+**Direct answer:** Particle size is usually quoted as a single figure — "80 mesh" — but the behaviour is governed by the spread around that figure. A powder with a narrow distribution packs and burns predictably; a powder with a wide one separates, packs unevenly, and burns in fits.
 
 Milling produces a range, not a value. A sieve stack sorts the range into fractions, and the useful record is how much sits on each screen, not just what passed the finest one. Two lots can both be described as "80 mesh" while one has 60 percent fines and the other has 20 percent. They will not behave the same.
 
@@ -106,7 +106,7 @@ For readers who want the upstream view of how powder is produced and handled, th
 
 **Direct answer:** Moisture is the only variable on the list that changes after the factory gate. A stick that measured correctly at packing can be too damp or too brittle by the time a customer opens the box, which makes both the measurement point and the packaging decision part of quality control.
 
-Water does two jobs during production. It makes the powder mass workable — enough to extrude or roll without tearing — and it leaves during drying, which is when shrinkage and stress appear. Both jobs mean the target is not "as dry as possible." Over-dried sticks are brittle, generate dust in the bundle, and can snap in the hand; under-dried sticks are soft, prone to mold in warm storage, and burn sluggishly because the coal is spending heat on water.
+Water does two jobs during production. It makes the powder mass workable — enough to extrude or roll without tearing — and it leaves during drying, which is when shrinkage and stress appear. Both jobs mean the target is not "as dry as possible." Over-dried sticks are brittle, generate dust in the bundle, and can snap in the hand; under-dried sticks are soft, prone to mould in warm storage, and burn sluggishly because the coal is spending heat on water.
 
 The standard measurement is loss on drying: weigh, dry under controlled conditions, weigh again, and report the difference as a percentage. The detail that separates a real system from a gesture is **when** the sample is taken. A number from the end of the drying line describes the end of the drying line. A number from the packed carton, taken after the sticks have equilibrated with the packing room, describes what the customer receives.
 
@@ -176,9 +176,9 @@ A fourth trap is subtler: testing only non-destructively. Moisture and density c
 
 ---
 
-## Burn Behavior: The Summary Test
+## Burn Behaviour: The Summary Test
 
-**Direct answer:** Burn behavior is where every upstream variable arrives at once, and it is the only check a reader can perform without the factory's cooperation. A structured sample burn tells you more per minute than any document.
+**Direct answer:** Burn behaviour is where every upstream variable arrives at once, and it is the only check a reader can perform without the factory's cooperation. A structured sample burn tells you more per minute than any document.
 
 A workable protocol, in order:
 
@@ -186,8 +186,8 @@ A workable protocol, in order:
 2. **Take sticks from different positions.** The outside of a bundle dries differently from the core. Three sticks from three positions is a crude but honest sample.
 3. **Light two at once.** A single stick gives you a number; two side by side give you a comparison, and differences in flame take-up show up immediately.
 4. **Watch the first thirty seconds.** Easy ignition, a steady flame that settles into a coal, and no spitting are the signs of a well-formed stick.
-5. **Time the smolder, not the flame.** Record when the coal reaches the holder. Compare against the stated range, not a single figure.
-6. **Look at the ash.** Whether it holds, curls, or falls tells you about fiber and density; color tells you about material and about what else is in the blend.
+5. **Time the smoulder, not the flame.** Record when the coal reaches the holder. Compare against the stated range, not a single figure.
+6. **Look at the ash.** Whether it holds, curls, or falls tells you about fibre and density; colour tells you about material and about what else is in the blend.
 7. **Smell at three points.** The opening, the middle, and the last third. Many defects — too much binder, a coarse fraction, a stale oil — only appear in the final third.
 
 The burn-time claim itself should be treated as a range to verify, which is the same discipline described in the [burn-time format matrix](/blog/incense-burn-time-format-matrix/). A stated "45 minutes" that means "38 to 52 depending on conditions" is honest. A stated "45 minutes" that means "one stick once did 45" is marketing.
@@ -200,7 +200,7 @@ One more reading matters here: the shape of the burn, not just its duration. A s
 
 **Direct answer:** A batch that leaves the factory in specification can arrive out of specification, because incense keeps exchanging moisture with its surroundings long after the last inspection. Storage and shipping are part of the control system, not an afterthought to it.
 
-The finished stick is a porous, hygroscopic composite. It contains plant powder, a binder, and whatever aromatic material the formula calls for, and all three respond to humidity. In a sealed container crossing a humid region, the headspace becomes a small climate of its own: warm days drive moisture out of the sticks, cool nights let it condense, and the cycle repeats. The visible results range from softening and deformation to mold on the exposed ends. The invisible result is a flat scent that the customer attributes to the formula.
+The finished stick is a porous, hygroscopic composite. It contains plant powder, a binder, and whatever aromatic material the formula calls for, and all three respond to humidity. In a sealed container crossing a humid region, the headspace becomes a small climate of its own: warm days drive moisture out of the sticks, cool nights let it condense, and the cycle repeats. The visible results range from softening and deformation to mould on the exposed ends. The invisible result is a flat scent that the customer attributes to the formula.
 
 Heat does separate damage. Many aromatic materials lose their lighter fractions over time, and warmth accelerates the loss. A carton stored against a sun-facing wall for a season can smell noticeably thinner at the top of the bundle than at the bottom, which produces the confusing complaint that "the first few sticks were fine."
 
@@ -238,7 +238,7 @@ Read the right-hand column twice. Each document is useful precisely because its 
 
 ## Certificates: A Claim With an Issuer and a Scope
 
-**Direct answer:** Certificates are claims made by an organization about a defined scope, and their value depends entirely on whether that scope covers what you are buying. A quality-management certificate covers a management system. It does not certify a stick.
+**Direct answer:** Certificates are claims made by an organisation about a defined scope, and their value depends entirely on whether that scope covers what you are buying. A quality-management certificate covers a management system. It does not certify a stick.
 
 Three distinctions do most of the work:
 
@@ -260,7 +260,7 @@ The editorial position here: **a stack of certificates that cannot be tied to a 
 |---|---|---|---|
 | Silent substitution | Scent starts right, finishes thin or acrid | Cheaper species or part blended at the supplier | "What is your retained reference, and can I compare against it?" |
 | Sieve drift | Uneven burn, one-sided tunneling | Worn screens; fines segregating in storage | "Show me the sieve record for this lot." |
-| Moisture excursion | Dull scent, sluggish burn, mold in storage | Drying line rushed; packing in humid weather | "Where is moisture measured — line end or carton?" |
+| Moisture excursion | Dull scent, sluggish burn, mould in storage | Drying line rushed; packing in humid weather | "Where is moisture measured — line end or carton?" |
 | Density drift | Burn times spread; breakage in transit | Die wear or feed inconsistency | "How do you trend weight per unit length?" |
 | Release without a test | First carton fine, fifth carton wrong | No final inspection; "it never fails" | "What happens when a batch fails?" |
 
@@ -286,7 +286,7 @@ The sequence is deliberately front-loaded with questions and back-loaded with te
 
 ## What a Reader Can Measure Without a Laboratory
 
-**Direct answer:** Four checks need nothing more than a kitchen scale, a ruler, a lighter, and a clock: weight consistency, dimensional consistency, burn time, and ash behavior. A fifth — a blind scent comparison — needs only a second person.
+**Direct answer:** Four checks need nothing more than a kitchen scale, a ruler, a lighter, and a clock: weight consistency, dimensional consistency, burn time, and ash behaviour. A fifth — a blind scent comparison — needs only a second person.
 
 **Weight consistency.** Weigh ten sticks together, divide by ten, and repeat for a second bundle of the same product. The average weight per stick is a proxy for density and material load; a difference between bundles that is large enough to feel in the hand is worth asking about. Then weigh sticks individually within one bundle. A wide spread inside the bundle points to forming variation; a shift between bundles points to a process change. A kitchen scale with one-gram resolution is crude, so work with groups rather than single sticks and treat the result as a screen, not a measurement.
 
@@ -294,7 +294,7 @@ The sequence is deliberately front-loaded with questions and back-loaded with te
 
 **Burn time.** Use the same holder, the same room, and still air. Record the moment the flame is blown out and the moment the coal reaches the holder. Do this for three sticks from different positions in the bundle, and report the spread rather than the average.
 
-**Ash behavior.** Note whether the ash holds its shape, curls, or falls away, and what colour it is. Ash is a readout of mineral content, fiber length, and density — it is not a purity certificate, and a white ash does not by itself prove a species.
+**Ash behaviour.** Note whether the ash holds its shape, curls, or falls away, and what colour it is. Ash is a readout of mineral content, fibre length, and density — it is not a purity certificate, and a white ash does not by itself prove a species.
 
 **A blind scent comparison.** Code two samples A and B, ask someone else to hand them to you in random order, and score the opening, middle, and finish separately. Knowing which sample is which changes what you notice; the blind fold is the cheapest way to remove that bias. Keep the scores simple — a three-point scale per phase is enough to expose a difference that a memory-based comparison would blur.
 
@@ -333,7 +333,7 @@ A coil is a long stick wound under tension. The added risks are winding tension 
 
 Loose powder and resin are not formed at all, which moves the entire control problem upstream. There is no density to hold and no diameter to measure; the variables are particle size, moisture, and homogeneity. A powder blend can separate in a jar after it has passed every check at the factory, so the packing and the fill weight become the control points.
 
-The organizing idea: **the further the product is from a formed shape, the more the control sits in the material and the less it sits in the machine.** A reader comparing quotes across formats should expect the test methods to differ, and should be suspicious when they do not.
+The organising idea: **the further the product is from a formed shape, the more the control sits in the material and the less it sits in the machine.** A reader comparing quotes across formats should expect the test methods to differ, and should be suspicious when they do not.
 
 ---
 
@@ -383,7 +383,7 @@ The quarterly row is the one most often skipped, and it is the one that pays. In
 
 **The burn that tunnelled.** One side of the stick burns down while the other stays pale, and the stick eventually collapses. That is a density or distribution problem, not a scent problem. A wide particle-size distribution lets the fine fraction gather on one side during handling; the fine-rich side pyrolyses first and the coal front leans. The check is a cross-section: cut a stick and look at the texture. If one side is visibly denser, the answer is in the sieve and the handling, upstream of the press.
 
-**The carton that arrived soft.** Sticks bend easily and leave a mark when pressed, but there is no mold. The batch was probably packed warm, before it had equilibrated with the packing room. The sticks were dry enough at the moment of measurement and still mobile inside. The fix is a conditioning period between drying and packing, which is a scheduling change rather than an equipment purchase.
+**The carton that arrived soft.** Sticks bend easily and leave a mark when pressed, but there is no mould. The batch was probably packed warm, before it had equilibrated with the packing room. The sticks were dry enough at the moment of measurement and still mobile inside. The fix is a conditioning period between drying and packing, which is a scheduling change rather than an equipment purchase.
 
 What the four have in common is that none of them is solved by asking "is this good quality?" Each is solved by asking which variable could produce this specific pattern. That is the habit the control map is meant to build.
 
@@ -416,7 +416,7 @@ No. One batch is a single observation, and what you need is evidence about the p
 
 ### Q: Does ISO 9001 certify the incense itself?
 
-No. ISO 9001 certifies a quality-management system within a stated scope. It says an organization has documented processes and is audited against them; it does not say a particular stick conforms to a particular specification. Product conformity is a separate claim, usually supported by test reports tied to a defined sample and lot. Treating a system certificate as a product certificate is one of the most common buying errors in this category.
+No. ISO 9001 certifies a quality-management system within a stated scope. It says an organisation has documented processes and is audited against them; it does not say a particular stick conforms to a particular specification. Product conformity is a separate claim, usually supported by test reports tied to a defined sample and lot. Treating a system certificate as a product certificate is one of the most common buying errors in this category.
 
 ### Q: How many sticks should I burn to judge a batch?
 
@@ -443,7 +443,7 @@ Yes, within limits. A kitchen scale, a ruler, a lighter, and a clock let you com
 - **Batch record.** The file that ties a production run to its material lots, settings, measurements, and release signature. It is the unit of traceability, not a marketing document.
 - **Retention sample.** A sealed portion of a batch kept beyond shipment so that a later complaint can be compared with the physical product as it left the line.
 - **Loss on drying.** A moisture method that weighs a sample, dries it under defined conditions, and weighs it again; the difference is reported as a percentage of the original mass.
-- **Sieve fraction.** The share of a powder that remains on a given screen. A stack of screens produces a distribution, and the distribution governs burn behavior more than any single mesh number.
+- **Sieve fraction.** The share of a powder that remains on a given screen. A stack of screens produces a distribution, and the distribution governs burn behaviour more than any single mesh number.
 - **Density gradient.** A change in packing density along the length of one stick, usually from uneven extrusion or uneven drying. It shows up as a burn that starts fast and fades, or the reverse.
 - **Release.** The formal decision that a batch may ship. A release without a named signer and a stop authority is an administrative step, not a control.
 
@@ -465,4 +465,4 @@ Yes, within limits. A kitchen scale, a ruler, a lighter, and a clock let you com
 
 ## Summary
 
-Incense quality control is a variance discipline. It watches five variables — material identity, particle-size distribution, moisture, density, and burn behavior — and it produces records rather than assurances. Drying stress explains most form defects; segregation explains most burn unevenness; moisture explains most "weak scent" complaints that arrive without a formula change. Certificates have a place, but their scope is narrower than most buyers assume: a system certificate covers a system, and a test report covers a sample. The reader's advantage is that the most revealing check, a structured burn of several sticks from one bundle, costs almost nothing and requires no cooperation from the factory.
+Incense quality control is a variance discipline. It watches five variables — material identity, particle-size distribution, moisture, density, and burn behaviour — and it produces records rather than assurances. Drying stress explains most form defects; segregation explains most burn unevenness; moisture explains most "weak scent" complaints that arrive without a formula change. Certificates have a place, but their scope is narrower than most buyers assume: a system certificate covers a system, and a test report covers a sample. The reader's advantage is that the most revealing check, a structured burn of several sticks from one bundle, costs almost nothing and requires no cooperation from the factory.

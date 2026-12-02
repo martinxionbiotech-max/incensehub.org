@@ -137,7 +137,7 @@ No formal grading standard for incense-grade asafoetida exists in the sources co
 
 Read the table as a set of questions rather than a scorecard. A dark lump with field debris can be excellent once cleaned; a clean, uniform lump can be old and flat. The signals narrow the conversation, and the conversation is what protects a buyer.
 
-The potency question is the one that resists visual grading. A resin can look right and smell weak, or look rough and smell fierce. The only reliable check available to a small buyer is behavioral: break the lump, smell the fresh face, then heat a very small fragment on a burner or a hot plate and smell again. The difference between the cold and heated impressions is the material's usable range. A lump that barely changes has little left to give.
+The potency question is the one that resists visual grading. A resin can look right and smell weak, or look rough and smell fierce. The only reliable check available to a small buyer is behavioural: break the lump, smell the fresh face, then heat a very small fragment on a burner or a hot plate and smell again. The difference between the cold and heated impressions is the material's usable range. A lump that barely changes has little left to give.
 
 Editorial judgment follows from this: for incense use, buy small quantities of a material you have tested, and treat size, gloss, and uniformity as packaging rather than as evidence. The material is cheap enough per gram at trace doses that a bad kilo is a waste of money and a good hundred grams is a year of work.
 
@@ -227,13 +227,13 @@ An editorial note on "fixative": the word is often used as if it named a measura
 
 The first confusion is the most consequential for formulators. A material that is assumed to be "garlic-like" gets filed next to culinary alliums and judged by the same expectations. Asafoetida is not an allium and does not behave like one: it has no allicin chemistry and no fresh-chopped texture, and its note is a resin's note, delivered slowly from a solid matrix.
 
-The second is a labeling problem with a safety dimension. Two species under one name means the buyer cannot know which species is in the bag unless the supplier says so. That is not a reason to avoid the material; it is a reason to ask a question that has a checkable answer.
+The second is a labelling problem with a safety dimension. Two species under one name means the buyer cannot know which species is in the bag unless the supplier says so. That is not a reason to avoid the material; it is a reason to ask a question that has a checkable answer.
 
 ## Reading the classical record without overreading it
 
 **Direct answer:** The classical record documents asafoetida as an imported aromatic and as a materia-medica substance. It does not document a modern clinical effect, and the safe reading keeps the aromatic claim while dropping the therapeutic one.
 
-阿魏 appears in the 本草綱目, in the 木部 section, and it appears in the incense literature as one of the 香药. Those are two different kinds of record. The incense record is about behavior in a blend: pungency, penetration, fixative hold. The materia-medica record is about a system of correspondences and uses that belongs to its own intellectual world.
+阿魏 appears in the 本草綱目, in the 木部 section, and it appears in the incense literature as one of the 香药. Those are two different kinds of record. The incense record is about behaviour in a blend: pungency, penetration, fixative hold. The materia-medica record is about a system of correspondences and uses that belongs to its own intellectual world.
 
 The descriptive language in the medical record — warming, penetrating, dispersing — is a category language, not a diagnosis. It tells a reader how the material was classified, not what it does in a body. This page keeps that distinction explicit and does not translate traditional categories into modern medical claims.
 
@@ -243,7 +243,7 @@ The descriptive language in the medical record — warming, penetrating, dispers
 | Aromatic use | Historically documented | 香药 status and 合香 appearance |
 | Traditional medicinal use | Traditional belief | 本草綱目 木部, read as a historical record |
 | Modern clinical efficacy | Not established | no claim made on this page |
-| Authenticity screening | Practical | sensory and behavioral checks described above |
+| Authenticity screening | Practical | sensory and behavioural checks described above |
 
 A reader who wants the aromatic material can take the first two rows and stop. A reader interested in the history of materia medica can take the third row as history. Nobody should take the fourth row as available, because it is not.
 
@@ -271,7 +271,7 @@ Do not ingest the resin as a medicine, do not take essential oil of asafoetida i
 
 Three judgments follow, and they are editorial rather than documentary.
 
-- **The inversion is the material's identity.** Most aromatics are pleasant in the jar and degrade on the burner. 阿魏 is useless in the jar and useful on the burner. A page that describes only the garlic smell has described the material's packaging, not its behavior. The useful description is the transition.
+- **The inversion is the material's identity.** Most aromatics are pleasant in the jar and degrade on the burner. 阿魏 is useless in the jar and useful on the burner. A page that describes only the garlic smell has described the material's packaging, not its behaviour. The useful description is the transition.
 - **The canon was wider than "pleasant."** The 香药 category is often flattened into luxury goods with sweet smells. 阿魏's place in it is evidence against that flattening: the tradition made room for a material that smelled of sulfur and onions because it did something no sweet resin could do. The register existed; the trade carried it; the formulators used it in traces.
 - **The naming layer is a sourcing problem, not a curiosity.** Because 阿魏 is a loanword and 新疆阿魏 is a native relative, the name covers at least two species. A buyer who asks "is this 阿魏?" has asked a question about a word. A buyer who asks "which *Ferula*, from where, and is the resin cut?" has asked a question about a material.
 
@@ -285,7 +285,7 @@ The material is a root-derived gum-resin from *Ferula assa-foetida*, a tall umbe
 
 **What is asafoetida (阿魏)?** A gum-resin collected from the root crown of *Ferula assa-foetida*, an umbellifer of the Central Asian steppe and the Iranian plateau. Cold, it is sharply sulfurous and garlicky; heated, it turns savory and deep. Chinese records list it as an imported aromatic and as a materia-medica substance.
 
-**Why does asafoetida smell of garlic if it is not a garlic?** Sulfur compounds in the resin — disulfides among them — produce the note; the plant has no *Allium* chemistry. The nose files sulfur under garlic because that is the closest familiar match. The plant is a *Ferula* in the carrot family, and its behavior in a blend is a resin's behavior, not a bulb's.
+**Why does asafoetida smell of garlic if it is not a garlic?** Sulfur compounds in the resin — disulfides among them — produce the note; the plant has no *Allium* chemistry. The nose files sulfur under garlic because that is the closest familiar match. The plant is a *Ferula* in the carrot family, and its behaviour in a blend is a resin's behaviour, not a bulb's.
 
 **Is 阿魏 the same as 新疆阿魏?** No. The first is the imported resin of *Ferula assa-foetida*; the second is *Ferula sinkiangensis*, a Xinjiang native sold as a regional source. Related species, shared name layer, different plants — a supplier should be able to say which one is in the bag.
 

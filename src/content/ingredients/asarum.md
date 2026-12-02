@@ -54,7 +54,7 @@ Nothing about the plant is arborescent. It is an understory herb, at home in lea
 
 Start with the family, because the family is the first safety fact. *Asarum* is a genus in the Aristolochiaceae, and that family is where aristolochic acids are found — the reason birthwort relatives attract caution in modern writing. No assay of this species is offered here, and no claim is made either way about its content. The point is that the Latin family name should register as a warning, not as decoration.
 
-The genus also has a Chinese center of diversity, and the trade name 细辛 is applied across more than one species. Flora of China records *Asarum sieboldii* and notes the closely related *Asarum heterotropoides*, which is also gathered as 细辛 in northern China. Both are small woodland herbs with aromatic roots; both can appear in a bag labelled 细辛. The botanical difference is real, and the commercial difference is often invisible.
+The genus also has a Chinese centre of diversity, and the trade name 细辛 is applied across more than one species. Flora of China records *Asarum sieboldii* and notes the closely related *Asarum heterotropoides*, which is also gathered as 细辛 in northern China. Both are small woodland herbs with aromatic roots; both can appear in a bag labelled 细辛. The botanical difference is real, and the commercial difference is often invisible.
 
 > **A sourcing note:** a supplier who says "细辛" has named a trade category, not a species. The useful question is which *Asarum* is in the lot and where it was collected, because the common sources are different plants with different ranges.
 
@@ -72,7 +72,7 @@ This is the same structural problem that shows up across the materia medica, and
 
 For a buyer, the practical consequence is that the species question has to be asked explicitly. "Is this *Asarum sieboldii*?" is a better question than "Is this real 细辛?", because the second can be answered with a nod while the first requires a source. A supplier who can name the species and the region is giving information; a supplier who repeats the trade name is giving reassurance.
 
-There is an editorial point here that applies well beyond this page. A trade name is a search key and a category, not a specification. The older literature understood that, which is why its quality sections are so concrete about form and color. The modern buyer inherits the name and loses the description, and then wonders why the material varies.
+There is an editorial point here that applies well beyond this page. A trade name is a search key and a category, not a specification. The older literature understood that, which is why its quality sections are so concrete about form and colour. The modern buyer inherits the name and loses the description, and then wonders why the material varies.
 
 ## A name that has always needed a referee
 
@@ -83,7 +83,7 @@ The comparison comes from Shen Kuo's *Mengxi Bitan*, preserved as a quotation in
 | Feature | 细辛 (*Asarum sieboldii*) | 杜衡 (*Asarum forbesii*) |
 |---|---|---|
 | Form | Slender, straight, pliant | Curved, brittle |
-| Color | Deep purple | Yellow-white |
+| Colour | Deep purple | Yellow-white |
 | Pungency | Extreme, acrid | Aromatic but milder |
 | Classical status | The materia-medica root | The documented substitute |
 
@@ -91,7 +91,7 @@ Read the table as a set of questions, not a verdict. A single curved root in a b
 
 The persistence of the substitution is the more interesting fact. 杜衡 was not a rare fraud invented by a modern middleman. It was a known look-alike that growers, diggers, and dealers had to sort out long before anyone wrote a quality standard. That tells you something about the economics of wild-collected roots: when two plants grow in similar ground and one is more valuable, the cheaper one will be in the bag unless someone checks. The classical warning is a response to a market problem, not a botanical curiosity.
 
-There is a second layer to the confusion. 杜衡 is itself an *Asarum*, and the two plants are close enough that a non-specialist can mistake one for the other. The difference is not a matter of gross anatomy; it is a matter of proportions, color, and the intensity of the root's bite. That is exactly the kind of difference that survives in a text but disappears in a photograph.
+There is a second layer to the confusion. 杜衡 is itself an *Asarum*, and the two plants are close enough that a non-specialist can mistake one for the other. The difference is not a matter of gross anatomy; it is a matter of proportions, colour, and the intensity of the root's bite. That is exactly the kind of difference that survives in a text but disappears in a photograph.
 
 ## Wild ginger is not a ginger
 
@@ -153,7 +153,7 @@ There is a useful test for any "aromatic root" claim on the internet. Ask which 
 
 **Direct answer:** A root is a storage organ, and its aromatic fraction is part of what it stores. That fact explains most of the differences between a root material and a resin, a wood, or a flower: the scent is locked inside tissue, released by cutting or grinding, and changed by drying.
 
-Plants make aromatic compounds for reasons that have nothing to do with perfume: defense, signalling, and storage. In a root, those compounds sit in living tissue rather than in a surface duct or a resin pocket. The practical consequence is that the material has to be mechanically opened before it gives up its smell. A whole root is a sealed package; a crushed root is an open one.
+Plants make aromatic compounds for reasons that have nothing to do with perfume: defence, signalling, and storage. In a root, those compounds sit in living tissue rather than in a surface duct or a resin pocket. The practical consequence is that the material has to be mechanically opened before it gives up its smell. A whole root is a sealed package; a crushed root is an open one.
 
 Root structure matters here. A root has an outer layer, a cortex, and a central vascular core, and the aromatic tissue is not distributed evenly through those zones. The outer and middle tissues usually carry more of the volatile fraction than the woody core, which is one reason a thin, pliant root can smell stronger than a thick, woody one of the same weight. The classical preference for slender roots is a preference for the part that is rich in aromatic tissue and quick to dry.
 
@@ -175,7 +175,7 @@ There is a boundary worth stating. None of this makes a root an incense material
 
 **Direct answer:** The processing chain is short — dig, clean, dry — and most of the quality is decided before the root reaches the drying rack. Shade-grown habitat, the age of the plant, and the care taken in lifting the root all show up in the dried material.
 
-The classical material is a dug root, not a tapped resin or a distilled oil. That means the harvest is destructive: the plant is lifted, the root and rhizome are separated, and the aromatic tissue is dried. There is no coppicing, no tapping, and no second harvest from the same plant. The supply is a function of how many plants can be found and how much labor goes into finding them.
+The classical material is a dug root, not a tapped resin or a distilled oil. That means the harvest is destructive: the plant is lifted, the root and rhizome are separated, and the aromatic tissue is dried. There is no coppicing, no tapping, and no second harvest from the same plant. The supply is a function of how many plants can be found and how much labour goes into finding them.
 
 Drying is the step that turns a fresh root into a trade good, and it is also the step that sharpens the impression:
 
@@ -197,18 +197,18 @@ The chain runs through the lot:
 
 mixed plant ages → mixed root diameters → uneven moisture at harvest → uneven drying across the batch → uneven pungency from one handful to the next → a lot that reads strong in one place and flat in another
 
-That is why the classical text spends its words on form and color rather than on a single grade. A description that lets a sorter separate the roots is more useful than a label that declares the whole sack excellent.
+That is why the classical text spends its words on form and colour rather than on a single grade. A description that lets a sorter separate the roots is more useful than a label that declares the whole sack excellent.
 
 For a buyer, the practical response is to ask how the lot was sorted and to look at the range inside it, not only at the best piece on top. A handful that contains one beautiful root and a dozen woody fragments is a different product from a handful of uniform roots, even when both carry the same name and the same weight.
 
 ## How to read a lot
 
-**Direct answer:** Judge the root on four axes: form, color, pungency, and species. The first three come from the classical description; the fourth comes from the label and the supplier. None of them is a laboratory test, and together they are specific enough to separate a genuine lot from the documented substitute.
+**Direct answer:** Judge the root on four axes: form, colour, pungency, and species. The first three come from the classical description; the fourth comes from the label and the supplier. None of them is a laboratory test, and together they are specific enough to separate a genuine lot from the documented substitute.
 
 The classical criteria are unusually concrete for a root:
 
 1. **Form** — slender, straight, and pliant, not curved or brittle.
-2. **Color** — deep purple, not yellow-white.
+2. **Colour** — deep purple, not yellow-white.
 3. **Pungency** — extreme and acrid, with a camphoraceous edge.
 4. **Species** — *Asarum sieboldii*, or the northern *A. heterotropoides*, not *Asarum forbesii*.
 
@@ -217,7 +217,7 @@ Those four checks are sensory and morphological. They measure no compound and ce
 | Signal | What it suggests | What it cannot prove |
 |---|---|---|
 | Straight, slender, pliant roots | the classical form description is met | species identity on its own |
-| Deep purple color | the expected root type | that the lot is uniform |
+| Deep purple colour | the expected root type | that the lot is uniform |
 | Yellow-white, curved, brittle roots | possible 杜衡 | deliberate adulteration |
 | Extreme acrid pungency | aromatic strength | safety or species |
 | Flat, dusty smell | old stock or a hot dry | that the root is fake |
@@ -259,11 +259,11 @@ A compilation works by accumulation. An editor gathers what earlier texts say, a
 
 Read as layers, the entry becomes more trustworthy, not less. The compiler does not claim to have seen the plant; he preserves what earlier authorities wrote. When the text calls the confusion ancient, it quotes an older witness — which is exactly why the warning carries weight. A modern buyer inherits a failure mode that predates the Ming book.
 
-The structure of the book matters too. The *Bencao Gangmu* is organized by category, and 细辛 sits in the grass section, 草之二. That placement is a classification decision, not a fragrance judgment. It tells a reader where the material belonged in the medical system, and it says nothing about whether the root was burned, worn, or used as a drug. A page that treats the placement as evidence of incense use has misread the genre.
+The structure of the book matters too. The *Bencao Gangmu* is organised by category, and 细辛 sits in the grass section, 草之二. That placement is a classification decision, not a fragrance judgment. It tells a reader where the material belonged in the medical system, and it says nothing about whether the root was burned, worn, or used as a drug. A page that treats the placement as evidence of incense use has misread the genre.
 
 There is a further limit. A compilation preserves what earlier writers chose to record. It does not preserve the everyday practice of people who never wrote anything down. The absence of 细辛 from the incense manuals is therefore a statement about the written record, not a claim about every household in every century. This page says "not documented" rather than "never used" for that reason, and the distinction is deliberate.
 
-The method also explains why the entry is so concerned with recognition. In a trade where names travelled faster than plants, a text that described the root's form and color was doing the work of a quality standard. The compiler was not writing for a laboratory; he was writing for readers who had to judge a sack of roots by eye and by bite.
+The method also explains why the entry is so concerned with recognition. In a trade where names travelled faster than plants, a text that described the root's form and colour was doing the work of a quality standard. The compiler was not writing for a laboratory; he was writing for readers who had to judge a sack of roots by eye and by bite.
 
 Read this way, the classical entry is less a verdict than a toolkit:
 
@@ -273,15 +273,15 @@ Each element answers a different question. Together they give a reader a way to 
 
 ## What the old standard leaves out
 
-**Direct answer:** The classical markers describe a root's form, color, and bite. They do not describe moisture, storage history, mold, contamination, or the difference between a fresh lot and one that has sat in a warehouse for years. A modern buyer needs both sets of checks.
+**Direct answer:** The classical markers describe a root's form, colour, and bite. They do not describe moisture, storage history, mould, contamination, or the difference between a fresh lot and one that has sat in a warehouse for years. A modern buyer needs both sets of checks.
 
 A sensory standard is a remarkable instrument. It can be applied without a laboratory, it travels in a sentence, and it catches the failure mode that mattered most in its own time: the substitution of a stand-in. What it cannot do is measure anything. It gives a verdict on appearance and intensity, not on the condition of the tissue.
 
-Moisture is the first gap. A dried root that has taken up water is heavier, softer, and more vulnerable to mold, and the classical markers say nothing about it. The check is simple — squeeze, listen for a snap, look for dark patches — but it has to be done, because a clean-looking root can be wet inside.
+Moisture is the first gap. A dried root that has taken up water is heavier, softer, and more vulnerable to mould, and the classical markers say nothing about it. The check is simple — squeeze, listen for a snap, look for dark patches — but it has to be done, because a clean-looking root can be wet inside.
 
 Storage history is the second. A root kept in a damp room, or beside a strongly scented material, will carry the consequences in its smell. The old description assumes a clean, recently dried lot; it does not describe what happens after a year in a warm warehouse. A buyer who evaluates only the shape is evaluating the part of the history that survived.
 
-Contamination is the third, and the most important. Soil, dust, mold, and residues are not visible in a hand specimen, and no amount of sensory skill resolves them. A supplier's documentation, a clean facility, and a willingness to answer questions do more than a beautiful root.
+Contamination is the third, and the most important. Soil, dust, mould, and residues are not visible in a hand specimen, and no amount of sensory skill resolves them. A supplier's documentation, a clean facility, and a willingness to answer questions do more than a beautiful root.
 
 The gap is not a flaw in the old text. It is a difference in scope. The classical author was writing a recognition guide for a trade in which the material moved quickly and the buyer handled it in person. A modern buyer may be ordering from a photograph, through a chain of intermediaries, with weeks of storage in between. The old markers still work for what they were built to do; they simply do not cover the new questions.
 
@@ -289,11 +289,11 @@ Documentation is the modern substitute, and it has its own limits. A certificate
 
 A single root is not a sample. A sack has a top, a middle, and a bottom, and the pieces on top are usually the ones the seller wants seen. Draw small handfuls from several depths, mix them, and judge the mixture. If the lot is small enough to see all of it, say so; if it is not, do not pretend that one handsome root represents a hundred kilos. This is not laboratory sampling theory, and it does not need to be. It is the difference between inspecting a product and admiring a display.
 
-Grading also has a cost. A buyer who demands the finest roots pays for sorting labor; a buyer who demands a low price accepts a wider range. Neither position is wrong, and asking for both is. The old standard describes the top of the range, not the average of the sack. Read as a description of the best material, it is a useful benchmark. Read as a promise about every piece, it is a recipe for disappointment.
+Grading also has a cost. A buyer who demands the finest roots pays for sorting labour; a buyer who demands a low price accepts a wider range. Neither position is wrong, and asking for both is. The old standard describes the top of the range, not the average of the sack. Read as a description of the best material, it is a useful benchmark. Read as a promise about every piece, it is a recipe for disappointment.
 
 The buyer's own eye is the final gap. Uniform, dark, clean pieces look professional, and sorting can manufacture that impression. The old markers assumed a buyer with the material in hand; today the first view is often a selected photograph. Ask what the frame leaves out — the base of the sack, the dust, the broken pieces, the roots that never reached the top layer. A supplier who shows that view is worth more than one who stages it.
 
-Two lists, then, and a lot has to survive both. The old one asks about form, color, pungency, and species. The new one asks about moisture, storage, contamination, and paperwork. Material that clears both is worth buying. Material that clears only the first is a handsome root with an unknown past.
+Two lists, then, and a lot has to survive both. The old one asks about form, colour, pungency, and species. The new one asks about moisture, storage, contamination, and paperwork. Material that clears both is worth buying. Material that clears only the first is a handsome root with an unknown past.
 
 ## The classical record, read carefully
 
@@ -346,7 +346,7 @@ The last question is the one that matters most for this entry. A supplier who se
 
 Trade names deserve one more warning. A label that has lasted for centuries is a good search term and a bad specification. 细辛 contains a species question, and the old literature itself separates the genuine root from its double. Asking which plant is in the bag follows the older method rather than rejecting it.
 
-The same discipline applies to photographs. A clean image can show color, shape, and uniformity, which are real signals. It cannot show pliancy, density, or the intensity of the bite, and those are the checks the classical description actually relies on. A listing built only on a photograph is a listing built on half the evidence.
+The same discipline applies to photographs. A clean image can show colour, shape, and uniformity, which are real signals. It cannot show pliancy, density, or the intensity of the bite, and those are the checks the classical description actually relies on. A listing built only on a photograph is a listing built on half the evidence.
 
 ## Editorial view: the discipline of the negative
 
@@ -373,7 +373,7 @@ Asarum (细辛) is a rootstock in the Aristolochiaceae, the birthwort family, an
 **Is 细辛 the same as 杜衡?** No. *A. sieboldii* is wiry, supple, purple-black, and fierce; *A. forbesii* is pale, curved, brittle, and milder. The old text preserves the warning "杜衡亂細辛，自古已然矣" — the substitution is ancient, not a modern market trick.
 
 **Is 细辛 used in incense or sachets?** Nothing consulted for this entry assigns either role. The texts treat it as a drug, its heat works on the mouth and sinuses, and no passage describes it on a coal or in a sachet. The claim is therefore left unmade. Fragrance in the plant does not imply fragrance in the burner.
-**Can you identify 细辛 from a photo or a smell sample?** Not reliably. A photograph can show color and form but not pliancy, weight, or the intensity of the bite; a smell sample can be strong and still come from the wrong species. The classical checks are sensory, and they work best on a clean, physical lot with a species name attached.
+**Can you identify 细辛 from a photo or a smell sample?** Not reliably. A photograph can show colour and form but not pliancy, weight, or the intensity of the bite; a smell sample can be strong and still come from the wrong species. The classical checks are sensory, and they work best on a clean, physical lot with a species name attached.
 
 ## Evidence & Sources
 

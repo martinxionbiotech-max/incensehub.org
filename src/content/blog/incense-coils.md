@@ -12,7 +12,7 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-> **Direct answer:** Among the common incense formats, the coil holds the record for the longest single uninterrupted burn — the same dough as a stick, rearranged into a spiral so it can smolder for many hours without relighting.
+> **Direct answer:** Among the common incense formats, the coil holds the record for the longest single uninterrupted burn — the same dough as a stick, rearranged into a spiral so it can smoulder for many hours without relighting.
 
 ## Key facts
 
@@ -30,7 +30,7 @@ author: "IncenseHub Editorial Team"
 
 Strip away the spiral and a coil is a plain incense stick that has been bent, ring after ring, before the dough set. 盘香 packs the equivalent of a long straight rod into a footprint that fits a small dish. That single fact explains almost everything about how the format behaves.
 
-**Direct answer:** The coil's shape is a packaging decision, not a fragrance decision — the scent depends on the same dough as a stick, while the spiral decides how long and how steadily that dough will smolder.
+**Direct answer:** The coil's shape is a packaging decision, not a fragrance decision — the scent depends on the same dough as a stick, while the spiral decides how long and how steadily that dough will smoulder.
 
 The material side of a coil tracks the same recipe logic as any stick: aromatic woods, resins, and botanicals ground and bound together with a combustible binder. What separates the coil is geometry. A straight stick burns from one end and releases fragrance at a steady but short-lived rate; a coil converts the same length into a path that turns back on itself, so the glowing tip travels a long distance inside a small area.
 
@@ -38,7 +38,7 @@ The material side of a coil tracks the same recipe logic as any stick: aromatic 
 
 ## Why a Spiral Burns So Much Longer
 
-**Direct answer:** The spiral extends burn time by lengthening the smolder path without growing the footprint — more distance traveled, not more incense consumed per minute.
+**Direct answer:** The spiral extends burn time by lengthening the smoulder path without growing the footprint — more distance travelled, not more incense consumed per minute.
 
 Think of the ember as a point moving along a line. A stick's line is short and straight, so the ember finishes quickly. A coil's line is the same physical length of dough, but it is folded into concentric rings; the ember walks the full length of that folded line, and because it moves inward ring by ring, the burn lasts for hours rather than minutes.
 
@@ -61,7 +61,7 @@ The spiral is formed from the same extruded paste as a straight stick, but the w
 
 First, the dough must stay pliable enough to bend into tight rings without splitting. This pushes the formula toward a touch more moisture and a reliable binder — makko and similar natural binders are the common fix, covered in [makko & natural binders](/blog/makko-natural-binders/).
 
-Second, and more subtly, the flat spiral dries from the outside in. The outer rings expose more surface area than the inner core, so they lose water faster → they shrink faster → the shrinking outer rings pull on the still-damp center → tension concentrates at the inner radius → a crack opens. A coil that bows or splits is nearly always a drying or dough problem, not damage from shipping. That distinction matters to anyone buying coils by mail: a cracked ring is a manufacturing signal, not a transit accident.
+Second, and more subtly, the flat spiral dries from the outside in. The outer rings expose more surface area than the inner core, so they lose water faster → they shrink faster → the shrinking outer rings pull on the still-damp centre → tension concentrates at the inner radius → a crack opens. A coil that bows or splits is nearly always a drying or dough problem, not damage from shipping. That distinction matters to anyone buying coils by mail: a cracked ring is a manufacturing signal, not a transit accident.
 
 ---
 
@@ -83,9 +83,9 @@ The shared spiral is where the confusion comes from. A mosquito coil uses the id
 
 ## How to Burn One Without Regret
 
-**Direct answer:** The coil needs one of two supports — a stand threaded through its center, or a heatproof plate with an ash bed — and it must be lit at the outer end so the ember crawls inward.
+**Direct answer:** The coil needs one of two supports — a stand threaded through its centre, or a heatproof plate with an ash bed — and it must be lit at the outer end so the ember crawls inward.
 
-The center hole is the clue to the stand method: a wire or peg passes through it and lets the spiral hang clear of anything it could scorch. The plate method instead lays the coil flat over ash or sand, which both insulates the surface below and gives the falling ash somewhere to land. Start the fire at the outer tip, because that is the only end that feeds the ember a full inward path; lighting the middle just burns two short stubs.
+The centre hole is the clue to the stand method: a wire or peg passes through it and lets the spiral hang clear of anything it could scorch. The plate method instead lays the coil flat over ash or sand, which both insulates the surface below and gives the falling ash somewhere to land. Start the fire at the outer tip, because that is the only end that feeds the ember a full inward path; lighting the middle just burns two short stubs.
 
 Two habits keep a multi-hour burn from turning into a problem: keep the coil off drafts and flammables, and move air through the room. A coil that smolders for hours is a small open fire with a very long tail, so the setup deserves more forethought than a stick gets. See [incense holder & burner guide](/blog/incense-holder-burner-guide/) and the [safety guidance](/safety/).
 
@@ -101,7 +101,7 @@ The judgment here is conditional, and the condition is ventilation plus supervis
 
 ## Reading a Coil Before You Light It
 
-**Direct answer:** Three visible checks — the spacing of the rings, the evenness of the dough color, and the state of the center hole — expose most manufacturing faults before a single match is struck.
+**Direct answer:** Three visible checks — the spacing of the rings, the evenness of the dough colour, and the state of the centre hole — expose most manufacturing faults before a single match is struck.
 
 A coil telegraphs its drying history on its surface, which makes shelf inspection a genuinely useful shortcut. It all follows from the wet-dough reasoning above.
 
@@ -109,10 +109,10 @@ A coil telegraphs its drying history on its surface, which makes shelf inspectio
 |---|---|---|
 | Ring spacing | Even, concentric rings | Dough wound while properly pliable |
 | Ring spacing | Rings that touch or pinch | Wound too wet, or rushed |
-| Dough color | Uniform throughout | Even mixing and drying |
-| Dough color | Darker outer rings, pale core | Uneven drying — the crack risk |
-| Center hole | Clean and centered | Careful winding |
-| Center hole | Torn or off-center | Weak dough or rough handling |
+| Dough colour | Uniform throughout | Even mixing and drying |
+| Dough colour | Darker outer rings, pale core | Uneven drying — the crack risk |
+| Centre hole | Clean and centred | Careful winding |
+| Centre hole | Torn or off-centre | Weak dough or rough handling |
 
 The rule that ties these rows together: **a coil that dried unevenly will look uneven before it ever fails.** Outer rings that read darker or shrunken are the same tension that eventually opens a crack at the inner radius, so the split is predictable rather than random. That is the practical payoff of the mechanism — you can spot a likely splitter on the shelf, not discover it after it arrives broken.
 
@@ -146,10 +146,10 @@ The reasoning on this page — path length multiplied by consumption rate, spent
 ## FAQ
 
 ### Q: How long will a coil keep burning?
-Plan on hours, with the spread set by the spiral's span and the ribbon's gauge acting together. A narrow, thin coil may finish in a couple of hours, a broad, thick one can carry most of a day, and manufacturers differ enough that the figure printed on the package is the only reliable number. That long steady run is exactly why temples, long ceremonies, and all-afternoon room scenting favor the coil. See [which incense format](/blog/which-incense-format/).
+Plan on hours, with the spread set by the spiral's span and the ribbon's gauge acting together. A narrow, thin coil may finish in a couple of hours, a broad, thick one can carry most of a day, and manufacturers differ enough that the figure printed on the package is the only reliable number. That long steady run is exactly why temples, long ceremonies, and all-afternoon room scenting favour the coil. See [which incense format](/blog/which-incense-format/).
 
 ### Q: Why does my coil crack or come apart before I burn it?
-Almost always a manufacturing issue, not transit damage. Because the coil is wound while the dough is still damp and then dried flat, the outer rings lose moisture before the center, and the differential shrinkage pulls the spiral apart at its inner radius. A formula that was too dry to wind, or a drying step that ran unevenly, is the usual culprit. See the section above on the wet-dough problem.
+Almost always a manufacturing issue, not transit damage. Because the coil is wound while the dough is still damp and then dried flat, the outer rings lose moisture before the centre, and the differential shrinkage pulls the spiral apart at its inner radius. A formula that was too dry to wind, or a drying step that ran unevenly, is the usual culprit. See the section above on the wet-dough problem.
 
 ### Q: How is a coil different from a mosquito coil?
 The shape is the only thing they share, and it hides a real danger. An incense coil is aromatic material — woods, resins, botanicals — made to release fragrance; a mosquito coil is loaded with an insecticide and exists to repel pests. Lighting a mosquito coil indoors as fragrance is harmful, and expecting a fragrance coil to drive off insects does not work in the other direction either. Check the label before you light anything spiral-shaped.

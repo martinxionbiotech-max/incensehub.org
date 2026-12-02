@@ -17,7 +17,7 @@ related: ["mint", "agastache-rugosa", "mugwort"]
 
 Perilla is the rare incense material that most readers have already eaten. It arrives at the table as a wrap for grilled meat, a pickle, a garnish, or a tea, and it arrives at the blending bench as a dried leaf with a green, sweet, anise-like smell. The same plant does both jobs, which is the first fact worth holding on to: this is a food crop that happens to be aromatic enough for fragrance, not a rare forest material with a mystique attached.
 
-That origin explains almost everything about how perilla behaves in incense. It is abundant, cheap, quick to grow, and best when fresh. It has no long aging curve, no resin content, and no scarcity story. What it has is a bright, fleeting top note — and a set of naming traps that cause more buying mistakes than any question of quality.
+That origin explains almost everything about how perilla behaves in incense. It is abundant, cheap, quick to grow, and best when fresh. It has no long ageing curve, no resin content, and no scarcity story. What it has is a bright, fleeting top note — and a set of naming traps that cause more buying mistakes than any question of quality.
 
 ## Key facts
 
@@ -50,7 +50,7 @@ The annual habit explains the material's limits. A tree can accumulate aromatic 
 | Wide colour range | Purple and green are forms, not quality tiers |
 | Short season | Supply is seasonal and perishable |
 
-That is why perilla has no vintage story and no "aged" category. The closest thing to aging is deterioration, and the trade knows it.
+That is why perilla has no vintage story and no "aged" category. The closest thing to ageing is deterioration, and the trade knows it.
 
 ## The name problem: 紫苏, 白苏, shiso, kkaennip
 
@@ -100,7 +100,7 @@ Two colour forms are the visible variation. The purple pigment is concentrated i
 
 Flora of China documents it from the southern provinces through the centre and north of the country, and westward into Sichuan, Yunnan, and Xizang, as well as in Bhutan, Cambodia, India, Indonesia, Japan, Korea, Laos, and Vietnam. The habitat note — waste areas and gardens — says as much as the list: this is a plant that follows people.
 
-That wide, weedy distribution has a commercial meaning. There is no single famous growing district to pay a premium for, and no scarcity story to tell. Perilla is grown, cut, and sold as an ordinary crop, and the trade is organized around freshness and volume rather than origin and mystique.
+That wide, weedy distribution has a commercial meaning. There is no single famous growing district to pay a premium for, and no scarcity story to tell. Perilla is grown, cut, and sold as an ordinary crop, and the trade is organised around freshness and volume rather than origin and mystique.
 
 For a buyer, the useful questions are therefore unglamorous. When was it cut? How was it dried? How long has it been in the bag? A clean answer to those three is worth more than a place name on the label.
 
@@ -134,7 +134,7 @@ The reverse chain is what a good producer aims for:
 
 quick, shaded, ventilated drying → water leaves fast enough to stop spoilage → tissue stabilises before the aromatic fraction escapes → the dried leaf keeps a green, anise-sweet top → the material behaves as a top note should.
 
-Heat is the ambiguous variable. Some warmth speeds drying and reduces mold risk; too much heat drives off exactly the compounds the buyer is paying for. The practical compromise is shade, airflow, and thin layers rather than a hot box. That is a process judgment, not a laboratory result, and it is one of the places where a supplier's handling shows up in the sample.
+Heat is the ambiguous variable. Some warmth speeds drying and reduces mould risk; too much heat drives off exactly the compounds the buyer is paying for. The practical compromise is shade, airflow, and thin layers rather than a hot box. That is a process judgment, not a laboratory result, and it is one of the places where a supplier's handling shows up in the sample.
 
 ## Why a culinary herb appears in incense
 
@@ -242,10 +242,10 @@ A buyer from the tea or coffee world expects a scoring system. Perilla does not 
 | Smell | Hay, dust, faint mint | Green, sweet, clear anise | The aromatic fraction is the product |
 | Colour | Brown, faded, patchy | Even olive or dark purple, depending on form | Fading tracks oxidation and age |
 | Leaf integrity | Shattered, stem-heavy, dusty | Whole leaves, few stems | Surface area controls how fast scent is lost |
-| Moisture | Soft, clumping, cool | Brittle, rustles, snaps | Damp leaf invites mold |
-| Cleanliness | Soil, foreign leaf, visible mold | Clean, uniform, no off-note | Contamination cannot be blended away |
+| Moisture | Soft, clumping, cool | Brittle, rustles, snaps | Damp leaf invites mould |
+| Cleanliness | Soil, foreign leaf, visible mould | Clean, uniform, no off-note | Contamination cannot be blended away |
 
-Two failures deserve names. The first is "flat" leaf: material that still looks acceptable but smells of hay. It was probably dried too slowly or stored too long, and no blending trick brings the anise back. The second is damp leaf: it clumps in the bag and smells of cellar. That is a mold risk, and the lot should be rejected rather than dried out and used.
+Two failures deserve names. The first is "flat" leaf: material that still looks acceptable but smells of hay. It was probably dried too slowly or stored too long, and no blending trick brings the anise back. The second is damp leaf: it clumps in the bag and smells of cellar. That is a mould risk, and the lot should be rejected rather than dried out and used.
 
 Colour is the most over-read signal. Purple leaf is not "better" than green, and green is not "purer" than purple. They are two forms of one species, and the label often does not say which one is in the bag. A buyer who cares about consistency should ask, not assume.
 
@@ -303,7 +303,7 @@ A buying checklist for an incense maker:
 - **Colour form.** 紫苏 or 白苏; ask, because the label may not say.
 - **Smell.** Green and anise-sweet, not hay or dust.
 - **Texture.** Brittle and dry, not soft or clumping.
-- **Cleanliness.** No soil, no foreign leaf, no visible mold.
+- **Cleanliness.** No soil, no foreign leaf, no visible mould.
 - **Powder spec.** Particle size and moisture agreed against the recipe, not against a generic data sheet.
 - **Sample first.** A small trial tells you more than a certificate.
 
@@ -323,7 +323,7 @@ A bench test is only useful if it is repeatable. Weigh the same amount each time
 - **Compare blind.** Two coded samples, same dose, one reference. The label should not be visible.
 - **Note the room.** Humidity and airflow change the opening more than they change the base.
 
-What the test cannot tell you: whether the leaf was grown without prohibited pesticides, whether it was stored near mold, or whether the supplier's paperwork is accurate. Those are supply-chain questions, answered by documents and audits rather than by nose.
+What the test cannot tell you: whether the leaf was grown without prohibited pesticides, whether it was stored near mould, or whether the supplier's paperwork is accurate. Those are supply-chain questions, answered by documents and audits rather than by nose.
 
 A leaf that performs well in the test but smells flat in the bag is a storage problem. A leaf that smells good in the bag but collapses in the burn is usually too thin, too dry, or simply old. The two failures look similar on a blotter and different in a burn, which is why the test uses fire rather than paper.
 
@@ -336,7 +336,7 @@ Most buying problems begin before the order, in a document that says "dried peri
 - **Species and form.** *Perilla frutescens*, whole leaf, broken leaf, or powder. Name the form, not just the herb.
 - **Colour form.** 紫苏 or 白苏, or "either, declared per lot" if the buyer has no preference. Silence here guarantees surprise.
 - **Part.** Leaf and flowering top, or leaf only, with a stated stem tolerance. Stem content is easy to measure and hard to argue about later.
-- **Cleanliness.** No mold, soil, foreign leaf, or insect damage; state whether a screen or hand sort is required.
+- **Cleanliness.** No mould, soil, foreign leaf, or insect damage; state whether a screen or hand sort is required.
 - **Moisture.** A limit agreed with the supplier and tested on receipt. The number matters less than applying it the same way each time.
 - **Aroma.** A retained reference sample, described in words: green, anise-sweet, no hay, no cellar. The sample is the standard; the words explain it.
 - **Packing.** Food-grade liner, sealed, labelled with lot code, drying date, and net mass.
@@ -350,7 +350,7 @@ Two more clauses are worth writing before the first shipment: what counts as a f
 
 > **Direct answer:** Dried perilla fails through moisture, heat, light, and odour transfer, in that order. Sealed, dry, dark, and cool covers most of it; the rest is rotation.
 
-The leaf is hygroscopic. It pulls water from humid air through paper or an imperfect seal, and as moisture rises, two problems follow: mold risk and a flatter smell. The mold shows up eventually; the flatness shows up earlier, when a crushed leaf fails to give the expected anise.
+The leaf is hygroscopic. It pulls water from humid air through paper or an imperfect seal, and as moisture rises, two problems follow: mould risk and a flatter smell. The mould shows up eventually; the flatness shows up earlier, when a crushed leaf fails to give the expected anise.
 
 The chain is worth stating plainly:
 

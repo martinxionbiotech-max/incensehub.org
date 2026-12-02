@@ -64,7 +64,7 @@ For a first read, take them by complexity rather than by date. 柏子香, built 
 
 1. **The famous name is almost always legend.** 苏轼, 寿阳公主, and 花蕊夫人 serve as cultural markers and as titles for a formula, not as documented authors. Treat the name as part of the identity.
 2. **Quantities shift with the dynasty.** The old weights (两, 钱) held different gram values in different periods, and one formula often survives in disagreeing versions. What lasts is the proportion between items.
-3. **A few entries are recent.** 二苏旧局 was composed in the twentieth century in the classical idiom; it is not a 香谱 original and should be labeled as what it is.
+3. **A few entries are recent.** 二苏旧局 was composed in the twentieth century in the classical idiom; it is not a 香谱 original and should be labelled as what it is.
 
 The test a reader can apply to any page: **if it hands you a famous name and an exact gram count without flagging either as uncertain, be suspicious.** The record is messier than that, and the mess is the point.
 
@@ -123,13 +123,13 @@ A beginner can find the skeleton in about a minute without converting a single g
 
 coarse grains leave air pockets → the ember slows at the gaps → the burn flares where resin is exposed → the scent reads patchy → a fine, uniform powder packs tight → heat moves grain to grain → the whole mass warms at once → the fragrance unfolds as a steady wave.
 
-That is why recipes specify a grind grade: it is a dial on fire behavior, not a convenience. Texture is chosen, and the choice is part of the design — which is also why 江南李主帐中香 threads the agarwood rather than reducing it to powder. A chip left whole burns slow and low on purpose.
+That is why recipes specify a grind grade: it is a dial on fire behaviour, not a convenience. Texture is chosen, and the choice is part of the design — which is also why 江南李主帐中香 threads the agarwood rather than reducing it to powder. A chip left whole burns slow and low on purpose.
 
-**Aging is a chemical step, not a scheduling nicety.** A freshly mixed formula is still a collection of separate materials, each smelling of itself. Sealed together (the 窨 step), migration begins:
+**Ageing is a chemical step, not a scheduling nicety.** A freshly mixed formula is still a collection of separate materials, each smelling of itself. Sealed together (the 窨 step), migration begins:
 
 fresh-ground materials carry bright top notes → sealed in one mass, the volatiles intermingle → the harshest notes dull → the mixture evens out → the blend reads rounder than the sum of its parts.
 
-Burn the formula the day it is mixed and it tastes like its ingredients. Burn it after the aging and it reads as one settled scent. The gap between those two experiences is the whole point of the instruction.
+Burn the formula the day it is mixed and it tastes like its ingredients. Burn it after the ageing and it reads as one settled scent. The gap between those two experiences is the whole point of the instruction.
 
 Steaming and soaking work the same way, by different means. Steam opens the woods and drives off harsh edges, softening the blend. A soak in wine, honey, or water carries a flavor or a binder into the mass, so the liquid is an ingredient rather than a solvent. Read the four verbs as notes on the physics of burning; the author wrote them down because they change what reaches the nose. See the [合香 blending system](/blog/hexiang-blending-system/) for the framework they operate inside.
 
@@ -185,7 +185,7 @@ Put two versions side by side and the durable content separates from the noise. 
 
 **Direct answer:** Even when a 香方 cannot be reproduced — the musk unavailable, the agarwood grade unaffordable, the units uncertain — the structure it teaches transfers to any blend you can actually make.
 
-A skeptic may ask what a recipe is worth when the materials are out of reach. The answer is that the formula's lesson is the skeleton, not the finished incense:
+A sceptic may ask what a recipe is worth when the materials are out of reach. The answer is that the formula's lesson is the skeleton, not the finished incense:
 
 read the chief → you learn what a dominant carrier looks like → read the assistant → you learn how a signature note is dosed → read the guide → you learn what binds a blend and paces its release → the structure transfers to whatever materials you do have.
 
@@ -199,7 +199,7 @@ The boundary deserves stating plainly, because the wider web does not keep it. S
 
 ### Q: What is a 香方?
 
-A formula from the classical handbooks for a compound incense (合香). It gives the materials, their shares, and the processing that follows — grinding, steaming, soaking, aging, forming. The stronger entries also show a 君臣佐使 skeleton: chief, minister, assistant, guide, the four roles a Chinese herbal prescription uses. The books that hold them — 陈氏香谱, 洪芻香谱 and 香乘 — run to hundreds of entries, and almost none of that has appeared in English.
+A formula from the classical handbooks for a compound incense (合香). It gives the materials, their shares, and the processing that follows — grinding, steaming, soaking, ageing, forming. The stronger entries also show a 君臣佐使 skeleton: chief, minister, assistant, guide, the four roles a Chinese herbal prescription uses. The books that hold them — 陈氏香谱, 洪芻香谱 and 香乘 — run to hundreds of entries, and almost none of that has appeared in English.
 
 ### Q: How much of a 香方 is genuine?
 

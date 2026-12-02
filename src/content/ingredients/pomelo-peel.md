@@ -317,9 +317,9 @@ There is a fair way to use this table. Not every small supplier has a formal spe
 
 My editorial view is that this material is bought twice: once as a price, and once as a set of properties. The price is visible immediately; the properties only show up in the blend. Spending five minutes on the second purchase is what keeps the first from being wasted.
 
-## The aging question: why 柚皮 is not 陈皮
+## The ageing question: why 柚皮 is not 陈皮
 
-> **Direct answer:** These are two peels with two defining variables. 陈皮 is mandarin peel whose value comes from age; 柚皮 is pomelo peel whose value comes from pith. Aging the pomelo does not produce 陈皮, and a fresh mandarin peel is not 陈皮 either.
+> **Direct answer:** These are two peels with two defining variables. 陈皮 is mandarin peel whose value comes from age; 柚皮 is pomelo peel whose value comes from pith. Ageing the pomelo does not produce 陈皮, and a fresh mandarin peel is not 陈皮 either.
 
 This is the most consequential distinction on the page, and it is easy to state precisely:
 
@@ -329,9 +329,9 @@ This is the most consequential distinction on the page, and it is easy to state 
 | Defining variable | Pith thickness | Age |
 | Character | Bittersweet, floral-woody, soft | Warm, mellow, tea-like, sweet-bitter |
 | Processing logic | Dry the whole peel, keep the pith | Dry, then store and let time work |
-| Failure mode | Mould from under-drying | Flatness from poor storage or short aging |
+| Failure mode | Mould from under-drying | Flatness from poor storage or short ageing |
 
-Aging is not a neutral wait. Over years, a peel loses water, its volatile oil slowly oxidises, and its harsher edges soften into the mellow, tea-like profile that 陈皮 is prized for. That process depends on the species as much as on time: a thin mandarin peel with the right starting chemistry transforms in a way a thick pomelo peel does not. Putting a pomelo peel in a jar for a decade gives you old pomelo peel, not 陈皮.
+Ageing is not a neutral wait. Over years, a peel loses water, its volatile oil slowly oxidises, and its harsher edges soften into the mellow, tea-like profile that 陈皮 is prized for. That process depends on the species as much as on time: a thin mandarin peel with the right starting chemistry transforms in a way a thick pomelo peel does not. Putting a pomelo peel in a jar for a decade gives you old pomelo peel, not 陈皮.
 
 The substitution rule that follows is narrow and useful. 柚皮 can stand in for 陈皮 only where the formula needs "a citrus peel with some bitterness" and does not depend on the aged, tea-like note. It cannot substitute where age is the point. Going the other way, 陈皮 can substitute for 柚皮 only if the blend can lose the pith's soft bitterness — which, in most warm-spice formulas, it cannot.
 

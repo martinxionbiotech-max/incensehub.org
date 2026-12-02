@@ -54,7 +54,7 @@ The pages below cover one piece of the picture each, from the two celebrated his
 
 **Direct answer:** A burner is not an ashtray with better manners. It sets the safety margin, the smoke level, and the character of the session, and those three jobs are why the vessel belongs to the practice rather than to the kitchen shelf.
 
-Start with safety. A burning stick, a live coal, or a smoldering cone needs a surface that will not tip, melt, or char. That is the baseline, and it is non-negotiable.
+Start with safety. A burning stick, a live coal, or a smouldering cone needs a surface that will not tip, melt, or char. That is the baseline, and it is non-negotiable.
 
 Then smoke. Most incense smoke comes from combustion itself. A vessel that removes combustion — the 隔火焚香 arrangement — removes most of the smoke with it. The chain is short: material burns → smoke and particulate form → material warmed below its ignition point does not burn → far less smoke is produced. The vessel is the device that makes the middle step possible.
 
@@ -118,7 +118,7 @@ Tool names differ between workshops, and some kits include pieces a beginner wil
 
 ### The lid is an air valve
 
-A lidded censer restricts the oxygen reaching the ember. The chain runs: lid closes over the burning material → fresh air enters only through holes or gaps → the ember starves and drops from flame to smolder → the burn slows and the aroma leaves more gently. That is why the same stick can smell softer under a lid than in an open dish. It is also why a lid with too little ventilation puts the stick out. The openings are the setting, not a decorative detail.
+A lidded censer restricts the oxygen reaching the ember. The chain runs: lid closes over the burning material → fresh air enters only through holes or gaps → the ember starves and drops from flame to smoulder → the burn slows and the aroma leaves more gently. That is why the same stick can smell softer under a lid than in an open dish. It is also why a lid with too little ventilation puts the stick out. The openings are the setting, not a decorative detail.
 
 ### Mass is a heat sink
 

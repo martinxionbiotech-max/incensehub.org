@@ -173,13 +173,13 @@ Read the far-right column and the pattern appears: the deep, slow materials sit 
 
 ## Where the Scheme Came From, and Where It Stops
 
-**Direct answer:** 君臣佐使 is not an incense invention. It came from herbal compounding, and incense borrowed the organizing logic while keeping a different purpose.
+**Direct answer:** 君臣佐使 is not an incense invention. It came from herbal compounding, and incense borrowed the organising logic while keeping a different purpose.
 
-In a herbal formula the chief addresses the main condition, the minister strengthens that action, the assistant evens out an excess or covers a shortfall, and the guide steers the whole. The foundational materia medica, 本草纲目 among them, record the scheme as an organizing principle rather than a recipe. The incense manuals that carry these formulas span the Song (960–1279) and Ming (1368–1644) compilations, with the bedchamber formula at the Five Dynasties (907–960) boundary.
+In a herbal formula the chief addresses the main condition, the minister strengthens that action, the assistant evens out an excess or covers a shortfall, and the guide steers the whole. The foundational materia medica, 本草纲目 among them, record the scheme as an organising principle rather than a recipe. The incense manuals that carry these formulas span the Song (960–1279) and Ming (1368–1644) compilations, with the bedchamber formula at the Five Dynasties (907–960) boundary.
 
 Incense took the scheme because both fields ran on one premise: a composition is built by choosing each part for the job it performs inside the whole, never for its isolated effect. That is why old formulas read as constructed objects — assembled, not improvised.
 
-The borrowing is directional and narrow. The logic came from medicine; the purpose did not. A herbal formula acts on the body, a compound on the nose. Holding that line is not pedantry: the closer the parallel looks, the easier the slide from "organized like a medicine" to "works like one." A balanced compound is not thereby a healthful one, and the tradition's own vocabulary never claimed otherwise. That is the author's editorial position, and the boundary this page will not cross.
+The borrowing is directional and narrow. The logic came from medicine; the purpose did not. A herbal formula acts on the body, a compound on the nose. Holding that line is not pedantry: the closer the parallel looks, the easier the slide from "organised like a medicine" to "works like one." A balanced compound is not thereby a healthful one, and the tradition's own vocabulary never claimed otherwise. That is the author's editorial position, and the boundary this page will not cross.
 
 ## 单方 and 复方: Two Disciplines, Not Two Grades
 
@@ -273,15 +273,15 @@ The second is burn behaviour. Whether a piece smoulders, channels, or goes out d
 
 The third is air. A formula tells you nothing about how much particulate it throws into a room, and the tradition's own preference for warming over burning is partly a preference for less of it. Anyone reading old recipes for their own use should treat ventilation as a separate question with its own answer, not as something a formula settles.
 
-The fourth is effect. The four questions sort a composition. They do not predict what it does to a body, and this page has no interest in pretending otherwise. That is the boundary, and it holds in both directions: a compound being well organized does not make it therapeutic, and a compound being therapeutic is not what the roles were for.
+The fourth is effect. The four questions sort a composition. They do not predict what it does to a body, and this page has no interest in pretending otherwise. That is the boundary, and it holds in both directions: a compound being well organised does not make it therapeutic, and a compound being therapeutic is not what the roles were for.
 
-## Storage, Rest, and the Limits of Aging
+## Storage, Rest, and the Limits of Ageing
 
-**Direct answer:** The rest written into old recipes is a real instruction with a modest, practical effect, and the claims made for long aging are mostly tradition rather than measurement.
+**Direct answer:** The rest written into old recipes is a real instruction with a modest, practical effect, and the claims made for long ageing are mostly tradition rather than measurement.
 
 The physical part is easy to accept, and none of it needs a laboratory. Freshly milled powder is hygroscopic and holds moisture unevenly; a sealed rest lets it equilibrate, so the batch behaves the same on the day it is rolled and on the day it is burned. A pill bound in honey also firms up as it dries, which changes how it sits on a mica plate and how slowly it gives up its scent. Both surface within a few batches, with one variable changed per batch.
 
-The stronger claims are where caution belongs. Aging is said to round a compound, mellow its edges, marry its parts. Some of that is plausible: the lightest fraction of any aromatic is also the most mobile, and a sealed jar gives it time to spread through the mass instead of flashing off in the first week. How much rounding happens, and whether a given blend improves or merely changes, is not something this page can assert. Treat the improvement story as traditional belief and test it yourself.
+The stronger claims are where caution belongs. Ageing is said to round a compound, mellow its edges, marry its parts. Some of that is plausible: the lightest fraction of any aromatic is also the most mobile, and a sealed jar gives it time to spread through the mass instead of flashing off in the first week. How much rounding happens, and whether a given blend improves or merely changes, is not something this page can assert. Treat the improvement story as traditional belief and test it yourself.
 
 What storage actually asks of you is unglamorous. Keep the batch in a sealed jar with a desiccant sachet in the headspace, out of daylight and away from radiators, clear of anything strongly scented, and write the date and sieve aperture on the lid. A floral coat, like the jasmine dusting on the third formula above, is the first thing to fade, because it sits on the surface with nothing above it and nothing to anchor it. A pill that has lost its coat has not spoiled; it has simply become a quieter version of itself.
 
@@ -330,7 +330,7 @@ Closer cousins than either trade admits, and not the same. An accord is composed
 
 - 周嘉胄《香乘》(Ming) — where these formulas survive. [Wikisource](https://zh.wikisource.org/wiki/香乘).
 - 洪芻《香谱》(Song) — a Song manual that treats blending as a body of knowledge. [Wikisource](https://zh.wikisource.org/wiki/香譜).
-- 本草纲目 — the materia medica behind the organizing scheme borrowed here. [Wikisource](https://zh.wikisource.org/wiki/本草綱目).
+- 本草纲目 — the materia medica behind the organising scheme borrowed here. [Wikisource](https://zh.wikisource.org/wiki/本草綱目).
 - 陈云君《燕居香语》 — the source for the modern 二苏旧局. Print edition, not consulted online.
 
 ## Related Resources

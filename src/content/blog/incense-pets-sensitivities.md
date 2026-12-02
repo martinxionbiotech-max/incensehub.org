@@ -170,7 +170,7 @@ They are easy to forget because the smoke never seems to touch them. It does: an
 
 - [EPA indoor air quality](https://www.epa.gov/indoor-air-quality-iaq) — particulate matter released by indoor combustion.
 - [American Lung Association indoor air pollutants](https://www.lung.org/clean-air/indoor-air/indoor-air-pollutants) — how combustion particles interact with airways.
-- ASPCA Animal Poison Control Center (APCC) — guidance on essential oils and smoke exposure in pets.
+- ASPCA Animal Poison Control Centre (APCC) — guidance on essential oils and smoke exposure in pets.
 - Veterinary toxicology references covering essential oils and airborne irritants.
 - Precautionary guidance only; no veterinary or medical claims.
 

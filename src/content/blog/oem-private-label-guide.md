@@ -36,7 +36,7 @@ The two terms get swapped so often that they blur into a single fuzzy idea of "h
 
 **Direct answer:** OEM is product development wearing your brand — the factory invents to your brief. Private label is branding laid over an existing product — the factory's stock wears your label.
 
-An OEM project starts when a buyer arrives with a target the factory has never produced: a particular 合香 blend, a low-smoke stick of a fixed diameter, a cone in a shape no catalog lists. The factory then does real engineering — choosing materials, testing proportions, tuning drying and burn — before a single piece ships.
+An OEM project starts when a buyer arrives with a target the factory has never produced: a particular 合香 blend, a low-smoke stick of a fixed diameter, a cone in a shape no catalogue lists. The factory then does real engineering — choosing materials, testing proportions, tuning drying and burn — before a single piece ships.
 
 A private-label project starts when the product already sits on the shelf. The buyer picks it, hands over artwork and box specs, and the factory runs the printing. No formula gets written because none is required.
 
@@ -53,7 +53,7 @@ The route is not picked by taste. It is picked by the shape of the distance betw
 | A specific scent, ingredient, or format nobody sells | A product that does not exist yet | OEM | Someone must invent it, and you want to steer the direction |
 | A brand, a channel, and a market, but no product team | A product that already exists | Private label | You borrow a proven item and add the label |
 | A formula you already own, written down | A recipe that must become a producible item | OEM | The factory tunes your recipe to a format and binder |
-| A house brand for a current catalog item | Only packaging and labeling work | Private label | The goods are finished; only the wrapper changes |
+| A house brand for a current catalogue item | Only packaging and labelling work | Private label | The goods are finished; only the wrapper changes |
 
 Treat the table as a diagnostic, not a ranking. A buyer who cannot name their own gap — who cannot say whether the product exists yet — is not ready to brief either path, because the path follows from that answer.
 
@@ -83,7 +83,7 @@ The causal chain that powers the whole pipeline runs like this: **a loosely writ
 
 **Direct answer:** A development sample proves the formula can work; a production sample proves the factory can repeat it at volume — and only the second one predicts the batch you will actually receive.
 
-This distinction is easy to miss because both pieces are called "samples," and it is the source of a recurring buyer mistake. The first sample comes off the bench, often made by a senior hand in conditions that flatter the formula. The production sample comes off the actual line, at speed, with the real tooling and the real labor. The two can smell different even when the recipe is identical, because bench work and line work control moisture and forming differently → different drying behavior → a different burn and aroma on the finished stick.
+This distinction is easy to miss because both pieces are called "samples," and it is the source of a recurring buyer mistake. The first sample comes off the bench, often made by a senior hand in conditions that flatter the formula. The production sample comes off the actual line, at speed, with the real tooling and the real labour. The two can smell different even when the recipe is identical, because bench work and line work control moisture and forming differently → different drying behaviour → a different burn and aroma on the finished stick.
 
 For the buyer, the lesson is a mechanism chain: **trusting the bench sample → skipping the production-sample gate → discovering the batch diverges from what you approved → renegotiating after money is already committed.** The cheap fix is to insist the sign-off sample is pulled from a production run, not assembled by hand, before you release the order.
 
@@ -155,7 +155,7 @@ The mechanism behind a "cheap" headline runs like this: **a low unit price → d
 
 ## Common Mistakes
 
-1. **Confusing the two routes.** Expecting a custom formula from a private-label arrangement — or a relabeled catalog item from an OEM arrangement — is the most frequent and most expensive error.
+1. **Confusing the two routes.** Expecting a custom formula from a private-label arrangement — or a relabeled catalogue item from an OEM arrangement — is the most frequent and most expensive error.
 2. **Sending a one-line inquiry and expecting a real quote.** No brief means no fixed target, which means a padded estimate.
 3. **Asking "what is your MOQ" without a product attached.** The form that gets a real answer is "what is the MOQ for *this* product at *this* volume."
 4. **Skipping the ownership questions.** Formula and tooling ownership are contract terms, not defaults; leaving them out until production is how buyers get stranded.
@@ -233,7 +233,7 @@ OEM has no single floor, because the order volume shifts with the shape, whether
 You can — handing over your own recipe is a normal way to begin OEM, and it tends to trim the development loop since the direction is already fixed. The maker still has to turn that recipe into something manufacturable, tweaking ratios for a given shape or binder and checking the ingredients actually exist at the needed grade. Budget one sampling round to reconcile your recipe with what the production line can actually deliver. The [blending system](/blog/hexiang-blending-system/) page covers this.
 
 ### Q: What should I ask before I pay for any tooling?
-Get it in writing: who owns the packaging dies, plates, and molds, and what happens to them if you later swap the label or the supplier. Tooling is money already spent that can leave you stranded if the equipment stays behind when you go. This belongs in the same early talk as recipe ownership, because both are the kind of liability that is cheap to settle before production and costly to fix after it.
+Get it in writing: who owns the packaging dies, plates, and moulds, and what happens to them if you later swap the label or the supplier. Tooling is money already spent that can leave you stranded if the equipment stays behind when you go. This belongs in the same early talk as recipe ownership, because both are the kind of liability that is cheap to settle before production and costly to fix after it.
 
 ---
 
@@ -262,7 +262,7 @@ The payoff is immediate: **a buyer who completes this list → sends a coherent 
 ## Sources
 
 - Trade vocabulary for OEM and private-label procurement, as used across the industry.
-- [World Intellectual Property Organization](https://www.wipo.int/) — IP and trademark rules inside manufacturing contracts.
+- [World Intellectual Property Organisation](https://www.wipo.int/) — IP and trademark rules inside manufacturing contracts.
 - [US Patent and Trademark Office](https://www.uspto.gov/) — trademark registration guidance for private-label buyers.
 - [IFRA — International Fragrance Association](https://ifrafragrance.org/) — the fragrance sector's standards authority, for naming aroma materials.
 

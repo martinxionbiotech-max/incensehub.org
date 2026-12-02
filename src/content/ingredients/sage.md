@@ -13,7 +13,7 @@ last_reviewed: "2026-09-27"
 related: ["rosemary", "thyme", "basil"]
 ---
 
-> **Direct answer:** Sage (鼠尾草, shǔwěicǎo) means the dried leaf of *Salvia officinalis* — the gray-green culinary herb that grows as a low woody shrub around the Mediterranean. Burned, it gives a dry, savory, camphoraceous smoke with a faint peppery edge, closer to a kitchen shelf than to a flower garden. It has no place in the classical Chinese incense canon; in incense it is a modern Western crossover, and this page treats it as one.
+> **Direct answer:** Sage (鼠尾草, shǔwěicǎo) means the dried leaf of *Salvia officinalis* — the grey-green culinary herb that grows as a low woody shrub around the Mediterranean. Burned, it gives a dry, savory, camphoraceous smoke with a faint peppery edge, closer to a kitchen shelf than to a flower garden. It has no place in the classical Chinese incense canon; in incense it is a modern Western crossover, and this page treats it as one.
 
 <img src="/images/sage-raw-material-800x533.webp" alt="Raw Sage (Salvia officinalis) herb material, editorial still life" width="800" height="533" loading="lazy">
 
@@ -23,7 +23,7 @@ related: ["rosemary", "thyme", "basil"]
 |---|---|
 | Chinese name | 鼠尾草 (shǔwěicǎo) — a genus-level name, not a species label |
 | Botanical source | *Salvia officinalis* L. (Lamiaceae), the leaf |
-| Plant habit | Low woody subshrub; gray-green puckered leaves; blue-violet flower spikes |
+| Plant habit | Low woody subshrub; grey-green puckered leaves; blue-violet flower spikes |
 | Native range | Mediterranean basin; cultivated widely, including southern China |
 | Aroma | Savory, herbal, camphoraceous, green, faintly peppery |
 | Volatiles usually credited | 1,8-cineole, camphor, borneol, α- and β-thujone, pinene, limonene |
@@ -33,9 +33,9 @@ related: ["rosemary", "thyme", "basil"]
 
 ## What the plant is — and what its Chinese name covers
 
-> **Direct answer:** *Salvia officinalis* is a woody subshrub of the mint family from dry Mediterranean hillsides, grown for its gray-green leaves. The Chinese name 鼠尾草 names the genus *Salvia*, not this species. A label that says only 鼠尾草 tells you the genus and nothing more.
+> **Direct answer:** *Salvia officinalis* is a woody subshrub of the mint family from dry Mediterranean hillsides, grown for its grey-green leaves. The Chinese name 鼠尾草 names the genus *Salvia*, not this species. A label that says only 鼠尾草 tells you the genus and nothing more.
 
-The plant is not a soft annual herb. It builds a low woody frame, sends up square stems (the mint-family signature), and holds its leaves through mild winters. The leaf is oblong, puckered between the veins, and gray-green rather than deep green — a colour produced partly by a thick cuticle and a dense coat of hairs, both adaptations to dry, bright, rocky ground. Those hairs are not decoration. The aromatic oils sit in glandular trichomes on the leaf surface, which is why the scent arrives when you rub a leaf rather than when you sniff the air around the bush.
+The plant is not a soft annual herb. It builds a low woody frame, sends up square stems (the mint-family signature), and holds its leaves through mild winters. The leaf is oblong, puckered between the veins, and grey-green rather than deep green — a colour produced partly by a thick cuticle and a dense coat of hairs, both adaptations to dry, bright, rocky ground. Those hairs are not decoration. The aromatic oils sit in glandular trichomes on the leaf surface, which is why the scent arrives when you rub a leaf rather than when you sniff the air around the bush.
 
 Flowering puts up spikes of two-lipped blue-violet flowers that bees work heavily. Cutting date changes the material: leaf mass and mild culinary flavour are best before the spike opens, while aromatic intensity in the leaf shifts across the season. Growers who want oil-rich leaf and growers who want tender kitchen leaf are therefore not aiming at the same harvest, which is one reason two bags of the same species can smell different.
 
@@ -123,7 +123,7 @@ That is the honest boundary. Sage smoke is not a neutral room fragrance, and it 
 | Check | Good sign | Reject sign | Why it matters |
 |---|---|---|---|
 | Species | Binomial stated as *Salvia officinalis* | Only 鼠尾草 or "sage" on the label | The name covers several plants with different scents |
-| Colour | Even gray-green, slight silver bloom | Brown, yellowed, patchy | Browning tracks oxidation and age |
+| Colour | Even grey-green, slight silver bloom | Brown, yellowed, patchy | Browning tracks oxidation and age |
 | Scent on crush | Immediate cool-camphor then savory herb | Weak, hay-like, dusty | The top note is the first thing lost in storage |
 | Stem content | Leaf-dominant, stems thin and few | Thick woody stems by weight | Stems carry little oil and pad the weight |
 | Moisture | Leaf crumbles; stem snaps | Leaf bends, bundle feels cool inside | Damp leaf moulds in the bag |
@@ -152,7 +152,7 @@ The oil is a different product with a different risk profile. It is not "concent
 
 ## Sage next to its neighbours
 
-> **Direct answer:** Against rosemary, thyme, lavender and white sage, culinary sage is the driest and most savory of the camphoraceous group, and the least forceful. It colors a blend; it does not carry one.
+> **Direct answer:** Against rosemary, thyme, lavender and white sage, culinary sage is the driest and most savory of the camphoraceous group, and the least forceful. It colours a blend; it does not carry one.
 
 | Material | Species | Dominant register | Strength | Classical Chinese role | Best job in a blend |
 |---|---|---|---|---|---|
@@ -174,7 +174,7 @@ The practical rule comes from how the note behaves over heat. Sage's volatiles a
 
 Pairing logic follows the same principle. Resins (benzoin, frankincense) soften the dry edge and give the sage something to sit on. Citrus peel meets the camphor without fighting it. Cedar and sandalwood give a dry-wood floor that the herb can float above. Clove and cassia will overwhelm it if used at normal spice levels. And the one pairing to avoid is another camphor bomb — eucalyptus, borneol, rosemary, camphor — because the stack reads as one undifferentiated medicinal cloud.
 
-In the 君臣佐使 (chief–minister–assistant–guide) grammar of Chinese formulas, sage cannot hold 君. It is not in the canon, so it has no classical rank to hold. In a modern blend it behaves as 佐, an assistant that colors the accord, or at most as 使 when a small dry note is guiding the opening. Treating it as a structural material is the common mistake; the structure has to come from somewhere else. This ranking is an editorial judgment about how the material behaves, not a claim about historical practice.
+In the 君臣佐使 (chief–minister–assistant–guide) grammar of Chinese formulas, sage cannot hold 君. It is not in the canon, so it has no classical rank to hold. In a modern blend it behaves as 佐, an assistant that colours the accord, or at most as 使 when a small dry note is guiding the opening. Treating it as a structural material is the common mistake; the structure has to come from somewhere else. This ranking is an editorial judgment about how the material behaves, not a claim about historical practice.
 
 ## The smudging question: species, culture, supply
 

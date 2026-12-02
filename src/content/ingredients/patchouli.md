@@ -142,7 +142,7 @@ fresh leaf with uneven moisture → steam finds the wettest pockets first → th
 
 A distiller who dries the leaf evenly gets a more uniform charge, a steadier steam front, and a more consistent oil. A distiller who rushes the drying gets channeling, uneven extraction, and a lot that smells sharp at the top and thin at the base. None of this is visible in a certificate of analysis; it is visible in the nose and in batch-to-batch consistency.
 
-The oil itself is dark — amber to brown, sometimes almost opaque in older stock — and viscous. That color is normal. It is not a purity grade, and a pale patchouli oil is not automatically cleaner or better; it may simply be younger or differently distilled.
+The oil itself is dark — amber to brown, sometimes almost opaque in older stock — and viscous. That colour is normal. It is not a purity grade, and a pale patchouli oil is not automatically cleaner or better; it may simply be younger or differently distilled.
 
 ## What quality looks like when there is no grade
 
@@ -152,14 +152,14 @@ Buyers coming from coffee, tea, or wine often expect a grade name to do the work
 
 Four signals mark a lot that should go back:
 
-- **The leaf bends rather than snaps.** A dry leaf breaks; a leaf that folds has kept water, and water is the door to mold.
+- **The leaf bends rather than snaps.** A dry leaf breaks; a leaf that folds has kept water, and water is the door to mould.
 - **The hand smells of hay, then of a cellar.** That sequence is moisture damage, and the still will carry it into the drum.
 - **The oil opens sharp and then goes quiet.** A hollow middle and a short tail mean the heavy fraction is missing or the batch was cut.
 - **The nose says "different" before the paperwork does.** A lot that does not resemble the retained sample will not behave like it in a formula.
 
 The sour-cellar and solvent-edge faults are the two that cannot be forgiven. One comes from storage, the other from a dirty still, a contaminated container, or a blend. Neither is a matter of taste; both are grounds for rejection.
 
-The opposite mistake is trusting age as a grade. "Aged patchouli" is a real trade category, and good aging does mellow the oil. But age in a warm, half-empty, clear bottle is not aging; it is slow degradation. The difference is storage, not the calendar.
+The opposite mistake is trusting age as a grade. "Aged patchouli" is a real trade category, and good ageing does mellow the oil. But age in a warm, half-empty, clear bottle is not ageing; it is slow degradation. The difference is storage, not the calendar.
 
 ## Putting patchouli into a formula
 
@@ -190,7 +190,7 @@ There is no universal percentage. The right amount depends on the base material,
 | Form | What it is | Best use | Handling note |
 |---|---|---|---|
 | Essential oil | Steam-distilled from dried leaf | Perfume, incense blends, fixative | Heavy, dark, viscous; dose by drop, store dark |
-| Dried leaf | Whole or broken leaf | Traditional loose incense, sachets | Keep dry and airtight; mold risk in humid storage |
+| Dried leaf | Whole or broken leaf | Traditional loose incense, sachets | Keep dry and airtight; mould risk in humid storage |
 | Powder | Ground leaf | Blending into sticks and cones | Absorbs moisture and odors; use fresh |
 
 The substitution question comes up often enough to deserve a matrix. The short version is that substitution is a reformulation, not a swap.
@@ -202,7 +202,7 @@ The substitution question comes up often enough to deserve a matrix. The short v
 | Powder | Whole leaf | Partly | Adjust for packing and burn rate; powder releases faster |
 | Older oil | Fresh oil | Partly | Reduce the dose slightly; old oil reads sweeter and heavier |
 
-The reason is physical. Oil is a concentrate with almost no bulk; leaf is mostly fiber and water-soluble material. In a stick, leaf changes how the paste packs, how much binder is needed, and how fast the ember travels. Oil changes the scent load without changing the structure. Treating one as a stand-in for the other is like substituting stock for salt — related, but not the same job.
+The reason is physical. Oil is a concentrate with almost no bulk; leaf is mostly fibre and water-soluble material. In a stick, leaf changes how the paste packs, how much binder is needed, and how fast the ember travels. Oil changes the scent load without changing the structure. Treating one as a stand-in for the other is like substituting stock for salt — related, but not the same job.
 
 For the mechanical side of powders and binders, the [incense powder and resin guide](/blog/incense-powder-resin/) covers what changes when a formula moves from loose blend to extruded stick.
 
@@ -223,17 +223,17 @@ Vetiver is the nearest neighbour in pitch and the furthest in texture. One mater
 
 Agarwood is the outlier. It is a resinous wood, far more expensive, and its complexity comes from resin chemistry rather than from a single dominant note. Patchouli can support agarwood, but it cannot imitate it; the musty sweetness of patchouli reads flat next to the animalic-balsamic depth of good agarwood. That is a difference in kind, not in degree.
 
-## Keeping it: storage and aging
+## Keeping it: storage and ageing
 
 > **Direct answer:** Oil wants glass, darkness, cool air, and little headspace; leaf wants dryness and a sealed container; powder wants a short shelf life.
 
 Oil is the durable form, but durable is not immortal. Light, heat, and oxygen all push the oil toward a dull, flat profile. A dark glass bottle with a tight cap, filled as full as practical, in a cupboard that does not heat up, covers most of the risk. Decanting into a smaller bottle as the stock goes down is worth the trouble; the empty half of a large bottle is mostly air, and air is the thing doing the damage.
 
-Whole leaf is a different problem. It is dry, brittle, and hygroscopic, which means it will pull moisture from humid air. In a damp climate, a closed container without a desiccant can turn a clean lot musty within a season. The earliest sign is a change in smell when the leaf is crushed: fresh, sweet-earth becomes hay, then cellar. Once mold is visible, the lot is not salvageable for fragrance use.
+Whole leaf is a different problem. It is dry, brittle, and hygroscopic, which means it will pull moisture from humid air. In a damp climate, a closed container without a desiccant can turn a clean lot musty within a season. The earliest sign is a change in smell when the leaf is crushed: fresh, sweet-earth becomes hay, then cellar. Once mould is visible, the lot is not salvageable for fragrance use.
 
 Powder sits between the two. It has more surface area, so it loses volatiles faster and picks up odors from its surroundings. Buy it in quantities that match the production cycle, keep it sealed, and do not store it next to strong-smelling materials.
 
-The aging question deserves a boundary. Good aging is a slow, controlled rest that rounds the top of the oil. Bad aging is degradation, and it also produces a "smoother" smell — but smoother because the interesting parts have faded. The test is the tail: a well-aged oil keeps a sweet, distinct base, while a degraded oil goes quiet at the end.
+The ageing question deserves a boundary. Good ageing is a slow, controlled rest that rounds the top of the oil. Bad ageing is degradation, and it also produces a "smoother" smell — but smoother because the interesting parts have faded. The test is the tail: a well-aged oil keeps a sweet, distinct base, while a degraded oil goes quiet at the end.
 
 ## Traditional use and the evidence boundary
 
@@ -241,7 +241,7 @@ The aging question deserves a boundary. Good aging is a slow, controlled rest th
 
 Three separate records sit under the word "traditional." Herbal literature lists 广藿香 as a warming aromatic with an entry of its own. Domestic practice put pressed leaf and oil into chests beside stored cloth, and that habit is the root of the insect-deterrent reputation. Perfumery adopted the oil as a low, sweet foundation. The three records are related without being equivalent: only the middle one concerns protection rather than scent.
 
-The textile use is best labeled **traditional belief**. It is a genuine historical practice, and it is repeated across many sources, but this page does not present it as a proven repellency claim. Readers who need a functional answer should look for controlled studies rather than traditional accounts.
+The textile use is best labelled **traditional belief**. It is a genuine historical practice, and it is repeated across many sources, but this page does not present it as a proven repellency claim. Readers who need a functional answer should look for controlled studies rather than traditional accounts.
 
 Research on the oil sits at an early stage. Published laboratory work has looked at antimicrobial and anti-inflammatory activity in vitro; that is a starting point, not a verdict, and it says nothing about what happens when the material is burned. This page stays on the aromatic and cultural side. No claim is made that patchouli prevents, treats, or cures illness.
 
@@ -251,7 +251,7 @@ That boundary is not a formality. Incense is a combustion product, and smoke exp
 
 > **Direct answer:** A planted crop with no endangered status and no wild-harvest premium; the risks are storage and consistency, not scarcity.
 
-The crop is grown, cut, and replanted. That makes it structurally different from agarwood, sandalwood, or wild-collected resins, where age and scarcity drive both price and ethics. Patchouli's supply risk is agronomic and logistical — weather, labor, distillation capacity, storage — not a question of depleting a slow-growing wild resource.
+The crop is grown, cut, and replanted. That makes it structurally different from agarwood, sandalwood, or wild-collected resins, where age and scarcity drive both price and ethics. Patchouli's supply risk is agronomic and logistical — weather, labour, distillation capacity, storage — not a question of depleting a slow-growing wild resource.
 
 For a buyer, the practical checklist is short:
 

@@ -33,7 +33,7 @@ related: ["rosemary", "bergamot", "chamomile"]
 
 Lavender is a small woody perennial, not a soft garden annual. It builds a low mound of narrow, grey-green leaves and sends up bare stems that end in a spike of tiny florets — the part the trade wants. The plant grows where summer rain is scarce and the ground is thin and alkaline, and that habitat explains most of its character: small, tough, resinous leaves; a heavy load of volatile oil held in glands on the calyx and leaf surface; a short, intense flowering window in early summer.
 
-The oil is not decoration. A plant that lives on hot, exposed slopes uses volatile terpenes as part of its chemical defense, against insects and against heat stress. Those same compounds are what a perfumer smells. The chain is straightforward:
+The oil is not decoration. A plant that lives on hot, exposed slopes uses volatile terpenes as part of its chemical defence, against insects and against heat stress. Those same compounds are what a perfumer smells. The chain is straightforward:
 
 dry, limy hillside → small leathery leaves and dense surface glands → a concentrated, low-molecular-weight volatile load → a scent that reads clean and cool rather than sweet and heavy.
 

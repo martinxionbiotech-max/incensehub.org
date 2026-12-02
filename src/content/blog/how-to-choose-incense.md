@@ -24,7 +24,7 @@ No product is ranked or sold here. What follows is a sequence — purpose, shape
 
 **Direct answer:** The four questions work as a sequence because each answer removes most of the remaining field; jump straight to a brand or a "best of" list and you are answering a question you have not yet defined.
 
-A shelf presents hundreds of products as if they were interchangeable. A stick built for a ten-minute pause and a coil built for a four-hour afternoon are different purchases even when both are labeled "sandalwood." The sequence is cheap: a moment of honesty about the job, a glance at the clock, one label read, one look at the room.
+A shelf presents hundreds of products as if they were interchangeable. A stick built for a ten-minute pause and a coil built for a four-hour afternoon are different purchases even when both are labelled "sandalwood." The sequence is cheap: a moment of honesty about the job, a glance at the clock, one label read, one look at the room.
 
 1. **Purpose** — what should the scent accomplish in the room?
 2. **Shape** — how long should it run, and how much smoke can the space absorb?
@@ -76,7 +76,7 @@ The two categories behave differently from the first moment:
 
 The price gap follows from the supply chain instead of from marketing. Real sandalwood and agarwood are scarce plants with slow growth and restricted harvests, so their cost floor is set by biology. A fragrance-oil stick rests on a cheap base and a manufactured concentrate, so its floor is far lower. A very cheap "sandalwood" stick is therefore unlikely to contain much sandalwood. That inference is a probability, not a proof.
 
-The proof comes from three signals used together: the ingredient list, the cold-versus-warm behavior, and the after-smell. A stick that smells like a perfume counter when unlit and adds nothing when burning is announcing that the scent sits on the surface. A stick that is quiet cold and unfolds in layers when heated is behaving like material. The [natural vs synthetic comparison](/blog/natural-vs-synthetic-incense/) sets out the distinction in detail.
+The proof comes from three signals used together: the ingredient list, the cold-versus-warm behaviour, and the after-smell. A stick that smells like a perfume counter when unlit and adds nothing when burning is announcing that the scent sits on the surface. A stick that is quiet cold and unfolds in layers when heated is behaving like material. The [natural vs synthetic comparison](/blog/natural-vs-synthetic-incense/) sets out the distinction in detail.
 
 ## Smoke Is a Room Constraint
 
@@ -130,7 +130,7 @@ The useful distinction is between claims that can fail and claims that cannot. "
 | Gentle heat | Warm a chip, or sniff beside a freshly lit stick | The aroma opens in layers and changes as it warms |
 | After-smell | Return to the room 30 minutes after the burn | A soft woody or resinous trace, not a chemical hang |
 
-The reversal is worth memorizing: real botanical material is quiet cold and expressive when warm; a scented industrial stick is loud cold and flat when warm. In real wood the oils are locked in the fiber, so room temperature releases little and heat draws them out in stages → the scent deepens as the burn proceeds. In a coated stick the scent sits on the surface → it flashes off early → the burn adds little → the room keeps a thin chemical trace.
+The reversal is worth memorizing: real botanical material is quiet cold and expressive when warm; a scented industrial stick is loud cold and flat when warm. In real wood the oils are locked in the fibre, so room temperature releases little and heat draws them out in stages → the scent deepens as the burn proceeds. In a coated stick the scent sits on the surface → it flashes off early → the burn adds little → the room keeps a thin chemical trace.
 
 ## A Grading Ladder for Words on a Box
 
@@ -197,9 +197,9 @@ That control has a cost. A heater needs a power point and a stable surface, and 
 
 ## What a Sample Pack Should Contain
 
-**Direct answer:** A sampler is worth buying only if it lets you compare materials under the same conditions, so the pack should be small, labeled, and narrow enough to test in one sitting.
+**Direct answer:** A sampler is worth buying only if it lets you compare materials under the same conditions, so the pack should be small, labelled, and narrow enough to test in one sitting.
 
-A useful sampler holds one format and several distinct materials, not several formats of one scent. Four or five sticks of different woods or resins, each labeled with material and stated burn time, let you compare in a single room on a single evening. A pack that mixes cones, coils, and sticks changes the smoke level and the session length at once, leaving the nose without a baseline.
+A useful sampler holds one format and several distinct materials, not several formats of one scent. Four or five sticks of different woods or resins, each labelled with material and stated burn time, let you compare in a single room on a single evening. A pack that mixes cones, coils, and sticks changes the smoke level and the session length at once, leaving the nose without a baseline.
 
 Keep a short record: material, format, burn time, and whether the aroma arrived early or late. That turns a sampler from entertainment into a reference library and makes the next full-size purchase a decision rather than a guess. An unlabeled sample cannot teach you anything after the evening ends.
 

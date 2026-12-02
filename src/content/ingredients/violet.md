@@ -84,13 +84,13 @@ The chain also explains a pricing pattern that confuses beginners. Real violet f
 
 ## Orris: the rhizome route
 
-> **Direct answer:** Orris is the aged, dried rhizome of European irises, and aging is the production step that creates its powder. It supplies the warm, rooty half of the violet idea — related to the flower's scent, not identical to it.
+> **Direct answer:** Orris is the aged, dried rhizome of European irises, and ageing is the production step that creates its powder. It supplies the warm, rooty half of the violet idea — related to the flower's scent, not identical to it.
 
-Orris is the prepared rhizome of certain iris species, chiefly *Iris pallida*, with *Iris germanica* and *Iris florentina* also involved in the trade. The rhizome is dug, cleaned, peeled, dried and then aged. Aging is not a marketing step; fresh iris rhizome smells earthy and slightly acrid, and the powdery, violet-like character develops over years of storage as the aromatic precursors change.
+Orris is the prepared rhizome of certain iris species, chiefly *Iris pallida*, with *Iris germanica* and *Iris florentina* also involved in the trade. The rhizome is dug, cleaned, peeled, dried and then aged. Ageing is not a marketing step; fresh iris rhizome smells earthy and slightly acrid, and the powdery, violet-like character develops over years of storage as the aromatic precursors change.
 
 The aged rhizome is ground and processed into what the trade calls orris butter, a waxy material rich in the aromatic fraction, and from that into absolute and resinoid. The smell is powdery, rooty, faintly carrot-like in the raw rhizome, and unmistakably violet-adjacent in the finished extract. Orris has its own history outside perfumery, in cosmetic powders and in the flavouring of gin, which is a useful reminder that the material predates the modern fragrance industry.
 
-Quality in orris is a slow variable. Age at processing, species, rhizome size and the care taken in peeling and drying all show up in the extract. A well-aged orris reads smooth and cosmetic; a poorly prepared one reads earthy and slightly sour, with the powder buried under a root-cellar note. Because aging takes years, orris is a material where the supply chain is long and the incentive to shortcut is real.
+Quality in orris is a slow variable. Age at processing, species, rhizome size and the care taken in peeling and drying all show up in the extract. A well-aged orris reads smooth and cosmetic; a poorly prepared one reads earthy and slightly sour, with the powder buried under a root-cellar note. Because ageing takes years, orris is a material where the supply chain is long and the incentive to shortcut is real.
 
 For a buyer, orris is the honest botanical route to a violet-adjacent note, and it is priced accordingly. It is not the violet flower, and it does not pretend to be: its powderiness is its own, warmer and more root-like than the flower's cool sweetness. The [orris root page](/ingredients/orris-root/) covers the material in its own right.
 

@@ -56,7 +56,7 @@ The two characters unpack cleanly. 佩 means "to wear" or "to carry at the waist
 
 > **Direct answer:** The character 兰 ("orchid") names many fragrant plants that are not orchids, so a label reading only "兰" or "泽兰" identifies a naming convention rather than a material; the scientific name *Eupatorium fortunei* is what actually pins the species down.
 
-The 兰 trap is a recurring feature of Chinese aromatic nomenclature, and eupatorium sits at its center. One table lays the problem open:
+The 兰 trap is a recurring feature of Chinese aromatic nomenclature, and eupatorium sits at its centre. One table lays the problem open:
 
 | Name | Species | Family | Scent character |
 |---|---|---|---|
@@ -281,7 +281,7 @@ That family placement is a useful shorthand for blending. A formula short on bri
 
 Like most leafy aromatics, eupatorium's scent is not constant through the year. The volatile green compounds concentrate in young, actively growing tissue, so a harvest taken during vigorous vegetative growth — before the plant puts its energy into flowers and seeds — tends to yield the freshest, most aromatic material. Once flowering is advanced, the leaf oils can thin and the character can shift.
 
-The timing point is practical for a buyer who can ask about it. A lot labeled with its harvest season gives more information than one of unknown vintage, and a current-season cut is the safer bet for a fresh green note. The rule connects back to the chemistry: **young photosynthetically active tissue → peak volatile "green" compounds → a harvest timed to vegetative growth captures the freshest note → a later, flowered harvest trades some of that lift away.** [need-source]
+The timing point is practical for a buyer who can ask about it. A lot labelled with its harvest season gives more information than one of unknown vintage, and a current-season cut is the safer bet for a fresh green note. The rule connects back to the chemistry: **young photosynthetically active tissue → peak volatile "green" compounds → a harvest timed to vegetative growth captures the freshest note → a later, flowered harvest trades some of that lift away.** [need-source]
 
 ## Sustainably harvesting a wild herb
 
@@ -379,7 +379,7 @@ The structure explains the material's economics and its risks at once. Low margi
 
 ## Regional provenance and its limits
 
-> **Direct answer:** Unlike agarwood or chenpi, eupatorium has no celebrated single origin; quality is judged by freshness and cleanliness rather than by a named district, and any claim of a "premium" regional grade should be treated with skepticism.
+> **Direct answer:** Unlike agarwood or chenpi, eupatorium has no celebrated single origin; quality is judged by freshness and cleanliness rather than by a named district, and any claim of a "premium" regional grade should be treated with scepticism.
 
 Some aromatics carry a famous place name — chenpi has Xinhui, agarwood has its regional reputations. Eupatorium has none of that. It grows across a wide temperate range, and no single district has established a benchmark reputation for its herb. Quality is a function of harvest timing, drying care, and storage, not of geography, so a label that invokes a "premium" or "famous" origin is marketing without a documented basis. [need-source]
 
@@ -413,7 +413,7 @@ This is the botanical basis of the sustainability rule stated earlier. A harvest
 
 > **Direct answer:** Eupatorium is a low-cost commodity herb whose wholesale price is dominated by harvest labour, drying, and freight; a buyer should treat any large markup or "premium grade" claim as a red flag rather than a quality signal.
 
-The cost structure of a leafy herb is simple and honest. The wholesale price per kilogram reflects three inputs: the labour of cutting and gathering, the energy and time of drying, and the freight to move a light, bulky material. There is no scarcity, no aging ladder, and no expensive extraction to justify a premium. A seller who marks eupatorium up steeply, or invents a "top grade," is adding margin, not value.
+The cost structure of a leafy herb is simple and honest. The wholesale price per kilogram reflects three inputs: the labour of cutting and gathering, the energy and time of drying, and the freight to move a light, bulky material. There is no scarcity, no ageing ladder, and no expensive extraction to justify a premium. A seller who marks eupatorium up steeply, or invents a "top grade," is adding margin, not value.
 
 For a blender the corollary is that this ingredient should be bought as a bulk commodity — fresh, clean, and correctly named, at a fair flat price — and turned over quickly. Spending scarce attention on price-shopping a cheap herb is misplaced; the real savings come from buying a lot that is actually *Eupatorium fortunei* and actually fresh, because a wrong or stale lot is worth close to nothing no matter how little it cost.
 
@@ -450,7 +450,7 @@ The practical takeaway: a buyer can partly read the drying method in the materia
 
 > **Direct answer:** On a burning surface, eupatorium's light volatiles flash off in the opening moments as the ember's heat reaches them, leaving little for the middle and base of the burn — which is why the herb brightens the start of a stick and contributes almost nothing later.
 
-Combustion is a temperature gradient. The smoldering tip of an incense stick holds an ember whose heat vaporizes ingredients in sequence, lightest first. Eupatorium's small volatile molecules are among the first to volatilize, so the green note appears at ignition and is spent while the heavier woods and resins are still warming up. After the opening, the herb contributes ash and a faint herbal char, not fragrance.
+Combustion is a temperature gradient. The smouldering tip of an incense stick holds an ember whose heat vaporizes ingredients in sequence, lightest first. Eupatorium's small volatile molecules are among the first to volatilize, so the green note appears at ignition and is spent while the heavier woods and resins are still warming up. After the opening, the herb contributes ash and a faint herbal char, not fragrance.
 
 For a formulator this is a timing fact, not a defect. A stick built to open bright — green on the inhale, woody on the drydown — uses eupatorium exactly where it belongs: at the front of the evaporation curve. Expecting it to persist is expecting the physics to bend, and the physics will not cooperate.
 

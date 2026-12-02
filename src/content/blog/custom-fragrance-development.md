@@ -210,7 +210,7 @@ That is the ordinary case, and the feedback ladder is built for it. Name the sin
 ## Sources
 
 - [IFRA — International Fragrance Association](https://ifrafragrance.org/) — publishes the material standards that constrain what a sellable formula may contain.
-- [World Intellectual Property Organization](https://www.wipo.int/) — guidance on allocating ownership of formulas and the records that document them.
+- [World Intellectual Property Organisation](https://www.wipo.int/) — guidance on allocating ownership of formulas and the records that document them.
 - Formulation practice as commonly taught — the progression from written brief through samples to a production reference is a trade convention, not one citable standard.
 
 ## Related Resources

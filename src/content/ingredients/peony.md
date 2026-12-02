@@ -98,7 +98,7 @@ The volatile families behind that impression are the usual rosy-floral suspects.
 
 Two practical notes follow. First, peony scent is often strongest in the morning, when the flower is freshly open and the air is cool and still; it fades as the day warms and the petals age. Second, the scent does not survive drying well. A dried peony petal smells of hay, dust and old paper far more than of the flower, because the light volatiles that carry the rosy impression evaporate during drying and the heavier, less pleasant compounds remain.
 
-That is why peony is a poor candidate for the incense jar. The material that smells wonderful on the plant is mostly water and delicate volatiles, and the processes that make plant material storable — drying, aging, grinding — destroy exactly the fraction that made it worth keeping.
+That is why peony is a poor candidate for the incense jar. The material that smells wonderful on the plant is mostly water and delicate volatiles, and the processes that make plant material storable — drying, ageing, grinding — destroy exactly the fraction that made it worth keeping.
 
 ## Peony in the burner: an honest answer
 

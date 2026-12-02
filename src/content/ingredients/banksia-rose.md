@@ -42,9 +42,9 @@ The botanical problem follows right behind it. *Rosa banksiae* is a single speci
 
 > **Direct answer:** *Rosa banksiae* is an evergreen climbing rose. The Flora of China treatment sets its height at up to 6 m, its leaves at 3–5 (rarely 7) leaflets, and its white or yellow flowers at 1.5–2.5 cm across in clusters of 4–15, opening April–May. Scent is a property of the flower form, not of the species as a whole.
 
-The plant belongs to the rose family, Rosaceae, and the Flora of China account fixes its measurements precisely. It is an **evergreen climbing shrub reaching 6 m**, the older wood armed with large rigid prickles. Each leaf divides into **3–5 leaflets, seven in occasional specimens**, elliptic-ovate to oblong-lanceolate, **2–5 cm by 0.8–1.8 cm**, leathery to the touch. The blooms sit **4–15 to a cluster, in simple umbels or corymbs, each 1.5–2.5 cm across**, the petals five, semi-double, or double, colored **white or yellow** — and here the source attaches the decisive phrase "fragrant or not." The fruit is an orange or black-brown hip, globose or ovoid, 5–7 mm. Blooming spans **April–May**, fruiting August–October. See [Rosa banksiae in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200011215) and [Rosa banksiae on GBIF](https://www.gbif.org/species/3004247).
+The plant belongs to the rose family, Rosaceae, and the Flora of China account fixes its measurements precisely. It is an **evergreen climbing shrub reaching 6 m**, the older wood armed with large rigid prickles. Each leaf divides into **3–5 leaflets, seven in occasional specimens**, elliptic-ovate to oblong-lanceolate, **2–5 cm by 0.8–1.8 cm**, leathery to the touch. The blooms sit **4–15 to a cluster, in simple umbels or corymbs, each 1.5–2.5 cm across**, the petals five, semi-double, or double, coloured **white or yellow** — and here the source attaches the decisive phrase "fragrant or not." The fruit is an orange or black-brown hip, globose or ovoid, 5–7 mm. Blooming spans **April–May**, fruiting August–October. See [Rosa banksiae in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200011215) and [Rosa banksiae on GBIF](https://www.gbif.org/species/3004247).
 
-The line that actually governs this material as a scent is a formal key inside the same source: **"flowers double or semi-double, not fragrant; flowers single, fragrant or not."** That one clause turns fragrance from a matter of opinion into a matter of morphology. The double white and yellow forms — the yellow one is the familiar "Lady Banks' rose" of gardens and seed catalogs — are not fragrant at all. Only the single-flowered wild form may be.
+The line that actually governs this material as a scent is a formal key inside the same source: **"flowers double or semi-double, not fragrant; flowers single, fragrant or not."** That one clause turns fragrance from a matter of opinion into a matter of morphology. The double white and yellow forms — the yellow one is the familiar "Lady Banks' rose" of gardens and seed catalogues — are not fragrant at all. Only the single-flowered wild form may be.
 
 ## Why the famous form is scentless
 
@@ -113,7 +113,7 @@ That structure has predictable consequences. Aromatic 木香花 is priced on ide
 
 The substitution patterns follow the two traps already described. The first is form-level: a seller holding a warehouse of double "Lady Banks" blooms has every incentive to label them 木香花 and let the buyer assume fragrance, since the flowers are visually identical to the single form and cost far less to source. The second is name-level: the shared 木香 characters invite a mix-up with the root costus, where an abbreviated label collapses flower and root into one line and the wrong material ships.
 
-A third, quieter risk is species-level substitution, where another pale climbing rose is sold under the Banksia name. This is harder to catch by eye and matters because the substitute carries a different scent, or none. The practical defense for all three is the same: verify plant part and flower form before anything else, buy from a channel that can answer those two questions, and treat a suspiciously abundant "fragrant Banksia rose" with the skepticism it deserves.
+A third, quieter risk is species-level substitution, where another pale climbing rose is sold under the Banksia name. This is harder to catch by eye and matters because the substitute carries a different scent, or none. The practical defence for all three is the same: verify plant part and flower form before anything else, buy from a channel that can answer those two questions, and treat a suspiciously abundant "fragrant Banksia rose" with the scepticism it deserves.
 
 ## Storage and shelf life
 
@@ -121,7 +121,7 @@ A third, quieter risk is species-level substitution, where another pale climbing
 
 The note is volatile and fragile. A floral top note is made of light scent compounds that evaporate readily, which is exactly why 木香花 opens a blend and then recedes. That same volatility makes it a poor keeper: **exposure to air → gradual loss of the light scent compounds → a note that flattens toward hay → a flower that is botanically intact but aromatically spent.** Storage exists to slow that sequence.
 
-The rules are the standard dried-floral rules, enforced tightly. Seal the material against air and humidity, because moisture invites mold and air carries the scent away. Keep it cool and dark, because heat and light accelerate the loss of volatiles. Do not crush it, because crushed surface area exposes more of the flower to air. And avoid stockpiling: a light top note with a short aromatic life should be bought in small batches and used promptly, not held in reserve like a base wood that improves with age.
+The rules are the standard dried-floral rules, enforced tightly. Seal the material against air and humidity, because moisture invites mould and air carries the scent away. Keep it cool and dark, because heat and light accelerate the loss of volatiles. Do not crush it, because crushed surface area exposes more of the flower to air. And avoid stockpiling: a light top note with a short aromatic life should be bought in small batches and used promptly, not held in reserve like a base wood that improves with age.
 
 ## Quality-control checklist
 
@@ -134,7 +134,7 @@ The checks, in the order they should be run:
 | 1. Identity | Flower or root? | *Rosa banksiae* flower, not *Saussurea costus* root | A shared 木香 label with no plant-part answer |
 | 2. Form | Single or double? | Single-flowered form | Double or semi-double form |
 | 3. Aroma | Sweet and honeyed? | Gentle honeyed-green note on a light rub | Musty, flat, or absent note |
-| 4. Condition | Clean and dry? | Intact, dry, mold-free blooms | Crushed, damp, or moldy blooms |
+| 4. Condition | Clean and dry? | Intact, dry, mould-free blooms | Crushed, damp, or moldy blooms |
 
 The order matters because each step gates the next. Resolving flower-versus-root is pointless if the flower then proves to be the scentless double, and judging aroma is pointless if the wrong material is in hand at all. Identity comes first because the name is the trap; form comes second because the species hides two forms; aroma and condition come last because they only mean anything once the first two are settled. A buyer who skips ahead to the aroma step and smells something sweet still has not confirmed what the material actually is.
 
@@ -142,7 +142,7 @@ The order matters because each step gates the next. Resolving flower-versus-root
 
 > **Direct answer:** 木香花 should be judged by rubbing a small pinch between the fingers to free the volatiles and then smelling at close range, because its light top note does not survive a full incense burn and is best caught fresh and near.
 
-The method follows from the material's volatility. A heavy base material can be judged by its behavior across a long burn; a light floral top note is best judged in the hand. The working sequence is: take a few dried blooms, rub them gently to break the surface and release the scent compounds, and smell at once. The signal to look for is a sweet, honeyed, lightly green floral — present but gentle, with no musty or stale edge.
+The method follows from the material's volatility. A heavy base material can be judged by its behaviour across a long burn; a light floral top note is best judged in the hand. The working sequence is: take a few dried blooms, rub them gently to break the surface and release the scent compounds, and smell at once. The signal to look for is a sweet, honeyed, lightly green floral — present but gentle, with no musty or stale edge.
 
 A second, comparative step sharpens the result. Set the material beside a known heavy floral, rose or osmanthus, and the difference in weight becomes immediate: 木香花 reads as a thin, green, honeyed veil next to the fuller body of its relatives. A batch that smells of nothing when rubbed is either the scentless double form or a faded single form, and in neither case does it belong in a blend. The evaluation is not about rating intensity; it is about confirming that the aromatic material is actually present.
 
@@ -183,21 +183,21 @@ The forms are few and easy to keep straight. The wild type is single-flowered an
 
 That small roster is why the form question is so clean. "Single versus double" is a real morphological category here, not a subtle gradient, and it lines up exactly with "fragrant versus scentless." A buyer who can state the form has, in effect, stated whether the material is an aromatic or a decoration. The species name, by contrast, spans all three forms and guarantees nothing.
 
-## Burn behavior on an incense heater
+## Burn behaviour on an incense heater
 
 > **Direct answer:** On a heat source, 木香花 behaves as a top note in physical terms too — its light honeyed-green volatiles are released quickly at gentle warmth and spent fast, so the material suits low-temperature heating, not direct combustion in a stick.
 
-The physical behavior mirrors the aromatic role. A dried flower laid on a low-temperature heater — a mica plate over charcoal, or an electric burner set well below combustion — gives up its light volatiles in the first moments of gentle warming, because the honeyed-green compounds are the most volatile fraction of the material and evaporate first. After that brief opening, the flower is largely spent. Burned directly in a stick, it contributes little of its own scent, since the combustion of a light floral top note is lost to the smoke while the base materials dominate the burn.
+The physical behaviour mirrors the aromatic role. A dried flower laid on a low-temperature heater — a mica plate over charcoal, or an electric burner set well below combustion — gives up its light volatiles in the first moments of gentle warming, because the honeyed-green compounds are the most volatile fraction of the material and evaporate first. After that brief opening, the flower is largely spent. Burned directly in a stick, it contributes little of its own scent, since the combustion of a light floral top note is lost to the smoke while the base materials dominate the burn.
 
 The practical conclusion follows. 木香花 is a gentle-warmth ingredient, not a combustion ingredient. A blender should think of it as a short opening whisper — best on a heater, or as a top dressing in a stick blend where the heavier materials do the real burning — and should not expect it to hold the line across a long session.
 
 ## Across incense traditions
 
-> **Direct answer:** Chinese 合香 treats 木香花 as a light floral top note in the 君臣佐使 ladder, a guide or upper assistant that opens the blend; the Japanese kōdō tradition, organized around woods, would treat it as a seasoning at the edge; and Western perfumery reads it as a fresh green rose accent. The role is the same everywhere — brief, bright, and deferential.
+> **Direct answer:** Chinese 合香 treats 木香花 as a light floral top note in the 君臣佐使 ladder, a guide or upper assistant that opens the blend; the Japanese kōdō tradition, organised around woods, would treat it as a seasoning at the edge; and Western perfumery reads it as a fresh green rose accent. The role is the same everywhere — brief, bright, and deferential.
 
 The three traditions assign it the same function in different vocabularies. Chinese 合香 slots it into the 君臣佐使 structure as a guide or upper assistant — a top-note flower that opens the composition and hands off to the heavier materials. The classical Japanese kōdō practice, built around agarwood and other woods, would regard so delicate a flower as a seasoning at the very edge of the art, a garnish rather than a subject of appreciation. A general Western perfumery frame reads it as a fresh, green rose accent of the kind used to lift a heavier floral or a dry wood.
 
-The consistency is the point. Across all three frameworks the material does one job: it contributes a brief, bright, honeyed opening and then defers to whatever sits beneath it. Its value is never in the center of a blend but in the air above it.
+The consistency is the point. Across all three frameworks the material does one job: it contributes a brief, bright, honeyed opening and then defers to whatever sits beneath it. Its value is never in the centre of a blend but in the air above it.
 
 ## A short glossary of terms used on this page
 

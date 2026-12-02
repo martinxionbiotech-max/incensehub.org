@@ -114,7 +114,7 @@ Both devices share a limit worth stating plainly: "set and forget" describes the
 
 **Direct answer:** A candle is a balance of three parts — wax, wick, and fragrance load — and every visible fault, from soot to tunneling, is that balance failing somewhere.
 
-| Wax | Burn character | Fragrance behavior | Practical consequence |
+| Wax | Burn character | Fragrance behaviour | Practical consequence |
 |---|---|---|---|
 | Paraffin | Hot, bright, steady | Carries a heavy load well | Can soot more; ventilate and trim |
 | Soy | Cooler, slower, softer | Throws gently, sometimes faintly | Cleaner-looking burn, quieter scent |
@@ -173,7 +173,7 @@ Incense is an event with edges. That is its appeal for a meditation session, a b
 | What can go wrong | Ember contacts a surface or drops ash | Flame near curtains, pets, or a draft | Dry run, spill, or stale water |
 | What to check | Holder, ash bed, nearby fabric | Wick, pool, clearance above | Water level, cable, plate |
 
-The safety rules are not interchangeable either. Burning incense needs a heatproof holder on a stable surface, clear of fabric, and it should be extinguished before you leave the room or sleep — an ember can smolder quietly after the visible flame is gone. A candle should never be left burning unattended, and the wick should be trimmed before every light. A diffuser removes the fire question, which is a genuine advantage, but it introduces water near a power source and a device that can be knocked over.
+The safety rules are not interchangeable either. Burning incense needs a heatproof holder on a stable surface, clear of fabric, and it should be extinguished before you leave the room or sleep — an ember can smoulder quietly after the visible flame is gone. A candle should never be left burning unattended, and the wick should be trimmed before every light. A diffuser removes the fire question, which is a genuine advantage, but it introduces water near a power source and a device that can be knocked over.
 
 Removing the flame removes one hazard and leaves others. Fire risk falls to zero; spill, electrical, and hygiene questions take its place.
 
@@ -199,7 +199,7 @@ For a diffuser, check the reed count and the oil volume. More reeds mean more su
 
 ### Q: What actually separates these three?
 
-A: The energy path. Incense sustains a smoldering ember in solid plant material, a candle sustains a flame in vaporized wax, and a diffuser has no combustion step at all — oil leaves a liquid surface or a mist and drifts into the room. Everything else, including the smoke question, the ritual feel, and the maintenance, follows from that difference.
+A: The energy path. Incense sustains a smouldering ember in solid plant material, a candle sustains a flame in vaporized wax, and a diffuser has no combustion step at all — oil leaves a liquid surface or a mist and drifts into the room. Everything else, including the smoke question, the ritual feel, and the maintenance, follows from that difference.
 
 ### Q: Which one is cleanest?
 
@@ -221,7 +221,7 @@ A: The reeds have saturated. Once the internal channels are full and the exposed
 
 - [EPA — Indoor Air Quality](https://www.epa.gov/indoor-air-quality-iaq): the agency's indoor air pages, consulted for how combustion sources and airborne particulate are described.
 - [American Lung Association — Indoor Air Pollutants](https://www.lung.org/clean-air/indoor-air/indoor-air-pollutants): a second reference placing candles and incense in the same combustion category.
-- Editorial synthesis of format behavior; no therapeutic or air-purifying claims are made on this page.
+- Editorial synthesis of format behaviour; no therapeutic or air-purifying claims are made on this page.
 
 ## Related Resources
 

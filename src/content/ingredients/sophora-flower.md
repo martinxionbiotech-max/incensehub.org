@@ -42,7 +42,7 @@ That framing matters for anyone approaching this material with incense in mind. 
 
 > **Direct answer:** *Styphnolobium japonicum* (the pagoda tree, long recorded as *Sophora japonica*) is a large legume tree (Fabaceae). Flora of China records a tree to 25 m, leaves 15–25 cm with 9–15 leaflets, terminal panicles to 30 cm of white or creamy-yellow flowers in July–August, and bead-like, constricted legumes. The native range is given as Japan and Korea, with the tree cultivated throughout China.
 
-The plant belongs to the legume family, Fabaceae, and the Flora of China treatment sets out its dimensions in full: **trees to 25 m** with gray-brown, longitudinally striate bark; leaves 15–25 cm carrying **9–15 leaflets**, ovate-lanceolate to ovate-oblong, 2.5–6 × 1.5–3 cm; terminal panicles to **30 cm**; the corolla **white or creamy yellow** (rarely purple-red); legumes green and **moniliform** (constricted between the seeds), 2.5–5 × about 1 cm, indehiscent, with 1–6 seeds; flowering **July–August**, fruiting August–October. The species is recorded as **cultivated throughout China, with the native range given as Japan and Korea**, and widely cultivated elsewhere. See [Styphnolobium japonicum in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200012322) and [Styphnolobium japonicum on GBIF](https://www.gbif.org/species/2963569).
+The plant belongs to the legume family, Fabaceae, and the Flora of China treatment sets out its dimensions in full: **trees to 25 m** with grey-brown, longitudinally striate bark; leaves 15–25 cm carrying **9–15 leaflets**, ovate-lanceolate to ovate-oblong, 2.5–6 × 1.5–3 cm; terminal panicles to **30 cm**; the corolla **white or creamy yellow** (rarely purple-red); legumes green and **moniliform** (constricted between the seeds), 2.5–5 × about 1 cm, indehiscent, with 1–6 seeds; flowering **July–August**, fruiting August–October. The species is recorded as **cultivated throughout China, with the native range given as Japan and Korea**, and widely cultivated elsewhere. See [Styphnolobium japonicum in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200012322) and [Styphnolobium japonicum on GBIF](https://www.gbif.org/species/2963569).
 
 The native-range point is a useful correction to a common assumption. The tree's deep Chinese cultural associations — the 三槐 officialdom symbol developed below — are so strong that the tree is often described as native Chinese. Flora of China instead gives Japan and Korea as the native range and China as the cultivation range, a distinction that does not diminish the cultural record but does keep the botanical facts straight.
 
@@ -137,7 +137,7 @@ The economics carry a subtle warning. Because the material is cheap and abundant
 
 The substitution patterns follow from the tree's structure. The first and most common is part confusion: a seller holding a warehouse of dried 槐实 (fruit) has every reason to let a vague "槐" label slide, since the fruit and the flower come from the same tree and the fruit is bulkier and easier to collect. The second is freshness substitution, where a faded, long-stored lot is presented as fresh on the strength of appearance alone, because a dried flower can look intact while its honey note has long gone.
 
-A third, quieter risk is species drift, where blossoms from a related legume tree are sold under the sophora name. This matters less for safety than for accuracy, since the substitute carries a different, usually weaker, floral character. The practical defense for all three is the same: specify the flower (not the fruit), check the honey note on a rub, and buy from a channel that can state both the part and the harvest year.
+A third, quieter risk is species drift, where blossoms from a related legume tree are sold under the sophora name. This matters less for safety than for accuracy, since the substitute carries a different, usually weaker, floral character. The practical defence for all three is the same: specify the flower (not the fruit), check the honey note on a rub, and buy from a channel that can state both the part and the harvest year.
 
 ## Storage and shelf life
 
@@ -145,7 +145,7 @@ A third, quieter risk is species drift, where blossoms from a related legume tre
 
 The note is light to begin with, which makes its shelf life a matter of managing a small margin. A floral scent that starts gentle has little headroom before it reads as faded: **delicate scent compounds → slow evaporative loss in open air → a note that flattens toward a dry hay character → a flower that looks intact but smells spent.** Storage exists to slow that evaporation.
 
-The rules are the standard dried-floral rules, applied with the awareness that there is less scent to lose. Seal the material against air and humidity, because air carries the scent away and moisture invites mold. Keep it cool and dark, because heat and light accelerate the loss of volatiles. Avoid crushing, because crushed surface area exposes more of the flower to air. And treat it as a seasonal material — buy in small batches and use within a season, rather than holding a cheap, fading flower in long-term reserve.
+The rules are the standard dried-floral rules, applied with the awareness that there is less scent to lose. Seal the material against air and humidity, because air carries the scent away and moisture invites mould. Keep it cool and dark, because heat and light accelerate the loss of volatiles. Avoid crushing, because crushed surface area exposes more of the flower to air. And treat it as a seasonal material — buy in small batches and use within a season, rather than holding a cheap, fading flower in long-term reserve.
 
 ## Quality-control checklist
 
@@ -157,7 +157,7 @@ The checks, in order:
 |---|---|---|---|
 | 1. Part clarity | Flower or fruit? | 槐花 (flower), not 槐实/槐角 (fruit) | A "槐" or "sophora" label without a part answer |
 | 2. Freshness | Honey note still present? | Sweet, honey-like scent on a light rub | Flat, musty, or absent note |
-| 3. Condition | Clean and dry? | Intact, dry, mold-free flowers | Crushed, damp, or moldy flowers |
+| 3. Condition | Clean and dry? | Intact, dry, mould-free flowers | Crushed, damp, or moldy flowers |
 | 4. Expectation | Role understood? | Treated as a quiet supporting floral | Assigned as a lead 香材 |
 
 The part-clarity check comes first because a label that stops at "槐" has not identified anything — flower and fruit are different materials. Freshness comes second because, with a mild scent to begin with, it is the whole margin. Condition and expectation come last: a clean, fresh flower is still only a gentle accent, and buying it as a lead is a category error no amount of cleanliness can fix.
@@ -178,14 +178,14 @@ A blender or sourcing buyer can run the decision as a short gate sequence:
 
 1. **Part clarity first.** Flower (槐花) or fruit (槐实 / 槐角)? The shared 槐 name makes this the first question, answered by plant part, never by name alone.
 2. **Freshness second.** Sweet, honey-like, slightly green on a light rub — clean and present, not flat or musty.
-3. **Condition third.** Intact, dry, mold-free flowers, not crushed or damp.
+3. **Condition third.** Intact, dry, mould-free flowers, not crushed or damp.
 4. **Expectation fourth.** A gentle supporting floral, not a lead 香材; assign it a background role in the formula.
 
 The framework's value is that it prevents the two classic errors at once: ordering the fruit when the flower is wanted, and expecting a strong lead from a material that is, by nature, a quiet accent. Both errors are cheap to make and easy to avoid once the part and the role are named.
 
 ## The causal chains, laid out
 
-> **Direct answer:** Two causal chains explain the material's behavior — one for why its scent stays mild, and one for why its fame outruns its fragrance — and each ends in a buying or positioning rule.
+> **Direct answer:** Two causal chains explain the material's behaviour — one for why its scent stays mild, and one for why its fame outruns its fragrance — and each ends in a buying or positioning rule.
 
 The first chain is chemical. The flower's scent compounds are light and gentle: **light, gentle volatiles → low intensity even when fresh → a note that reads as a quiet accent → easily masked by stronger materials in the same blend → a supporting flower that must never be asked to lead.** This chain is the reason 槐花's role in any composition is background by necessity.
 
@@ -195,15 +195,15 @@ The second chain is cultural. The tree's prominence comes from a symbol, not a s
 
 > **Direct answer:** The tree travels under several English names — pagoda tree, Chinese scholar tree, and Japanese pagoda tree — and its scientific name has shifted within living memory from *Sophora japonica* to *Styphnolobium japonicum*. Both scientific names point to the same tree, and a reader may meet either.
 
-The tree has accumulated more than one name in each language. In English it is the pagoda tree, the Chinese scholar tree, or the Japanese pagoda tree; in Chinese it is simply 槐. The scientific name has also moved: for most of its botanical history the species was recorded as *Sophora japonica*, and it was later transferred to the genus *Styphnolobium*, a change that reflects modern taxonomic reassessment rather than any change in the plant itself. The older name lingers in catalogs and older references, which is why this entry carries both.
+The tree has accumulated more than one name in each language. In English it is the pagoda tree, the Chinese scholar tree, or the Japanese pagoda tree; in Chinese it is simply 槐. The scientific name has also moved: for most of its botanical history the species was recorded as *Sophora japonica*, and it was later transferred to the genus *Styphnolobium*, a change that reflects modern taxonomic reassessment rather than any change in the plant itself. The older name lingers in catalogues and older references, which is why this entry carries both.
 
 The practical point is small but real. A buyer or reader who meets "sophora flower" or "pagoda tree flower" or "槐花" is looking at the same blossom, and a reference that cites *Sophora japonica* is not describing a different tree — it is using the older name for *Styphnolobium japonicum*.
 
-## Burn behavior on an incense heater
+## Burn behaviour on an incense heater
 
 > **Direct answer:** On a heat source, 槐花 gives up its modest honey-sweet volatiles quickly at gentle warmth and is soon spent, so the material suits low-temperature heating or a supporting role in a stick blend, never a combustion centerpiece.
 
-The physical behavior matches the aromatic modesty. Gently warmed on a mica plate or a low-temperature electric heater, the flower releases its honey-sweet compounds in the first moments and then fades to a faint, slightly hay-like dryness. Burned directly in a stick, it adds almost nothing of its own, because the mild note is lost in the combustion and the base materials dominate the burn.
+The physical behaviour matches the aromatic modesty. Gently warmed on a mica plate or a low-temperature electric heater, the flower releases its honey-sweet compounds in the first moments and then fades to a faint, slightly hay-like dryness. Burned directly in a stick, it adds almost nothing of its own, because the mild note is lost in the combustion and the base materials dominate the burn.
 
 The conclusion is direct. 槐花 is a gentle-warmth ingredient, suited to low-temperature heating or a supporting role in a stick blend where heavier materials do the real burning. A blender should expect a brief, quiet sweetness and nothing that holds the line across a long session.
 
@@ -211,7 +211,7 @@ The conclusion is direct. 槐花 is a gentle-warmth ingredient, suited to low-te
 
 > **Direct answer:** Chinese 合香 places 槐花 as a quiet harmonizer in the 君臣佐使 ladder; the Japanese kōdō tradition, built around woods and resins, would treat so mild a flower as a seasoning at the edge; and Western perfumery reads it as a faint, honeyed, pollen-like accent. The role is constant — a gentle supporting sweetness.
 
-The three frameworks describe the same quiet function in different vocabularies. Chinese 合香 slots 槐花 into the 君臣佐使 structure as a 佐-tier harmonizer, a flower that rounds and softens without leading. The classical Japanese kōdō practice, organized around woods and resins, would treat so mild a flower as a seasoning at the very edge of the art. A Western perfumery frame reads it as a faint, honeyed, pollen-like accent of the kind used to soften a dry herbal or add sweetness to a woody base.
+The three frameworks describe the same quiet function in different vocabularies. Chinese 合香 slots 槐花 into the 君臣佐使 structure as a 佐-tier harmonizer, a flower that rounds and softens without leading. The classical Japanese kōdō practice, organised around woods and resins, would treat so mild a flower as a seasoning at the very edge of the art. A Western perfumery frame reads it as a faint, honeyed, pollen-like accent of the kind used to soften a dry herbal or add sweetness to a woody base.
 
 The consistency is the point. In every tradition the material does one job: it contributes a gentle, supporting sweetness and defers to whatever carries the blend. Its value is in the smoothing of the whole, not in any note it announces.
 
@@ -296,11 +296,11 @@ The comparison reinforces the role. Where 桂花 and 茉莉 can carry a blend, �
 
 ## The structure of the 本草纲目 record
 
-> **Direct answer:** The *Bencao Gangmu* is organized by category, and the pagoda tree is recorded in its tree section, 木之二, under the head 槐, with the flower and fruit folded in among the tree's parts. That structure is why the part qualifier matters: the pharmacopoeia records the tree, not a single material.
+> **Direct answer:** The *Bencao Gangmu* is organised by category, and the pagoda tree is recorded in its tree section, 木之二, under the head 槐, with the flower and fruit folded in among the tree's parts. That structure is why the part qualifier matters: the pharmacopoeia records the tree, not a single material.
 
 The *Bencao Gangmu* (本草纲目) is a classified compendium, arranged by category — trees under 木, herbs under 草, and so on — and each entry lists a plant with its parts and their uses. The pagoda tree is recorded under 槐 in the tree section 木之二, and the flower (槐花), the fruit (槐实), and the tree itself all sit within that single head. The same structure carries the "面三槐，三公位焉" line about the three ministers' seats.
 
-The consequence for reading is direct. Because the record is organized around the tree, a reader who meets "槐" in the text is meeting a whole plant, not one material, and must ask which part is meant. The pharmacopoeia's structure is itself the reason this entry insists on the part qualifier: the classical record does not hand over a single material, it hands over a tree.
+The consequence for reading is direct. Because the record is organised around the tree, a reader who meets "槐" in the text is meeting a whole plant, not one material, and must ask which part is meant. The pharmacopoeia's structure is itself the reason this entry insists on the part qualifier: the classical record does not hand over a single material, it hands over a tree.
 
 ## 槐花, 槐米, and 槐实: three parts of one tree
 
@@ -350,7 +350,7 @@ That is the physical reason for 槐花's role. Its low tenacity means it reads a
 
 Three patterns cover its practical use. First, softening: a dry herbal blend built on chrysanthemum or mulberry leaf benefits from a pinch of 槐花, whose honey note rounds the dryness. Second, sweetening: a woody base of sandalwood gains a faint floral sweetness from a small 槐花 fraction without losing its warmth. Third, rounding: a sharp green or camphoraceous top note is gentled by the flower's mild honey-sweetness, which blunts the edge.
 
-In all three, the proportion is small and the role is support. The flower's job is to adjust the texture of the blend — softer, sweeter, rounder — rather than to announce itself. That is the consistent lesson of the material: it changes the whole by being a small part, and it never works as the center.
+In all three, the proportion is small and the role is support. The flower's job is to adjust the texture of the blend — softer, sweeter, rounder — rather than to announce itself. That is the consistent lesson of the material: it changes the whole by being a small part, and it never works as the centre.
 
 ## The tree outside China
 
@@ -358,7 +358,7 @@ In all three, the proportion is small and the role is support. The flower's job 
 
 Flora of China gives the native range as Japan and Korea, with China as the cultivation range, and the tree has been planted far beyond East Asia as an ornamental shade tree. In Japan it carries the name エンジュ (enju), the same 槐 tree, and it appears in temple grounds and streets across the region. The species is one, the names several.
 
-The point for a reader is continuity across names. A reference to the pagoda tree in a Japanese or Western source, or to *Sophora japonica* in an older catalog, is the same tree that the *Bencao Gangmu* records under 槐. The flower gathered from a Japanese temple tree is the same material as the flower gathered from a Chinese street tree, differing only in harvest care, not in identity.
+The point for a reader is continuity across names. A reference to the pagoda tree in a Japanese or Western source, or to *Sophora japonica* in an older catalogue, is the same tree that the *Bencao Gangmu* records under 槐. The flower gathered from a Japanese temple tree is the same material as the flower gathered from a Chinese street tree, differing only in harvest care, not in identity.
 
 ## From dried flower to finished stick
 
@@ -380,7 +380,7 @@ The vocabulary matters for evaluation. A buyer who can name "nectarous, pollen-l
 
 > **Direct answer:** 槐花 falls into three rough quality tiers — fresh and honeyed, faded but clean, and spent — and the tiers track freshness rather than grade, because the material is cheap and the only real variable is how recently and carefully it was picked and dried.
 
-The three tiers are simple. The top tier is a fresh, gently dried flower that still carries its honey-sweet, pollen-like note on a light rub. The middle tier is clean but faded — intact, dry, mold-free, yet flat, its scent largely gone. The bottom tier is spent or damaged — musty, crushed, or so old that nothing of the note remains. There is no formal grading ladder, but the tiers are real and easy to recognize.
+The three tiers are simple. The top tier is a fresh, gently dried flower that still carries its honey-sweet, pollen-like note on a light rub. The middle tier is clean but faded — intact, dry, mould-free, yet flat, its scent largely gone. The bottom tier is spent or damaged — musty, crushed, or so old that nothing of the note remains. There is no formal grading ladder, but the tiers are real and easy to recognize.
 
 The point is that the tiers are a function of time and care, not of rarity or provenance. A cheap material with a short aromatic life has only one quality axis: how much of its brief scent survived the journey from tree to buyer. A buyer who grades by that axis — fresh, faded, or spent — has the whole quality question in hand.
 

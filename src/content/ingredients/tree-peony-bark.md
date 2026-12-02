@@ -109,7 +109,7 @@ The practical instruction is to write "root bark" in the specification, not just
 
 The two phrases are worth reading closely. The first is a description of the root's anatomy: a pale inner tissue surrounded by a red outer layer. The second is a judgment about which form was preferred. Neither is a formula, a dose, or a clinical claim. They are the observations of a pharmacognosist describing a material and its best source.
 
-The context is the materia medica, not the incense manual. The *Bencao Gangmu* is organized around medicinal substances, and its interest in 牡丹 is in the root bark as a drug. That is the register of the entry. A reader who lifts the name out of that context and treats it as an aromatic pedigree has changed the subject.
+The context is the materia medica, not the incense manual. The *Bencao Gangmu* is organised around medicinal substances, and its interest in 牡丹 is in the root bark as a drug. That is the register of the entry. A reader who lifts the name out of that context and treats it as an aromatic pedigree has changed the subject.
 
 Read as a sourcing note, the preference has an internal logic. A single-petaled flower stands closer to the wild type than a doubled garden cultivar; a mountain habitat suggests slower growth and denser tissue; a red flower was the classical marker of the preferred type. The text does not spell out the reasoning in modern terms, and this page does not invent one. The note is recorded as a historical preference, not as a botanical law.
 

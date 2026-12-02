@@ -68,7 +68,7 @@ The peppercorn is a fruit, not a seed, root, or piece of wood. On the vine it ha
 
 The botanical reference used here is [*Piper nigrum* in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200005581), with the taxonomic record at [GBIF](https://www.gbif.org/species/3086357). Those sources establish identity, not incense performance. The performance questions — freshness, form, dose — are practical matters that botany does not answer.
 
-The fruit's structure explains the color forms at a physical level. A peppercorn is a drupe: a thin outer skin (exocarp), a fleshy middle layer (mesocarp), and a hard inner stone (endocarp) around the seed. Black pepper keeps all three layers and dries them together, so the dark, wrinkled surface is the dried mesocarp. White pepper removes the outer layers before drying, leaving the pale endocarp and seed. Green pepper is the whole unripe drupe preserved before the darkening and drying set in. Once the anatomy is clear, the three market forms stop looking like three products and become three decisions about which layers to keep.
+The fruit's structure explains the colour forms at a physical level. A peppercorn is a drupe: a thin outer skin (exocarp), a fleshy middle layer (mesocarp), and a hard inner stone (endocarp) around the seed. Black pepper keeps all three layers and dries them together, so the dark, wrinkled surface is the dried mesocarp. White pepper removes the outer layers before drying, leaving the pale endocarp and seed. Green pepper is the whole unripe drupe preserved before the darkening and drying set in. Once the anatomy is clear, the three market forms stop looking like three products and become three decisions about which layers to keep.
 
 The aromatic oil lives mainly in the outer layers, which is why black pepper is usually the most fragrant form and why white pepper reads softer. The oil is a mixture of terpenes — limonene, sabinene, pinene, and β-caryophyllene among them — plus smaller amounts of other volatile compounds. The exact proportions vary with origin, ripeness, and storage, which is one reason two black peppers can smell noticeably different even when both are fresh. The piperine sits in the fruit as well, but it is not the part that carries the aroma.
 
@@ -78,13 +78,13 @@ The aromatic oil lives mainly in the outer layers, which is why black pepper is 
 
 Chinese plant names often carry a small history inside them, and 胡椒 is a clear case. The 胡 element was used for things understood to have come from the western regions, beyond the older Chinese heartland. The 椒 element groups pepper with other pungent plants, most familiarly 花椒 (*Zanthoxylum* species, Sichuan pepper), which is a different genus altogether. So the name says: this is the pepper-like material that arrived from outside.
 
-That distinction still matters in a market where several "peppers" sit on the same shelf. 花椒 is not a substitute for 胡椒. It brings a citrus-floral top note and a numbing, tingling sensation rather than the piperine bite. 荜茇 and 荜澄茄 are closer in family and in pungency, but they are not identical either. The Chinese name 胡椒 points to one species, *Piper nigrum*, and the color prefixes point to processing rather than to different plants.
+That distinction still matters in a market where several "peppers" sit on the same shelf. 花椒 is not a substitute for 胡椒. It brings a citrus-floral top note and a numbing, tingling sensation rather than the piperine bite. 荜茇 and 荜澄茄 are closer in family and in pungency, but they are not identical either. The Chinese name 胡椒 points to one species, *Piper nigrum*, and the colour prefixes point to processing rather than to different plants.
 
 The naming also explains why older Chinese texts can discuss 胡椒 as a food, a trade good, and a materia-medica item without describing it as a temple or scholar's incense material. The word entered the language through trade and cooking. Its later use in blended incense is a separate development, and the page treats it as such rather than claiming a continuous ritual pedigree.
 
-## Harvest timing is the whole color story
+## Harvest timing is the whole colour story
 
-> **Direct answer:** Black, white, and green pepper are the same fruit handled at different stages. Black pepper is picked unripe and dried whole; white pepper is picked riper and stripped of its outer husk; green pepper is picked unripe and preserved before it can dry dark. Color is a processing choice, not a species difference.
+> **Direct answer:** Black, white, and green pepper are the same fruit handled at different stages. Black pepper is picked unripe and dried whole; white pepper is picked riper and stripped of its outer husk; green pepper is picked unripe and preserved before it can dry dark. Colour is a processing choice, not a species difference.
 
 | Form | Fruit stage | Handling | Aroma consequence | Sensible use |
 |---|---|---|---|---|
@@ -94,7 +94,7 @@ The naming also explains why older Chinese texts can discuss 胡椒 as a food, a
 
 The table is a guide to character, not a ranking. Black pepper is usually described as the most aromatic because the whole dried fruit retains the oil-bearing outer layers. White pepper loses those layers with the husk, so it reads rounder and more earthy. Green pepper keeps a fresher, more vegetal quality because it never goes through the full darkening and drying that black pepper does.
 
-For incense, color form is a smaller lever than freshness. A fresh white pepper will outperform a stale black pepper for aroma every time, even though black has the stronger reputation. The useful order of questions is: is the material fresh, is it the right species, and only then, which color form suits the note I want. Buyers who start with color often end up optimizing the wrong variable.
+For incense, colour form is a smaller lever than freshness. A fresh white pepper will outperform a stale black pepper for aroma every time, even though black has the stronger reputation. The useful order of questions is: is the material fresh, is it the right species, and only then, which colour form suits the note I want. Buyers who start with colour often end up optimizing the wrong variable.
 
 ## What pepper contributes to a 合香 composition
 
@@ -121,12 +121,12 @@ The table below is an editorial working frame, not an official standard. Its pur
 | Aroma at the jar | A warm, pungent lift with a woody-citrus edge; the smell fills the air when the lid opens | The volatile fraction is still present | Flat, dusty material adds heat and harsh smoke, not fragrance |
 | Milling state | Whole peppercorns, or powder milled recently and kept sealed | Surface area and storage history | Pre-ground powder of unknown age is the most common disappointment |
 | Species statement | *Piper nigrum* named explicitly; 胡椒, not 荜茇 or 荜澄茄 | Identity | The wrong species changes the note and the dose |
-| Fruit condition | Even size, dry surface, no mold, no musty smell | Handling and storage | Mold or dampness produces off-notes that no blend can hide |
+| Fruit condition | Even size, dry surface, no mould, no musty smell | Handling and storage | Mould or dampness produces off-notes that no blend can hide |
 | Cleanliness | Few stems, husks, or dust; no grit | Sorting and hygiene | Debris burns unevenly and can add a bitter, ashy edge |
 
 The first row does most of the work. Pepper is a material whose quality is legible in the nose before it ever reaches a burner. A closed jar that releases a strong, clean, pungent aroma when opened is promising. A jar that smells of little until you crush a peppercorn is suspect, because the volatile fraction has already left the surface. The crush test is useful, but it should confirm a good first impression rather than substitute for one.
 
-Species certainty is the second decisive row. Long pepper and cubeb are not dishonest substitutions in themselves; they are legitimate materials with their own pages. The problem is an unlabeled or loosely labeled packet that lets a buyer believe all three are interchangeable. They are not, and the difference is large enough to change the whole opening of a blend.
+Species certainty is the second decisive row. Long pepper and cubeb are not dishonest substitutions in themselves; they are legitimate materials with their own pages. The problem is an unlabeled or loosely labelled packet that lets a buyer believe all three are interchangeable. They are not, and the difference is large enough to change the whole opening of a blend.
 
 ## A sample test you can run in an afternoon
 
@@ -176,7 +176,7 @@ One more failure is structural. Pepper is often added to "brighten" a blend that
 
 ## Buying and storing without guesswork
 
-> **Direct answer:** Buy whole peppercorns when possible, confirm the species and the color form, and store the material sealed, dark, and cool. Mill small quantities close to use. For incense, aroma freshness is the specification that matters most, and it is also the easiest thing to check before money changes hands.
+> **Direct answer:** Buy whole peppercorns when possible, confirm the species and the colour form, and store the material sealed, dark, and cool. Mill small quantities close to use. For incense, aroma freshness is the specification that matters most, and it is also the easiest thing to check before money changes hands.
 
 A workable buying sequence runs from the general to the specific.
 
@@ -268,13 +268,13 @@ Stacking two warm accents is possible, but it needs a hierarchy. Pepper over clo
 
 ## FAQ
 
-> **Direct answer:** The short version: heat and aroma are separate, 胡椒 is not 荜茇 or 荜澄茄, freshness beats color, and kitchen pepper is often too old to perfume a blend.
+> **Direct answer:** The short version: heat and aroma are separate, 胡椒 is not 荜茇 or 荜澄茄, freshness beats colour, and kitchen pepper is often too old to perfume a blend.
 
 **What is pepper doing in an incense blend?** It supplies a brief, sharp top note. Pepper's volatile oil leaves the cone early, so it shapes the opening rather than the long dry-down. It is used in small amounts to sharpen heavier woods and resins, not as a base or a standalone incense material.
 
 **Why does fresh pepper smell so much stronger than pre-ground?** The aroma comes from a volatile essential oil that is exposed once the fruit is cracked or milled. Ground pepper has far more surface area, so the oil evaporates and oxidizes faster. The piperine remains, which is why old pepper can still taste hot while smelling flat.
 
-**Is black pepper better than white pepper for incense?** Not automatically. Black pepper is usually the most aromatic because the whole dried fruit keeps its oil-bearing outer layers. White pepper is milder and earthier. A fresh white pepper can outperform a stale black one, so freshness comes before color.
+**Is black pepper better than white pepper for incense?** Not automatically. Black pepper is usually the most aromatic because the whole dried fruit keeps its oil-bearing outer layers. White pepper is milder and earthier. A fresh white pepper can outperform a stale black one, so freshness comes before colour.
 
 **Can I use the pepper from my kitchen shelf?** You can, but check it first. If the jar has been open for a long time, the volatile fraction is likely gone and the material will contribute heat and harshness rather than fragrance. A quick smell test tells you most of what you need to know: bright and pungent is promising, dusty and flat is not.
 
@@ -298,7 +298,7 @@ For the other *Piper* spices, see [long pepper](/ingredients/long-pepper/) and [
 
 - Pepper's heat is piperine, an almost odorless alkaloid; its fragrance is a separate volatile oil. The two decay at different rates, which is why stale pepper can be hot and aroma-dead at the same time.
 - 胡椒 is *Piper nigrum*. 荜茇 (*Piper longum*) and 荜澄茄 (*Piper cubeba*) are different species with different shapes and aroma profiles, not grades of the same material.
-- Black, white, and green pepper are one fruit handled three ways. Color is a processing choice; freshness is the larger quality variable.
+- Black, white, and green pepper are one fruit handled three ways. Colour is a processing choice; freshness is the larger quality variable.
 - In 合香, pepper is an assistant-type accent that shapes the opening. It adds lift and edge, not body, sweetness, or lasting power.
 - Judge incense pepper by aroma, buy whole where possible, store it sealed and cool, and mill small amounts close to use.
 - The historical record supports pepper as a spice and a materia-medica material. It does not support medical claims, and this page makes none.

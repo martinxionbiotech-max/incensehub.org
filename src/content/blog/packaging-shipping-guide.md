@@ -37,7 +37,7 @@ author: "IncenseHub Editorial Team"
 
 ## What the Package Is Actually Doing
 
-**Direct answer:** Incense packaging has three simultaneous jobs — protect a fragile product, hold aroma inside the pack, and carry the labeling your market requires — and the three pull against each other more often than buyers expect.
+**Direct answer:** Incense packaging has three simultaneous jobs — protect a fragile product, hold aroma inside the pack, and carry the labelling your market requires — and the three pull against each other more often than buyers expect.
 
 | Job | In incense terms | Failure if skipped |
 |---|---|---|
@@ -67,7 +67,7 @@ There is a second-order effect worth naming. A carton that sits in a hot contain
 |---|---|---|---|---|
 | Bamboo-core stick | Snapping at the thin end | Medium | Rigid box, foam or paper cradle, sealed inner bag | Whether the stick can flex against the box wall |
 | Coreless stick | Bending and crushing | High | Rigid tube or sleeve, individual wrap | Wall stiffness, not just thickness |
-| Cone | Crumbling at the tip | Medium | Molded tray or divided box | Movement inside the cavity |
+| Cone | Crumbling at the tip | Medium | Moulded tray or divided box | Movement inside the cavity |
 | Coil | Deformation under stacking | Medium | Flat carton, sealed bag, no top load | Stack height on the pallet |
 | Loose powder | Spillage and moisture pickup | High | Sealed jar or foil pouch inside a carton | Closure integrity after drop |
 | Resin and chips | Drying, surface oxidation, sticking | High | Foil or vacuum pouch, jar | Seal quality at the zip or weld |
@@ -102,7 +102,7 @@ Work through four moves in sequence. Begin with the heading: preparations burned
 
 The failure chain is worth spelling out because it is entirely avoidable. A wrong classification means the wrong duty is assessed or the wrong restriction applies → the discrepancy surfaces at the border, not at the desk → the shipment is held for examination while storage accrues → the correction happens after the fact, with broker fees, demurrage, and a delivery date that has already slipped. Nothing about that sequence is exotic. It is paperwork, and paperwork is cheaper to fix before departure than after arrival.
 
-For U.S. imports, the **Harmonized Tariff Schedule** is searchable through the [USITC HTS tool](https://hts.usitc.gov/), and import rules are administered by **U.S. Customs and Border Protection** ([cbp.gov](https://www.cbp.gov/)). The classification system itself is maintained by the [World Customs Organization](https://www.wcoomd.org/), which is the reference to cite when a supplier's proposed code and your broker's proposed code disagree.
+For U.S. imports, the **Harmonized Tariff Schedule** is searchable through the [USITC HTS tool](https://hts.usitc.gov/), and import rules are administered by **U.S. Customs and Border Protection** ([cbp.gov](https://www.cbp.gov/)). The classification system itself is maintained by the [World Customs Organisation](https://www.wcoomd.org/), which is the reference to cite when a supplier's proposed code and your broker's proposed code disagree.
 
 ## Documents: What Each Paper Establishes
 
@@ -127,11 +127,11 @@ Layers add in sequence: goods value, then freight (incense is bulky for its mass
 
 ## Destination Rules Lead the Shipment
 
-**Direct answer:** Destination requirements — duties, restricted materials, labeling, and origin marking — must be checked before the goods move, because none of them can be fixed in transit.
+**Direct answer:** Destination requirements — duties, restricted materials, labelling, and origin marking — must be checked before the goods move, because none of them can be fixed in transit.
 
 Start with the material list rather than the product name. A blend sold as "sandalwood incense" may contain a species that is controlled in one market and unrestricted in another, and the restriction attaches to the species, not to the trade name. Agarwood and certain sandalwoods are the usual examples, and the permit question belongs to the exporter's compliance file, not to the buyer's optimism.
 
-Labeling follows the same logic. Ingredient disclosure, country-of-origin marking, and any warning text are destination-specific, and a label designed for one market is frequently non-compliant in another. Retail-ready packaging raises the stakes, because a mislabeled retail unit cannot be relabeled at the warehouse without destroying the presentation that justified the packaging spend.
+Labelling follows the same logic. Ingredient disclosure, country-of-origin marking, and any warning text are destination-specific, and a label designed for one market is frequently non-compliant in another. Retail-ready packaging raises the stakes, because a mislabeled retail unit cannot be relabeled at the warehouse without destroying the presentation that justified the packaging spend.
 
 The broader compliance layer — CITES, documentation, and the restrictions that differ by market — is unpacked in [incense export considerations](/blog/incense-export-considerations/). Buyers who are still choosing a supplier will find the audit side in the [factory vetting guide](/blog/factory-vetting-guide/), which covers what to verify before a packaging specification is even meaningful.
 
@@ -195,7 +195,7 @@ Ship a sample carton through the same route the order will travel, and open it t
 - [Harmonized Tariff Schedule — USITC](https://hts.usitc.gov/) — searchable U.S. schedule for a heading and its rate.
 - [U.S. Customs and Border Protection](https://www.cbp.gov/) — the agency behind U.S. entry rules.
 - [Incoterms rules — ICC](https://iccwbo.org/business-solutions/incoterms-rules/) — definitive text on what each term transfers.
-- [World Customs Organization](https://www.wcoomd.org/) — custodian of the classification system national schedules derive from.
+- [World Customs Organisation](https://www.wcoomd.org/) — custodian of the classification system national schedules derive from.
 
 ## Related Resources
 

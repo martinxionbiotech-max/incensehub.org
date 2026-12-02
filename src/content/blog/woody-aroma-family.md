@@ -130,19 +130,19 @@ Beyond the three flagships, the rest of the group fills in around the edges:
 | Crisp filler | Cedar, thuja, pine-sap | Provide the dry, airy timber floor | Keen, balsamic, piney |
 | Crossover | Vetiver, patchouli, borneol, benzoin, orange-peel | Bridge woody to earthy, balsamic, or citrus | Rooty, minty, vanilla, aged-citrus |
 
-The value of the band view is that it corrects a common assumption: a botanical's *prominence* is not the same as its *function*. Vetiver is not a "lesser timber" because it is a root; it is a crossover that pulls the woody band toward earthy smoke, which is a job agarwood cannot do. The band explains the behavior; the name does not.
+The value of the band view is that it corrects a common assumption: a botanical's *prominence* is not the same as its *function*. Vetiver is not a "lesser timber" because it is a root; it is a crossover that pulls the woody band toward earthy smoke, which is a job agarwood cannot do. The band explains the behaviour; the name does not.
 
 ---
 
 ## How Timber Behaves on Heat
 
-**Direct answer:** Timber botanicals are built for slow release — the heavier ones smolder long and quiet, while the cleaner ones brighten quickly and fade — so heat level, not just botanical choice, decides what you actually smell.
+**Direct answer:** Timber botanicals are built for slow release — the heavier ones smoulder long and quiet, while the cleaner ones brighten quickly and fade — so heat level, not just botanical choice, decides what you actually smell.
 
 - **Low heat, long time.** Sandalwood and agarwood reward a mild, sustained warmth. Too much heat and the fine top accents burn off before you notice them, leaving only the coarse smoke.
 - **High heat, short burst.** Cedar and pine-sap give up their bright, crisp edge fast. They are better as quick room-clearers than as slow meditative smolders.
 - **The crossover rule.** Vetiver and patchouli sit in the middle — they can go either way depending on temperature, which is why they bridge so many mixtures.
 
-This is the practical payoff of the band model: a botanical's band predicts its heat behavior. Milky and rich bands want patience; the crisp band wants a brief, hotter flash. Match the heat to the band and the timber gives you its best side; mismatch them and even a good botanical smells flat.
+This is the practical payoff of the band model: a botanical's band predicts its heat behaviour. Milky and rich bands want patience; the crisp band wants a brief, hotter flash. Match the heat to the band and the timber gives you its best side; mismatch them and even a good botanical smells flat.
 
 *Editorial judgment, not a verified fact.*
 
@@ -221,7 +221,7 @@ Storage is simpler than most people fear: cool, dry, away from light and strong 
 
 ## Timber in Classical Culture
 
-**Direct answer:** Woods are not just a base in a formula — they are the moral and ritual center of classical incense, valued for a slow, composed burn that the brighter families were never asked to provide.
+**Direct answer:** Woods are not just a base in a formula — they are the moral and ritual centre of classical incense, valued for a slow, composed burn that the brighter families were never asked to provide.
 
 The old manuals treat sandalwood and agarwood as the two reference materials against which everything else is measured. The imagery is telling: a timber is not admired for a quick impression but for a long, even, unhurried release — the same quality a temple ritual or a scholar's study actually needs. A bright floral opens a moment; a timber carries a session. That division of labour, not any rule about price, is why the group earned its place at the centre.
 
@@ -249,7 +249,7 @@ The rule is simple: the more you paid for the material, the gentler the heat you
 
 **Direct answer:** Timber botanicals are foundations — long-lasting, mild, and grounding — so they anchor a mixture and let clearer top accents (florals, citrus, spices) sit on top without clashing, which is why timbers are the foundation of classical Chinese incense.
 
-The mixture logic follows from the aroma behavior:
+The mixture logic follows from the aroma behaviour:
 
 - A **sandalwood** or **cedar** foundation gives a smooth, long-lasting floor.
 - A **floral** or **citrus** top accent (see the [floral family](/blog/floral-aroma-family/)) lifts that floor.
@@ -281,7 +281,7 @@ For a collector who is learning to identify materials without a label, this afte
 
 ## A Substitution Matrix: When One Timber Stands In for Another
 
-**Direct answer:** Timber substitution is a real practice and a real risk — a cheaper botanical can stand in for a costlier one only when its band and heat behavior line up, and the matrix below maps which swaps hold their character and which collapse.
+**Direct answer:** Timber substitution is a real practice and a real risk — a cheaper botanical can stand in for a costlier one only when its band and heat behaviour line up, and the matrix below maps which swaps hold their character and which collapse.
 
 | Swapping from | Standing in with | Does it hold? | What you lose |
 |---|---|---|---|
@@ -299,7 +299,7 @@ The matrix is a judgment aid, not a recipe. Its message is that substitution wor
 
 **Direct answer:** The way you heat a timber — stick, cone, charcoal, or electric — is not a neutral choice, because each method lands on a different part of the three-band spectrum and can flatter one botanical while burying another.
 
-Consider two timbers that seem interchangeable on a spec sheet. A sandalwood stick and an agarwood stick both read as "woody," yet the flame pushes both toward their fast, hot end, where the crisp top volatiles dominate and the slow, honeyed tail never gets a chance to develop. Move the same two materials onto a low electric heater, and the relationship reverses: the milky and the tiered bands unfold fully, while a material that relies on a bright, keen top note goes quiet. The delivery method is a filter, and each filter favors a different band.
+Consider two timbers that seem interchangeable on a spec sheet. A sandalwood stick and an agarwood stick both read as "woody," yet the flame pushes both toward their fast, hot end, where the crisp top volatiles dominate and the slow, honeyed tail never gets a chance to develop. Move the same two materials onto a low electric heater, and the relationship reverses: the milky and the tiered bands unfold fully, while a material that relies on a bright, keen top note goes quiet. The delivery method is a filter, and each filter favours a different band.
 
 The practical rule that falls out: choose the heat source for the band you actually want to hear. A crisp cedar wants a brief, hotter flash; a deep agarwood wants patience. Buying the right timber but heating it the wrong way is the most common reason a good material reads as ordinary — and it is a failure of the setup, not of the wood.
 

@@ -48,7 +48,7 @@ Most materials in the Chinese incense cabinet are named for what they are: 檀�
 
 Three facts follow from that, and each one matters to a reader:
 
-1. **It was expensive because it traveled.** An imported resin in a market of domestic aromatics carries status, and status shapes how texts describe it.
+1. **It was expensive because it travelled.** An imported resin in a market of domestic aromatics carries status, and status shapes how texts describe it.
 2. **Its identity was recorded by traders as much as by botanists.** Loanwords, Sanskrit transcriptions, and place names sit alongside the physical description.
 3. **Its substitutes were available locally.** The native 枫香 produces a related resin from a related tree, which is exactly the situation that produces centuries of confusion.
 
@@ -81,7 +81,7 @@ Two further notes keep the table honest. First, "American storax" is a real comm
 
 The Song-dynasty *Xiangpu* (香譜) traces the name to 苏合国 and records a Sanskrit form, 咄鲁瑟剑 (*duruṣka*), glossed as storax. That double record — a place name and a foreign word — is the signature of an imported commodity. Compare 枫香, which is transparently Chinese: 枫 the maple-like tree, 香 aromatic. One name describes a plant; the other describes a supply route.
 
-This matters for identification because loanwords attract lookalikes. Once a name is detached from a plant, any sweet balsam from the right direction of travel can be sold under it. The classical literature fought that problem with physical description — density, color, ash, oiliness — rather than with etymology. That is a more modern instinct than it looks.
+This matters for identification because loanwords attract lookalikes. Once a name is detached from a plant, any sweet balsam from the right direction of travel can be sold under it. The classical literature fought that problem with physical description — density, colour, ash, oiliness — rather than with etymology. That is a more modern instinct than it looks.
 
 ---
 
@@ -101,7 +101,7 @@ The same pattern appears with frankincense and myrrh, which were associated with
 
 ## What the Balsam Is, Chemically
 
-**Direct answer:** Storax is a resinous balsam whose characteristic sweetness comes from cinnamyl esters, with a small vanillin fraction that readers often describe as vanilla. It is not a single compound, and its behavior in a blend follows from that mixture.
+**Direct answer:** Storax is a resinous balsam whose characteristic sweetness comes from cinnamyl esters, with a small vanillin fraction that readers often describe as vanilla. It is not a single compound, and its behaviour in a blend follows from that mixture.
 
 The main aromatic constituents reported for storax include cinnamyl cinnamate (sometimes called styracin), cinnamyl alcohol, cinnamaldehyde, ethyl cinnamate, and vanillin, alongside resin acids and triterpenoid material. The exact profile varies with the tree, the harvest, and the method used to clean the balsam, which is one reason two samples can smell related without smelling identical.
 
@@ -109,7 +109,7 @@ For a reader, the useful consequences are these:
 
 - **The cinnamon note is chemistry, not added spice.** Cinnamyl compounds produce the warm, spicy-sweet impression. A storax that smells strongly of cinnamon candy is not necessarily better; it may simply be a fraction richer in cinnamaldehyde.
 - **The vanilla note is a minor fraction doing a lot of work.** Vanillin is present at low levels, and it is part of why storax reads as "sweet" rather than "resinous" alone.
-- **The resin acids carry the fixative behavior.** They are heavy, slow to volatilize, and they hold lighter aromatic molecules in the blend. That is the physical basis of the "fixer" role described below.
+- **The resin acids carry the fixative behaviour.** They are heavy, slow to volatilize, and they hold lighter aromatic molecules in the blend. That is the physical basis of the "fixer" role described below.
 - **The balsam is not water-soluble in any useful sense.** It is a resinous material; cleaning and separation rely on heat, straining, and sometimes solvent extraction rather than on washing.
 
 **Mechanism:** resin-rich balsam → a mixture of volatile cinnamyl compounds and heavy resin acids → gentle heat releases the volatile fraction first → the sweetness blooms → the heavy fraction remains and continues to release slowly → the dry-down stays sweet instead of turning ashy.
@@ -153,14 +153,14 @@ Read together, these lines describe a material graded by resin content, not by o
 
 No standardized commercial ladder for storax is asserted here. The table below is an editorial reading aid built from the classical criteria and from ordinary resin handling; it is not a trade standard, and no supplier is claimed to use these labels.
 
-| Grade (editorial) | Appearance | Aroma at room temperature | Behavior on charcoal | Typical use |
+| Grade (editorial) | Appearance | Aroma at room temperature | Behaviour on charcoal | Typical use |
 |---|---|---|---|---|
 | Resin-rich balsam | Soft, opaque, grey-brown to amber; sticky when warmed | Sweet, balsamic, cinnamon; clearly scented cold | Melts, bubbles gently, white-grey ash | Blending as a softener and fixer |
 | Semi-hard balsam | Firmer, darker, less tacky | Sweet but quieter; needs warmth to open | Melts slowly, more smoke | Blending at higher proportion, or tincture |
 | Dry woody residue | Crumbly, fibrous, dull | Faint, woody, slightly sour | Chars rather than melts; grey ash | Not the aromatic grade |
-| Adulterated mass | Uniform, often too shiny; grit or foreign fiber | Sharp or flat; alcohol-like edge | Spits, blackens, leaves hard residue | Reject or investigate |
+| Adulterated mass | Uniform, often too shiny; grit or foreign fibre | Sharp or flat; alcohol-like edge | Spits, blackens, leaves hard residue | Reject or investigate |
 
-The bottom row deserves a note. Adulteration in resins usually takes one of three forms: adding a cheaper resin with a similar color, adding inert material to increase weight, or selling the spent residue with a little fresh balsam mixed back in. The first is the hardest to detect by eye and the easiest to detect by burn, because a foreign resin usually changes the ash and the smoke. The second shows up as grit or as a residue that does not melt. The third shows up as a material that smells acceptable in the jar and thin on the coal.
+The bottom row deserves a note. Adulteration in resins usually takes one of three forms: adding a cheaper resin with a similar colour, adding inert material to increase weight, or selling the spent residue with a little fresh balsam mixed back in. The first is the hardest to detect by eye and the easiest to detect by burn, because a foreign resin usually changes the ash and the smoke. The second shows up as grit or as a residue that does not melt. The third shows up as a material that smells acceptable in the jar and thin on the coal.
 
 **Mechanism:** spent residue → most volatile cinnamyl compounds already removed → what remains is heavy and resin-poor → on heat it chars instead of melting → acrid smoke and a grey, gritty ash → the blend smells burnt at the finish rather than sweet.
 
@@ -179,7 +179,7 @@ The sequence is a resin-tapping one, not a harvest:
 3. **Cleaning.** Heat and straining separate the fragrant balsam from the woody residue and foreign matter.
 4. **Grading.** The cleaned material is sorted by consistency and scent, and the residue is a separate stream.
 
-The classical line about boiling out the juice and selling the dregs describes steps three and four with unusual clarity. It also implies an economic fact that modern buyers should recognize: **the residue has always had a market.** It is not waste in the strict sense. It can be sold as a lower grade, blended into cheap products, or used where color and weight matter more than scent.
+The classical line about boiling out the juice and selling the dregs describes steps three and four with unusual clarity. It also implies an economic fact that modern buyers should recognize: **the residue has always had a market.** It is not waste in the strict sense. It can be sold as a lower grade, blended into cheap products, or used where colour and weight matter more than scent.
 
 For a reader, the practical question is not "was this tapped?" but "what happened between tapping and packing?" A balsam that was cleaned carefully and packed without heat damage smells different from one that was boiled hard to maximize yield. Heat drives off the lightest fraction, and the lightest fraction is where the cinnamon sparkle lives.
 
@@ -191,7 +191,7 @@ The wider handling of resins in incense is covered in [incense powder and resin]
 
 **Direct answer:** Good storax is a soft-to-firm balsam with a visible resin sheen, a sweet scent at room temperature, and a clean melt on charcoal. The tests are simple, and they are more informative than a certificate for a material at this scale.
 
-**Look.** Fresh, resin-rich storax is opaque and grey-brown to amber. It may look dull rather than glossy; extreme shine is more often a sign of added gum or of surface treatment than of quality. Look for uniform color and the absence of fibrous streaks.
+**Look.** Fresh, resin-rich storax is opaque and grey-brown to amber. It may look dull rather than glossy; extreme shine is more often a sign of added gum or of surface treatment than of quality. Look for uniform colour and the absence of fibrous streaks.
 
 **Feel.** Warm a small piece between the fingers. It should soften and become tacky. A material that stays hard and crumbly at body temperature is either old, resin-poor, or not storax. A material that turns liquid immediately is likely cut with a softer resin or an oil.
 
@@ -207,7 +207,7 @@ The wider handling of resins in incense is covered in [incense powder and resin]
 
 **Direct answer:** In the classical blending vocabulary of 君臣佐使 (chief–minister–assistant–guide), storax rarely takes the chief role. It works as an assistant that softens the chief material and as a guide that holds the composition together.
 
-The 君臣佐使 framework is a way of describing hierarchy in a formula: a chief material sets the character, ministers support it, assistants moderate or extend it, and guides carry the blend. It is a traditional organizing idea, not a laboratory model, and it is most useful as a set of questions rather than a set of rules.
+The 君臣佐使 framework is a way of describing hierarchy in a formula: a chief material sets the character, ministers support it, assistants moderate or extend it, and guides carry the blend. It is a traditional organising idea, not a laboratory model, and it is most useful as a set of questions rather than a set of rules.
 
 Read through that frame, storax has two jobs:
 
@@ -305,7 +305,7 @@ No claim is made that storax smoke is safe to inhale, and no claim is made that 
 
 ### Balsam, absolute, oil: three different products
 
-| Form | What it is | Behavior in a blend | What to ask |
+| Form | What it is | Behaviour in a blend | What to ask |
 |---|---|---|---|
 | Balsam / resin | The cleaned exudate | Melts, softens, fixes; carries the full scent | Resin content; cleaning method |
 | Absolute | Solvent-extracted concentrate | Stronger, darker, more soluble; different dose | Solvent used; yield ratio |

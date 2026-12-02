@@ -114,7 +114,7 @@ Three removal routes run on different clocks, which is why "the smoke is gone" i
 | Ultrafine fraction | Under 0.1 µm | Suspends longest; can cross into the bloodstream |
 | Volatile gases (VOCs) | Molecular | Stays in the air until ventilated or absorbed |
 
-That table explains a mismatch that confuses people: the visible plume clears while the fine fraction is still floating. What you see leaving is the coarse part; the invisible remainder lingers and matters most for a long indoor exposure. The claim is about behavior, not harm — and it is why a window opened after the stick goes out does real work the eye cannot track.
+That table explains a mismatch that confuses people: the visible plume clears while the fine fraction is still floating. What you see leaving is the coarse part; the invisible remainder lingers and matters most for a long indoor exposure. The claim is about behaviour, not harm — and it is why a window opened after the stick goes out does real work the eye cannot track.
 
 The smell and the smoke also part ways. Aromatic molecules are gases: they spread by diffusion and stay aloft, so the nose reads scent long after the burn ends. Smoke particles are solids suspended in air: they settle, deposit, or leave on a draft, and the eye reads haze only while they are dense. The particles may clear while the fragrance hangs in the air, and a strong draft may carry the haze away while scent stays in the fabric. That split is why airing out is not the same as deodorizing — a window moves both, but slowly for molecules already soaked into soft surfaces.
 
@@ -124,7 +124,7 @@ The smell and the smoke also part ways. Aromatic molecules are gases: they sprea
 
 Follow the chain: warm air rises over a heat source → cooler air sinks elsewhere → the room forms a slow loop, up near the heat and down near the cool wall → smoke released at the burn spot gets caught in that loop → particles travel instead of staying put. Set a stick near a radiator, a sunny window, or a ceiling fan on low and the smoke reaches the far corners; set it in a still, low corner and it stays local.
 
-The other half is deposition. Warm smoke rises, the plume cools as it climbs, and some particles drift sideways into the nearest vertical surface and adhere. Repeated burns build a thin brown film, heaviest directly above the burner and lighter with distance — the signature of smoke, not dust or mold. Wiping it is aftercare; placing the burner where the plume has a clear path to open air is prevention.
+The other half is deposition. Warm smoke rises, the plume cools as it climbs, and some particles drift sideways into the nearest vertical surface and adhere. Repeated burns build a thin brown film, heaviest directly above the burner and lighter with distance — the signature of smoke, not dust or mould. Wiping it is aftercare; placing the burner where the plume has a clear path to open air is prevention.
 
 A cross-draft adds a third pattern. Air entering one window and leaving another follows the easiest path between them, while the air off that path barely moves → particles released away from the draft line linger → the room ends up clear near the windows and hazy in the far alcove. The fix is routing, not more incense: a second opening, a door ajar, or a low fan pushing air through the stagnant zone. "I opened a window" sometimes fails because the window helps the air that passes it, not the air that never reaches it.
 
@@ -132,7 +132,7 @@ A cross-draft adds a third pattern. Air entering one window and leaving another 
 
 **Direct answer:** A window opened after the fact clears the room faster, but it does not undo the exposure that already happened; ventilation during a burn is prevention, and ventilation afterward is damage control.
 
-My position, stated plainly: if the goal is the lowest total exposure, the window has to be open while the stick is smoldering, not ten minutes after it is out. A room that accumulated a dense cloud for an hour and was then aired for five minutes still delivered an hour of concentrated air to whoever was breathing it. For a daily user, treat "air it out afterward" as the minimum and "keep a draft moving during" as the habit that changes the outcome. The misconception to correct is that a fast clear-out erases what came before — it only shortens the tail. *The author's view, not a verified fact.*
+My position, stated plainly: if the goal is the lowest total exposure, the window has to be open while the stick is smouldering, not ten minutes after it is out. A room that accumulated a dense cloud for an hour and was then aired for five minutes still delivered an hour of concentrated air to whoever was breathing it. For a daily user, treat "air it out afterward" as the minimum and "keep a draft moving during" as the habit that changes the outcome. The misconception to correct is that a fast clear-out erases what came before — it only shortens the tail. *The author's view, not a verified fact.*
 
 ## Evidence status
 
@@ -158,7 +158,7 @@ No, if the measure is smoke. A stick of wood powder, resin, and plant binder sti
 Ventilate first: a cracked window or cross-draft is the single most effective step, and a short airing after the burn clears what lingers. Then moderate — one or two sticks rather than a continuous stream. Choose lower-smoke methods where possible, such as an electric heater for resin or a thin coreless stick. A HEPA purifier run afterward removes residual PM2.5. Together these do more than any single product claim.
 
 ### Q: Is incense smoke a problem for someone with asthma?
-A diagnosis such as asthma, COPD, or a pollen allergy usually means a lower threshold for airborne irritants, not a different reaction to incense in particular. The practical response is the same as for anyone else, applied harder: keep a draft moving, burn briefly, and prefer formats that do not smolder — electric heat for resin, for instance. None of this substitutes for medical advice; a clinician's guidance about irritants should outrank a general page like this one.
+A diagnosis such as asthma, COPD, or a pollen allergy usually means a lower threshold for airborne irritants, not a different reaction to incense in particular. The practical response is the same as for anyone else, applied harder: keep a draft moving, burn briefly, and prefer formats that do not smoulder — electric heat for resin, for instance. None of this substitutes for medical advice; a clinician's guidance about irritants should outrank a general page like this one.
 
 ### Q: Why do particles stay after the smoke is gone?
 Because visible smoke is only the larger part of the emission. PM2.5 is too small to see individually and light enough to stay suspended in still air long after the plume clears. Those particles settle slowly and mostly leave by riding moving air out. The ember stops adding particles when it goes out, but only air movement removes the ones already floating, which is why the airing step matters.

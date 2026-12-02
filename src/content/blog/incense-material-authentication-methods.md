@@ -236,4 +236,4 @@ That refusal is itself information. A supplier who will not let you cut a chip i
 - CITES. [Appendices I, II and III](https://cites.org/eng/app/appendices.php). Accessed November 2026.
 - Kew Plants of the World Online. [*Aquilaria*](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30003372-2). Accessed November 2026.
 - Chinese Pharmacopoeia Commission. *Pharmacopoeia of the People's Republic of China*, 2020 edition. Beijing: China Medical Science Press.
-- International Organization for Standardization. ISO 3518, *Oil of sandalwood (Santalum album L.)*. Geneva: ISO.
+- International Organisation for Standardization. ISO 3518, *Oil of sandalwood (Santalum album L.)*. Geneva: ISO.

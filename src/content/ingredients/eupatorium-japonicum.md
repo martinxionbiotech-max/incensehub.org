@@ -79,7 +79,7 @@ The description is more specific than it first appears. A square stem is a famil
 
 Asteraceae stems are generally round or ridged, not square, and the *Eupatorium* herbs are upright meadow and woodland-edge plants rather than waterside ones. So the classical description and the modern *E. japonicum* diverge on exactly the traits a field botanist would use first. This is not a matter of interpretation at the margins. The text is describing a different plant.
 
-The entry also carries its own warning. The *Bencao Gangmu* notes that 泽兰 and 兰草 were treated as one thing in two kinds — 其與蘭草為一物二種 — which is an explicit classical acknowledgment that the naming was already unsettled when the entry was compiled. The confusion is not a modern projection onto an innocent text. The text says so itself.
+The entry also carries its own warning. The *Bencao Gangmu* notes that 泽兰 and 兰草 were treated as one thing in two kinds — 其與蘭草為一物二種 — which is an explicit classical acknowledgement that the naming was already unsettled when the entry was compiled. The confusion is not a modern projection onto an innocent text. The text says so itself.
 
 What follows from this is an editorial position. A classical description is evidence about how a plant was understood, not a certificate of identity. It can tell a reader which traits mattered to the author, which habitat the author had in mind, and which neighbouring names were already in play. It cannot tell a buyer which species is in the sack. Those are different kinds of question, and mixing them is how a naming problem becomes a purchasing problem.
 
@@ -340,7 +340,7 @@ Swapping one for the other in an existing blend is a formula change, not a purch
 - [eupatorium (佩兰)](/ingredients/eupatorium/) — the same-genus species that this page keeps separate; read the two side by side before specifying either.
 - [agastache-rugosa (藿香)](/ingredients/agastache-rugosa/) — another fresh, herbaceous aromatic that occupies a similar supporting role in blends.
 - [mugwort (艾草)](/ingredients/mugwort/) — a green herb with its own long record of use, useful as a comparison for how leafy material behaves when burned.
-- [scent guide](/blog/scent-guide/) — the site's overview of how aroma families are organized, which is where a green herbal note like this one fits.
+- [scent guide](/blog/scent-guide/) — the site's overview of how aroma families are organised, which is where a green herbal note like this one fits.
 - [incense ingredients glossary](/blog/incense-ingredients-glossary/) — definitions for the material terms used on this page.
 - [incense substitution cross-reference](/blog/incense-substitution-cross-reference/) — a wider view of when one aromatic can stand in for another and when it cannot.
 

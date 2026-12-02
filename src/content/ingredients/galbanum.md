@@ -108,7 +108,7 @@ This also explains why so many "green" incense accords smell generic. A blend bu
 | Frankincense | *Boswellia* species | Burseraceae | Citrus-resinous, balsamic, clean | Incense base and fixative | Both sold as pale resin tears |
 | Myrrh | *Commiphora* species | Burseraceae | Bitter, balsamic, slightly medicinal | Base and modifier | Similar tear form and resin vocabulary |
 
-The table carries one lesson that applies across the whole ingredient catalog: botanical relationship predicts chemistry only loosely. Galbanum and asafoetida are close relatives, yet their smells diverge sharply because their defensive chemistry diverges. Galbanum and frankincense are in different families, yet both are balsamic resins sold as tears, so a buyer sorting by appearance can confuse them.
+The table carries one lesson that applies across the whole ingredient catalogue: botanical relationship predicts chemistry only loosely. Galbanum and asafoetida are close relatives, yet their smells diverge sharply because their defensive chemistry diverges. Galbanum and frankincense are in different families, yet both are balsamic resins sold as tears, so a buyer sorting by appearance can confuse them.
 
 For a collector, the practical test is not visual. It is olfactory and documentary: smell the fresh broken surface, then ask for the species name on the paperwork. A tear that smells sulfurous is not galbanum, whatever the label says. A tear that smells clean and citrus-like is probably frankincense, not a "white" galbanum.
 
@@ -130,7 +130,7 @@ Absence in a compilation is a specific kind of evidence. It tells you what the c
 
 That distinction matters because the incense trade loves a fabricated pedigree. A seller who claims "classical Chinese formula" for a galbanum blend is making a claim that the surviving canon does not support. The material's documented heritage is Western and Middle-Eastern: it appears in Dioscorides and Pliny, and it runs through Mediterranean and Middle-Eastern incense and perfumery rather than through the Chinese 香谱 tradition.
 
-The honest formulation is narrow and useful: galbanum is a translated Western material in Chinese-language sources, with no verified 香乘 entry. That is enough for a formulator, who cares about the smell and the behavior, and enough for a collector, who cares about provenance. It is not enough for anyone who wants a Chinese classical pedigree, because there isn't one to cite.
+The honest formulation is narrow and useful: galbanum is a translated Western material in Chinese-language sources, with no verified 香乘 entry. That is enough for a formulator, who cares about the smell and the behaviour, and enough for a collector, who cares about provenance. It is not enough for anyone who wants a Chinese classical pedigree, because there isn't one to cite.
 
 What this does not mean is that a Chinese maker cannot use galbanum today. It means the material should be described by what it is — *Ferula gummosa*, Western/Middle-Eastern origin — rather than dressed in a canon it never belonged to. Provenance language should be as precise as species language.
 
@@ -160,7 +160,7 @@ Texture deserves its own note. A tear that is soft at room temperature has proba
 
 Dry cleaning is the safer default: pick out visible bark, sieve off dust, and keep the fines separate. The fines are not worthless — they contain resin — but they burn differently from whole tears, release their volatiles faster, and can clog a sieve or a mill. A maker who blends whole tears and fines as if they were the same material will get inconsistent batches.
 
-Water is a mixed tool. A quick rinse removes surface dirt, and the gum fraction makes the material slightly tolerant of brief contact, but a long soak leaches aroma and leaves the tear holding moisture. Damp resin is a bad candidate for storage: moisture plus warmth invites mold on the gum fraction, and the smell turns sour rather than green.
+Water is a mixed tool. A quick rinse removes surface dirt, and the gum fraction makes the material slightly tolerant of brief contact, but a long soak leaches aroma and leaves the tear holding moisture. Damp resin is a bad candidate for storage: moisture plus warmth invites mould on the gum fraction, and the smell turns sour rather than green.
 
 The practical rule is to clean what you will use within a reasonable period and store the rest whole. Every extra handling step costs a little top note. A clean sack of intact tears is a better long-term asset than a bin of washed fragments.
 
@@ -172,7 +172,7 @@ The sequence I would use, in order:
 
 1. **Look at the sack, not the display bowl.** A bowl is a curated sample; the sack is the lot. Check for dust, bark, and the ratio of whole tears to chips. A lot that is mostly chips has been handled hard or stored badly.
 2. **Break a tear and smell the fresh face within seconds.** The broken interior is where the volatile fraction is best protected. A green, sharp lift is a good sign; a flat balsamic smell suggests age or heat exposure.
-3. **Warm a fragment gently, without burning it.** A piece rested on a warm surface will release its top notes before combustion begins. This is the closest you can get to the material's behavior in a blend without confounding the smell with smoke.
+3. **Warm a fragment gently, without burning it.** A piece rested on a warm surface will release its top notes before combustion begins. This is the closest you can get to the material's behaviour in a blend without confounding the smell with smoke.
 4. **Burn a small piece and smell from a distance.** This is the real application, and it is also the least diagnostic step, because charcoal, combustion, and the room all contribute. Use it to check for off-notes, not to judge finesse.
 5. **Ask for the species and the collection region in writing.** The first four steps test the material in front of you; this one tests the supply chain behind it. A seller who answers precisely is easier to hold to a specification later.
 
@@ -184,7 +184,7 @@ Burning is the step most often done badly. A large piece on a hot coal produces 
 
 **Direct answer:** Galbanum travels as tears, essential oil, or extract. Tears are the most stable form, oil the most fragile, and extract sits between them; all three lose the green top before they lose the balsamic base.
 
-The three forms are not interchangeable in a formula. Tears bring the whole resin — gum, waxes, and aromatic fraction — and burn with the characteristics of a solid. Oil is a concentrate of the volatile fraction, convenient for dosing but exposed to oxidation from the moment the bottle is opened. An extract may be a resinoid or a solvent preparation, and its behavior depends on the solvent and the carrier.
+The three forms are not interchangeable in a formula. Tears bring the whole resin — gum, waxes, and aromatic fraction — and burn with the characteristics of a solid. Oil is a concentrate of the volatile fraction, convenient for dosing but exposed to oxidation from the moment the bottle is opened. An extract may be a resinoid or a solvent preparation, and its behaviour depends on the solvent and the carrier.
 
 For tears, the storage logic is to slow two processes: evaporation and oxidation. A sealed container, a cool and dark shelf, and infrequent opening all help. For oil, the same logic applies more urgently: a half-full bottle holds air, and every opening exchanges the headspace. Decanting into a smaller bottle is a small ritual that pays for itself.
 

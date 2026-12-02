@@ -242,7 +242,7 @@ Storage is simple and often neglected. Keep the container tightly closed, out of
 
 ## Summary
 
-Copaiba (古巴香脂) is a pourable exudate from *Copaifera* trunks, a legume genus of the American tropics. Its smell is quiet wood and soft resin, with a creaminess that stays in the background; in present-day blends it works as a floor rather than a headline. The "Cuba" in the Chinese name is a commercial artifact, not a harvest site, and the material has no old Chinese incense pedigree. Buyers should settle genus, form, freshness, and paperwork before discussing anything else.
+Copaiba (古巴香脂) is a pourable exudate from *Copaifera* trunks, a legume genus of the American tropics. Its smell is quiet wood and soft resin, with a creaminess that stays in the background; in present-day blends it works as a floor rather than a headline. The "Cuba" in the Chinese name is a commercial artefact, not a harvest site, and the material has no old Chinese incense pedigree. Buyers should settle genus, form, freshness, and paperwork before discussing anything else.
 
 ## Sources
 

@@ -195,7 +195,7 @@ It can be inexpensive without being deceptive, if the aromatic layer is modest. 
 - Botanical nomenclature conventions, checked against [Platycladus orientalis in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200005428) — a reference page useful for reading plant names correctly rather than a source about incense.
 - Indoor combustion and ventilation background: [EPA indoor air quality](https://www.epa.gov/indoor-air-quality-iaq).
 - Producer-side documentation from Japanese incense houses and raw-material traders, where bark powder of *Machilus thunbergii* is described as glue and fuel in one, with grades sold separately.
-- Consumer-labeling literature, which consistently finds no binding definition of "natural" for incense across major markets.
+- Consumer-labelling literature, which consistently finds no binding definition of "natural" for incense across major markets.
 
 ---
 

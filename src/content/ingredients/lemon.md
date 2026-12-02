@@ -37,7 +37,7 @@ The fragrance lives in the outer rind, the flavedo. Look closely and you can see
 
 This anatomy decides the whole processing story. To get lemon oil you do not crush the fruit; you rupture the glands in the outer skin and collect what comes out, keeping it away from the juice, which would sour the oil, and away from the pith, which would make it bitter.
 
-The plant itself is a human artifact. *Citrus × limon* is not a wild species with a native range; it is a cultivated hybrid, usually described as a cross between the citron (*Citrus medica*) and the bitter orange (*Citrus × aurantium*). Genomic work has added detail to that account, but the essential point stands: the lemon is a crop that exists because people bred it, and it has been carried around the Mediterranean and beyond by trade rather than by any natural dispersal.
+The plant itself is a human artefact. *Citrus × limon* is not a wild species with a native range; it is a cultivated hybrid, usually described as a cross between the citron (*Citrus medica*) and the bitter orange (*Citrus × aurantium*). Genomic work has added detail to that account, but the essential point stands: the lemon is a crop that exists because people bred it, and it has been carried around the Mediterranean and beyond by trade rather than by any natural dispersal.
 
 ## A name that arrived late
 

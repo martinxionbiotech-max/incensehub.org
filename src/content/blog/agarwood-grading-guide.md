@@ -83,7 +83,7 @@ The word's origin is unresolved. Sanskrit-derived theories include *kāla* ("bla
 
 The common sequence runs 白奇楠, 绿奇楠 (莺歌绿), 紫奇楠 (兰花结), 黄奇楠 (金丝结), 黑奇楠 (铁结). Each name bundles a colour impression with a scent description and, in some accounts, a distinct grade.
 
-The argument is whether the middle colours are separate grades or stages of the same material. Some sources treat 紫棋 and 黄棋 as aging stages of 绿棋; others list them as distinct categories. The disagreement is not trivial, because a "purple" label can carry a price premium that a "green" label does not.
+The argument is whether the middle colours are separate grades or stages of the same material. Some sources treat 紫棋 and 黄棋 as ageing stages of 绿棋; others list them as distinct categories. The disagreement is not trivial, because a "purple" label can carry a price premium that a "green" label does not.
 
 A defensible buying position is to treat the colour names as **descriptive vocabulary** rather than a certified scale. Ask what the seller means by the word, then inspect the piece. If the answer is a colour chart with no material evidence, the word is decorative.
 
@@ -218,7 +218,7 @@ No. Sinking indicates high resin load. It does not prove natural resin, mature a
 It is a different condition. 沉水 describes resin load; 奇楠 describes a transformed, oil-wrapping-wood state. Some 奇楠 is half-sinking rather than sinking.
 
 **How settled is the five-colour scheme?**
-It is traditional, widely repeated, and not fully settled. The middle colours are treated by some sources as distinct grades and by others as aging stages. Use the names descriptively.
+It is traditional, widely repeated, and not fully settled. The middle colours are treated by some sources as distinct grades and by others as ageing stages. Use the names descriptively.
 
 **Does cultivated wood ever become 奇楠?**
 The category is associated with wild, aged material, and plantation 奇楠 is disputed. Treat any cultivated "奇楠" claim as a claim requiring unusually strong evidence.

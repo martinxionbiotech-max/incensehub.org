@@ -155,7 +155,7 @@ Follow the economics and the fraud becomes predictable. A low-yielding herb → 
 
 Lemongrass is the usual extender because its citral content is high and its cost is low. Citronella brings citronellal and a soapy edge. Lemon oil brings limonene, which lemon balm lacks, and a trained nose can pick that up as an unnatural brightness at the top.
 
-The defenses are unglamorous. A composition report from a laboratory is the only reliable check on identity, and it should show the expected citral ratio along with the minor components that a blend would not bother to reproduce. A price that sits far below the market band for genuine oil is information in itself. And a supplier who can name the origin, the harvest and the distillation run is more likely to be selling a single material than a compound.
+The defences are unglamorous. A composition report from a laboratory is the only reliable check on identity, and it should show the expected citral ratio along with the minor components that a blend would not bother to reproduce. A price that sits far below the market band for genuine oil is information in itself. And a supplier who can name the origin, the harvest and the distillation run is more likely to be selling a single material than a compound.
 
 There is a boundary to state. Adulteration is not the same as reconstitution, and a deliberately composed "lemon balm type" fragrance is a legitimate product when it is sold as one. The problem is the label that says *Melissa officinalis* on a drum that does not contain it.
 

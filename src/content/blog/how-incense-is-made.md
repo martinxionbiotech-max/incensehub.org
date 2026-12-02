@@ -51,7 +51,7 @@ Whether the output is loose powder, a thin rod (线香), a spiral (盘香), a py
 
 The aromatic load gets all the marketing attention. The structural fuel is where grade is actually decided, and it is the slot a label is least likely to describe. Wood flour is wood: it adds fuel to the front instead of interrupting it, which is the point made at length in [makko and wood-flour binders](/blog/makko-natural-binders/). What can sensibly enter a mix is catalogued in the [material glossary](/blog/incense-ingredients-glossary/).
 
-Species is the question buyers ask first and it is rarely the decisive one. The decisive one is whether aroma travels inside the body as milled plant matter or arrives as a compound painted onto a blank. Everything downstream — burn behavior, how the scent develops, what the label can honestly claim — forks at that point. That fork is the entire argument of [the natural question](/blog/what-makes-incense-natural/).
+Species is the question buyers ask first and it is rarely the decisive one. The decisive one is whether aroma travels inside the body as milled plant matter or arrives as a compound painted onto a blank. Everything downstream — burn behaviour, how the scent develops, what the label can honestly claim — forks at that point. That fork is the entire argument of [the natural question](/blog/what-makes-incense-natural/).
 
 ## Why the Binding Agent Counts as Fuel
 
@@ -69,10 +69,10 @@ This is the cleanest available test of whether a manufacturer understands the cr
 |---|---|---|---|
 | Makko-type wood meal | even smoulder, soft woody background | hand-formed traditional work | money spent on a material that performs |
 | Charcoal | hot and steady, nearly scentless | coated sticks, some Japanese lines | aroma has to arrive from somewhere else |
-| Bamboo sweepings | light body, the occasional spit | budget coated goods | filler chosen for price rather than behavior |
+| Bamboo sweepings | light body, the occasional spit | budget coated goods | filler chosen for price rather than behaviour |
 | Synthetic glue | ragged draw, a sharp note at the ember | the cheapest extruded imports | the chain stopped before its last step |
 
-Read the table as a diagnostic, not a ranking of virtue. For a dipped stick, charcoal is a sound engineering decision. The trouble starts when a charcoal core is sold as if it were the aromatic material itself. Before anything else, ask which of the two fills the binding slot, because that answer constrains more of the finished behavior than any note pyramid.
+Read the table as a diagnostic, not a ranking of virtue. For a dipped stick, charcoal is a sound engineering decision. The trouble starts when a charcoal core is sold as if it were the aromatic material itself. Before anything else, ask which of the two fills the binding slot, because that answer constrains more of the finished behaviour than any note pyramid.
 
 *Author's grading judgment; no published standard is claimed.*
 
@@ -88,7 +88,7 @@ Fineness itself trades one property against another. A finer particulate packs m
 
 **Direct answer:** Formulation is ranking and dosing: who leads, who supports, who colours, who merely enables — written in Chinese practice as 君臣佐使, chief, minister, assistant, guide.
 
-The scheme is not decoration. It answers a practical question every formulator faces: when several aromatics compete for the same burn, which one is allowed to dominate, which one supports, which one colors, and which one merely enables? The roles:
+The scheme is not decoration. It answers a practical question every formulator faces: when several aromatics compete for the same burn, which one is allowed to dominate, which one supports, which one colours, and which one merely enables? The roles:
 
 - **Chief (君)** — the structural aromatic, usually a wood, chosen because wood carries heat and scent through a long burn without collapsing. Agarwood and sandalwood occupy this seat most often.
 - **Minister (臣)** — a supporting aromatic at a fraction of the chief's weight, there to round an edge or reinforce a facet the chief already has.
@@ -253,7 +253,7 @@ So the ingredient panel and the quality question are not the same question, and 
 
 **Direct answer:** Cost pools in the aromatic load and in the time spent drying and resting, so a cheap stick is usually cheap in one of those two places rather than in every place equally.
 
-Think of a stick's cost as three buckets: material, labor, and calendar time. Bottled fragrance is cheap per unit of scent and needs no cure. Botanical powder is expensive and does need one. That is the whole economics of the category in two sentences, and it explains most of the price spread on a shelf without requiring any assumption about honesty.
+Think of a stick's cost as three buckets: material, labour, and calendar time. Bottled fragrance is cheap per unit of scent and needs no cure. Botanical powder is expensive and does need one. That is the whole economics of the category in two sentences, and it explains most of the price spread on a shelf without requiring any assumption about honesty.
 
 Price is therefore informative but not decisive. An expensive stick can be expensive because it uses a costly wood, or because it is sold in small volumes with heavy packaging. A cheap stick can be cheap because it is machine-formed with oil, or because a workshop is efficient and buys material well. The distinction matters for a buyer deciding what to trust: if the price is being justified by material, ask which material and in what role; if it is being justified by craft, ask how long the batch rested.
 

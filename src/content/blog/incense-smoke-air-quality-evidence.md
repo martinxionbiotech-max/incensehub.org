@@ -113,7 +113,7 @@ The ladder is not a quality ranking. A charcoal session is a deliberate choice w
 | Open window or cross-draft | Yes | Yes | Replaces contaminated air with outdoor air |
 | Exhaust fan near the burner | Yes | Yes | Removes the mix before it spreads |
 | Electric heater instead of a flame | Prevents | Prevents | Keeps material below ignition, so pollutants never form |
-| HEPA purifier | Yes | Only with a carbon stage | Traps solids on fiber; gases pass through |
+| HEPA purifier | Yes | Only with a carbon stage | Traps solids on fibre; gases pass through |
 | Thinner, coreless sticks | Reduces | Reduces | Less mass burning per minute |
 | Shorter, less frequent sessions | Reduces total | Reduces total | Lowers the accumulated dose |
 

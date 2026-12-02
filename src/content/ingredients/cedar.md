@@ -112,7 +112,7 @@ Inside the genus the oil is cohesive: all four produce sesquiterpene-rich heartw
 
 The pattern is consistent: names cluster by use. A wood that smells resinous, resists insects, or takes a pencil point gets called cedar, whatever its family. That is why the label cannot be trusted to answer a botanical question, and why a binomial is the only durable identifier.
 
-## How the word traveled
+## How the word travelled
 
 **Direct answer:** "Cedar" reached English through Latin and Greek names for fragrant conifers of the Levant. As trade and settlement moved, the word attached itself to American trees with similar wood, and the habit outlived the botany.
 
@@ -146,7 +146,7 @@ True cedar leans warm. The resin note is rounder, with a balsamic depth that per
 
 Heat separates the fractions. The sweet, resinous part is volatile enough to leave early; the harsh, ashy part stays. A chip on a warm plate gives the first; a chip over a flame gives the second. Two people can describe the same bag in opposite terms and both be right, because they heated it differently.
 
-The chemistry explains the behavior. Cedarwood oil is rich in sesquiterpenes, the heavier terpene family, and heavy molecules leave slowly. The chain runs: high molecular weight → low vapor pressure → slow release → a long tail in the blend. Cedar feels light in the nose and behaves like a base note, a combination that confuses anyone who equates "light" with "top."
+The chemistry explains the behaviour. Cedarwood oil is rich in sesquiterpenes, the heavier terpene family, and heavy molecules leave slowly. The chain runs: high molecular weight → low vapor pressure → slow release → a long tail in the blend. Cedar feels light in the nose and behaves like a base note, a combination that confuses anyone who equates "light" with "top."
 
 A useful test is to smell the material three times: the fresh cut, the warmed chip, and the smoke. The cut shows the species; the warm chip shows the heartwood; the smoke shows the burner's skill. They are three readings of one material, and only the first two belong in a buying decision.
 
@@ -180,7 +180,7 @@ Surface matters as much as content. A shaving exposes more surface per gram than
 
 Grinding adds a second chain: friction heats the wood → volatile terpenes escape during milling → the powder loses some of its top-note sweetness → a maker compensates with oil → the finished stick burns differently from one made with fresh-milled powder. None of that is visible on a spec sheet. It is the kind of loss that shows up only in the finished product.
 
-Color is a weak proxy. Species differ, seasoning darkens wood, and surface oxidation changes appearance. Use color as a hint, density as a second hint, and smell as the deciding test.
+Colour is a weak proxy. Species differ, seasoning darkens wood, and surface oxidation changes appearance. Use colour as a hint, density as a second hint, and smell as the deciding test.
 
 ## Three routes from wood to incense
 
@@ -229,9 +229,9 @@ Two related pages go further: [powder and resin handling](/blog/incense-powder-r
 
 A stick is a small engineered object. Powder provides the solid, a binder holds it together, water makes it workable, and drying sets the shape. Cedar powder performs well in that system because it is dense, does not melt or gum, and burns steadily.
 
-The sequence matters more than the recipe. Sift the powder to remove coarse fiber, blend the dry ingredients until the color is even, add water in small increments, knead until the paste holds a shape, form the sticks, and dry them slowly. Skipping the sift shows up as a lumpy surface and an uneven burn. Skipping the knead shows up as cracks at the bend.
+The sequence matters more than the recipe. Sift the powder to remove coarse fibre, blend the dry ingredients until the colour is even, add water in small increments, knead until the paste holds a shape, form the sticks, and dry them slowly. Skipping the sift shows up as a lumpy surface and an uneven burn. Skipping the knead shows up as cracks at the bend.
 
-Drying is where most failures happen: a wet stick dries from the surface inward → a skin forms before the core has lost its water → the skin shrinks while the core does not → the difference pulls the stick apart → cracks, warping, or a hollow center. Slow, even drying with airflow rather than heat is the fix. A fast oven makes the problem worse.
+Drying is where most failures happen: a wet stick dries from the surface inward → a skin forms before the core has lost its water → the skin shrinks while the core does not → the difference pulls the stick apart → cracks, warping, or a hollow centre. Slow, even drying with airflow rather than heat is the fix. A fast oven makes the problem worse.
 
 Format changes the same formula. A cone packs more mass into a small volume and burns hotter at the tip; a stick burns along a line and releases aroma more evenly; loose powder on a plate gives the most control and the least consistency. Cedar's dry note tolerates all three, but the amount that reads as "cedar" rather than "scorched wood" shifts with each.
 
@@ -276,8 +276,8 @@ Agarwood buyers argue about density, resin content, and origin because the marke
 | Dimension | What to check | What it predicts | What it does not tell you |
 |---|---|---|---|
 | Genus and species | Latin binomial in writing | Aroma family, price band, conservation standing | Whether the batch is good |
-| Share of heartwood | Color, density, smell of a fresh cut | Aromatic strength per gram | Species correctness |
-| Seasoning | Feel, smell, behavior when cut | Burn quality and mold risk | Age in years |
+| Share of heartwood | Colour, density, smell of a fresh cut | Aromatic strength per gram | Species correctness |
+| Seasoning | Feel, smell, behaviour when cut | Burn quality and mould risk | Age in years |
 | Cleanliness | Bark, rot, grit, dust | Off-notes and residue | Aroma strength |
 | Uniformity of grind | Sieve spread and dust fraction | Even burn and packing | Oil content |
 | Distillation batch | Species, part, date, method | Oil profile and freshness | Purity, a separate question |
@@ -288,7 +288,7 @@ The share of heartwood is the closest thing to a real measure, and it is best ju
 
 Cleanliness is underrated. Bark adds a harsh, smoky note; rot smells of damp cellar and will not improve with age; grit wears grinding equipment and leaves a gritty residue in powder. None of these defects is visible in a photograph.
 
-Uniformity matters most for powder buyers. A narrow sieve spread packs and burns evenly; a wide spread separates in the bag, with fines migrating to the bottom and coarse fiber to the top. The stick made from the bottom of that bag is not the same stick as the one made from the top.
+Uniformity matters most for powder buyers. A narrow sieve spread packs and burns evenly; a wide spread separates in the bag, with fines migrating to the bottom and coarse fibre to the top. The stick made from the bottom of that bag is not the same stick as the one made from the top.
 
 A reference set is the practical answer to a market without grades. Keep three sealed samples: one lot you trust, the current purchase, and any disputed lot. Compare them blind, on the same heater, at the same distance, and write down what you smell. After a year, the notes are worth more than any certificate, because they describe materials you can still smell.
 
@@ -296,29 +296,29 @@ The most common quality mistake is paying for the word "cedar" rather than for a
 
 ## Seasoning and the age question
 
-**Direct answer:** Seasoning removes water; aging changes the extractive profile. Both can improve how cedar handles and smells, and both can go too far. No published protocol sets a target moisture or age for incense cedar, so claims about a specific number of years are trade talk, not a standard.
+**Direct answer:** Seasoning removes water; ageing changes the extractive profile. Both can improve how cedar handles and smells, and both can go too far. No published protocol sets a target moisture or age for incense cedar, so claims about a specific number of years are trade talk, not a standard.
 
-Freshly cut wood is heavy with water. It smells green and sappy, burns poorly, and molds if stacked wet. Seasoning is the slow removal of that water, usually with bark off and air moving through the stack. As water leaves, the aromatic fraction becomes a larger share of what remains, so the wood smells stronger without gaining any new aroma.
+Freshly cut wood is heavy with water. It smells green and sappy, burns poorly, and moulds if stacked wet. Seasoning is the slow removal of that water, usually with bark off and air moving through the stack. As water leaves, the aromatic fraction becomes a larger share of what remains, so the wood smells stronger without gaining any new aroma.
 
-Aging is a different process. Over time, extractives oxidize and the more volatile fraction slowly leaves. Some makers prefer well-dried heartwood for its denser, less sharp smell. Others find that very old wood has gone flat, with the sweet edge gone and only a dry woody husk left. Both observations are reported in trade practice; neither has been turned into a published protocol for incense cedar.
+Ageing is a different process. Over time, extractives oxidize and the more volatile fraction slowly leaves. Some makers prefer well-dried heartwood for its denser, less sharp smell. Others find that very old wood has gone flat, with the sweet edge gone and only a dry woody husk left. Both observations are reported in trade practice; neither has been turned into a published protocol for incense cedar.
 
-The sequence runs: fresh cut → high moisture → mold and off-note risk in storage → seasoning removes the water → over-drying makes the wood brittle and dusty → the usable window is a range, not a number. A chip that snaps cleanly and smells resinous at the break is in that window. A chip that crumbles and smells of nothing is past it.
+The sequence runs: fresh cut → high moisture → mould and off-note risk in storage → seasoning removes the water → over-drying makes the wood brittle and dusty → the usable window is a range, not a number. A chip that snaps cleanly and smells resinous at the break is in that window. A chip that crumbles and smells of nothing is past it.
 
 "Aged" is a claim to test, not a guarantee. Ask what was aged — the whole log, the cut chips, or the powder — because powder ages on a different timescale from solid wood. A sealed sample and a fresh cut will tell a buyer more than a year count on a label.
 
 ## Telling true cedar from red cedar
 
-**Direct answer:** Smell the raw wood, not the smoke. True *Cedrus* reads warm and resin-sweet; red cedar reads sharp, like a sharpener, with a camphor edge. Confirmation comes from the Latin binomial or a lab analysis, not from color.
+**Direct answer:** Smell the raw wood, not the smoke. True *Cedrus* reads warm and resin-sweet; red cedar reads sharp, like a sharpener, with a camphor edge. Confirmation comes from the Latin binomial or a lab analysis, not from colour.
 
 | Cue | True cedar (*Cedrus*) | Red cedar (*J. virginiana*) |
 |---|---|---|
 | Raw wood smell | Warm, balsamic, soft resin | Sharp, pencil-sharp, faint camphor |
 | Oil smell | Rounder and slower | Tighter, with a more volatile top |
-| Wood color | Variable, pale to medium brown | Red heartwood against pale sapwood |
+| Wood colour | Variable, pale to medium brown | Red heartwood against pale sapwood |
 | Common commercial use | Ornamental and timber trees, some oil | Pencils, chest linings, most "cedarwood" oil |
 | Label habit | Genus often named | Often sold as plain "cedarwood" |
 
-Color is the least reliable cue. True cedar varies from pale to reddish brown depending on species, age, and seasoning, and red cedar's sapwood is pale enough to pass for another wood. Density overlaps across the useful range. A visual test can raise suspicion; it cannot settle identity.
+Colour is the least reliable cue. True cedar varies from pale to reddish brown depending on species, age, and seasoning, and red cedar's sapwood is pale enough to pass for another wood. Density overlaps across the useful range. A visual test can raise suspicion; it cannot settle identity.
 
 The nose is better, provided it is applied to raw wood. A pencil sharpener is a usable reference for red cedar because the association is direct: the wood in the pencil is the wood in the oil. True cedar smells warmer and less sharp, closer to a resinous box than to a shaving.
 
@@ -360,7 +360,7 @@ The documentary record is strongest for timber and storage. Lebanon cedar in par
 
 The line runs between describing a practice and claiming an effect. This page stays on the descriptive side. It does not say burning cedar treats anxiety, insomnia, or anything else. It also does not treat oil chemistry as evidence about smoke; inhaling combustion products is a different exposure from studying a distillate in a lab.
 
-The editorial view here is that ritual value is real even when pharmacology is not. A smell can mark a transition, support attention, or make a room feel cared for without acting as a drug. Keeping those claims separate is not skepticism about the ritual; it is respect for it.
+The editorial view here is that ritual value is real even when pharmacology is not. A smell can mark a transition, support attention, or make a room feel cared for without acting as a drug. Keeping those claims separate is not scepticism about the ritual; it is respect for it.
 
 ## Safety
 

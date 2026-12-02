@@ -71,13 +71,13 @@ The table is the argument in compressed form. Every row differs. The only shared
 
 ## Two Kinds of Value: Scent Against Pigment
 
-**Direct answer:** Sandalwood was domesticated for how it smells; red sandalwood was harvested for what it colors. Those are separate economies that happened to borrow the same word.
+**Direct answer:** Sandalwood was domesticated for how it smells; red sandalwood was harvested for what it colours. Those are separate economies that happened to borrow the same word.
 
 Sandalwood's worth sits in the heartwood until heat or friction frees it. Oil accumulates over decades, so the chain is built around waiting — plant, tend, harvest, then mill or distill. Red sandalwood's worth spills at contact: grinding or soaking sends santalin into cloth, finish, or dye bath, and the dense timber serves carving and inlay. Incense is its secondary market.
 
-santalin-bearing tissue → grinding or soaking → pigment leaves the wood → the medium takes the color.
+santalin-bearing tissue → grinding or soaking → pigment leaves the wood → the medium takes the colour.
 
-Sandalwood's value leaves as aroma under heat, never as color. Color-on-contact against scent-on-heat keeps the two in different aisles.
+Sandalwood's value leaves as aroma under heat, never as colour. Colour-on-contact against scent-on-heat keeps the two in different aisles.
 
 ## What Each Does in a Blend
 
@@ -91,7 +91,7 @@ Red sandalwood stays in the background: woody, sweet, faintly rosy, gently spicy
 
 **Direct answer:** The fragrance word reached English through Sanskrit, Persian, and Greek; the red name arrived as a translation of 紫檀.
 
-The fragrance term descends from Sanskrit *candana*, the scented wood, and passed through Persian and Greek before "sandal" forms settled in European languages. Each borrowing carried the smell, not a color. The red name came later: traders translated 紫檀 into English and attached "sandalwood" because the wood moved through the same luxury channels. One name is a borrowing, the other a translation, and neither is a botanical statement.
+The fragrance term descends from Sanskrit *candana*, the scented wood, and passed through Persian and Greek before "sandal" forms settled in European languages. Each borrowing carried the smell, not a colour. The red name came later: traders translated 紫檀 into English and attached "sandalwood" because the wood moved through the same luxury channels. One name is a borrowing, the other a translation, and neither is a botanical statement.
 
 ## Conservation: Two Different Pressures
 
@@ -103,9 +103,9 @@ Red sandalwood is constrained by a small wild range and slow growth, and it sits
 
 ## Telling Them Apart at the Bench
 
-**Direct answer:** Color, weight, surface scent, and paperwork separate the two before any laboratory is involved.
+**Direct answer:** Colour, weight, surface scent, and paperwork separate the two before any laboratory is involved.
 
-Begin with color. Sandalwood heartwood runs pale yellowish-brown, fine-grained and even. Red sandalwood runs deep purple-red and darkens as air reaches it — obvious at arm's length.
+Begin with colour. Sandalwood heartwood runs pale yellowish-brown, fine-grained and even. Red sandalwood runs deep purple-red and darkens as air reaches it — obvious at arm's length.
 
 Then weight. A clean *P. santalinus* block is dense enough to sink; sandalwood floats. Density is awkward to fake cheaply, but oil injection can weight pale wood, so a sink result does not mean the piece is untreated. It sorts a batch rather than proving a piece.
 
@@ -121,9 +121,9 @@ Then scent. Sandalwood smells creamy and milky even cold, and rubbing deepens it
 | Indian rosewood | *Dalbergia latifolia* — furniture and instrument timber | No, a different legume with a different job |
 | Narra, amboyna | *Pterocarpus indicus* — a red-brown burl wood | No, a relative of *santalinus*, not the species |
 | Padauk | *Pterocarpus soyauxii* and relatives — orange-red furniture wood | No, related genus, unrelated use |
-| Bloodwood | Several unrelated red timbers sold under a color word | No, a trade color rather than a species |
+| Bloodwood | Several unrelated red timbers sold under a colour word | No, a trade colour rather than a species |
 
-The lesson is narrow and useful: a red color plus a "sandalwood" name does not identify a plant. Three rows in this table are *Pterocarpus* species, and even those are not interchangeable. Only the first row matches the dye-and-incense profile described on this page.
+The lesson is narrow and useful: a red colour plus a "sandalwood" name does not identify a plant. Three rows in this table are *Pterocarpus* species, and even those are not interchangeable. Only the first row matches the dye-and-incense profile described on this page.
 
 ## What Belongs on a Specification
 
@@ -137,7 +137,7 @@ The [sandalwood ingredient page](/ingredients/sandalwood/) and [red sandalwood i
 
 **Direct answer:** Three familiar ideas cause most of the bad buying in this corner of the trade.
 
-Three ideas cause most of the bad buying here. The first is a misconception worth naming outright: that red sandalwood is a red kind of sandalwood. It is wrong at the family level, and wrong about where the color and the scent come from. The second is that a high price guarantees authenticity; it does not, and both markets carry adulteration. The third is that the Chinese name resolves the question; 檀 is precisely the word that created the confusion. For a buyer, the binomial is the cheapest insurance available.
+Three ideas cause most of the bad buying here. The first is a misconception worth naming outright: that red sandalwood is a red kind of sandalwood. It is wrong at the family level, and wrong about where the colour and the scent come from. The second is that a high price guarantees authenticity; it does not, and both markets carry adulteration. The third is that the Chinese name resolves the question; 檀 is precisely the word that created the confusion. For a buyer, the binomial is the cheapest insurance available.
 
 *These are editorial judgments about buying practice, not laboratory findings.*
 
@@ -169,7 +169,7 @@ Start with hue: a red block runs deep crimson and reads dense, while sandalwood 
 
 ### Q: The red powder I bought — is it genuine or dyed filler?
 
-A photograph cannot answer that. Red sandalwood powder is commonly cut with dyed lighter wood, so uniform color proves little. Ask for the species name, request origin and permit documentation, and heat a small sample: genuine material reads softly spicy-sweet, while filler turns flat or chemical. If the seller cannot name the species, treat the powder as unidentified.
+A photograph cannot answer that. Red sandalwood powder is commonly cut with dyed lighter wood, so uniform colour proves little. Ask for the species name, request origin and permit documentation, and heat a small sample: genuine material reads softly spicy-sweet, while filler turns flat or chemical. If the seller cannot name the species, treat the powder as unidentified.
 
 ## Sources
 
@@ -190,6 +190,6 @@ A photograph cannot answer that. Red sandalwood powder is commonly cut with dyed
 
 - The true incense wood is *S. album* in Santalaceae; the dye wood is *P. santalinus* in Fabaceae.
 - 檀 is a register word, not a genus; its appearance in 紫檀 is a borrowed title.
-- Classical sources listed 檀香 as yellow, white, and purple profiles, which is where the color naming began.
+- Classical sources listed 檀香 as yellow, white, and purple profiles, which is where the colour naming began.
 - Sandalwood supplies a creamy, structural scent; red sandalwood supplies pigment, density, and a quiet supporting note.
 - Red sandalwood is CITES-listed; verify the binomial and the paperwork, never the common name alone.

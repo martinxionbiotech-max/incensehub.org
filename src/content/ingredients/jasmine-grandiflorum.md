@@ -47,7 +47,7 @@ The classical record places the two side by side, and that placement is itself t
 
 The plant climbs and scrambles rather than standing upright. Flora of China records the species (素馨花) as a scandent shrub 2–4 m tall, with pinnately compound leaves and white, salverform flowers — a narrow tube opening into a flat, five-lobed face — and describes it as native to Arabia, widely grown in warm and tropical countries for its fragrant blossoms. The night-opening habit is the biological fact that governs the entire supply chain, because the scent is fullest just after the petals unfold. See [Jasminum grandiflorum in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=210000862) and [Jasminum grandiflorum on GBIF](https://www.gbif.org/species/3172262).
 
-The scheduling of the flower sets the material's economics. **Blossoms that open after dusk → scent peaking in the early hours → a pre-dawn hand harvest → a short picking window repeated daily → a raw material priced on labor and timing rather than on years of growth.** A resin or a wood accumulates value over decades; a jasmine flower spends its whole aromatic capital in a single night, and the trade is built around catching that night.
+The scheduling of the flower sets the material's economics. **Blossoms that open after dusk → scent peaking in the early hours → a pre-dawn hand harvest → a short picking window repeated daily → a raw material priced on labour and timing rather than on years of growth.** A resin or a wood accumulates value over decades; a jasmine flower spends its whole aromatic capital in a single night, and the trade is built around catching that night.
 
 ## Aroma profile
 
@@ -61,7 +61,7 @@ That profile fixes the flower's place in a composition. 素馨 is a heart-note f
 
 > **Direct answer:** The indolic note is the sensory core of the 素馨-versus-茉莉 distinction. Indole is a nitrogen-bearing compound that, in trace amounts, lends white florals their warm, animalic, almost narcotic undertone; in larger amounts it reads as faecal. The causal chain runs from trace indole in the flower to the heady, opulent signature that perfumery tames.
 
-Indole is the molecule that carries the difference, and its behavior is dose-dependent in a way that matters. At very low concentrations it reads warm, floral, and faintly animalic — the note that gives jasmine, tuberose, and orange blossom their sensual depth — while at higher concentrations it turns fecal and unpleasant. The chain that governs this material runs: **trace indole in the flower → a warm animalic undertone beneath the sweet floral → the "heady, opulent" signature → a note perfumery tames or brightens because an excess tips into the unpleasant.** 素馨 holds that indolic depth, which is what separates the perfumery flower from the tea flower, and it is why commercial accords so often scrub it clean.
+Indole is the molecule that carries the difference, and its behaviour is dose-dependent in a way that matters. At very low concentrations it reads warm, floral, and faintly animalic — the note that gives jasmine, tuberose, and orange blossom their sensual depth — while at higher concentrations it turns fecal and unpleasant. The chain that governs this material runs: **trace indole in the flower → a warm animalic undertone beneath the sweet floral → the "heady, opulent" signature → a note perfumery tames or brightens because an excess tips into the unpleasant.** 素馨 holds that indolic depth, which is what separates the perfumery flower from the tea flower, and it is why commercial accords so often scrub it clean.
 
 Around the indole sit the molecules that round out the absolute: benzyl acetate and linalool supply the sweet-green floral top, while jasmone and methyl jasmonate contribute the deeper, tea-like facets. The layered structure — a bright sweet opening over a warm indolic body — is what makes the natural absolute read richer and more dimensional than a flat synthetic "jasmine" note.
 
@@ -107,9 +107,9 @@ The table's lesson is that 素馨 and tuberose are the two indolic heavyweights,
 
 > **Direct answer:** Modern jasmine perfumery descends from the Grasse industry of southern France, which perfected two ways of capturing the flower's scent — the slow fat-based method of enfleurage and the later solvent extraction that yields concrete and absolute. The same flower is now grown for extraction across India, Egypt, Morocco, and elsewhere in the warm belt.
 
-The historical arc is instructive because it explains why jasmine absolute exists in its present form. In the Grasse region of Provence, perfumers developed enfleurage, a cold method in which freshly picked flowers were laid on sheets of purified fat that slowly absorbed their scent; the scented fat, or pomade, was then washed with alcohol to recover the fragrance. Enfleurage was gentle but labor-intensive, and it was eventually overtaken by solvent extraction, in which the flowers are washed in a volatile solvent to yield a waxy concrete, then washed again with alcohol to produce the liquid absolute. That absolute is the form in which 素馨 reaches the modern perfumer.
+The historical arc is instructive because it explains why jasmine absolute exists in its present form. In the Grasse region of Provence, perfumers developed enfleurage, a cold method in which freshly picked flowers were laid on sheets of purified fat that slowly absorbed their scent; the scented fat, or pomade, was then washed with alcohol to recover the fragrance. Enfleurage was gentle but labour-intensive, and it was eventually overtaken by solvent extraction, in which the flowers are washed in a volatile solvent to yield a waxy concrete, then washed again with alcohol to produce the liquid absolute. That absolute is the form in which 素馨 reaches the modern perfumer.
 
-The growing map has since widened well beyond Grasse. India is a major producer of *J. grandiflorum* for the jasmine trade; Egypt grows large acreages for both concrete and the domestic flower market; and Morocco, Italy, and other warm-climate producers contribute as well. The flower is the same, and the chemistry is the same; what varies by region is the yield, the labor cost, and the character of the resulting absolute.
+The growing map has since widened well beyond Grasse. India is a major producer of *J. grandiflorum* for the jasmine trade; Egypt grows large acreages for both concrete and the domestic flower market; and Morocco, Italy, and other warm-climate producers contribute as well. The flower is the same, and the chemistry is the same; what varies by region is the yield, the labour cost, and the character of the resulting absolute.
 
 ## Sourcing and geography
 
@@ -121,11 +121,11 @@ The sourcing lesson is that 素馨 is a cultivated, region-specific flower, not 
 
 ## Supply chain and economics
 
-> **Direct answer:** Jasmine absolute is among the most labor-intensive products in perfumery, because the flowers must be hand-picked at dawn and extracted within hours, and a kilogram of absolute represents an enormous number of individual blossoms. The material is priced on labor and flower weight, not on plant rarity.
+> **Direct answer:** Jasmine absolute is among the most labour-intensive products in perfumery, because the flowers must be hand-picked at dawn and extracted within hours, and a kilogram of absolute represents an enormous number of individual blossoms. The material is priced on labour and flower weight, not on plant rarity.
 
-The economics are set by the flower's biology. Each bloom opens at night and sheds its scent within a day, so the harvest is a daily, hand-picked, pre-dawn operation repeated across the whole flowering season. The picked flowers move quickly to extraction, because the volatile content begins to fall the moment they are gathered. That labor intensity — **night-opening flowers → scent at its peak just after dawn → hand picking within a narrow window → immediate transport to the extractor → a yield of absolute measured in grams per ton of flowers** — is why jasmine absolute is among the more expensive floral materials despite the plant itself being easy to grow.
+The economics are set by the flower's biology. Each bloom opens at night and sheds its scent within a day, so the harvest is a daily, hand-picked, pre-dawn operation repeated across the whole flowering season. The picked flowers move quickly to extraction, because the volatile content begins to fall the moment they are gathered. That labour intensity — **night-opening flowers → scent at its peak just after dawn → hand picking within a narrow window → immediate transport to the extractor → a yield of absolute measured in grams per ton of flowers** — is why jasmine absolute is among the more expensive floral materials despite the plant itself being easy to grow.
 
-The supply chain therefore has two distinct grades. The fresh flower is cheap per blossom but useless unless processed immediately; the absolute and concrete concentrate that scent into a stable, shippable form at a high labor cost. The gap between the perishable flower and the shelf-stable concentrate is the whole economic structure of the material.
+The supply chain therefore has two distinct grades. The fresh flower is cheap per blossom but useless unless processed immediately; the absolute and concrete concentrate that scent into a stable, shippable form at a high labour cost. The gap between the perishable flower and the shelf-stable concentrate is the whole economic structure of the material.
 
 ## Storage and shelf life
 
@@ -175,7 +175,7 @@ The framework's value is that it blocks the two classic buying errors at once �
 
 > **Direct answer:** Two causal chains explain most of what a buyer needs to know about 素馨 — one for why the flower is so expensive, and one for why the indolic note separates it from 茉莉 — and each chain ends in a sourcing or specification rule.
 
-The first chain is agronomic and economic. The flower's scent is a nightly event: **night-opening blooms → scent peaking just after dawn → hand picking within a narrow window → immediate transport to extraction → a concentrate measured in grams per ton of flowers → an absolute priced on labor, not plant rarity.** The chain terminates in the rule: buy 素馨 as a concentrate or process the flowers on site, never stockpile fresh blooms.
+The first chain is agronomic and economic. The flower's scent is a nightly event: **night-opening blooms → scent peaking just after dawn → hand picking within a narrow window → immediate transport to extraction → a concentrate measured in grams per ton of flowers → an absolute priced on labour, not plant rarity.** The chain terminates in the rule: buy 素馨 as a concentrate or process the flowers on site, never stockpile fresh blooms.
 
 The second chain is chemical and sensory. A single compound behaves differently at different doses: **trace indole in the flower → a warm animalic undertone beneath the sweet floral → the heady, opulent signature → a note perfumery tames because excess indole turns unpleasant → the presence or absence of that depth is the 素馨-versus-茉莉 tell.** Both chains point the buyer to the same pair of questions: what species, and what form.
 
@@ -284,13 +284,13 @@ Because "jasmine" names a genus, not a material. 素馨 (*Jasminum grandiflorum*
 
 See also: [jasmine](/ingredients/jasmine/), [osmanthus](/ingredients/osmanthus/), and the full [scent guide](/blog/scent-guide/).
 
-## The night harvest: a labor profile
+## The night harvest: a labour profile
 
 > **Direct answer:** Jasmine is harvested by hand in the hours around dawn, because the flower opens at night and its scent peaks just after the petals unfold. The picking is delicate, repetitive, and entirely manual, which is the root of the absolute's cost.
 
 The harvest is a study in manual precision. Pickers move through the rows in the early morning, selecting only the buds that have just opened — neither the tight buds of the day before nor the spent blooms of the previous night — and plucking each by hand into a cloth or basket. The work cannot be mechanized, because a machine cannot distinguish a bud at peak scent from one that is not, and the flower's fragility rules out any rough handling. The picked blooms are then rushed to the extractor, since the scent begins to fade from the moment of picking.
 
-The labor profile explains the price. A kilogram of jasmine absolute represents a vast number of individual blossoms, each one picked by a single human hand at a single moment in the day. The material is expensive not because the plant is rare — it grows readily across the warm belt — but because the harvest is an accumulation of millions of small, timed, manual acts.
+The labour profile explains the price. A kilogram of jasmine absolute represents a vast number of individual blossoms, each one picked by a single human hand at a single moment in the day. The material is expensive not because the plant is rare — it grows readily across the warm belt — but because the harvest is an accumulation of millions of small, timed, manual acts.
 
 ## Enfleurage, concrete, and absolute: the three captures
 
@@ -306,7 +306,7 @@ Solvent extraction replaced it by trading a little gentleness for a great deal o
 
 The yield figures tell the whole economic story at a glance. Jasmine flowers are mostly water, and the scent compounds they carry are a tiny fraction of the fresh weight, so extraction produces only a few grams of absolute from a very large quantity of blossoms. The exact ratio shifts with the crop, the weather, and the extraction method, but the order of magnitude is fixed: thousands of flowers, and many kilograms of fresh bloom, for a single gram of absolute.
 
-That ratio is the material's whole commercial identity. It is why the absolute is priced the way it is, why the fresh flower has no storage value, and why the trade is organized around immediate, on-site extraction rather than the shipment of fresh blooms. A buyer who understands the yield understands everything that follows: the cost, the perishability, and the reason the concentrate is the form that moves in commerce.
+That ratio is the material's whole commercial identity. It is why the absolute is priced the way it is, why the fresh flower has no storage value, and why the trade is organised around immediate, on-site extraction rather than the shipment of fresh blooms. A buyer who understands the yield understands everything that follows: the cost, the perishability, and the reason the concentrate is the form that moves in commerce.
 
 ## The botanical family Oleaceae: jasmine among its kin
 
@@ -331,11 +331,11 @@ A comparison table against the wider white-floral field completes the picture:
 
 The table's lesson is that "heady white floral" is a broad register, and each member earns its place by a different chemical signature. Champaca is tea-like and spicy; ylang-ylang is sweet in a banana-custard direction; gardenia is creamy and green with a mushroom nuance. 素馨 is the sweetest and most conventionally floral of the set, its indolic depth the signature that distinguishes it from the others' fruity, creamy, or spicy characters.
 
-## Burn behavior on an incense heater
+## Burn behaviour on an incense heater
 
 > **Direct answer:** On a gentle heat source, jasmine absolute releases its sweet heady note in stages — a green-floral opening, then the indolic body, then a fading dry-down — and it suits low-temperature heating rather than direct combustion, where the delicate floral is lost to the smoke.
 
-The physical behavior mirrors the aromatic structure. A drop of jasmine absolute on a scent strip or a low-temperature heater unfolds in sequence: the light benzyl-acetate and linalool fraction evaporates first, giving the sweet-green opening; then the indole and jasmone body rises, giving the warm, animalic heart; then the heaviest fractions fade slowly. That staged evaporation is why the material is best appreciated on a heater or a strip, where each layer can be caught in turn.
+The physical behaviour mirrors the aromatic structure. A drop of jasmine absolute on a scent strip or a low-temperature heater unfolds in sequence: the light benzyl-acetate and linalool fraction evaporates first, giving the sweet-green opening; then the indole and jasmone body rises, giving the warm, animalic heart; then the heaviest fractions fade slowly. That staged evaporation is why the material is best appreciated on a heater or a strip, where each layer can be caught in turn.
 
 Burned directly in a stick, much of that layered opening is lost, because a light floral concentrate volatilizes quickly and is overtaken by the smoke while the base materials dominate the burn. The practical conclusion is that jasmine is a gentle-warmth ingredient — best as a heart-note dressing in a blend where the woods and resins do the real burning, or on a heater where its stages can unfold.
 
@@ -369,7 +369,7 @@ The classification also places jasmine and osmanthus together at a glance. Both 
 
 ## Across incense traditions
 
-> **Direct answer:** Chinese 合香 treats 素馨 as a paired heart-note flower in the 君臣佐使 ladder, a rich floral body that supports the theme; the Japanese kōdō tradition, organized around woods, would regard so heady a flower as a seasoning at the edge; and Western perfumery reads it as a core jasmine absolute. The role is the same everywhere — rich, heady, and deferential to the base.
+> **Direct answer:** Chinese 合香 treats 素馨 as a paired heart-note flower in the 君臣佐使 ladder, a rich floral body that supports the theme; the Japanese kōdō tradition, organised around woods, would regard so heady a flower as a seasoning at the edge; and Western perfumery reads it as a core jasmine absolute. The role is the same everywhere — rich, heady, and deferential to the base.
 
 The three traditions assign the flower the same function in different vocabularies. Chinese 合香 slots it into the 君臣佐使 structure as a minister or heart-note assistant — a flower that fills the middle and supports a woody or resinous theme. The classical Japanese kōdō practice, built around agarwood and other woods, would treat a heady flower as a seasoning at the very edge of the art, a garnish rather than a subject of appreciation. A Western perfumery frame reads it as a core jasmine absolute, the heart of countless fine fragrances.
 
@@ -399,9 +399,9 @@ The calendar matters to a buyer in two ways. First, the supply of fresh material
 
 > **Direct answer:** Jasmine opens after dusk because it is pollinated by night-flying moths, and its strong scent is the signal that draws them. The night-opening habit is therefore a reproductive adaptation, and it is the same habit that forces the pre-dawn harvest.
 
-The biology explains the supply chain. Night-blooming flowers are typically pollinated by moths and other nocturnal insects, and they use two signals to attract them: a pale, light-reflecting color and a powerful scent released after dark. Jasmine's white, salverform flowers and its intense evening fragrance are both parts of that adaptation — the plant advertises to moths when the moths are flying, and it holds its scent back through the day when its pollinators are absent.
+The biology explains the supply chain. Night-blooming flowers are typically pollinated by moths and other nocturnal insects, and they use two signals to attract them: a pale, light-reflecting colour and a powerful scent released after dark. Jasmine's white, salverform flowers and its intense evening fragrance are both parts of that adaptation — the plant advertises to moths when the moths are flying, and it holds its scent back through the day when its pollinators are absent.
 
-The consequence for the harvest is direct. **Night-opening flowers → scent released after dusk → pollinators active at night → the scent peaking in the early hours → a harvest timed to dawn, not to the daytime.** The entire labor structure of the jasmine trade — the pre-dawn picking, the rush to the extractor — is a downstream effect of the plant's relationship with a moth.
+The consequence for the harvest is direct. **Night-opening flowers → scent released after dusk → pollinators active at night → the scent peaking in the early hours → a harvest timed to dawn, not to the daytime.** The entire labour structure of the jasmine trade — the pre-dawn picking, the rush to the extractor — is a downstream effect of the plant's relationship with a moth.
 
 ## Jasmine absolute and its fixative role
 
@@ -439,7 +439,7 @@ The practical conclusion is that the instrument confirms what the nose suggests.
 
 > **Direct answer:** *Jasminum grandiflorum* is a cultivated crop raised by cuttings, trained on trellises or wires, and harvested for its flowers across a warm belt that now spans several continents. The plant is easy to propagate, which is why its value lies entirely in its flowers rather than in the plant itself.
 
-The plant is propagated vegetatively, by rooting cuttings, because that is how growers preserve a flower of known quality — seed-grown plants vary, while a cutting is a clone of its parent. The vines are trained on wires or trellises to keep the flowers within reach of the picker's hand, and the plant is pruned and fertilized to push a heavy flush of bloom through the warm season. The cultivation is not difficult, which is the whole point: *J. grandiflorum* grows readily, so its market value rests on the flowers it produces and the labor of gathering them, not on any scarcity of the plant.
+The plant is propagated vegetatively, by rooting cuttings, because that is how growers preserve a flower of known quality — seed-grown plants vary, while a cutting is a clone of its parent. The vines are trained on wires or trellises to keep the flowers within reach of the picker's hand, and the plant is pruned and fertilized to push a heavy flush of bloom through the warm season. The cultivation is not difficult, which is the whole point: *J. grandiflorum* grows readily, so its market value rests on the flowers it produces and the labour of gathering them, not on any scarcity of the plant.
 
 That ease of cultivation has a commercial consequence. Because the plant is abundant and cheap to grow, there is little incentive to counterfeit it at the botanical level; the realistic risks are substitution (the wrong species) and dilution (a thinned absolute or a synthetic passed as natural). A buyer's scrutiny should therefore fall on the product's identity and richness, not on any question of whether the plant is genuine — the plant is easy; the product is where the risk lives.
 

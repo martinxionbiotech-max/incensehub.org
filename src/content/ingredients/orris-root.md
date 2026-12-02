@@ -18,7 +18,7 @@ related: ["vetiver", "sandalwood"]
 
 ## Key facts
 
-> **Direct answer:** The essentials are a European iris rhizome, a scent created by aging, and a supporting role as a perfumery fixative. The table fixes the identity and the vocabulary before the analysis begins.
+> **Direct answer:** The essentials are a European iris rhizome, a scent created by ageing, and a supporting role as a perfumery fixative. The table fixes the identity and the vocabulary before the analysis begins.
 
 | | |
 |---|---|
@@ -27,13 +27,13 @@ related: ["vetiver", "sandalwood"]
 | Plant family | Iridaceae (the iris family) |
 | Material class | An aged underground stem, sold as powder, butter, or absolute |
 | Scent | Powdery, dry, floral, violet-like, faintly woody |
-| Aroma chemistry | Iridals in the fresh rhizome convert to irones during aging |
+| Aroma chemistry | Iridals in the fresh rhizome convert to irones during ageing |
 | Classical Chinese status | Absent from the 香乘 and 香譜 as a 合香 material |
 | Modern role | Western perfumery fixative; crossover material in contemporary incense |
 
 ## The scent is manufactured by time
 
-> **Direct answer:** A freshly dug iris rhizome smells of damp earth and little else. The violet-powder note appears only after the rhizome has been cleaned, dried, and stored for several years, during which non-volatile iridals break down into volatile irones. Aging is not a marketing adjective here; it is the production step that creates the material.
+> **Direct answer:** A freshly dug iris rhizome smells of damp earth and little else. The violet-powder note appears only after the rhizome has been cleaned, dried, and stored for several years, during which non-volatile iridals break down into volatile irones. Ageing is not a marketing adjective here; it is the production step that creates the material.
 
 This is the fact that separates orris from almost every other aromatic root. Most plant materials carry their scent at harvest, and the processor's job is to dry the material without losing it. Orris works the other way around. The living rhizome holds precursors — iridals — that have little or no violet odour. Time, air, and the right storage conditions allow those precursors to fragment into irones, the ketones responsible for the powdery violet character. Harvest a rhizome and grind it immediately, and you get a pale, earthy powder with almost no perfume.
 
@@ -41,7 +41,7 @@ The sequence runs like this:
 
 **rhizome lifted → soil and roots removed → outer skin trimmed → slow drying → years of storage → iridals oxidise and cleave → irones accumulate → the powder-violet note appears → early grinding yields a scentless material.**
 
-The length of the aging period is usually given as three to five years in perfumery accounts. The exact time is not a fixed law; it depends on the size of the rhizome pieces, the temperature and humidity of storage, and how much air reaches the material. The principle is what matters: the note accumulates slowly, and there is no cheap shortcut that produces the same result. Distilling fresh rhizomes gives a different, poorer oil because the irones have not yet formed.
+The length of the ageing period is usually given as three to five years in perfumery accounts. The exact time is not a fixed law; it depends on the size of the rhizome pieces, the temperature and humidity of storage, and how much air reaches the material. The principle is what matters: the note accumulates slowly, and there is no cheap shortcut that produces the same result. Distilling fresh rhizomes gives a different, poorer oil because the irones have not yet formed.
 
 The chemistry also explains why orris is expensive relative to its apparent bulk. The farmer waits years before the material can be sold, and the yield of the aromatic principle is small. A buyer who encounters unusually cheap orris powder should wonder whether the material was aged at all, or whether the powder has been extended with other iris rhizomes or inert fillers. The scent itself is the first check: properly aged orris smells distinctly powdery and violet-like, while young or badly stored material smells woody, earthy, or simply flat.
 
@@ -114,7 +114,7 @@ This is the judgment boundary for orris in incense: it is a texture and support 
 | Form | What it is | Relative strength | Best suited to | What to watch |
 |---|---|---|---|---|
 | Ground root | The aged rhizome, milled to powder | Mild, diffuse | Incense powders, sachets, household scent work | Freshness of the grind; adulteration with other roots |
-| Orris butter (concrete) | A waxy solvent extract of the rhizome | Rich, rounded | Perfumery accords, incense pastes where a waxy base is acceptable | Solvent residue; inconsistent aging of the source root |
+| Orris butter (concrete) | A waxy solvent extract of the rhizome | Rich, rounded | Perfumery accords, incense pastes where a waxy base is acceptable | Solvent residue; inconsistent ageing of the source root |
 | Orris absolute | An alcohol-washed concentrate of the concrete | Intense, clean | Fine fragrance, small-dose accent work | Cost and dilution; authenticity of a high-value material |
 
 The names cause trouble. "Orris butter" is not a food product and contains no dairy; it is a perfumery term for a concrete with a butter-like consistency. "Orris root powder" is not necessarily a finely milled perfumery grade; it can be a coarse product intended for potpourri or craft use. "Absolute" implies a further level of refinement, but the quality still depends on the root that went into the extraction. A premium label on a poorly aged root produces a premium-priced mediocre absolute.
@@ -134,9 +134,9 @@ Storage follows the form. Powder has a large surface area and loses its delicate
 | Check | Strong sign | Weak sign | Why it matters |
 |---|---|---|---|
 | Species | *Iris germanica*, *I. pallida*, or *I. florentina* named | "Iris root" with no species | The Chinese ornamental iris is not an orris source |
-| Age and aroma | Powdery, violet-like, dry, persistent on the smelling strip | Earthy, woody, flat, or merely "rooty" | The irone note is the product of aging |
+| Age and aroma | Powdery, violet-like, dry, persistent on the smelling strip | Earthy, woody, flat, or merely "rooty" | The irone note is the product of ageing |
 | Form | A form that matches the intended use — powder, butter, or absolute | A vague "orris extract" with no specification | Forms differ in strength and in what else they bring to the blend |
-| Condition | Dry, clean, uniform, no mold or musty smell | Damp, clumped, discoloured, or smelling of storage | Moisture and mold ruin a delicate aromatic material |
+| Condition | Dry, clean, uniform, no mould or musty smell | Damp, clumped, discoloured, or smelling of storage | Moisture and mould ruin a delicate aromatic material |
 | Provenance | A named producer or region with a coherent story | Anonymous bulk powder with a premium claim | High-value materials attract dilution and mislabelling |
 
 The aroma check is the one a buyer can perform without a lab. A small amount of powder on a smelling strip should open powdery and violet-like, with a dry, slightly woody background. If the first impression is damp earth or raw starch, the material is either young, poorly stored, or not what it claims to be. A smell that is strongly soapy or perfumey may indicate a compounded product rather than the root itself.
@@ -200,7 +200,7 @@ The second question is species. The label should name *Iris germanica*, *Iris pa
 
 The third question is age. Orris is one of the few materials where the buyer can reasonably ask "how old is this?" and expect the answer to matter. Properly aged material has a round, powdery, violet-like scent. Young material smells earthy and flat. Over-aged or badly stored material can smell dusty or tired. The nose is the instrument here, and a sample is worth more than a certificate.
 
-Storage is straightforward. Whole rhizome pieces should be kept dry and protected from light; powder should be in a sealed container with as little headspace as practical. Heat accelerates the loss of the delicate note, and moisture invites mold. A cool cupboard is better than a shelf above a stove. None of this is exotic; it is the ordinary care owed to any aromatic material with a fragile top note.
+Storage is straightforward. Whole rhizome pieces should be kept dry and protected from light; powder should be in a sealed container with as little headspace as practical. Heat accelerates the loss of the delicate note, and moisture invites mould. A cool cupboard is better than a shelf above a stove. None of this is exotic; it is the ordinary care owed to any aromatic material with a fragile top note.
 
 ## Safety
 
@@ -214,19 +214,19 @@ This page is editorial knowledge content, not medical advice. It makes no claims
 
 ## The evidence line
 
-> **Direct answer:** The botanical identity of the orris species and the iridal-to-irone aging chemistry are documented. The use of orris as a Western perfumery fixative is established industry practice. The claim that orris is a classical Chinese incense material is not supported, and no medical claim is made here.
+> **Direct answer:** The botanical identity of the orris species and the iridal-to-irone ageing chemistry are documented. The use of orris as a Western perfumery fixative is established industry practice. The claim that orris is a classical Chinese incense material is not supported, and no medical claim is made here.
 
-It helps to separate the layers. The plants are established: *Iris germanica*, *Iris pallida*, and *Iris florentina* are described in botanical references, and *Iris tectorum* is a distinct species with its own record. The aging chemistry is documented in perfumery literature: iridals in the fresh rhizome break down into irones, and the irones carry the violet-powdery note. The use of orris as a fixative is a matter of established perfumery practice rather than a laboratory efficacy claim.
+It helps to separate the layers. The plants are established: *Iris germanica*, *Iris pallida*, and *Iris florentina* are described in botanical references, and *Iris tectorum* is a distinct species with its own record. The ageing chemistry is documented in perfumery literature: iridals in the fresh rhizome break down into irones, and the irones carry the violet-powdery note. The use of orris as a fixative is a matter of established perfumery practice rather than a laboratory efficacy claim.
 
 The historical layer is different. Orris has a long Western perfumery history, and the details of that history are unevenly documented. What can be said without invention is that orris is a recognized Western material, that it is absent from the classical Chinese incense manuals as a 合香 ingredient, and that its appearance in modern Chinese incense is a crossover. Claims about a specific ancient recipe, a specific dynasty, or a specific medical use would need a source that this page does not have.
 
-The health layer is the one to keep cleanest. Orris is not a medicine, and the page makes no therapeutic claims. Traditional or perfumery language about "calming" or "soothing" should be read as description, not as evidence of a physiological effect. Where a claim is traditional, it is labeled as traditional belief; where it is not established, it is labeled as not established. That discipline is more useful to a reader than a confident sentence with nothing behind it.
+The health layer is the one to keep cleanest. Orris is not a medicine, and the page makes no therapeutic claims. Traditional or perfumery language about "calming" or "soothing" should be read as description, not as evidence of a physiological effect. Where a claim is traditional, it is labelled as traditional belief; where it is not established, it is labelled as not established. That discipline is more useful to a reader than a confident sentence with nothing behind it.
 
 ## FAQ
 
-> **Direct answer:** The short version: orris is powdery and violet-like, it is not a classical Chinese incense material, and its scent depends on years of aging.
+> **Direct answer:** The short version: orris is powdery and violet-like, it is not a classical Chinese incense material, and its scent depends on years of ageing.
 
-**What does orris root smell like?** Powdery, dry, floral, and violet-like, with a faint woody background. The comparison to face powder and violet pastille is more accurate than the comparison to a fresh iris flower. The scent develops only after aging, so a fresh rhizome can smell earthy and almost scentless by contrast.
+**What does orris root smell like?** Powdery, dry, floral, and violet-like, with a faint woody background. The comparison to face powder and violet pastille is more accurate than the comparison to a fresh iris flower. The scent develops only after ageing, so a fresh rhizome can smell earthy and almost scentless by contrast.
 
 **Is orris root a Chinese incense ingredient?** Not classically. It is absent from the 香乘 and 香譜 as a 合香 material. Its use in modern Chinese incense is a crossover from Western perfumery, where it is a well-established fixative. The material is genuine; the claim of an ancient Chinese pedigree is not.
 
@@ -238,9 +238,9 @@ The health layer is the one to keep cleanest. Orris is not a medicine, and the p
 
 ## Sources
 
-> **Direct answer:** These references support the botanical identity, the aging chemistry, and the perfumery role. They do not support a classical Chinese incense pedigree or any medical claim.
+> **Direct answer:** These references support the botanical identity, the ageing chemistry, and the perfumery role. They do not support a classical Chinese incense pedigree or any medical claim.
 
-The botanical record for the European orris species is held by [GBIF for *Iris germanica*](https://www.gbif.org/species/5298069) and [GBIF for *Iris pallida*](https://www.gbif.org/species/5298086); the Chinese ornamental species is described in the [Flora of China treatment of *Iris tectorum*](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028218). The aging chemistry — iridals converting to irones — and the use of orris as a Western perfumery fixative are drawn from standard perfumery accounts and treated as industry practice. The claim that orris is absent from the classical Chinese incense manuals as a 合香 material is a historical-category judgment, not a laboratory finding. The safety note on combustion smoke is an established exposure concern.
+The botanical record for the European orris species is held by [GBIF for *Iris germanica*](https://www.gbif.org/species/5298069) and [GBIF for *Iris pallida*](https://www.gbif.org/species/5298086); the Chinese ornamental species is described in the [Flora of China treatment of *Iris tectorum*](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028218). The ageing chemistry — iridals converting to irones — and the use of orris as a Western perfumery fixative are drawn from standard perfumery accounts and treated as industry practice. The claim that orris is absent from the classical Chinese incense manuals as a 合香 material is a historical-category judgment, not a laboratory finding. The safety note on combustion smoke is an established exposure concern.
 
 ## Related Resources
 
@@ -253,8 +253,8 @@ The botanical record for the European orris species is held by [GBIF for *Iris g
 > **Direct answer:** Orris is a time-made material: species, age, and form decide what it is, and its role is to smooth and support rather than to lead.
 
 - Orris root is the dried, aged rhizome of European irises — *Iris germanica*, *Iris pallida*, and *Iris florentina* — not the Chinese ornamental 鸢尾 (*Iris tectorum*).
-- The powdery violet scent is created by aging: iridals in the fresh rhizome convert to irones over several years. Fresh or poorly aged material is nearly scentless.
+- The powdery violet scent is created by ageing: iridals in the fresh rhizome convert to irones over several years. Fresh or poorly aged material is nearly scentless.
 - Orris is a Western perfumery fixative and a modern crossover into Chinese incense; it is absent from the classical 香乘 and 香譜 as a 合香 material.
 - Powder, butter (concrete), and absolute are different products with different strengths and uses. They are not interchangeable.
 - In incense, orris is a supporting texture material: it smooths and adds powder, but combustion shortens its delicate note. Dose it low and support it with resins.
-- The historical and botanical claims are documented; medical claims are not made, and traditional language is labeled as such.
+- The historical and botanical claims are documented; medical claims are not made, and traditional language is labelled as such.

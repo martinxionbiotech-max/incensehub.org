@@ -42,7 +42,7 @@ This is the distinction that pays for itself, because it turns a vague complaint
 
 Track it step by step. Water leaves the outer layer → that layer contracts → the interior is still carrying water and still expanded → the set skin is now too small for the body it covers → the mismatch releases as a split, a hairline, or a bow. Every crack in a dried stick can be traced back along that line, and so can every bend.
 
-A second route runs through the same room. Drive the drying hard and the surface can close into a crust while the interior is still wet → the crust slows the exit → the stick feels dry and is not → the flame struggles, the ember weakens, and a sealed box can grow mold. A sealed skin is harder to catch than a split, because it presents as a finished stick.
+A second route runs through the same room. Drive the drying hard and the surface can close into a crust while the interior is still wet → the crust slows the exit → the stick feels dry and is not → the flame struggles, the ember weakens, and a sealed box can grow mould. A sealed skin is harder to catch than a split, because it presents as a finished stick.
 
 Rhythm, not total time, is what the maker manages: enough air to carry moisture away, spread across every face, with nothing so warm that the surface outpaces the core. Traditional shops use shaded moving air and turn the rack; industrial rooms use the same logic with sensors. Neither method is inherently better — what matters is whether the surface and the interior stay in step.
 
@@ -151,9 +151,9 @@ Between the seasons sits the ordinary case, which is where most production lives
 
 ## Moisture and the Burn: Direction, Not Digits
 
-**Direct answer:** The right level is local; its effects are not. A damp stick fights the flame and risks mold, an over-dried one shatters and burns too fast.
+**Direct answer:** The right level is local; its effects are not. A damp stick fights the flame and risks mould, an over-dried one shatters and burns too fast.
 
-At the wet end, everything is reluctant. The flame takes hold badly, the ember crawls, the stick may go out between puffs, and a sealed box gives mold a place to start. At the dry end, everything is impatient: the stick snaps under light pressure, catches quickly, and delivers its whole arc in less time than intended, which flattens the middle of the profile where most of the interest lives.
+At the wet end, everything is reluctant. The flame takes hold badly, the ember crawls, the stick may go out between puffs, and a sealed box gives mould a place to start. At the dry end, everything is impatient: the stick snaps under light pressure, catches quickly, and delivers its whole arc in less time than intended, which flattens the middle of the profile where most of the interest lives.
 
 Between those failures sits a window the maker picks per formula. Resin-rich and binder-heavy mixes tolerate more residual water; lean, high-wood mixes turn brittle sooner. The window is narrow enough that small workshops judge by feel and weight rather than by timer, and consistent enough that a batch can be checked for internal agreement.
 
@@ -234,7 +234,7 @@ The practical correction is small: ask not "is it cured?" but "how long did it r
 - **Agreement inside the box.** Whether sticks match each other in weight and flex. This is the one claim a buyer can check at home.
 - **Rest before packing.** Whether a rest happens at all, and roughly how it is decided. The exact period can stay private; the existence of a decision matters more.
 - **Binder.** Which one, and roughly how much, because binder and drying pull on each other.
-- **Storage guidance.** Whether the seller mentions humidity and mold, or only fragrance.
+- **Storage guidance.** Whether the seller mentions humidity and mould, or only fragrance.
 
 Three specific answers are worth more than five enthusiastic ones. A seller who describes conditions has a process; a seller who describes moods has a brochure.
 
@@ -254,7 +254,7 @@ Because one part of it lost water before another. The outer layer contracts whil
 
 ### Q: How does moisture level change the burn?
 
-In one direction, consistently. A damp stick resists the flame, crawls, and risks mold in the box. An over-dried stick shatters easily and burns fast. The comfortable middle depends on the powder and binder, so the useful knowledge is the direction, not a figure.
+In one direction, consistently. A damp stick resists the flame, crawls, and risks mould in the box. An over-dried stick shatters easily and burns fast. The comfortable middle depends on the powder and binder, so the useful knowledge is the direction, not a figure.
 
 ### Q: Is longer always better when it comes to rest?
 

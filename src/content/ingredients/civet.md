@@ -40,7 +40,7 @@ The civets that produced the classical material are two species with different r
 
 The secretion itself comes from glands in the perineal region. In the living animal it is part of a scent-marking system: a chemical signal deposited on objects to mark territory or communicate reproductive state. That origin explains the odour's character. A scent designed to persist on a branch or a stone, in sun and rain, must be chemically stable and slow to evaporate. The same properties that make it a good territorial marker make it a good fixative in a blend — persistence, low volatility, and a smell that clings.
 
-The raw material is not pleasant. It is described as sharply animalic, fecal, and sometimes leathery, with an intensity that is difficult to compare to anything in the botanical cabinet. What perfumery valued was not that raw smell but its behaviour after aging and extreme dilution, when the sharp edges recede and a warm, sweet, musky roundness emerges. This transformation is the central fact of civet's use, and it deserves its own section.
+The raw material is not pleasant. It is described as sharply animalic, fecal, and sometimes leathery, with an intensity that is difficult to compare to anything in the botanical cabinet. What perfumery valued was not that raw smell but its behaviour after ageing and extreme dilution, when the sharp edges recede and a warm, sweet, musky roundness emerges. This transformation is the central fact of civet's use, and it deserves its own section.
 
 ## The word outlived the animal
 
@@ -202,9 +202,9 @@ For this encyclopedia, the practical position follows: document civet as history
 
 > **Direct answer:** Historical civet was aged and diluted into a tincture; quality depended on maturity, and the grading questions of the past no longer apply to the synthetic material.
 
-The processing sequence was short in outline and long in time. The secretion was collected, and then it was aged — sometimes for years — until the sharp, fecal edges softened. It was then diluted, often into alcohol, to make a tincture that could be dosed in small amounts. The aging step is the one that matters conceptually: the material was not used fresh, because fresh material was unpleasant and difficult to control.
+The processing sequence was short in outline and long in time. The secretion was collected, and then it was aged — sometimes for years — until the sharp, fecal edges softened. It was then diluted, often into alcohol, to make a tincture that could be dosed in small amounts. The ageing step is the one that matters conceptually: the material was not used fresh, because fresh material was unpleasant and difficult to control.
 
-Aging is a chemical process as well as a sensory one. Oxidation, esterification and the slow evaporation of the most volatile fractions all change the mixture. The result is a material that smells rounder and behaves more predictably in a blend. This is the same logic that applies to aged resins and to certain woods: time is an ingredient.
+Ageing is a chemical process as well as a sensory one. Oxidation, esterification and the slow evaporation of the most volatile fractions all change the mixture. The result is a material that smells rounder and behaves more predictably in a blend. This is the same logic that applies to aged resins and to certain woods: time is an ingredient.
 
 Quality grading in the historical trade turned on maturity and concentration. A well-aged, properly diluted tincture was the useful product; a raw or hastily aged secretion was not. There was no universal standard, and the judgments were sensory and local. That makes the historical grading literature difficult to compare across sources, and it makes modern claims about "grade" hard to verify.
 
@@ -276,7 +276,7 @@ For incense buyers, the same logic applies with an extra caution. A stick or con
 
 > **Direct answer:** Synthetic civetone reproduces the warmed, diluted effect but not the full complexity of the aged secretion; the difference is one of nuance and consistency rather than of category.
 
-Substitution is never a one-for-one swap, even when the molecules are related. Civetone is the principal odor compound of natural civet, and a synthetic version of it captures the core of the smell. What it does not capture is the minor fractions — the small amounts of other compounds that give the natural material its variability, its faintly fecal edge, and its particular way of aging in a blend.
+Substitution is never a one-for-one swap, even when the molecules are related. Civetone is the principal odor compound of natural civet, and a synthetic version of it captures the core of the smell. What it does not capture is the minor fractions — the small amounts of other compounds that give the natural material its variability, its faintly fecal edge, and its particular way of ageing in a blend.
 
 In practice, the differences show up in three places. The opening of a blend with synthetic civetone is cleaner and more predictable. The drydown is more consistent from batch to batch. The nuance is narrower — the synthetic does one thing well, while the natural material did several things at once, some of them unpleasant.
 
@@ -284,7 +284,7 @@ In practice, the differences show up in three places. The opening of a blend wit
 |---|---|---|
 | Core odour | Animalic, musky, sweet-warm | Animalic, musky, sweet-warm |
 | Complexity | High; variable by batch and age | Lower; consistent |
-| Raw sharpness | High; requires aging | Controlled by formulation |
+| Raw sharpness | High; requires ageing | Controlled by formulation |
 | Supply | Regulated, welfare-sensitive | Industrial, unrestricted |
 | Cost | Very high | Moderate |
 | Reproducibility | Low | High |
@@ -333,7 +333,7 @@ What cannot be assessed easily is authenticity. A seller offering "vintage civet
 | "Perfume grade" | Specification and batch consistency | An adjective |
 | "Reconstruction" | Named historical source and stated substitutions | A vague nod to tradition |
 
-The table is not an accusation of fraud in any particular case. It is a description of the evidentiary gap that surrounds the material. For a reader, the safest posture is curiosity about the history and skepticism about the merchandise.
+The table is not an accusation of fraud in any particular case. It is a description of the evidentiary gap that surrounds the material. For a reader, the safest posture is curiosity about the history and scepticism about the merchandise.
 
 ## The language of animalic notes
 
@@ -560,7 +560,7 @@ No medical claim is made for civet, natural or synthetic. This is editorial know
 
 ## Summary
 
-Civet is a viverrid secretion with a double identity. As a raw material it is sharp, fecal and difficult; as a matured trace it is warm, musky and structurally useful. That transformation, achieved by aging and extreme dilution, made it a classical fixative in perfumery and 合香. The animal supply is now constrained by CITES Appendix III listings and by the welfare record of captive collection, and the fragrance trade has moved to synthetic civetone. What remains current is the word and the scent family; the animal material is history.
+Civet is a viverrid secretion with a double identity. As a raw material it is sharp, fecal and difficult; as a matured trace it is warm, musky and structurally useful. That transformation, achieved by ageing and extreme dilution, made it a classical fixative in perfumery and 合香. The animal supply is now constrained by CITES Appendix III listings and by the welfare record of captive collection, and the fragrance trade has moved to synthetic civetone. What remains current is the word and the scent family; the animal material is history.
 
 ## Related Resources
 

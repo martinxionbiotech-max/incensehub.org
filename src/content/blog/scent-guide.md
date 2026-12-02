@@ -51,7 +51,7 @@ Four substances anchor the Chinese tradition — two woods (agarwood, sandalwood
 
 Bright stock reads clean, quick, and upward: it lifts the air, then leaves — [citrus peel](/blog/citrus-incense/) is the clearest example. Deep stock reads dense, slow, downward: it settles and stays. Between the poles sit creamy timbers and softer petals, which is why sandalwood and lotus often bridge a formula — borrowing sparkle from one side and ballast from the other without committing to either.
 
-Four registers cover the span, and none is a grade. The clarifying end — peel, bright resin — opens a room and exits fast. One step down, the softening register (lotus, lavender) takes the hard edge off a bare space without adding weight. Warming notes such as sandalwood sit low and keep the middle steady. The enclosing register, agarwood above all, rises slowly and is still there after the fire is out. Read those as behaviors, not benefits: a bright note does not make a person alert, it makes a room feel less loaded. The axis maps character, and character is what your own nose can verify.
+Four registers cover the span, and none is a grade. The clarifying end — peel, bright resin — opens a room and exits fast. One step down, the softening register (lotus, lavender) takes the hard edge off a bare space without adding weight. Warming notes such as sandalwood sit low and keep the middle steady. The enclosing register, agarwood above all, rises slowly and is still there after the fire is out. Read those as behaviours, not benefits: a bright note does not make a person alert, it makes a room feel less loaded. The axis maps character, and character is what your own nose can verify.
 
 One more thing the axis is not: a ladder. There is no top end. Deep is not more advanced than bright, and a preference for citrus says nothing about a buyer's sophistication. Placing a scent on the axis tells you what it is like, never how good it is.
 
@@ -125,7 +125,7 @@ That has a buying consequence. A description from a single moment is one slice. 
 
 **Direct answer:** The same material smells different on an ember than on a warmer, because combustion drives off every fraction at once while gentle heat releases them in order. Format is part of the scent, not a footnote to it.
 
-The chain runs through temperature. Aromatic material holds compounds with a spread of boiling points → a smoldering stick pushes the material well past most of them → light and heavy molecules vaporize together, mixed with smoke and a scorched edge → the scent arrives loud, fast, and slightly charred. A low heater — an electric warmer, or the 隔火焚香 stack of ash and a buried coal — keeps the material just above the point where the lightest fractions lift → only the lowest-boiling compounds escape, one layer after another → the scent unfolds slowly, clean, and without smoke.
+The chain runs through temperature. Aromatic material holds compounds with a spread of boiling points → a smouldering stick pushes the material well past most of them → light and heavy molecules vaporize together, mixed with smoke and a scorched edge → the scent arrives loud, fast, and slightly charred. A low heater — an electric warmer, or the 隔火焚香 stack of ash and a buried coal — keeps the material just above the point where the lightest fractions lift → only the lowest-boiling compounds escape, one layer after another → the scent unfolds slowly, clean, and without smoke.
 
 Same wood, two experiences. A sandalwood stick can read sharp where the same wood on a warmer reads buttery, which is why the classical tradition reserved the warm method for fine material: at low heat, nothing is masked. It also limits reviews — a scent described from a heater will not be what a burning stick delivers, so a description that omits its method is only half a description.
 
@@ -214,7 +214,7 @@ A warm sandalwood builds a still, familiar room. That room may help someone sett
 
 The distinction matters: it separates a pleasant ritual from a medical claim. Incense produces smoke and fine particles — a real consideration in a small room and around pets and children — and that belongs in the room, not in a footnote. Anyone treating fragrance as a substitute for care has been sold the wrong thing by someone who should know better.
 
-## Reading a Description Like a Skeptic
+## Reading a Description Like a Sceptic
 
 **Direct answer:** Most scent descriptions mix three kinds of statement — what a material is, what people associate with it, and what it supposedly does to a body — and separating them is a two-minute exercise that changes what you are willing to pay.
 

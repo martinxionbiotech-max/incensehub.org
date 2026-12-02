@@ -27,7 +27,7 @@ author: "IncenseHub Editorial Team"
 
 ## The Format Decides the Holder
 
-**Direct answer:** Each incense form behaves differently — a stick stands, a cone sits, a coil sprawls, resin melts into charcoal — and the holder has to match that behavior rather than the other way round.
+**Direct answer:** Each incense form behaves differently — a stick stands, a cone sits, a coil sprawls, resin melts into charcoal — and the holder has to match that behaviour rather than the other way round.
 
 | Form | The holder's job | Failure without it |
 |---|---|---|
@@ -106,13 +106,13 @@ Improvised setups work for a short stick and much less well for a coil. A cerami
 
 **Direct answer:** Material choice runs from excellent to unacceptable, and the ranking follows heat tolerance and stability rather than appearance or price.
 
-| Material | Heat behavior | Stability | Good for | Watch out for |
+| Material | Heat behaviour | Stability | Good for | Watch out for |
 |---|---|---|---|---|
 | Stoneware ceramic | High tolerance, good mass | Heavy, stable | Charcoal, coils, cones | Glaze cracking at the contact point |
 | Stone (soapstone, slate) | High tolerance, slow to heat | Very stable | Charcoal beds, large trays | Chipping at thin edges |
 | Metal (brass, iron) | High tolerance, conducts heat | Stable if weighted | Stick holders, ash trays | The base itself gets hot |
 | Glass (thick, borosilicate) | Moderate to high | Stable when heavy | Stick and cone holders | Thin glass and thermal shock |
-| Wood (bare) | Low tolerance | Light | Nothing involving an ember | Charring, smoldering |
+| Wood (bare) | Low tolerance | Light | Nothing involving an ember | Charring, smouldering |
 | Plastic | Very low tolerance | Light | Nothing involving an ember | Melting, fumes |
 
 The ladder concerns the contact surface, not the whole object. A metal tray on a wooden base is fine if the ember never reaches the wood; a wooden holder with a metal insert is only as good as the insert's coverage. Read the construction, not the label.

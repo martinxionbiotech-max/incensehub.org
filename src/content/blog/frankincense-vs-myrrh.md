@@ -24,12 +24,12 @@ The two names mark separate genera inside one family — *Boswellia* for the bri
 - The dividing line is **genus**, not family. Both sit inside Burseraceae; only the genus tells you which smell you bought.
 - **Warm them, do not flame them.** Combustion destroys the light fraction that carries the top notes.
 - **Faking is rare; wrong-species selling is not.** A genuine resin of the wrong species is the usual failure.
-- Sorting happens **by eye** — size, color, clarity, and how much bark travels with the resin.
+- Sorting happens **by eye** — size, colour, clarity, and how much bark travels with the resin.
 - **Smoke is the shared hazard.** A burner in a sealed room is a ventilation problem before it is a fragrance.
 
 ## One family, two genera
 
-**Direct answer:** Both resins come from Burseraceae, a family of aromatic, resin-bearing trees and shrubs adapted to dry country. Inside that family, frankincense belongs to *Boswellia* and myrrh to *Commiphora* — a fork that decides aroma, tear color and how the material behaves on heat.
+**Direct answer:** Both resins come from Burseraceae, a family of aromatic, resin-bearing trees and shrubs adapted to dry country. Inside that family, frankincense belongs to *Boswellia* and myrrh to *Commiphora* — a fork that decides aroma, tear colour and how the material behaves on heat.
 
 The ladder runs family → genus → species, and each rung narrows what a label can honestly claim. Burseraceae is the trunk: shrubs and small trees that bleed aromatic resin when cut, a wound response rather than a fruit or a stored oil. *Boswellia* branches one way, *Commiphora* the other, and the smell is settled at the tips.
 
@@ -49,11 +49,11 @@ A gum-resin is not a wood and not a flower. It is a secretion, which is why the 
 | Family | Burseraceae | Burseraceae |
 | Reference species | *B. sacra*, *B. carterii*, *B. serrata* | *C. myrrha* |
 | Producing belt | Oman, Yemen, Somalia, Ethiopia, India | Somalia, Ethiopia, southern Arabia |
-| Tear color | Pale cream to amber, often frosted | Reddish-brown to dark brown |
+| Tear colour | Pale cream to amber, often frosted | Reddish-brown to dark brown |
 | Fracture | Brittle, glassy, sometimes waxy | Dense, uneven, sometimes sticky |
 | Aroma family | Citrus-resinous | Balsamic-bitter |
 
-The table sorts material; it does not score it. A dark frankincense tear is not defective — *B. serrata* runs darker than *B. sacra* by nature. Color becomes a signal only within one species and one season.
+The table sorts material; it does not score it. A dark frankincense tear is not defective — *B. serrata* runs darker than *B. sacra* by nature. Colour becomes a signal only within one species and one season.
 
 ## The nose test: bright against bitter
 
@@ -111,7 +111,7 @@ The reason to care about the sequence is diagnostic. A tear that opens flat and 
 
 ## The chemistry, named plainly
 
-**Direct answer:** Frankincense leans on light monoterpenes plus a family of heavier acids that stay in the residue; myrrh leans on sesquiterpenes and its own resin acids. The names explain the smell and the behavior, and they carry no therapeutic claim here.
+**Direct answer:** Frankincense leans on light monoterpenes plus a family of heavier acids that stay in the residue; myrrh leans on sesquiterpenes and its own resin acids. The names explain the smell and the behaviour, and they carry no therapeutic claim here.
 
 | Compound | Resin | Class | Effect on aroma |
 |---|---|---|---|
@@ -131,12 +131,12 @@ Boswellic acids have been the subject of laboratory work on inflammatory pathway
 
 ## Grade is read by eye, before the match is struck
 
-**Direct answer:** Trade grading rests on four visible things — tear size, color, clarity and cleanliness — and the eye test settles most of what a buyer needs to know before purchase. No laboratory is required to spot a dusty lot.
+**Direct answer:** Trade grading rests on four visible things — tear size, colour, clarity and cleanliness — and the eye test settles most of what a buyer needs to know before purchase. No laboratory is required to spot a dusty lot.
 
 The sorting logic is consistent across both resins:
 
 larger tears → slower, more even melt, because the piece has mass to buffer the heat → higher grade
-paler color in frankincense (and even reddish-brown in myrrh) → less oxidation and less exposure after tapping → cleaner top notes
+paler colour in frankincense (and even reddish-brown in myrrh) → less oxidation and less exposure after tapping → cleaner top notes
 clear, glassy fracture → fewer inclusions of bark and soil → cleaner burn
 less dust and fewer fragments in the bag → less surface area already lost to air → longer shelf life
 
@@ -229,7 +229,7 @@ Arabic *luban* still anchors regional incense practice, often burned beside oud.
 
 For the regional picture in more depth, see the [Middle Eastern incense guide](/blog/middle-eastern-incense/).
 
-## Storage and aging
+## Storage and ageing
 
 **Direct answer:** Whole tears keep for years in a sealed container away from heat and light. Powder and oil do not — both lose their top notes on a much shorter clock, and neither recovers.
 
@@ -237,7 +237,7 @@ The mechanism is the same one that governs the burn. The light monoterpenes that
 
 Practical rules that follow: keep tears whole until use → grind only what a session needs → store in glass with a tight seal, out of sunlight → keep myrrh apart if its smell migrates into milder materials.
 
-A note on the refrigerator: cold storage slows volatile loss but introduces condensation each time the jar is opened, and water on resin encourages mold in the gum fraction. A cool, dark, dry cupboard is the better default.
+A note on the refrigerator: cold storage slows volatile loss but introduces condensation each time the jar is opened, and water on resin encourages mould in the gum fraction. A cool, dark, dry cupboard is the better default.
 
 Aged resin is not spoiled resin. Myrrh can round off its sharpest edges with time; what disappears is brightness, and brightness is what frankincense is bought for.
 

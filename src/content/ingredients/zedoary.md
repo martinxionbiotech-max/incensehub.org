@@ -293,7 +293,7 @@ A short guide to the phrases a buyer is likely to meet.
 
 **"Wild-crafted."** Some material is collected from wild populations; much is cultivated. The word describes an origin story, and it does not by itself indicate better quality. A well-grown rhizome handled carefully can beat a wild one handled badly.
 
-**"Aged."** Dried rhizomes do change with time, but aging is not automatically improvement. Aromatic material can fade, and starch can absorb neighbouring smells. Age is a variable to ask about, not a virtue to assume.
+**"Aged."** Dried rhizomes do change with time, but ageing is not automatically improvement. Aromatic material can fade, and starch can absorb neighbouring smells. Age is a variable to ask about, not a virtue to assume.
 
 **"Classical preparation."** The vinegar-and-salt method is documented, but continuity of practice is hard to verify. A seller who can describe the steps concretely is more convincing than one who uses the phrase as a seal.
 

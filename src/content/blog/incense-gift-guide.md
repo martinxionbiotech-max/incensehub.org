@@ -202,7 +202,7 @@ Go with a sample set of three to five genuinely different materials, and say in 
 
 ### Q: Does the holder really have to be included?
 
-Yes, if the format needs one and the brief says they do not own it. A stick without a base has nowhere safe to smolder, and the recipient has to solve that before they can use your present. Buy the two together and wrap them as one item, or choose a format whose hardware they already have. The exception is a recipient who owns a holder and likes it — then spend the difference on better material.
+Yes, if the format needs one and the brief says they do not own it. A stick without a base has nowhere safe to smoulder, and the recipient has to solve that before they can use your present. Buy the two together and wrap them as one item, or choose a format whose hardware they already have. The exception is a recipient who owns a holder and likes it — then spend the difference on better material.
 
 ---
 

@@ -219,7 +219,7 @@ Three things can be said with confidence about the historical layer.
 
 **The renaming is documented.** The *Bencao Gangmu* (菜之一) records the alternative names and the taboo explanation, quoting the line about northerners avoiding Shi Le's name. Li Shizhen's citation of the *Ye zhong ji* for Shi Hu's change to 香菜 completes the chain. This is a philological fact, not an inference.
 
-**The culinary role is documented.** Basil is treated as a vegetable-section herb, which is where a kitchen plant belongs in the materia medica's organization. That placement is itself evidence of how the plant was used.
+**The culinary role is documented.** Basil is treated as a vegetable-section herb, which is where a kitchen plant belongs in the materia medica's organisation. That placement is itself evidence of how the plant was used.
 
 **The incense role is not documented.** The 香乘 tradition is a compounding tradition built on woods, resins, and processed aromatics. Basil does not appear there as a burning ingredient. A page that claims otherwise is borrowing prestige from a canon the plant never joined.
 

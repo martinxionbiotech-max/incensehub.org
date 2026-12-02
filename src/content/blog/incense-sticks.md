@@ -21,7 +21,7 @@ The two builds are **bamboo-core** (heavier, the Indian and Chinese style, aroun
 
 **Direct answer:** Almost every trait of a stick traces back to one question — is a wooden splint running through it — because the core fixes the burn time, the smoke load, and the handling strength in a single stroke.
 
-Break a stick open and you find either a bamboo sliver inside a jacket of paste, or a bare cylinder with nothing at its center. The splint is not decorative. Bamboo is fuel: when the ember reaches it, the wood starts to smolder → it adds a thin stream of wood smoke to the plant smoke the paste was already giving off → the rod lasts longer because there is more total material to consume. A coreless rod carries no such reserve → the paste is the whole burn → it finishes sooner and runs cleaner.
+Break a stick open and you find either a bamboo sliver inside a jacket of paste, or a bare cylinder with nothing at its centre. The splint is not decorative. Bamboo is fuel: when the ember reaches it, the wood starts to smoulder → it adds a thin stream of wood smoke to the plant smoke the paste was already giving off → the rod lasts longer because there is more total material to consume. A coreless rod carries no such reserve → the paste is the whole burn → it finishes sooner and runs cleaner.
 
 | Build | Spine | Duration class | Where it dominates |
 |---|---|---|---|
@@ -53,13 +53,13 @@ The sequence explains why a coreless rod can stay thin without collapsing. Corel
 
 Two rods wearing the same label can finish minutes apart, because burn rate is a product of variables rather than a stamped figure. A longer rod holds more paste → more material to consume → a longer burn. A thicker rod smolders more slowly per unit of length → the same length lasts longer. A denser pack slows consumption again. Air is the variable buyers forget: a still room lets smoke linger around the tip and slightly starve the ember → the rod runs longer and cooler; a draft pulls the smoke away and feeds the ember → the burn quickens. High altitude holds less oxygen → the ember crawls. Damp paste, covered below, cools everything.
 
-The practical rule: read the maker's time as a center point, then fit it to the session. The [burn-time matrix](/blog/incense-burn-time-format-matrix/) places sticks against cones and coils.
+The practical rule: read the maker's time as a centre point, then fit it to the session. The [burn-time matrix](/blog/incense-burn-time-format-matrix/) places sticks against cones and coils.
 
 ## Gauge: What Thickness Sets and What It Cannot
 
 **Direct answer:** Thickness sets the burn rate per unit of length and the volume of smoke; it sets nothing about the scent, which comes from the recipe alone.
 
-The die is where gauge is decided, before any heat. The extruder pushes damp paste through a shaped opening → the opening's width fixes the rod's diameter → diameter fixes the paste-to-air ratio → a slim rod exposes a large surface relative to its volume, so it burns hot and fast → a fat rod exposes less surface per unit of mass, so it smolders long and cool. A thicker rod also means more paste smoldering at any instant → more smoke and a louder throw.
+The die is where gauge is decided, before any heat. The extruder pushes damp paste through a shaped opening → the opening's width fixes the rod's diameter → diameter fixes the paste-to-air ratio → a slim rod exposes a large surface relative to its volume, so it burns hot and fast → a fat rod exposes less surface per unit of mass, so it smolders long and cool. A thicker rod also means more paste smouldering at any instant → more smoke and a louder throw.
 
 What it cannot change is character. A buyer who assumes a fat stick smells stronger has confused volume with strength: a fat rod does not mean a stronger note, only more of the same note for longer. Choose gauge for time and throw, never for the scent itself.
 
@@ -73,7 +73,7 @@ Paste is two things: aromatic material (the woods, resins, and botanicals that s
 
 **Direct answer:** Touch the flame to the very tip until it glows, blow the flame out so the rod smolders instead of flaring, and set it over a heatproof surface that can catch the falling ash.
 
-Each step has a reason. The flame is only the starter — you want a glowing tip, not fire marching down the rod, so it goes out the instant the ember catches. The holder exists to keep shed ash off whatever sits underneath, because a stick drops ash for its whole life. Ventilation is the third rule: a smoldering rod releases particles into the air, and moving air through the room is part of the setup rather than an afterthought. The step-by-step lives in the [holder & burner guide](/blog/incense-holder-burner-guide/) with the full precautions in [incense safety](/safety/).
+Each step has a reason. The flame is only the starter — you want a glowing tip, not fire marching down the rod, so it goes out the instant the ember catches. The holder exists to keep shed ash off whatever sits underneath, because a stick drops ash for its whole life. Ventilation is the third rule: a smouldering rod releases particles into the air, and moving air through the room is part of the setup rather than an afterthought. The step-by-step lives in the [holder & burner guide](/blog/incense-holder-burner-guide/) with the full precautions in [incense safety](/safety/).
 
 ## A Confusion Table: Reading a Stick Before You Light It
 
@@ -106,14 +106,14 @@ The same tip does two jobs at once. As the ember advances it burns binder and ca
 
 ## The Ash Column Is a Record
 
-**Direct answer:** The grey tail a stick drops reports on the paste — its color, firmness, length, and curl all carry information about minerals, moisture, and binder load.
+**Direct answer:** The grey tail a stick drops reports on the paste — its colour, firmness, length, and curl all carry information about minerals, moisture, and binder load.
 
 Mineral-rich botanicals and certain binders leave a firmer, paler residue → a stick high in clean wood powder drops a compact, light-grey column that holds its shape → a stick heavy in fragrance oil or damp paste drops a darker, flakier, shorter tail. The way it bends tells a second story: a straight, tall column means an even burn from tip to base; a tail that curls or droops early signals uneven packing or a draft.
 
 | Ash signal | What you see | What it reports |
 |---|---|---|
-| Color | Light grey, nearly white | Clean wood powder, low oil |
-| Color | Dark or sooty | Fragrance oil or damp paste |
+| Colour | Light grey, nearly white | Clean wood powder, low oil |
+| Colour | Dark or sooty | Fragrance oil or damp paste |
 | Firmness | Holds a compact column | Even pack, good binder |
 | Firmness | Flaky, crumbles fast | Loose pack or weak binder |
 | Length | Tall, unbroken tail | Even, steady burn |
@@ -184,7 +184,7 @@ Not by default. The scent can be real ground botanicals — woods, resins, herbs
 Humidity is usually the answer. Incense paste is porous and pulls moisture from the air, so a humid summer leaves rods damper → the ember spends heat boiling off water → it burns cooler, slower, and less evenly than the same rod in dry winter air. Sealing sticks somewhere cool, dry, and dark flattens that seasonal swing. The storage routine is in [incense storage & longevity](/blog/incense-storage-longevity/).
 
 ### Q: Can I snap a stick to make the burn shorter?
-You can, though it is the messiest option: a snapped rod burns unevenly, because the broken end is rough and the paste was packed to smolder as one piece. A cone, roughly ten to fifteen minutes, suits a short session better; snuffing the rod and relighting the remainder is the next cleanest way.
+You can, though it is the messiest option: a snapped rod burns unevenly, because the broken end is rough and the paste was packed to smoulder as one piece. A cone, roughly ten to fifteen minutes, suits a short session better; snuffing the rod and relighting the remainder is the next cleanest way.
 
 ---
 
@@ -192,7 +192,7 @@ You can, though it is the messiest option: a snapped rod burns unevenly, because
 
 - Trade references describing the bamboo-core and coreless constructions and their usual burn-time bands.
 - The [natural vs synthetic](/blog/natural-vs-synthetic-incense/) guide, for the material-versus-fragrance question.
-- [EPA indoor air quality](https://www.epa.gov/indoor-air-quality-iaq) — background on the smoke a smoldering rod releases indoors.
+- [EPA indoor air quality](https://www.epa.gov/indoor-air-quality-iaq) — background on the smoke a smouldering rod releases indoors.
 - [American Lung Association indoor air pollutants](https://www.lung.org/clean-air/indoor-air/indoor-air-pollutants) — on particulate matter from indoor burning.
 
 ---

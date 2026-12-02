@@ -130,12 +130,12 @@ The contrast with other incense materials is sharp. Resins are tapped and harden
 | Warmed smell | Mint and spice with a sweet edge | Flat, musty, or acrid |
 | Leaf | Whole, crisp, clean | Brittle, shattered, dusty |
 | Stem fraction | Low | High — stems carry little oil |
-| Color | Green to grey-green | Brown or unevenly faded |
+| Colour | Green to grey-green | Brown or unevenly faded |
 | Storage history | Sealed, cool, dark | Warm shelf, open bag |
 
 The table is a set of observations, not a certificate. A lot can look right and still be flat, which is why the nose decides. Warm a pinch in the palm or over a gentle heat source, wait a few seconds, and smell. Mint, herb, spice, and a sweet trace mean the material is alive. Hay means the volatile fraction is gone, and no blending skill will bring it back.
 
-Species clarity is the other half. A bag labeled 香薷 that holds agastache or a generic mint may smell green and pleasant, but it is not the material the formula calls for. The remedy is a species name on the lot, not a higher price. Price is a weak signal for a common herb; a premium label on an annual usually describes the packaging.
+Species clarity is the other half. A bag labelled 香薷 that holds agastache or a generic mint may smell green and pleasant, but it is not the material the formula calls for. The remedy is a species name on the lot, not a higher price. Price is a weak signal for a common herb; a premium label on an annual usually describes the packaging.
 
 This page takes an editorial position here: buy 香薷 as a freshness specification, not as a static grade. "Premium," "grade A," and "selected" are tier words. The variable that decides quality is time and storage, and no tier name captures either.
 
@@ -169,7 +169,7 @@ That is why "how much" and "in what form" are separate questions. A bright openi
 
 **Direct answer:** The species, its family placement, the name entry, and the 香乘 listing can all be checked. The medicinal applications belong to tradition, not to established clinical evidence.
 
-The distinction separates what a reader can verify from what a reader is asked to accept. *Elsholtzia ciliata* is recorded by Flora of China and GBIF. The name and its etymology appear in the *Bencao Gangmu*. The aromatic listing appears in the Ming 香乘. Those are botanical and historical facts with sources. What the herb was used for in traditional practice is a different kind of statement: recorded tradition, properly labeled traditional belief, not proof of effect.
+The distinction separates what a reader can verify from what a reader is asked to accept. *Elsholtzia ciliata* is recorded by Flora of China and GBIF. The name and its etymology appear in the *Bencao Gangmu*. The aromatic listing appears in the Ming 香乘. Those are botanical and historical facts with sources. What the herb was used for in traditional practice is a different kind of statement: recorded tradition, properly labelled traditional belief, not proof of effect.
 
 The same line applies to scent language. "Minty, herbal, spicy, slightly sweet" is a sensory description, not a chemical assay. "Camphor-adjacent" is a comparison, not a claim that the plant contains camphor. A reader who wants chemistry can consult volatile-oil studies of the genus; a reader who wants a medical recommendation will not find one here.
 
@@ -203,7 +203,7 @@ The confusion can look like sophistication. A label crowded with Chinese aliases
 
 **Direct answer:** For this herb, freshness matters more than origin, and a buyer who applies agarwood or sandalwood logic will misjudge the material.
 
-My view, labeled as editorial: the supply chain works against the note. The crop is gathered, dried, and moved through general herb channels; every month in a warm warehouse costs volatile oil; and the buyer at the end has no instrument except the nose. In that setting, origin stories and rarity language are distractions. The useful questions are how recently the herb was dried, how it has been stored, and whether the species is named.
+My view, labelled as editorial: the supply chain works against the note. The crop is gathered, dried, and moved through general herb channels; every month in a warm warehouse costs volatile oil; and the buyer at the end has no instrument except the nose. In that setting, origin stories and rarity language are distractions. The useful questions are how recently the herb was dried, how it has been stored, and whether the species is named.
 
 The contrast with premium woods is sharp. Agarwood and sandalwood carry origin premiums because their aromatic deposits are dense, stable, and slow to form. A region can produce a recognizably different material, and age can improve it. A soft annual mint has none of those properties. Its note peaks near drying and declines from there. Paying extra for "wild" or "rare" 香薷 is paying for a story the plant cannot support.
 
@@ -213,7 +213,7 @@ The practical rule is to buy small, buy recent, and buy by aroma. A cheap lot th
 
 **Direct answer:** The whole judgment takes about three minutes — look, rub, warm, smell — and the storage rule is cool, dark, dry, and sealed.
 
-Start with the eyes. Whole leaves, a green-to-grey-green color, and a low stem fraction suggest careful drying and recent packing. Brittle, shattered leaves and a dusty bag suggest handling loss. Brown, uniform color suggests age or heat. None of these is decisive, but each narrows the field before the nose works.
+Start with the eyes. Whole leaves, a green-to-grey-green colour, and a low stem fraction suggest careful drying and recent packing. Brittle, shattered leaves and a dusty bag suggest handling loss. Brown, uniform colour suggests age or heat. None of these is decisive, but each narrows the field before the nose works.
 
 Then the hands. Rub a leaf between the fingers. A fresh, well-dried herb releases a little oil and leaves a green, spicy trace; a spent herb feels papery and gives almost nothing. The rub also warms the tissue slightly and starts the release.
 
@@ -279,7 +279,7 @@ The comparison also clarifies what the herb is not. It is not a moss, not a resi
 
 The genus commemorates Johann Sigismund Elsholtz, a seventeenth-century Prussian physician and botanist whose name was Latinized in the botanical convention of the period. The species epithet *ciliata* refers to the fine marginal hairs — cilia — on the leaves. Neither part of the name says anything about scent, grade, or origin. The name answers "which plant," and the nose answers "which lot."
 
-That division of labor is worth keeping straight in a purchase. A correct binomial on a bag is a starting point, not a quality claim. It tells you the seller is naming a species rather than a category. It does not tell you when the herb was dried, how it was stored, or whether the volatile note survived. Those questions belong to the sample, not the label.
+That division of labour is worth keeping straight in a purchase. A correct binomial on a bag is a starting point, not a quality claim. It tells you the seller is naming a species rather than a category. It does not tell you when the herb was dried, how it was stored, or whether the volatile note survived. Those questions belong to the sample, not the label.
 
 ## Dried Herb or Essential Oil?
 
@@ -300,13 +300,13 @@ The oil has legitimate uses in perfumery and scenting, where a measured dilution
 
 ## How a Lot Fails
 
-**Direct answer:** Most disappointing 香薷 fails in one of four ways: heat damage during drying, oxidation in storage, moisture and mold, or a lot that was mostly stem and dust.
+**Direct answer:** Most disappointing 香薷 fails in one of four ways: heat damage during drying, oxidation in storage, moisture and mould, or a lot that was mostly stem and dust.
 
 Heat damage is the fastest failure. Drying too close to a strong heat source drives off the light fractions and leaves a hay-like, sometimes acrid smell. The leaf may still look green, which is why appearance alone is unreliable. The warmed aroma is the tell.
 
 Oxidation is slower and quieter. Sealed or not, the oils react with oxygen over time; the green note fades, the spice flattens, and the herb begins to smell like old tea. A lot that was vivid a year ago can be papery now without any visible change.
 
-Moisture is the dangerous one. Damp herb can grow mold, and mold is not a note to blend around. A musty, cellar-like smell, clumping, or visible fuzz means discard, not salvage. Storage in a sealed container with a desiccant, away from a damp wall, prevents most of it.
+Moisture is the dangerous one. Damp herb can grow mould, and mould is not a note to blend around. A musty, cellar-like smell, clumping, or visible fuzz means discard, not salvage. Storage in a sealed container with a desiccant, away from a damp wall, prevents most of it.
 
 The fourth failure is dilution by stem and dust. Stems carry little oil, and dust is mostly broken leaf that has already lost its volatiles. A lot with a high stem fraction and a dusty bag is not fraudulent; it is simply lower grade in a material that has no official grades. Sieving and hand-sorting can improve it, but the oil that left cannot be restored.
 
@@ -316,7 +316,7 @@ The fourth failure is dilution by stem and dust. Stems carry little oil, and dus
 
 Perfumery uses the pyramid to explain how a composition unfolds: bright volatile materials at the top, rounded heart notes in the middle, heavy persistent materials at the base. The model is useful for conversation and misleading as a description. Real materials sit on a continuum of evaporation rates, and many straddle two layers. A citrus oil is top-weighted but can carry sweetness into the heart; a resin is base-weighted but may open with a sharp note.
 
-Elsholtzia is a case in point. Its minty-green opening is unmistakably top, yet the spice and faint sweetness give it a middle-note body that a pure top material lacks. In a warm burn, the green flashes first and the spicy-sweet trace lingers briefly behind it. Calling the herb "a top note" is shorthand for that behavior, not a claim that it disappears in seconds.
+Elsholtzia is a case in point. Its minty-green opening is unmistakably top, yet the spice and faint sweetness give it a middle-note body that a pure top material lacks. In a warm burn, the green flashes first and the spicy-sweet trace lingers briefly behind it. Calling the herb "a top note" is shorthand for that behaviour, not a claim that it disappears in seconds.
 
 Heat changes the timeline. A perfume on skin warms slowly and unevenly; incense in a censer is a continuous, controlled heat source. The pyramid becomes a schedule rather than a stack: what arrives first, what arrives next, what remains. That is why a blend can smell balanced on paper and collapse in the burner, or seem simple at the start and deepen halfway through.
 

@@ -50,7 +50,7 @@ Build shifts the figure. A fine coreless Japanese rod lands near the short edge,
 
 The tidy rule — rod long, cone short — describes typical retail sizes, not a law. Burn time is mass multiplied by consumption rate, so a hefty cone and a skinny rod can meet. **"A cone is shorter" does not mean every cone finishes before every rod.** A large, tightly pressed cone can outlast a short, thin rod.
 
-What follows is a rule about planning, not about products: fit the burn to the session. A half-hour meditation wants a rod; a five-minute accent wants a cone. You can snuff either one early, but you cannot make a cone smolder like a rod, because the geometry was fixed at the forming stage — before anyone struck a match. When the exact minute matters, the maker's stated time beats the shape's reputation.
+What follows is a rule about planning, not about products: fit the burn to the session. A half-hour meditation wants a rod; a five-minute accent wants a cone. You can snuff either one early, but you cannot make a cone smoulder like a rod, because the geometry was fixed at the forming stage — before anyone struck a match. When the exact minute matters, the maker's stated time beats the shape's reputation.
 
 ---
 
@@ -109,7 +109,7 @@ So the deal involves two objects, and the denser output asks more of the room th
 
 ## Reading a Cone Before You Light It
 
-**Direct answer:** Two visible checks — an even base and an intact, centered point — predict most of what a cone will do before a match is struck.
+**Direct answer:** Two visible checks — an even base and an intact, centred point — predict most of what a cone will do before a match is struck.
 
 What sets the burn also advertises the faults. Level foot, centred apex: the press was even → expect a steady ring. Broken apex or tilted foot: the press ran off-centre or the paste dried too far → ignition wanders → the burn leans or dies early. Nothing can be adjusted after the match; the silhouette is the outcome.
 
@@ -123,7 +123,7 @@ Packing is the deeper signal, and it is visible:
 | Stiff shell around a soft core | Channels to one side and collapses |
 | Tacky or glossy skin | Excess binder or damp; may spit |
 
-The hollow-center case is the subtle one. A cone pressed too fast forms a hard outer shell around a loose core → the ember follows the path of least resistance through the soft middle → it tunnels down one side → the burn tilts and the cone falls apart unevenly. It looks like a manufacturing defect and is really a packing defect, which is why two cones from one box can behave so differently. The same shelf habit, applied to rods, is in [incense sticks](/blog/incense-sticks/).
+The hollow-centre case is the subtle one. A cone pressed too fast forms a hard outer shell around a loose core → the ember follows the path of least resistance through the soft middle → it tunnels down one side → the burn tilts and the cone falls apart unevenly. It looks like a manufacturing defect and is really a packing defect, which is why two cones from one box can behave so differently. The same shelf habit, applied to rods, is in [incense sticks](/blog/incense-sticks/).
 
 ---
 
@@ -213,7 +213,7 @@ A crackle at lighting can also mean damp. Oily or moist paste flashes off water 
 | Density | Variable, lower | Uniform, higher |
 | Batch consistency | Wider spread | Tighter |
 | Burn time | Shorter, airier | Longer, denser |
-| Price | Higher, for labor | Lower, for volume |
+| Price | Higher, for labour | Lower, for volume |
 | Scent | Set by the recipe | Set by the recipe |
 
 Neither process confers quality on its own. What you smell comes from the blend; what you get in minutes and consistency comes from the method. The hand-rolled premium buys irregularity and character, the machine discount buys sameness. Mistaking either for grade is the error — pick by which of those you actually want.
@@ -239,9 +239,9 @@ The table is a field guide, not a ranking; each school optimizes for its own cer
 
 **Direct answer:** Rods and cones dry on different schedules because they hold water differently, and that difference is why they fail in different ways before they ever burn.
 
-A rod is long and thin → water leaves through a large surface relative to its volume → it dries evenly and fairly quickly. A cone is short and squat → its core is thick relative to its surface → the outside dries while the center stays damp → the uneven shrinkage leaves internal stress → the cone cracks or stays soft at the middle.
+A rod is long and thin → water leaves through a large surface relative to its volume → it dries evenly and fairly quickly. A cone is short and squat → its core is thick relative to its surface → the outside dries while the centre stays damp → the uneven shrinkage leaves internal stress → the cone cracks or stays soft at the middle.
 
-This is the drying mirror of the burn difference: the geometry that makes a cone burn hot and fast also makes it dry unevenly. A maker who dries cones on a rod's schedule gets cracked or hollow-centered stock, which is the manufacturing root of the shelf faults described above. *The author's view, not a verified fact.*
+This is the drying mirror of the burn difference: the geometry that makes a cone burn hot and fast also makes it dry unevenly. A maker who dries cones on a rod's schedule gets cracked or hollow-centred stock, which is the manufacturing root of the shelf faults described above. *The author's view, not a verified fact.*
 
 ---
 

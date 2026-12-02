@@ -65,7 +65,7 @@ The trap: "written in the classical idiom" reads to many people as "ancient." It
 
 ## The Dicing Decision: Why Cubes, Not Powder
 
-**Direct answer:** The recipe dices the woods rather than grinding them, and that choice is a burn-rate dial — cubes smolder slower and longer, so the deep wood core outlasts the resins around it.
+**Direct answer:** The recipe dices the woods rather than grinding them, and that choice is a burn-rate dial — cubes smoulder slower and longer, so the deep wood core outlasts the resins around it.
 
 Follow the geometry from cutting board to ember. A cube and a powder made of the same wood burn on different clocks: powder packs tight and exposes every grain to heat at once → the mass warms and releases quickly → the note flashes and fades. Cubes expose less surface relative to their mass → heat works inward slowly → the wood smolders across the full burn → the deep core holds while the powdered resins around it spend themselves faster.
 
@@ -73,7 +73,7 @@ The dicing keeps agarwood and sandalwood as the long, quiet foundation instead o
 
 ## The Honey-Binder Chain
 
-**Direct answer:** Honey is the recipe's structural load — it turns a loose mix of cubes and powders into a solid pill that can smolder as one object — and its slow caramelization paces the whole release.
+**Direct answer:** Honey is the recipe's structural load — it turns a loose mix of cubes and powders into a solid pill that can smoulder as one object — and its slow caramelization paces the whole release.
 
 Honey does two jobs at two different times. During the making → it coats every particle and, as it dries, welds the mass into a firm pill → the pill holds its shape through rolling and drying. During the burning → heat caramelizes the honey gradually → the sugars darken and melt slowly → the resins and woods release in the order their volatility dictates → the honey's slow melt is the metronome that sets the sequence.
 
@@ -83,7 +83,7 @@ A binder that flared fast would spend the whole pill in one burst; honey's slow 
 
 **Direct answer:** Air-drying is not a pause — it sets the jasmine coat and firms the honey, and its evenness decides whether the pill burns clean or crumbles.
 
-After the pills are rolled and coated, they rest in open air, and two things settle at once. The jasmine coat dries onto the surface → it adheres and holds its bright top note → a coat that dries unevenly flakes off → the two-stage experience is lost before the first light. The honey binder loses its residual moisture → the pill firms into a solid → a pill dried too fast cracks, a pill dried too slow stays tacky → either failure ruins the smolder.
+After the pills are rolled and coated, they rest in open air, and two things settle at once. The jasmine coat dries onto the surface → it adheres and holds its bright top note → a coat that dries unevenly flakes off → the two-stage experience is lost before the first light. The honey binder loses its residual moisture → the pill firms into a solid → a pill dried too fast cracks, a pill dried too slow stays tacky → either failure ruins the smoulder.
 
 This is the same even-drying logic as a coil or a stick: the surface sets first, the core last, and the tension between them is where defects open. A well-dried pill is the quiet proof that every earlier step was done right.
 

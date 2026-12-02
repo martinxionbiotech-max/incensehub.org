@@ -3,7 +3,7 @@ title: "Castoreum (海狸香)"
 entity: castoreum
 chinese: 海狸香
 pinyin: hǎilíxiāng
-scientificName: "Castor fiber (Eurasian beaver) — animal secretion"
+scientificName: "Castor fibre (Eurasian beaver) — animal secretion"
 type: ingredient
 primary_keyword: "what is castoreum beaver scent"
 search_intent: informational
@@ -27,7 +27,7 @@ What follows treats castoreum the way a materials reference should treat any obs
 |---|---|
 | Material class | Animal secretion — not a plant resin, gum, wood or flower |
 | Producing organ | Paired castor sacs in the pelvic region at the tail base; present in both sexes |
-| Source animals | *Castor fiber* (Eurasian beaver) and *Castor canadensis* (North American beaver) |
+| Source animals | *Castor fibre* (Eurasian beaver) and *Castor canadensis* (North American beaver) |
 | Historical role | European perfumery fixative, roughly the 18th to mid-20th century |
 | Typical accords | Leather, tobacco, amber, heavy floral bases |
 | Chinese canon status | Absent from classical incense compendia; 海狸香 is a modern descriptive name |
@@ -54,12 +54,12 @@ The chain from animal behaviour to perfumer's bottle runs like this: a beaver ma
 
 **Direct answer:** 海狸香 reads literally as "beaver fragrance", but it is a modern descriptive material name rather than a classical Chinese term, and modern zoological Chinese more often calls the animal 河狸 (hélí).
 
-The word 海狸 is compounded from 海 (sea) and 狸 (a small wild mammal, used loosely for civets, raccoon dogs and similar animals). That is a description written by people encountering beaver material through trade, not a name inherited from a canon. Modern Chinese zoology prefers 河狸 — "river beaver" — for *Castor fiber*, while 海狸香 survives as the conventional name of the perfumery material. The split is a small thing with a large diagnostic value: a material whose animal has one name and whose product has another is usually a material that arrived as an object of commerce.
+The word 海狸 is compounded from 海 (sea) and 狸 (a small wild mammal, used loosely for civets, raccoon dogs and similar animals). That is a description written by people encountering beaver material through trade, not a name inherited from a canon. Modern Chinese zoology prefers 河狸 — "river beaver" — for *Castor fibre*, while 海狸香 survives as the conventional name of the perfumery material. The split is a small thing with a large diagnostic value: a material whose animal has one name and whose product has another is usually a material that arrived as an object of commerce.
 
 | Term | Literal reading | Status | What it signals |
 |---|---|---|---|
 | 海狸香 | beaver fragrance | Modern trade and translation term | A Western material described in Chinese, not inherited |
-| 河狸 | river beaver | Modern zoological name | The living animal, *Castor fiber* |
+| 河狸 | river beaver | Modern zoological name | The living animal, *Castor fibre* |
 | 麝香 | musk fragrance | Classical, attested in materia medica | A material inside the Chinese canon |
 | 灵猫香 | civet fragrance | Materia-medica term for civet | Animal fixative with Chinese standing |
 | 龙涎香 | dragon-spittle fragrance | Classical trade name for ambergris | An import that was fully assimilated into the canon |
@@ -144,7 +144,7 @@ Absence of evidence is not proof of absence, and this page does not claim that n
 
 **Direct answer:** Beaver protection is set by national and regional wildlife law rather than by a CITES appendix, so the legal status of castoreum varies by jurisdiction even though the commercial conclusion is the same nearly everywhere.
 
-Readers who know the musk and civet entries will expect a CITES appendix number. There isn't one for the beaver genus, and that absence can be misread as permission. It is not. *Castor fiber* is protected under wildlife legislation across much of Europe and Asia, and the species has been the subject of reintroduction and management programmes for decades; *Castor canadensis* is managed as a game and fur species in North America under provincial and state rules. Those regimes differ in purpose, season and permit structure, and none of them establishes a lawful international trade in castor sacs for perfumery.
+Readers who know the musk and civet entries will expect a CITES appendix number. There isn't one for the beaver genus, and that absence can be misread as permission. It is not. *Castor fibre* is protected under wildlife legislation across much of Europe and Asia, and the species has been the subject of reintroduction and management programmes for decades; *Castor canadensis* is managed as a game and fur species in North America under provincial and state rules. Those regimes differ in purpose, season and permit structure, and none of them establishes a lawful international trade in castor sacs for perfumery.
 
 The conservation story is more layered than a single status label suggests. The Eurasian beaver was reduced to a handful of relict populations by the early twentieth century and has since recovered across much of its former range through protection and reintroduction, to the point that it is now managed as an ecosystem engineer and, in some places, as a nuisance species. At the same time, particular subspecies and isolated populations remain small and vulnerable. Global recovery and local fragility coexist, which is exactly why the legal instruments are national.
 
@@ -270,9 +270,9 @@ Castoreum is a beaver secretion that spent roughly two centuries as a European p
 
 ## Sources
 
-The identity of the source animal and its taxonomy are documented in the Global Biodiversity Information Facility record for the Eurasian beaver, which is the reference used here for *Castor fiber*. The historical perfumery role and the modern substitution are drawn from the trade literature summarised on this page rather than from a single citable study, and the legal position is described at the level of instrument type — national and regional wildlife protection — because the specific statutes differ by jurisdiction.
+The identity of the source animal and its taxonomy are documented in the Global Biodiversity Information Facility record for the Eurasian beaver, which is the reference used here for *Castor fibre*. The historical perfumery role and the modern substitution are drawn from the trade literature summarised on this page rather than from a single citable study, and the legal position is described at the level of instrument type — national and regional wildlife protection — because the specific statutes differ by jurisdiction.
 
-- [Castor fiber (Eurasian beaver) on GBIF](https://www.gbif.org/species/4409131) — taxonomy, distribution and the accepted name for the Eurasian beaver; the page's identity claims rest on this record.
+- [Castor fibre (Eurasian beaver) on GBIF](https://www.gbif.org/species/4409131) — taxonomy, distribution and the accepted name for the Eurasian beaver; the page's identity claims rest on this record.
 
 ## Related Resources
 

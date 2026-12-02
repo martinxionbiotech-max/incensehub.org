@@ -225,7 +225,7 @@ This page is editorial knowledge content, not medical advice. It makes no claims
 
 The layers are worth separating. The plant is established: *Cistus ladanifer* is a described species in the rockrose family, native to the western Mediterranean. The resin and its traditional gathering are documented in perfumery and botanical accounts. The refining into concrete and absolute is standard practice. Those are the stable facts.
 
-The historical layer is thinner and more uneven. Labdanum has a long Mediterranean history, but the details of ancient use are not always well documented, and it is easy to overstate them. This page keeps the historical claims general: a Mediterranean resin with a long perfumery record, not a specific ritual or medical use. Where a claim is traditional, it is labeled as traditional belief; where it is not established, it is labeled as such.
+The historical layer is thinner and more uneven. Labdanum has a long Mediterranean history, but the details of ancient use are not always well documented, and it is easy to overstate them. This page keeps the historical claims general: a Mediterranean resin with a long perfumery record, not a specific ritual or medical use. Where a claim is traditional, it is labelled as traditional belief; where it is not established, it is labelled as such.
 
 The Chinese layer is the clearest. Labdanum is absent from the classical 香譜 and 香乘 as a 合香 material, and its Chinese names are modern descriptive or transliterated terms. Its presence in contemporary Chinese incense is a crossover from Western perfumery. That is a category statement, not a judgment of quality. The material can be excellent and still be modern.
 

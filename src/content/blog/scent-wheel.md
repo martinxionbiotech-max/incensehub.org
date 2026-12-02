@@ -37,7 +37,7 @@ author: "IncenseHub Editorial Team"
 
 A practical question — what should I burn tonight — hides two smaller ones: what kind of room do I want, and which material builds it? A list answers the second only. A wheel answers both.
 
-The axis is brightness against depth. Bright reads as fresh, clean, high, and quick; deep reads as resinous, sweet, low, and slow. Floral sits just bright of center, woody just deep of center. Nothing in the arrangement is a rank. A bright citrus is not a lesser agarwood, and a deep agarwood is not a stronger citrus. They are different kinds of room.
+The axis is brightness against depth. Bright reads as fresh, clean, high, and quick; deep reads as resinous, sweet, low, and slow. Floral sits just bright of centre, woody just deep of centre. Nothing in the arrangement is a rank. A bright citrus is not a lesser agarwood, and a deep agarwood is not a stronger citrus. They are different kinds of room.
 
 | Stretch | Character | Worked examples | When it earns its place | Frequent misstep |
 |---|---|---|---|---|
@@ -62,7 +62,7 @@ Florals occupy the airy middle. Lotus reads cool and watery-sweet, lavender soft
 
 The limit is structural. Floral notes are light compounds, so they peak early and fade, and a large room swallows them. To scent a hallway, a floral alone will not do it; a floral over a wood base will.
 
-### Woody: sandalwood as the steady center
+### Woody: sandalwood as the steady centre
 
 Sandalwood anchors the band because it is calm and legible. Creamy, sweet, faintly buttery, it does not call attention to itself, which is why it works for seated practice and evening rooms. It also behaves as a base: under a lighter material, it slows the composition down.
 
@@ -159,7 +159,7 @@ The same mechanism explains why a shop smells stronger than home: you are arrivi
 | Frankincense | Bright, with resin body | Brightness with weight underneath | That a band contains variety |
 | Lavender | Floral | Soft, herbaceous, unmistakable | Where floral sits relative to bright |
 | Osmanthus | Floral, sweet | Honeyed and apricot-like | That floral can be sweet without being heavy |
-| Sandalwood | Woody | Creamy and steady | The calm center of the axis |
+| Sandalwood | Woody | Creamy and steady | The calm centre of the axis |
 | Agarwood | Deep | Layered, resinous, slow | The far end, and the cost of it |
 
 Learn these six before adding a seventh. An anchor need not be the best material in its band; it must be one you can call to mind without smelling it. Then any new scent gets placed by comparison: "brighter than sandalwood, deeper than lavender" is a real position, and enough to decide.

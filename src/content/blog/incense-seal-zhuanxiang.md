@@ -13,7 +13,7 @@ author: "IncenseHub Editorial Team"
 
 
 
-> **Direct answer:** 香篆 (xiāng zhuàn, "incense seal"; also 打香印, "stamping incense") is loose powder pressed into a carved channel with a metal mold and lit at one end, so the ember walks the design in sequence.
+> **Direct answer:** 香篆 (xiāng zhuàn, "incense seal"; also 打香印, "stamping incense") is loose powder pressed into a carved channel with a metal mould and lit at one end, so the ember walks the design in sequence.
 
 ## Key facts
 
@@ -21,10 +21,10 @@ The format does three jobs at once — a picture, a slow clock, and an exercise 
 
 - **One continuous path.** A break in the line is a break in the burn, so the design has to run from first spark to last ash without a gap.
 - **Length sets the interval.** Fix the pattern and the powder, and a longer path simply takes longer to consume, which is why the form served as a household timer.
-- **Five steps, two of them hard.** Level the ash, set the mold, fill the channels, lift the plate straight up, light one end; the fill and the lift carry nearly all of the risk.
-- **Powder decides the burn.** Coarse fragments bridge in a narrow channel, damp powder clumps and refuses to level, and a binder such as makko paces the smolder.
+- **Five steps, two of them hard.** Level the ash, set the mould, fill the channels, lift the plate straight up, light one end; the fill and the lift carry nearly all of the risk.
+- **Powder decides the burn.** Coarse fragments bridge in a narrow channel, damp powder clumps and refuses to level, and a binder such as makko paces the smoulder.
 - **Still air is a condition, not a preference.** A draft feeds one edge of the ember more oxygen, so the front tilts and the line snaps.
-- **The bed outranks the mold.** A modest mold on a well-packed ash bed beats an antique on a lumpy one.
+- **The bed outranks the mould.** A modest mould on a well-packed ash bed beats an antique on a lumpy one.
 - **Read the residue.** A continuous ribbon of spent ash is a clean run; a break near the start points to lighting, one in the middle to a thin fill or a draft.
 
 ## Evidence status
@@ -37,7 +37,7 @@ The timer claim rests on recorded practice rather than on a measured burn-rate s
 
 A metal plate with the design cut clean through it — the 香篆模, or 香印 — rests on sieved ash. Powder goes into the channels, the plate lifts straight up, and what remains is a thin ridge tracing a character, a spiral, or a seal-script motif. Touch a flame to one end and the ember crawls the whole line.
 
-The design is always a single connected path. That is not an aesthetic preference; it is the operating condition. A break in the line is a break in the burn, which makes the whole format a test of continuity — and explains why the practice rewards a slow hand more than an expensive mold.
+The design is always a single connected path. That is not an aesthetic preference; it is the operating condition. A break in the line is a break in the burn, which makes the whole format a test of continuity — and explains why the practice rewards a slow hand more than an expensive mould.
 
 ## Two Jobs in One Object
 
@@ -51,12 +51,12 @@ A common mistake is to treat the pattern as decoration with a pleasant smell att
 
 ## Five Steps, Two of Them Hard
 
-**Direct answer:** The sequence is short — level the ash, set the mold, fill it, lift it, light one end — but almost all of the risk lives in the fill and the lift.
+**Direct answer:** The sequence is short — level the ash, set the mould, fill it, lift it, light one end — but almost all of the risk lives in the fill and the lift.
 
 1. Sieve ash into the censer and level it.
-2. Rest the mold flat on the ash.
+2. Rest the mould flat on the ash.
 3. Press powder into every channel to a uniform depth.
-4. Raise the mold straight up, without dragging.
+4. Raise the mould straight up, without dragging.
 5. Touch a flame to one end of the finished line.
 
 An uneven fill leaves thin spots, a thin spot stalls the ember, and a stalled ember ends the pattern early. A hurried lift drags powder sideways and destroys the line before it is ever lit. Both failures are visible, which is the good news: you can see which step went wrong and correct it next time.
@@ -68,7 +68,7 @@ An uneven fill leaves thin spots, a thin spot stalls the ember, and a stalled em
 | Lifting | Drag or collapse | The line snaps before lighting |
 | Lighting | Flame applied mid-pattern | Two short stubs instead of one line |
 
-The table is also a teaching order. Beginners should start with a broad spiral, where a small error costs little, and move to dense characters only after the lift is reliable. The mold's intricacy is not a difficulty setting; the bed and the hand are.
+The table is also a teaching order. Beginners should start with a broad spiral, where a small error costs little, and move to dense characters only after the lift is reliable. The mould's intricacy is not a difficulty setting; the bed and the hand are.
 
 ## Powder and Binder Decide the Burn
 
@@ -76,7 +76,7 @@ The table is also a teaching order. Beginners should start with a broad spiral, 
 
 The chain runs from particle size to the finished burn: coarse fragments bridge in a narrow channel → the fill stops short → the line has a gap → the ember dies there. Too much moisture makes the powder clump and refuse to level; too little makes it drift and spill. The same discipline of grinding and sieving appears in [how incense powder is made](/blog/how-incense-powder-is-made/).
 
-There is a second variable inside the powder itself. The aromatic material is fuel without much self-control — lit alone, it tends to flare and collapse. A binder, usually a wood powder such as makko, paces the smolder and holds the line together. Too little and the first flame runs ahead of itself; too much and the line burns acrid, with the scent buried under the smoke. The workable band is a slow, even crawl, and it is invisible until the flame meets the powder. See [makko and natural binders](/blog/makko-natural-binders/).
+There is a second variable inside the powder itself. The aromatic material is fuel without much self-control — lit alone, it tends to flare and collapse. A binder, usually a wood powder such as makko, paces the smoulder and holds the line together. Too little and the first flame runs ahead of itself; too much and the line burns acrid, with the scent buried under the smoke. The workable band is a slow, even crawl, and it is invisible until the flame meets the powder. See [makko and natural binders](/blog/makko-natural-binders/).
 
 For a buyer, this is the practical distinction between a powder that "works" and one that merely "fills." A cheap bag that clogs or flashes is usually a binder or particle problem, not a scent problem — and it is the most common reason a beginner blames their own hand.
 
@@ -90,43 +90,43 @@ The remedy is removal, not resistance. Kill the draft, keep the censer off the f
 
 ## The Bed Underneath Is the Real Ceiling
 
-**Direct answer:** An elaborate mold on a poor bed produces a broken line every time, so the ash is equipment, not packing material.
+**Direct answer:** An elaborate mould on a poor bed produces a broken line every time, so the ash is equipment, not packing material.
 
-| Bed material | Grain and behavior | Strength | Weakness |
+| Bed material | Grain and behaviour | Strength | Weakness |
 |---|---|---|---|
 | Fine incense ash (香灰) | Sieved, packs glassy-flat | Truest surface for fine patterns | Needs regular sieving |
 | Wood ash | Coarse, lumpy | Tolerates thick, simple lines | Telegraphs lumps into the powder |
-| Fine sand | Heavy and level | Stable under a heavy mold | Draws heat out of the ember |
-| Rice-husk ash | Light and airy | Gentle on delicate molds | Drifts at the slightest air |
+| Fine sand | Heavy and level | Stable under a heavy mould | Draws heat out of the ember |
+| Rice-husk ash | Light and airy | Gentle on delicate moulds | Drifts at the slightest air |
 
-This table answers a puzzle that frustrates beginners: the same hand, the same mold, and two different results. The variable is often the substrate. Fine ash lets the mold sit true, so every channel fills to the same depth; sand sits level but cold; wood ash transmits every lump upward; rice-husk ash moves when the room moves.
+This table answers a puzzle that frustrates beginners: the same hand, the same mould, and two different results. The variable is often the substrate. Fine ash lets the mould sit true, so every channel fills to the same depth; sand sits level but cold; wood ash transmits every lump upward; rice-husk ash moves when the room moves.
 
-So the priority order for spending is censer and ash first, mold second. A modest mold on a well-packed bed will outperform an antique on a lumpy one. The mold is a stencil; the bed is the foundation, and a stencil stamps nothing clean on a bad foundation.
+So the priority order for spending is censer and ash first, mould second. A modest mould on a well-packed bed will outperform an antique on a lumpy one. The mould is a stencil; the bed is the foundation, and a stencil stamps nothing clean on a bad foundation.
 
 ## Reading the Burn, Before and After
 
 **Direct answer:** A finished seal leaves a readable record, and a laid but unlit seal can be judged in ten seconds by its line, its outline, and the stray powder around it.
 
-Before lighting, read three things. Even width and even color along the ridge mean a uniform fill. A crisp outline means the mold lifted straight; a smeared or doubled edge means it dragged. Powder scattered beside the pattern means the fill was rushed, and loose grains can catch a spark and start a second front.
+Before lighting, read three things. Even width and even colour along the ridge mean a uniform fill. A crisp outline means the mould lifted straight; a smeared or doubled edge means it dragged. Powder scattered beside the pattern means the fill was rushed, and loose grains can catch a spark and start a second front.
 
 After the burn, the residue repeats the story. A continuous ribbon of spent ash is a clean run. A break near the start points to lighting or the first ring; a break in the middle points to a thin fill or a draft. Look before you sweep, then sift and reuse the clean ash. The residue is free diagnostic information, and it turns a failed attempt into a specific correction.
 
 ## The Name, and the Words Around It
 
-**Direct answer:** 香篆 names the form after the calligraphy it imitates, and the small vocabulary around it separates the mold, the stamp, and the script.
+**Direct answer:** 香篆 names the form after the calligraphy it imitates, and the small vocabulary around it separates the mould, the stamp, and the script.
 
-篆书 (zhuànshū) is seal script — an old style of Chinese writing with tight, connected strokes. The molds copied that connectedness, powder filled the strokes, and the form took the script's name. 打香印 approaches the same act from the tool's side: 印 is a seal or stamp, so the phrase reads as "stamping a fragrance seal."
+篆书 (zhuànshū) is seal script — an old style of Chinese writing with tight, connected strokes. The moulds copied that connectedness, powder filled the strokes, and the form took the script's name. 打香印 approaches the same act from the tool's side: 印 is a seal or stamp, so the phrase reads as "stamping a fragrance seal."
 
 | Term | Reading | What it refers to |
 |---|---|---|
 | 香篆 | xiāng zhuàn | The incense seal; both the object and the practice |
 | 打香印 | dǎ xiāng yìn | The act of laying one |
-| 香篆模 | xiāng zhuàn mó | The carved metal mold |
+| 香篆模 | xiāng zhuàn mó | The carved metal mould |
 | 香印 | xiāng yìn | The stamp itself |
 | 篆书 | zhuànshū | The seal-script style copied by the patterns |
 | 香灰 | xiāng huī | The sieved ash bed |
 
-The terms are not interchangeable, and conflating them is the first confusion for a newcomer. Once the mold, the stamp, and the script are separate words, the practice stops looking exotic and starts looking like a craft with a precise kit.
+The terms are not interchangeable, and conflating them is the first confusion for a newcomer. Once the mould, the stamp, and the script are separate words, the practice stops looking exotic and starts looking like a craft with a precise kit.
 
 ## Why the Format Converts People
 
@@ -140,7 +140,7 @@ A stick asks nothing but a match. A seal asks for ten minutes of careful work be
 - The line's length sets the burn time, which made the form a domestic clock.
 - Filling evenly and lifting cleanly are the two skills that decide success.
 - Particle size and binder ratio decide whether the line holds or flashes.
-- A flat ash bed matters more than an ornate mold.
+- A flat ash bed matters more than an ornate mould.
 
 ## FAQ
 
@@ -151,9 +151,9 @@ Powder arranged into a picture that burns along a single line. You lay a carved 
 Because a known length burns for a known time. Fix the pattern and the powder, and the same design finishes in the same span on every attempt, so the burning line can stand in for a clock. It is a countdown rather than a dial: when the last of the line goes out, the interval is over. Longer designs mark longer intervals, which is why one technique could time a short pause or a whole afternoon.
 
 ### Q: What gear do I actually need?
-A censer, level ash, a mold with the pattern cut through it, and powder fine enough for the channels. A scoop and a small tamper help but are optional. The non-purchasable requirement is a steady hand, because the result depends on an even fill and a clean lift. Patience is part of the format, not a prerequisite you can buy your way past.
+A censer, level ash, a mould with the pattern cut through it, and powder fine enough for the channels. A scoop and a small tamper help but are optional. The non-purchasable requirement is a steady hand, because the result depends on an even fill and a clean lift. Patience is part of the format, not a prerequisite you can buy your way past.
 
-### Q: Why does the pattern break when I lift the mold?
+### Q: Why does the pattern break when I lift the mould?
 Usually an uneven fill or a rushed lift. Thin patches have no strength and snap as the plate rises; a lift that is fast or angled drags powder across the surface. Fill every channel to the same depth with light, even pressure, then raise the plate straight up in one slow motion. A simple spiral is a more forgiving first pattern than a dense character.
 
 ### Q: Can I reuse powder after a burn?
