@@ -12,17 +12,17 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-> **Direct answer:** 雪中春信 ("Snow in Spring") is a classical 合香 (hé xiāng, compounded incense) linked by tradition to 苏轼 (Su Shi), though the link is legend rather than record. Its signature is a camphor (樟脑) note that reads cold against a warm wood base — winter turning into spring, rendered as scent.
+> **Direct answer:** 雪中春信 ("Snow in Spring") is a classical 合香 (hé xiāng, compounded incense) linked by tradition to 苏轼 (Su Shi), though the link is legend rather than record. Its signature is a camphor (樟脑) note that reads cold against a warm wood base: winter turning into spring, rendered as scent.
 
 ## Key facts
 
 - **Type:** a classical 合香 (compounded incense), not a single-material formula.
-- **Signature note:** 樟脑 (camphor) at one 钱 against a base measured in 两 — a cold surface over a warm wood core.
+- **Signature note:** 樟脑 (camphor) at one 钱 against a base measured in 两: a cold surface over a warm wood core.
 - **Chief material:** 檀香 (sandalwood) at one 两 in Version A; 沉香 (agarwood) at one 两 in Version B.
-- **Mineral base:** 羊脛灰 (sheep-shin-bone ash) at four 两 in Version A — a heat-buffering carrier, not a scent material.
+- **Mineral base:** 羊脛灰 (sheep-shin-bone ash) at four 两 in Version A: a heat-buffering carrier, not a scent material.
 - **Recorded in:** 香乘 (*Xiang Cheng*), the Ming manual, which preserves more than one formula under the name; the concept is stable while the materials shift.
 - **Attribution:** the link to 苏轼 (Su Shi) is traditional and unverified, and the manual postdates him by centuries.
-- **Proportion:** four 两 of cyperus against one 钱 of camphor makes the naming note roughly one fortieth of the chief mass — the material that names a blend need not be the material that dominates it.
+- **Proportion:** four 两 of cyperus against one 钱 of camphor makes the naming note roughly one fortieth of the chief mass: the material that names a blend need not be the material that dominates it.
 
 ## The formula, and the trick inside it
 
@@ -100,7 +100,7 @@ The three occupy different sensory rooms. Camphor reads as weather and medicine;
 
 **Direct answer:** The Su Shi attribution, including the story of collecting plum-blossom snow water for seven years, is a romantic later invention; the formula itself appears in Ming-era manuals compiled long after his lifetime.
 
-That does not make the recipe worthless. It makes the recipe a different kind of object. A signed work invites reconstruction — find the author's hand, reproduce it exactly. An attributed formula invites reading — understand the structure, then adapt it honestly. The legend obscures the craft by shifting attention from the compounding to the biography. What survives is a design lesson about restraint, and that lesson does not need a famous name attached.
+That does not make the recipe worthless. It makes the recipe a different kind of object. A signed work invites reconstruction: find the author's hand and reproduce it exactly. An attributed formula invites reading: understand the structure, then adapt it honestly. The legend obscures the craft by shifting attention from the compounding to the biography. What survives is a design lesson about restraint, and that lesson does not need a famous name attached.
 
 The boundary is worth stating plainly: "traditional attribution" is not a synonym for "documented authorship." A page can honor the tradition and still tell you the attribution is unverified. Those two positions are compatible, and holding both is more useful than choosing between a credulous story and a dismissive one.
 
@@ -116,32 +116,32 @@ The finishing chain deserves its own attention. Honey wets the powder into a wor
 
 **Direct answer:** Before buying or milling anything, answer three questions: what is the core the blend is about, which single material gives it its identity, and which parts are you substituting or marking.
 
-Those questions prevent the two standard failures. The first is treating the ingredient list as a shopping list and discovering halfway through that musk is restricted or that the unit conversion was a guess. The second is boosting the camphor because it is "the point" — when the point is precisely that it stays small. Reading for roles catches both before money is spent.
+Those questions prevent the two standard failures. The first is treating the ingredient list as a shopping list and discovering halfway through that musk is restricted or that the unit conversion was a guess. The second is boosting the camphor because it is "the point", when the point is precisely that it stays small. Reading for roles catches both before money is spent.
 
 There is a further judgment boundary that separates a study from a replica. A replica asks to be judged by fidelity to a text that disagrees with itself. A study asks to be judged by whether the structure works. For a recipe with multiple surviving versions, a restricted fixative, and units that no longer convert cleanly, the study is the only honest target. The craft transfers; the literal formula does not. *Editorial view, not a verified fact.*
 
 ## Evidence status
 
-The page rests on two kinds of statement, and they do not carry the same weight. The formula text, its units, its variant versions, and the gap where Version B omits a camphor line are documentary — they can be checked against the 香乘. The behaviour claims — camphor volatilizing ahead of the woods, bone ash moderating the burn, ageing rounding the blend — are a reader's physical reconstruction, marked here as editorial view or traditional belief. No burn test, no headspace analysis and no comparative trial is cited, because none appears in the record. Where the text disagrees with itself, the disagreement is reported rather than resolved by guesswork.
+The page rests on two kinds of statement, and they do not carry the same weight. The formula text, its units, its variant versions, and the gap where Version B omits a camphor line are documentary: they can be checked against the 香乘. The behaviour claims (camphor volatilizing ahead of the woods, bone ash moderating the burn, ageing rounding the blend) are a reader's physical reconstruction, marked here as editorial view or traditional belief. No burn test, no headspace analysis and no comparative trial is cited, because none appears in the record. Where the text disagrees with itself, the disagreement is reported rather than resolved by guesswork.
 
 ## Summary
 
 - 雪中春信 is a classical 合香 whose identity is a camphor "snow" note over warm woods.
 - The 香乘 records several versions; two legible ones disagree on the base, and that disagreement is part of the record.
-- Camphor sits at one 钱 against a base measured in 两 — roughly a fortieth of the chief mass.
+- Camphor sits at one 钱 against a base measured in 两: roughly a fortieth of the chief mass.
 - The Su Shi attribution is legend, including the seven-year snow-water story.
 - The recipe's enduring value is the 佐 role: the least abundant material can name the whole blend.
 
 ## FAQ
 
 ### Q: What does 雪中春信 mean?
-The four characters say "snow within, spring's message." The name describes a hinge in the year: the ground still cold, something underneath already moving toward warmth. The blend tries to make that image smellable — a thin cold surface over a warm core. Camphor supplies the cold surface; sandalwood and the herbal middle supply the warmth. The name is not a flavor description but a seasonal one, which is why a minty reading misses it.
+The four characters say "snow within, spring's message." The name describes a hinge in the year: the ground still cold, something underneath already moving toward warmth. The blend tries to make that image smellable: a thin cold surface over a warm core. Camphor supplies the cold surface; sandalwood and the herbal middle supply the warmth. The name is not a flavor description but a seasonal one, which is why a minty reading misses it.
 
 ### Q: Did Su Shi really create this recipe?
 The attribution is traditional and unverified. Su Shi is associated in incense lore with the romantic story of gathering plum-blossom snow water over seven years, but that story is a later invention rather than a documented source. The formula survives in the 香乘, a Ming compilation, and that manual records multiple versions that disagree. Treat the author as a literary frame around the recipe, not as evidence about its origin.
 
 ### Q: Why is the camphor measured so small if it gives the blend its name?
-Because the effect is a contrast, and a contrast depends on disproportion. At one 钱 against a base of several 两, camphor is a small, sharp event inside a large warm field. The nose notices the cold precisely because it is rare. Raise camphor to the level of the woods and the blend becomes a camphor incense with a wood background — the seasonal image disappears even though the material is more present.
+Because the effect is a contrast, and a contrast depends on disproportion. At one 钱 against a base of several 两, camphor is a small, sharp event inside a large warm field. The nose notices the cold precisely because it is rare. Raise camphor to the level of the woods and the blend becomes a camphor incense with a wood background; the seasonal image disappears even though the material is more present.
 
 ### Q: Can the recipe be made today?
 The structure can, with substitutions. Sandalwood, cyperus, turmeric, camphor, and honey are all obtainable; a clean mineral powder can replace the bone ash; musk is restricted or unavailable and is usually omitted or replaced. The result is not a faithful reproduction of a disputed text, but it is a legitimate study of the formula's design. Read the ratios, keep the cool note small, bind with honey, and let the blend rest before judging it.
@@ -151,13 +151,13 @@ Version A lists one 钱 of camphor explicitly. The legible transcription of Vers
 
 ## Sources
 
-- 香乘 (Xiang Cheng), compiled by 周嘉胄 (Zhou Jiazhu), Ming dynasty, 卷十八 — the primary formula and its variant versions. [Full text on Wikisource](https://zh.wikisource.org/wiki/香乘).
-- 本草綱目 (Bencao Gangmu) — the materia medica covering camphor, sandalwood, cyperus, and the other materials named in the formula. [Full text on ctext.org](https://ctext.org/wiki.pl?if=gb&res=8).
+- 香乘 (Xiang Cheng), compiled by 周嘉胄 (Zhou Jiazhu), Ming dynasty, 卷十八: the primary formula and its variant versions. [Full text on Wikisource](https://zh.wikisource.org/wiki/香乘).
+- 本草綱目 (Bencao Gangmu): the materia medica covering camphor, sandalwood, cyperus, and the other materials named in the formula. [Full text on ctext.org](https://ctext.org/wiki.pl?if=gb&res=8).
 
 ## Related Resources
 
-- [Chinese Incense Recipes (香方): The Classical Manuals in Translation](/blog/chinese-incense-recipes/) — the wider recipe library and its unit conventions.
-- [The 合香 Blending System](/blog/hexiang-blending-system/) — how 君臣佐使 assigns roles in a compound incense.
-- [Sandalwood Incense Guide](/blog/sandalwood-incense/) — the warm wood that carries the chief role here.
+- [Chinese Incense Recipes (香方): The Classical Manuals in Translation](/blog/chinese-incense-recipes/): the wider recipe library and its unit conventions.
+- [The 合香 Blending System](/blog/hexiang-blending-system/): how 君臣佐使 assigns roles in a compound incense.
+- [Sandalwood Incense Guide](/blog/sandalwood-incense/): the warm wood that carries the chief role here.
 
 **Natural next step:** watch the assistant role operate at full scale in [the 合香 blending system](/blog/hexiang-blending-system/).
