@@ -16,7 +16,7 @@ related: ["clove", "cinnamon"]
 
 <img src="/images/cardamom-raw-material-800x533.webp" alt="Dried white cardamom fruit on a neutral ground, editorial still life" width="800" height="533" loading="lazy">
 
-> **Direct answer:** White cardamom — 白豆蔻, *báidòukòu* — is a dried spice fruit taken from *Amomum kravanh*, a Southeast Asian member of the ginger family. Chinese incense texts treat it as an accent for blending (和香) and never as material to burn by itself. Its scent is warm and camphoraceous with a eucalyptus edge, closer to a pharmacy than to a dessert.
+> **Direct answer:** White cardamom (白豆蔻, *báidòukòu*) is a dried spice fruit taken from *Amomum kravanh*, a Southeast Asian member of the ginger family. Chinese incense texts treat it as an accent for blending (和香) and never as material to burn by itself. Its scent is warm and camphoraceous with a eucalyptus edge, closer to a pharmacy than to a dessert.
 
 Most English readers meet "cardamom" as the green pod in chai and in Scandinavian baking. The Chinese 白豆蔻 is a different plant, a different part of the trade, and a different smell: rounder, drier, more medicinal, with a cooling vapour that sits on top of the warmth rather than inside it. That gap between the English word and the Chinese material is where most of the confusion on this page begins, so it is worth clearing up before anything else.
 
@@ -54,7 +54,7 @@ Three impressions arrive in sequence, and the order is the useful part:
 
 That last point separates 白豆蔻 from 小豆蔻, the green pod that Indian and Middle Eastern cooks reach for. Green cardamom is floral, sweet, and slightly resinous, with a bright mentholated top; white cardamom is drier, more blunt, more like the smell of a medicine cabinet than a dessert. If you substitute one for the other expecting a small adjustment, you get a different formula: the green pod brings a floral top note the white fruit cannot supply, and the white fruit brings a pungency the green pod softens with sweetness.
 
-I describe these as sensory impressions, not as a measured composition. A certificate of analysis for a specific lot would be the only honest way to speak about the oil's constituents, and we do not have one for any particular bag. The vocabulary — camphoraceous, eucalyptus — is the standard perfumery shorthand for this cluster of impressions, and it is how the material is traded and briefed.
+I describe these as sensory impressions, not as a measured composition. A certificate of analysis for a specific lot would be the only honest way to speak about the oil's constituents, and we do not have one for any particular bag. The vocabulary (camphoraceous, eucalyptus) is the standard perfumery shorthand for this cluster of impressions, and it is how the material is traded and briefed.
 
 ## One name, four plants
 
@@ -72,13 +72,13 @@ This is the single most common way a buyer ends up with the wrong material, and 
 
 Two of the five are not even close relatives. Nutmeg sits in its own family; the shared 豆蔻 syllable is a naming accident of long standing, not a taxonomic signal. The practical consequence is simple: when a specification matters, write the Chinese name in full (白豆蔻, not 豆蔻) and add the botanical name. Both together leave no room for a substitution that nobody intended.
 
-The related entries on this site — [katsumadai (草豆蔻)](/ingredients/katsumadai/) and [tsao-ko (草果)](/ingredients/tsao-ko/) — exist precisely because these names keep colliding in catalogues. If you only read one of them, read the one that matches the characters on your supplier's invoice.
+The related entries on this site, [katsumadai (草豆蔻)](/ingredients/katsumadai/) and [tsao-ko (草果)](/ingredients/tsao-ko/), exist precisely because these names keep colliding in catalogues. If you only read one of them, read the one that matches the characters on your supplier's invoice.
 
 ## Why the manuals put it in the blender's column
 
 **Direct answer:** The *Xiangcheng* (香乘), compiled in the Ming, says outright that this fruit is no burning material — the seed and root are pungent and fit only for compounding (豆蔻非焚爇香具…止可用以和香). That is a technical judgment about how the material behaves, not a demotion.
 
-Read the line as a working note from someone who tried it. A material that is "not a burning incense material" is one that does not carry a fire well on its own: it scorches, it turns acrid, it gives you a sharp cloud rather than a rounded column of scent. The same pungency that makes it useful in small doses makes it unpleasant as the main event. So the classical authors filed it under 和香 — the compounding side of the craft — where a small quantity corrects or lifts a formula someone else is carrying.
+Read the line as a working note from someone who tried it. A material that is "not a burning incense material" is one that does not carry a fire well on its own: it scorches, it turns acrid, it gives you a sharp cloud rather than a rounded column of scent. The same pungency that makes it useful in small doses makes it unpleasant as the main event. So the classical authors filed it under 和香, the compounding side of the craft, where a small quantity corrects or lifts a formula someone else is carrying.
 
 Position within a formula follows the 君臣佐使 logic (chief, minister, assistant, guide). White cardamom has no business in the chief slot. It works as an assistant or a guide: a small charge of warmth that pushes a heavier material forward, or a cooling top note that keeps a sweet blend from cloying. The dose is where the craft sits, and it is small — a correction, not a component.
 
@@ -96,11 +96,11 @@ The steps are short, and each one has a quality consequence:
 4. **Sieving and blending.** Powder is graded by particle size and folded into the formula. Consistency between batches is the thing that matters here, not the absolute number.
 5. **Storage.** Sealed, cool, dry, away from light. Powdered spice is a sponge for odours and moisture, and neither improves it.
 
-The forming side — binder, water, extrusion or hand-rolling, drying — is covered in the [step-by-step account of incense production](/blog/how-incense-is-made/); none of it is specific to cardamom. What cardamom contributes to that process is a fine, slightly oily powder that clumps if it is damp and dusts if it is over-dry. Both extremes show up later as inconsistency in the finished stick, which is why a powder specification is worth agreeing before the first production run rather than after.
+The forming side (binder, water, extrusion or hand-rolling, drying) is covered in the [step-by-step account of incense production](/blog/how-incense-is-made/); none of it is specific to cardamom. What cardamom contributes to that process is a fine, slightly oily powder that clumps if it is damp and dusts if it is over-dry. Both extremes show up later as inconsistency in the finished stick, which is why a powder specification is worth agreeing before the first production run rather than after.
 
 ## A grading frame the trade can actually use
 
-**Direct answer:** There is no formal grade for this spice. What exists is a set of physical judgments — seed fullness, husk condition, aroma strength, cleanliness, moisture feel — that experienced buyers apply in a consistent order. The table below is our editorial version of that order, not an industry standard.
+**Direct answer:** There is no formal grade for this spice. What exists is a set of physical judgments (seed fullness, husk condition, aroma strength, cleanliness, moisture feel) that experienced buyers apply in a consistent order. The table below is our editorial version of that order, not an industry standard.
 
 I want to be explicit about the status of this table. It is a decision aid built from the physical variables that actually predict how the material will perform, assembled by us for readers who need to compare two lots. It is not a published grading system, it is not used by any certifying body, and a supplier who quotes "Grade A white cardamom" is using a house label rather than a standard.
 
@@ -161,7 +161,7 @@ Form is not a quality statement. A powdered lot is not inferior to a whole one i
 
 **Direct answer:** The material is a tropical Southeast Asian crop, with Chinese cultivation of the related *Amomum compactum* recorded on Hainan and in southern Yunnan. Origin tells you about climate and trade route; it does not by itself tell you about quality.
 
-It is tempting to treat a named origin as a guarantee. In this material it is a weak signal, for three reasons. The species themselves are close enough that a route description rarely distinguishes them. Cultivation has moved: a plant native to Java can be grown on Hainan, so "island-grown" says nothing about which island. And the quality variables that matter — seed fullness, drying, storage — are post-harvest decisions that any origin can get right or wrong.
+It is tempting to treat a named origin as a guarantee. In this material it is a weak signal, for three reasons. The species themselves are close enough that a route description rarely distinguishes them. Cultivation has moved: a plant native to Java can be grown on Hainan, so "island-grown" says nothing about which island. And the quality variables that matter (seed fullness, drying, storage) are post-harvest decisions that any origin can get right or wrong.
 
 Where origin does carry information is in expectations about the crop's rhythm and the supply chain behind it. A tropical perennial harvested on a seasonal cycle gives you a window of fresh material and a long tail of stored material; the tail is where most complaints originate. That is a statement about logistics, not about soil.
 
@@ -231,7 +231,7 @@ The useful rule is subtractive: before adding cardamom to fix a flat blend, chec
 
 **Direct answer:** A cook and a blender want different things from the same bag. The kitchen wants whole fruit that keeps, with a rounded smell and no off notes; the censer wants seed that fills the husk and powder that was milled recently.
 
-Culinary buyers usually purchase whole fruit, judge it by appearance and by how it behaves in a braise, and store it for months in a jar. Their priority is that the fruit stays sound — intact husk, no mould, no mustiness — because a stew will forgive a faint aroma far more readily than it will forgive a damp bag.
+Culinary buyers usually purchase whole fruit, judge it by appearance and by how it behaves in a braise, and store it for months in a jar. Their priority is that the fruit stays sound (intact husk, no mould, no mustiness) because a stew will forgive a faint aroma far more readily than it will forgive a damp bag.
 
 Incense buyers work from the other end. They want the aromatic fraction concentrated and available, which points toward seed rather than husk, toward recent milling rather than long storage, and toward a supplier who can repeat the same sieve and the same lot. A cook who buys seed powder has bought a convenience; a blender who buys whole fruit has bought a grinding job and a slower decline.
 
@@ -301,7 +301,7 @@ White cardamom (白豆蔻, *Amomum kravanh*) is a dried ginger-family fruit from
 
 ## FAQ
 
-**Is white cardamom the same as nutmeg?** No. 肉豆蔻 — literally "meat 豆蔻" — is nutmeg, *Myristica fragrans*, a tree in an entirely different family. 白豆蔻 is *Amomum kravanh*, a ginger-family fruit. They share two characters and a warm-spice reputation, and nothing else. If a label offers only "豆蔻", the characters are not telling you which plant is in the bag.
+**Is white cardamom the same as nutmeg?** No. 肉豆蔻, literally "meat 豆蔻", is nutmeg, *Myristica fragrans*, a tree in an entirely different family. 白豆蔻 is *Amomum kravanh*, a ginger-family fruit. They share two characters and a warm-spice reputation, and nothing else. If a label offers only "豆蔻", the characters are not telling you which plant is in the bag.
 
 **Can white cardamom be burned on its own?** It can be put on a coal, but the classical sources specifically say it should not be treated as a burning material. On its own it gives a sharp, thin, acrid cloud rather than a rounded scent, which is exactly the behaviour that earned it a place in the blending column. Use it as an accent inside a formula, not as a single-material burn.
 

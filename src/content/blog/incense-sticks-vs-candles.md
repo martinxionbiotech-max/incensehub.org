@@ -14,7 +14,7 @@ author: "IncenseHub Editorial Team"
 
 > **Direct answer:** An incense stick is a length of plant paste that burns down to an ember, while a candle is a wax reservoir that feeds an open flame.
 
-**Scope:** That single fork — solid plant fuel against melted wax — sets the smoke, the residue, the burn time, and the fire risk that follow. Both are combustion products, so neither leaves the air untouched, and the useful comparison is not which object is better but which kind of burn suits the moment you have in mind.
+**Scope:** That single fork, solid plant fuel against melted wax, sets the smoke, the residue, the burn time, and the fire risk that follow. Both are combustion products, so neither leaves the air untouched, and the useful comparison is not which object is better but which kind of burn suits the moment you have in mind.
 
 ## Key facts
 
@@ -43,7 +43,7 @@ A candle is a block of wax with fragrance dispersed through it. The wick draws m
 | Residue | Ash | Soot, melted wax, an empty vessel |
 | Needs | Holder and ash catch | Stable holder, trimmed wick, melt pool |
 
-The table compresses the argument. Everything downstream — the smell, the cleanup, the supervision — follows from the fuel and the shape of the reaction.
+The table compresses the argument. Everything downstream (the smell, the cleanup, the supervision) follows from the fuel and the shape of the reaction.
 
 ## Two Clocks: A Rod That Ends and a Pool That Refills
 
@@ -173,7 +173,7 @@ A candle with a leaning wick will tunnel and soot. A stick that smells like a fr
 
 ### Q: What is actually burning in each one?
 
-Plant material in the stick, wax in the candle. Wood flour, resin, and botanical matter are pressed into a paste with a binder; heat from the ember drives their aroma off as smoke. The candle's wax is a fuel carrying fragrance oil; the flame melts and vaporizes it, and the vapor burns. The material difference — solid plant tissue against wax — is the root of every other difference on this page.
+Plant material in the stick, wax in the candle. Wood flour, resin, and botanical matter are pressed into a paste with a binder; heat from the ember drives their aroma off as smoke. The candle's wax is a fuel carrying fragrance oil; the flame melts and vaporizes it, and the vapor burns. The material difference, solid plant tissue against wax, is the root of every other difference on this page.
 
 ### Q: Which one is safer?
 
@@ -197,7 +197,7 @@ A stick usually scents a small room faster because its paste releases a concentr
 
 ## Evidence status
 
-The air-quality statements rest on general public-health material about combustion particles — the EPA and American Lung Association pages listed below — not on a test of any specific stick or candle. Burn times are the ranges manufacturers print, and they move with drafts, wick length, and room temperature, so read them as typical rather than guaranteed. The mechanism chains on this page (long wick → surplus fuel → carbon → smudge; tilted holder → ash fall → scorch) are physical reasoning about how each format burns, not lab results. The fire guidance follows standard clearance and unattended-burn rules; it is a precaution, not a safety rating for either category. No health claim is made in either direction.
+The air-quality statements rest on general public-health material about combustion particles, the EPA and American Lung Association pages listed below, not on a test of any specific stick or candle. Burn times are the ranges manufacturers print, and they move with drafts, wick length, and room temperature, so read them as typical rather than guaranteed. The mechanism chains on this page (long wick → surplus fuel → carbon → smudge; tilted holder → ash fall → scorch) are physical reasoning about how each format burns, not lab results. The fire guidance follows standard clearance and unattended-burn rules; it is a precaution, not a safety rating for either category. No health claim is made in either direction.
 
 ## Sources
 

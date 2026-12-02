@@ -16,7 +16,7 @@ author: "IncenseHub Editorial Team"
 
 
 
-> **Direct answer:** 香具 (xiāng jù) are the small hand tools of Chinese incense practice — chopsticks, a spoon, a spatula, tongs, a feather brush, and an ash tamper — used to place charcoal, carry resin, and shape the ash bed in the 隔火焚香 indirect-fire method.
+> **Direct answer:** 香具 (xiāng jù) are the small hand tools of Chinese incense practice (chopsticks, a spoon, a spatula, tongs, a feather brush, and an ash tamper) used to place charcoal, carry resin, and shape the ash bed in the 隔火焚香 indirect-fire method.
 
 **Scope:** The classic grouping around them is 炉瓶三事, "three things at the burner": the censer (香炉), the incense box (香盒), and the tool holder (香瓶).
 
@@ -126,11 +126,11 @@ The transition point is a decision, not a purchase. Buy the set when you commit 
 
 The traditional route gives the hand more to do, and that is either the point or the obstacle depending on the user. Ash depth is a continuous control: a little more ash cools the plate, a little less warms it. Coal size sets the reserve. Plate height fine-tunes the distance. None of these is marked in degrees, so the operator learns by watching the material rather than a number.
 
-The electric heater removes that skill curve and most of the apparatus. It also removes the ash, the coal, and the small uncertainties that make the traditional method feel like a practice rather than a setting. For a user who wants the low-smoke result and no ceremony, the heater is the rational choice. For a user who wants the session — the bed, the tools, the sequence — the traditional set is the thing itself, not an obsolete version of the heater.
+The electric heater removes that skill curve and most of the apparatus. It also removes the ash, the coal, and the small uncertainties that make the traditional method feel like a practice rather than a setting. For a user who wants the low-smoke result and no ceremony, the heater is the rational choice. For a user who wants the session (the bed, the tools, the sequence) the traditional set is the thing itself, not an obsolete version of the heater.
 
 ## Reading a tool before you buy
 
-**Direct answer:** Three quick reads — material, working face, and balance — separate a tool made for the job from a display piece wearing a tool's name.
+**Direct answer:** Three quick reads (material, working face, and balance) separate a tool made for the job from a display piece wearing a tool's name.
 
 Material tells you which side of the heat line the piece belongs on: metal for coal, wood or bamboo for ash, feather for the rim. Working face tells you the operation: a flat face presses and levels, a domed face shapes a crown, a pointed or edged face reaches into corners, a pair of tips grips. Balance tells you whether the piece was built to be held: too light feels skittish in the ash, top-heavy tires the wrist during a slow session.
 
@@ -181,7 +181,7 @@ Keep everything dry. Tap ash off the tools after use, wipe metal with a cloth, a
 
 ## Evidence status
 
-The tool names and the 炉瓶三事 grouping here rest on recorded practice and standard cultural references, not on a survey of surviving kits; workshop vocabularies really do differ, so a name is a description of a job rather than a fixed catalogue entry. The mechanism passages — ash depth slowing heat transfer, a metal edge gouging a soft bed, a wooden tip charring at ember temperature — are reasoning from the materials and the physics of the method, not measurements of any set in particular. Statements about what a beginner needs, or about display versus function, are editorial judgments marked as such. The page makes no health claim.
+The tool names and the 炉瓶三事 grouping here rest on recorded practice and standard cultural references, not on a survey of surviving kits; workshop vocabularies really do differ, so a name is a description of a job rather than a fixed catalogue entry. The mechanism passages (ash depth slowing heat transfer, a metal edge gouging a soft bed, a wooden tip charring at ember temperature) are reasoning from the materials and the physics of the method, not measurements of any set in particular. Statements about what a beginner needs, or about display versus function, are editorial judgments marked as such. The page makes no health claim.
 
 ## Sources
 

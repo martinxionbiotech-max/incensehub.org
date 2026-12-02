@@ -34,7 +34,7 @@ related: ["musk", "ambergris"]
 
 > **Direct answer:** Civet is a secretion, not a plant part: an oily, strongly scented substance produced by glands near the tail base of civets and collected from the animal.
 
-The first correction to make is categorical. Most of this encyclopedia deals with plants — woods, resins, roots, flowers, fruits — and the analytical habits that work for plants do not transfer neatly to an animal secretion. There is no harvest season in the botanical sense, no leaf or bark fraction, no essential oil obtained by distillation of plant tissue. There is an animal, a gland, a secretion, and a long history of human use.
+The first correction to make is categorical. Most of this encyclopedia deals with plants (woods, resins, roots, flowers, fruits) and the analytical habits that work for plants do not transfer neatly to an animal secretion. There is no harvest season in the botanical sense, no leaf or bark fraction, no essential oil obtained by distillation of plant tissue. There is an animal, a gland, a secretion, and a long history of human use.
 
 The civets that produced the classical material are two species with different ranges. The African civet (*Civettictis civetta*) is a stocky, long-legged carnivore of sub-Saharan Africa, broadly distributed and unmistakable for its banded coat and facial markings. The small Indian civet (*Viverricula indica*) is a smaller, slighter animal of South and Southeast Asia, with a narrower body and a similarly nocturnal, solitary habit. Both belong to the Viverridae, the family that also contains genets and linsangs — a group of small, mostly nocturnal carnivores with a long history of being trapped, kept and traded for their scent.
 
@@ -52,7 +52,7 @@ Modern usage has separated the word from its source. A perfume described as havi
 
 That separation is not unique to civet. Musk underwent the same shift, and so did ambergris. In each case a material that was once scarce, animal-derived and trade-restricted became a scent category carried by synthetic chemistry. The category survived because the smell is useful; the material did not, because the supply was problematic.
 
-For a reader, the practical rule is simple: **treat "civet" on a modern label as a description of an odour, not a statement of provenance.** A product that genuinely contains the animal secretion would be unusual, expensive, and — depending on jurisdiction — subject to trade controls. The label is not lying; it is using the vocabulary of perfumery, where materials are named for the effect they produce.
+For a reader, the practical rule is simple: **treat "civet" on a modern label as a description of an odour, not a statement of provenance.** A product that genuinely contains the animal secretion would be unusual, expensive, and, depending on jurisdiction, subject to trade controls. The label is not lying; it is using the vocabulary of perfumery, where materials are named for the effect they produce.
 
 ## Aroma: raw, matured, and the dilution paradox
 
@@ -132,7 +132,7 @@ The Chinese record gives musk the central place in court 合香. Civet's documen
 
 Ambergris is a waxy substance produced in the digestive tract of sperm whales and found floating or stranded on coasts. It is not a gland secretion in the same sense as civet, and its collection does not involve keeping an animal in captivity. That difference matters for the ethics discussion: ambergris is a beach-cast material, and its regulatory status varies by jurisdiction, but it does not carry the same captive-animal history.
 
-Sensorially, ambergris is marine, mineral, faintly sweet and salty, with a dry, skin-like warmth. It is a fixative in the broad sense — it extends a blend — but its character is unlike the three land-animal materials. Grouping it with musk, civet and castoreum is useful for understanding the "animalic" category, and misleading if it implies a common supply chain or a common chemistry.
+Sensorially, ambergris is marine, mineral, faintly sweet and salty, with a dry, skin-like warmth. It is a fixative in the broad sense, it extends a blend, but its character is unlike the three land-animal materials. Grouping it with musk, civet and castoreum is useful for understanding the "animalic" category, and misleading if it implies a common supply chain or a common chemistry.
 
 | Material | Origin | Collection | Character |
 |---|---|---|---|
@@ -161,7 +161,7 @@ Two cautions follow. The first is that 君臣佐使 is a traditional framework, 
 
 > **Direct answer:** 灵猫香 appears in classical Chinese perfumery as a precious animal fixative, and 灵猫 is recorded in the materia medica section of the *Bencao Gangmu*; its medicinal descriptions are traditional, not clinical.
 
-The textual record for civet is thinner than for musk in the sources consulted here, and that thinness is itself informative. Musk appears across the 香乘 in named formulas with stated doses. Civet is described as a precious fixative — a substance valued for its fixative power and its lasting scent on clothing and in personal preparations — rather than as a standard ingredient in the court incense repertoire.
+The textual record for civet is thinner than for musk in the sources consulted here, and that thinness is itself informative. Musk appears across the 香乘 in named formulas with stated doses. Civet is described as a precious fixative, a substance valued for its fixative power and its lasting scent on clothing and in personal preparations, rather than as a standard ingredient in the court incense repertoire.
 
 The *Bencao Gangmu* (本草纲目) places 灵猫 in its 獸部, the section on animals, and records traditional uses in the materia-medica idiom. That placement is a reminder that the classical Chinese relationship with the material was not purely olfactory: it was also medical, in the humoral and correspondences-based sense of the tradition. Modern readers should treat those descriptions as historical claims about what practitioners believed, not as evidence of efficacy.
 
@@ -171,7 +171,7 @@ What the tradition does establish is the material's cultural weight. A substance
 
 ## Conservation status, read carefully
 
-> **Direct answer:** Both civet species are listed on CITES Appendix III — the small Indian civet by India and the African civet by Botswana — which means trade is controlled rather than banned outright.
+> **Direct answer:** Both civet species are listed on CITES Appendix III, the small Indian civet by India and the African civet by Botswana, which means trade is controlled rather than banned outright.
 
 CITES has three appendices, and the differences matter for how a material is discussed. Appendix I covers species threatened with extinction, and commercial trade is generally prohibited. Appendix II covers species that may become threatened unless trade is controlled, and permits are required. Appendix III is different: it lists species that a particular country has asked other Parties to help control, usually because that country regulates trade domestically and wants cooperation at the border.
 
@@ -202,7 +202,7 @@ For this encyclopedia, the practical position follows: document civet as history
 
 > **Direct answer:** Historical civet was aged and diluted into a tincture; quality depended on maturity, and the grading questions of the past no longer apply to the synthetic material.
 
-The processing sequence was short in outline and long in time. The secretion was collected, and then it was aged — sometimes for years — until the sharp, fecal edges softened. It was then diluted, often into alcohol, to make a tincture that could be dosed in small amounts. The ageing step is the one that matters conceptually: the material was not used fresh, because fresh material was unpleasant and difficult to control.
+The processing sequence was short in outline and long in time. The secretion was collected, and then it was aged, sometimes for years, until the sharp, fecal edges softened. It was then diluted, often into alcohol, to make a tincture that could be dosed in small amounts. The ageing step is the one that matters conceptually: the material was not used fresh, because fresh material was unpleasant and difficult to control.
 
 Ageing is a chemical process as well as a sensory one. Oxidation, esterification and the slow evaporation of the most volatile fractions all change the mixture. The result is a material that smells rounder and behaves more predictably in a blend. This is the same logic that applies to aged resins and to certain woods: time is an ingredient.
 
@@ -216,7 +216,7 @@ The practical consequence today is that historical quality language is largely d
 
 Old formulas are not modern formulas with older words. They assume materials with different strengths, different purities and different preparations. A recipe that says "civet, one qian" is not telling a modern maker to weigh out a familiar substance; it is telling them that a prepared material, probably a tincture or a diluted paste, went in at a specified proportion.
 
-The first interpretive step is to ask what physical form the ingredient had. In classical perfumery, civet was commonly used as a tincture — the secretion dissolved or macerated in alcohol — or as a diluted paste. Both are far weaker than the raw secretion. Reading the ingredient as "raw civet" and dosing accordingly would produce something wildly overdosed and unpleasant.
+The first interpretive step is to ask what physical form the ingredient had. In classical perfumery, civet was commonly used as a tincture, the secretion dissolved or macerated in alcohol, or as a diluted paste. Both are far weaker than the raw secretion. Reading the ingredient as "raw civet" and dosing accordingly would produce something wildly overdosed and unpleasant.
 
 The second step is to ask what the unit means in context. Chinese recipes use units such as 钱 and 两, whose precise weights varied by period and place. A modern conversion to grams is an approximation, useful for proportion but not for exact reproduction. The ratios between ingredients are more reliable than the absolute weights, and even the ratios assume a consistent material.
 
@@ -337,7 +337,7 @@ The table is not an accusation of fraud in any particular case. It is a descript
 
 ## The language of animalic notes
 
-> **Direct answer:** The vocabulary of animalic perfumery — fecal, leathery, urinous, musky, warm — describes perceptual effects, not chemical components, and the terms overlap in ways that confuse beginners.
+> **Direct answer:** The vocabulary of animalic perfumery (fecal, leathery, urinous, musky, warm) describes perceptual effects, not chemical components, and the terms overlap in ways that confuse beginners.
 
 Descriptive language for animalic materials is imprecise by necessity. The nose reports similarity, not composition: a molecule smells "leathery" because it resembles something associated with leather, not because it contains leather. The vocabulary is a set of analogies, and analogies drift between speakers.
 
@@ -355,7 +355,7 @@ Animalic materials are difficult to learn from words alone. "Fecal" and "warm" s
 
 A simple exercise uses three reference points: a synthetic civetone accord, a synthetic musk, and a synthetic castoreum accord. Each should be smelled on a blotter, in dilution, and at a distance. The civetone reference will show the animalic-musky core; the musk will show the sweet, skin-like register; the castoreum will show the smoky, leathery register. Smelling them in sequence makes the family structure obvious in a way that prose cannot.
 
-The second step is to smell each one against a simple base — a drop of alcohol on paper, or a mild woody accord — and notice how the animalic note changes the base. A trace of civetone makes a plain woody blend feel warmer and more "lived-in". A trace of castoreum makes it feel smokier and more leathery. The same base, two different animal notes, two different moods.
+The second step is to smell each one against a simple base (a drop of alcohol on paper, or a mild woody accord) and notice how the animalic note changes the base. A trace of civetone makes a plain woody blend feel warmer and more "lived-in". A trace of castoreum makes it feel smokier and more leathery. The same base, two different animal notes, two different moods.
 
 The third step is to smell the material at the edge of perception. Animalic notes are most useful below the threshold at which they are recognized as a separate smell. A blend in which the civet is obvious is usually overdosed; a blend in which it is felt but not named is usually right. Learning to detect that edge is the real skill.
 
@@ -434,7 +434,7 @@ The other common error is confusing weight and volume. Percentage dilutions are 
 
 A single smell tells you little about how a material behaves. A comparison across doses tells you where it becomes useful and where it becomes obvious. The protocol below is deliberately simple, because complexity introduces its own errors.
 
-Start with a neutral base. A dilute alcohol solution for a skin-style test, or a simple unscented incense base for a burning test. The base should be bland enough that the civet is the only variable. Prepare three samples at different doses — a trace, a moderate dose and an intentionally exaggerated dose — and label them in a way that hides which is which from the person judging.
+Start with a neutral base. A dilute alcohol solution for a skin-style test, or a simple unscented incense base for a burning test. The base should be bland enough that the civet is the only variable. Prepare three samples at different doses (a trace, a moderate dose and an intentionally exaggerated dose) and label them in a way that hides which is which from the person judging.
 
 Smell each sample at three moments: immediately, after an hour, and after a day. The immediate impression is dominated by the top; the later impressions show the drydown, which is where an animalic material does most of its work. Record a short note for each, using comparative language rather than adjectives alone.
 
@@ -524,11 +524,11 @@ Each error has the same structure: a convenient shorthand replaces a distinction
 
 The layout is deliberately plain, because the page deals with a material that attracts strong claims in both directions. On one side, "natural" is treated as a guarantee of quality and safety; on the other, "animal" is treated as a guarantee of harm. Neither shorthand survives contact with the facts. The natural material was variable and often harsh; the synthetic is consistent and ethically simpler. The historical use was real; the medical claims are not established.
 
-A reader who wants a single takeaway can use this: civet is a historical animal fixative whose modern identity is a synthetic scent family. Everything else — the CITES details, the welfare history, the dilution paradox — supports that sentence.
+A reader who wants a single takeaway can use this: civet is a historical animal fixative whose modern identity is a synthetic scent family. Everything else (the CITES details, the welfare history, the dilution paradox) supports that sentence.
 
 ## Safety and handling
 
-> **Direct answer:** The safety issues are the ordinary ones for a fragrance material — dilution, skin contact, and smoke if burned — plus the regulatory issues that attach to an animal product.
+> **Direct answer:** The safety issues are the ordinary ones for a fragrance material (dilution, skin contact, and smoke if burned) plus the regulatory issues that attach to an animal product.
 
 Synthetic civetone is a fragrance ingredient and should be handled in dilution, as perfumery materials normally are. Concentrated aroma chemicals can irritate skin and eyes, and repeated contact with undiluted material is a bad habit regardless of the specific substance. Keep the material away from children and pets, label containers clearly, and work in a ventilated space.
 

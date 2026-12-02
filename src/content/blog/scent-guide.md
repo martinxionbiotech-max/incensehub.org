@@ -41,17 +41,17 @@ Four substances anchor the Chinese tradition — two woods (agarwood, sandalwood
 
 - One axis settles most questions buyers ask: how bright, how deep. Everything else is detail inside a chosen half.
 - The canon is woody and resinous at its core. A flower or a citrus peel on the box usually marks a modern impression, not something harvested.
-- A single word can hide three products — real material, composed fragrance, classical compound — and they behave differently once lit.
+- A single word can hide three products (real material, composed fragrance, classical compound) and they behave differently once lit.
 - Loudness and weight are separate properties. Mixing them up is the most common misread on a shelf.
 - Terms such as "calming" or "grounding" describe character and association. They are not measurements of anything happening in a body.
 
 ## The Single Axis: Bright to Deep
 
-**Direct answer:** Nearly every "which scent should I burn" question reduces to one decision — do you want the room brighter or deeper — and the rest is refinement inside that half of the axis.
+**Direct answer:** Nearly every "which scent should I burn" question reduces to one decision, do you want the room brighter or deeper, and the rest is refinement inside that half of the axis.
 
 Bright stock reads clean, quick, and upward: it lifts the air, then leaves — [citrus peel](/blog/citrus-incense/) is the clearest example. Deep stock reads dense, slow, downward: it settles and stays. Between the poles sit creamy timbers and softer petals, which is why sandalwood and lotus often bridge a formula — borrowing sparkle from one side and ballast from the other without committing to either.
 
-Four registers cover the span, and none is a grade. The clarifying end — peel, bright resin — opens a room and exits fast. One step down, the softening register (lotus, lavender) takes the hard edge off a bare space without adding weight. Warming notes such as sandalwood sit low and keep the middle steady. The enclosing register, agarwood above all, rises slowly and is still there after the fire is out. Read those as behaviours, not benefits: a bright note does not make a person alert, it makes a room feel less loaded. The axis maps character, and character is what your own nose can verify.
+Four registers cover the span, and none is a grade. The clarifying end (peel, bright resin) opens a room and exits fast. One step down, the softening register (lotus, lavender) takes the hard edge off a bare space without adding weight. Warming notes such as sandalwood sit low and keep the middle steady. The enclosing register, agarwood above all, rises slowly and is still there after the fire is out. Read those as behaviours, not benefits: a bright note does not make a person alert, it makes a room feel less loaded. The axis maps character, and character is what your own nose can verify.
 
 One more thing the axis is not: a ladder. There is no top end. Deep is not more advanced than bright, and a preference for citrus says nothing about a buyer's sophistication. Placing a scent on the axis tells you what it is like, never how good it is.
 
@@ -69,7 +69,7 @@ The practical test is a rewrite. When a description says a scent "calms the mind
 
 ## The classical materials, one line each
 
-**Direct answer:** The Chinese canon can be reduced to four one-line readings — agarwood is quiet depth, sandalwood is warm cream, frankincense is bright resin, myrrh is dark balsamic — and those four lines place almost any traditional blend.
+**Direct answer:** The Chinese canon can be reduced to four one-line readings (agarwood is quiet depth, sandalwood is warm cream, frankincense is bright resin, myrrh is dark balsamic) and those four lines place almost any traditional blend.
 
 | Material | In a single line | The first thing to verify |
 |---|---|---|
@@ -78,9 +78,9 @@ The practical test is a rewrite. When a description says a scent "calms the mind
 | Frankincense 乳香 | Bright resin with a lemon-peel edge | Actual tears, not a stick scented with oil |
 | Myrrh 没药 | Dark, bitter, closer to root than to sugar | That the bitterness has not been sweetened away |
 
-Agarwood carries the heaviest price and the heaviest fakery. Grades rest on resin density — sinking wood (沉水) outranks floating wood, with 奇楠 above both — so the first question is not "does it smell good" but "how much resin is in it." The [grading reference](/blog/agarwood-grading-guide/) and the [奇楠 entry](/blog/qinan-kyara/) handle that in detail.
+Agarwood carries the heaviest price and the heaviest fakery. Grades rest on resin density (sinking wood (沉水) outranks floating wood, with 奇楠 above both) so the first question is not "does it smell good" but "how much resin is in it." The [grading reference](/blog/agarwood-grading-guide/) and the [奇楠 entry](/blog/qinan-kyara/) handle that in detail.
 
-Sandalwood is the most substituted name in the category. Genuine *Santalum album* is scarce, so Australian, New Caledonian, and Hawaiian species, plus outright fragrance oil, fill much of the shelf. None of that is automatically dishonest — an honest Australian sandalwood beats a fake "Indian" one — but the species line separates the cases. The [sandalwood guide](/blog/sandalwood-incense/) walks through the checks.
+Sandalwood is the most substituted name in the category. Genuine *Santalum album* is scarce, so Australian, New Caledonian, and Hawaiian species, plus outright fragrance oil, fill much of the shelf. None of that is automatically dishonest, an honest Australian sandalwood beats a fake "Indian" one, but the species line separates the cases. The [sandalwood guide](/blog/sandalwood-incense/) walks through the checks.
 
 [Frankincense](/blog/frankincense-incense/) and myrrh often arrive as actual resin, which makes them the easiest classical entry point. Frankincense tears smell of lemon peel and pine resin; myrrh is darker, more bitter, closer to licorice root than to sweetness. Both sit on the bright-to-middle band and behave well on gentle heat.
 
@@ -125,7 +125,7 @@ That has a buying consequence. A description from a single moment is one slice. 
 
 **Direct answer:** The same material smells different on an ember than on a warmer, because combustion drives off every fraction at once while gentle heat releases them in order. Format is part of the scent, not a footnote to it.
 
-The chain runs through temperature. Aromatic material holds compounds with a spread of boiling points → a smouldering stick pushes the material well past most of them → light and heavy molecules vaporize together, mixed with smoke and a scorched edge → the scent arrives loud, fast, and slightly charred. A low heater — an electric warmer, or the 隔火焚香 stack of ash and a buried coal — keeps the material just above the point where the lightest fractions lift → only the lowest-boiling compounds escape, one layer after another → the scent unfolds slowly, clean, and without smoke.
+The chain runs through temperature. Aromatic material holds compounds with a spread of boiling points → a smouldering stick pushes the material well past most of them → light and heavy molecules vaporize together, mixed with smoke and a scorched edge → the scent arrives loud, fast, and slightly charred. A low heater (an electric warmer, or the 隔火焚香 stack of ash and a buried coal) keeps the material just above the point where the lightest fractions lift → only the lowest-boiling compounds escape, one layer after another → the scent unfolds slowly, clean, and without smoke.
 
 Same wood, two experiences. A sandalwood stick can read sharp where the same wood on a warmer reads buttery, which is why the classical tradition reserved the warm method for fine material: at low heat, nothing is masked. It also limits reviews — a scent described from a heater will not be what a burning stick delivers, so a description that omits its method is only half a description.
 
@@ -162,7 +162,7 @@ The middle families do the connective work. Green and herbal notes cut sweetness
 
 ## Five questions that read any label
 
-**Direct answer:** Five questions — the species, the form, the binder, the format, and whether the name is a substance or an impression — catch most of the misreads in this category in about the time it takes to read a box.
+**Direct answer:** Five questions (the species, the form, the binder, the format, and whether the name is a substance or an impression) catch most of the misreads in this category in about the time it takes to read a box.
 
 1. **Name the plant.** A Latin binomial is the one line on a package that adjectives cannot counterfeit.
 2. **Name the form.** Milled heartwood, resin tear, distilled oil, and composed fragrance are four different purchases wearing one word.
@@ -172,7 +172,7 @@ The middle families do the connective work. Green and herbal notes cut sweetness
 
 Run those five and the choice stops being a guess. They also expose the quietest dishonesty in the trade: a grand name with no species on the packaging. When the two disagree, believe the smaller print, because that is the part a seller could be held to.
 
-The fifth question is not cynicism. A fragrance accord is a legitimate product — many people prefer a consistent lotus to a variable real one — and a good accord is craft. The problem is never the accord; it is the accord sold as a flower. Naming the category correctly lets a buyer choose deliberately instead of by accident.
+The fifth question is not cynicism. A fragrance accord is a legitimate product, many people prefer a consistent lotus to a variable real one, and a good accord is craft. The problem is never the accord; it is the accord sold as a flower. Naming the category correctly lets a buyer choose deliberately instead of by accident.
 
 ## Where price speaks, and where it stays silent
 
@@ -182,21 +182,21 @@ The chain is short. A slow-growing, scarce material cannot be produced cheaply �
 
 The asymmetry matters because buyers read price in both directions. A cheap "agarwood" is a red flag; a pricey "sandalwood" is a choice, not a proof. Read the label for what price cannot tell you: species, form, base, and the honesty of the naming.
 
-*Editorial position: judge the material on its character and on whether the label lets you verify it. Price belongs to the first question — is this plausible — and to no other.*
+*Editorial position: judge the material on its character and on whether the label lets you verify it. Price belongs to the first question, is this plausible, and to no other.*
 
 ## A Starter Set: Three Scents, Added in Order
 
-**Direct answer:** Three scents cover nearly every mood — one warm, one bright, one deep — and the order to add them follows the axis, because the warm middle teaches you what real wood smells like before the expensive end tests you.
+**Direct answer:** Three scents cover nearly every mood (one warm, one bright, one deep) and the order to add them follows the axis, because the warm middle teaches you what real wood smells like before the expensive end tests you.
 
 Start with **sandalwood**. It is gentle, forgiving, and the clearest reference for the difference between real heartwood and a fragrance approximation. A buyer who knows what honest sandalwood smells like has a calibration point for everything after.
 
-Add a **bright note** second: citrus peel or a frankincense resin tear. Frankincense is the more traditional bright choice and easier to buy honestly: it usually arrives as actual resin. Citrus teaches speed — the top note that leaves early — which is a lesson about the arc rather than about the material.
+Add a **bright note** second: citrus peel or a frankincense resin tear. Frankincense is the more traditional bright choice and easier to buy honestly: it usually arrives as actual resin. Citrus teaches speed, the top note that leaves early, which is a lesson about the arc rather than about the material.
 
 Add **agarwood** last. That is where substitution risk is highest and price is least forgiving, and it is a poor place to learn. Once you can tell a real wood from a coated stick, the deep end is worth the money; before that, it is an expensive way to learn the same lesson.
 
 Rotation matters more than collection. A single signature scent is a perfume habit; incense does not work that way. A bright note that suits a morning desk feels thin at midnight, and a deep resin that suits a slow evening sits heavy over a working afternoon. Experienced burners rotate by hour and season instead of committing to one bottle.
 
-A small set you know beats a shelf you cannot describe. Three scents — warm wood, bright note, deep resin — cover most hours; once each sits on the axis and you can say what it is made of, every new scent has somewhere to go: brighter than the sandalwood, deeper than the frankincense, or in the middle you have not tried.
+A small set you know beats a shelf you cannot describe. Three scents (warm wood, bright note, deep resin) cover most hours; once each sits on the axis and you can say what it is made of, every new scent has somewhere to go: brighter than the sandalwood, deeper than the frankincense, or in the middle you have not tried.
 
 ## Two corrections worth making
 
@@ -204,7 +204,7 @@ A small set you know beats a shelf you cannot describe. Three scents — warm wo
 
 ### Deep is not difficult
 
-The myth reasons that agarwood is precious and complex, so it must be a connoisseur's material. The shelf says something narrower: cheap bright citrus is easy to make badly — flat, chemical, air-freshener — while a deep wood, even modest, tends to smell like what it is. Depth is not difficulty. The real barrier at the deep end is price and substitution risk, not complexity, and a quiet agarwood is often more obviously real than a loud synthetic citrus.
+The myth reasons that agarwood is precious and complex, so it must be a connoisseur's material. The shelf says something narrower: cheap bright citrus is easy to make badly (flat, chemical, air-freshener) while a deep wood, even modest, tends to smell like what it is. Depth is not difficulty. The real barrier at the deep end is price and substitution risk, not complexity, and a quiet agarwood is often more obviously real than a loud synthetic citrus.
 
 The boundary: none of this means a beginner should start at the deep end. It means the reason to wait is money and fakes, not the sophistication of your nose.
 
@@ -212,11 +212,11 @@ The boundary: none of this means a beginner should start at the deep end. It mea
 
 A warm sandalwood builds a still, familiar room. That room may help someone settle, the way dim light or a cleared desk might, and the honest description stops there. A scent does not act on the nervous system like a drug, and a page that slides from "calming atmosphere" to "calming effect" has changed the subject without saying so.
 
-The distinction matters: it separates a pleasant ritual from a medical claim. Incense produces smoke and fine particles — a real consideration in a small room and around pets and children — and that belongs in the room, not in a footnote. Anyone treating fragrance as a substitute for care has been sold the wrong thing by someone who should know better.
+The distinction matters: it separates a pleasant ritual from a medical claim. Incense produces smoke and fine particles, a real consideration in a small room and around pets and children, and that belongs in the room, not in a footnote. Anyone treating fragrance as a substitute for care has been sold the wrong thing by someone who should know better.
 
 ## Reading a Description Like a Sceptic
 
-**Direct answer:** Most scent descriptions mix three kinds of statement — what a material is, what people associate with it, and what it supposedly does to a body — and separating them is a two-minute exercise that changes what you are willing to pay.
+**Direct answer:** Most scent descriptions mix three kinds of statement (what a material is, what people associate with it, and what it supposedly does to a body) and separating them is a two-minute exercise that changes what you are willing to pay.
 
 The first kind is verifiable. A species name, a form, a country of harvest, a named binder: these are claims that could be checked, and a seller who makes them is inviting a check. The second kind is cultural. "Temple scent," "scholar's study," "the smell of an old library" — these are associations, and good ones, because they tell you what the maker thinks the material is for. They are not facts about the material, and they do not need to be.
 
@@ -238,7 +238,7 @@ Start with the symptom. Overwhelming and thick: the dose is too large for the sp
 | Same smell from start to end | Composed fragrance, not a material | Accept it as an accord, or buy the material instead |
 | Pleasant cold, nothing when lit | Fragrance on the surface, not in the stick | Set it aside; a coated stick will not improve |
 
-That last row is worth dwelling on. A stick that smells strong in the box and silent in the burner keeps its scent on the outside — a dip or a spray — with filler inside. The failure is not the room or your nose; it is the construction, and it will behave the same way in every room.
+That last row is worth dwelling on. A stick that smells strong in the box and silent in the burner keeps its scent on the outside, a dip or a spray, with filler inside. The failure is not the room or your nose; it is the construction, and it will behave the same way in every room.
 
 ## What the censer changes
 
@@ -252,11 +252,11 @@ So the censer is a cheap experiment. Before deciding a material is not for you, 
 
 ## Buying for someone else
 
-**Direct answer:** A gift flips the problem — you are choosing an atmosphere for a nose you do not have — so the safe default is the middle of the axis, not the scent you love most.
+**Direct answer:** A gift flips the problem, you are choosing an atmosphere for a nose you do not have, so the safe default is the middle of the axis, not the scent you love most.
 
-The extremes polarize. A very bright citrus can read thin or sharp to a nose that wants warmth, and a very deep resin can read heavy to a nose that wants lightness. The creamy middle — sandalwood and its neighbours — is the band most people accept without argument, which is why it is the standard gift answer. A gentle wood-forward blend widens the margin further, since a little floral softness gives the recipient something to like even if the wood alone would have been too quiet.
+The extremes polarize. A very bright citrus can read thin or sharp to a nose that wants warmth, and a very deep resin can read heavy to a nose that wants lightness. The creamy middle, sandalwood and its neighbours, is the band most people accept without argument, which is why it is the standard gift answer. A gentle wood-forward blend widens the margin further, since a little floral softness gives the recipient something to like even if the wood alone would have been too quiet.
 
-Two practical additions. Put material and atmosphere in writing — a line naming the species and the kind of room it suits — so the recipient can place the gift on the axis instead of guessing from the box. Avoid floral accords unless you know the person's taste: floral divides opinions fastest, one nose hearing a garden, another hearing soap.
+Two practical additions. Put material and atmosphere in writing, a line naming the species and the kind of room it suits, so the recipient can place the gift on the axis instead of guessing from the box. Avoid floral accords unless you know the person's taste: floral divides opinions fastest, one nose hearing a garden, another hearing soap.
 
 ## The question of dose
 
@@ -289,7 +289,7 @@ Ventilation belongs in the same decision as scent and format, not in a footnote.
 | Woody | Dry timber, pencil shavings | Cedar, vetiver |
 | Floral | Petals, from airy to almost narcotic | Lotus, jasmine, rose |
 
-Two get misused more than the rest. "Smoky" names the particulate character of combustion — how the material burned, not a property of the wood — so a deep agarwood can be resinous without being smoky, and a badly burning stick smoky without being deep. "Creamy" gets stretched to cover anything soft, when it points at a milky-sweet quality sandalwood has and most substitutes only approximate.
+Two get misused more than the rest. "Smoky" names the particulate character of combustion (how the material burned, not a property of the wood) so a deep agarwood can be resinous without being smoky, and a badly burning stick smoky without being deep. "Creamy" gets stretched to cover anything soft, when it points at a milky-sweet quality sandalwood has and most substitutes only approximate.
 
 When a label uses these words precisely, it does real work: it tells you what to expect and gives you something to check against the burn. When it reaches for "luxurious," "exotic," or "premium," it has left the shared vocabulary and started describing a price.
 
@@ -297,7 +297,7 @@ When a label uses these words precisely, it does real work: it tells you what to
 
 **Direct answer:** "Natural" and "aromatherapy grade" both sound like standards and neither is one. Both describe intent rather than content, and both are cheapest to print on the products that can least afford inspection.
 
-Start with natural. The word suggests a clean boundary — plant on one side, laboratory on the other — and the shelf does not work that way. A genuine heartwood can carry a synthetic fixative; a plant binder can hold a composed fragrance; a coal core can sit under a natural-smelling accord. The useful question is never whether the product is natural but which parts are, and the ingredient list is where that gets answered, if at all.
+Start with natural. The word suggests a clean boundary (plant on one side, laboratory on the other) and the shelf does not work that way. A genuine heartwood can carry a synthetic fixative; a plant binder can hold a composed fragrance; a coal core can sit under a natural-smelling accord. The useful question is never whether the product is natural but which parts are, and the ingredient list is where that gets answered, if at all.
 
 "Aromatherapy grade" is the same trick with a clinical accent. No authority issues that designation, so it cannot be checked, and a claim that cannot be checked is decoration. It also implies a health benefit without stating one, which is exactly why it appears on incense and not on furniture.
 

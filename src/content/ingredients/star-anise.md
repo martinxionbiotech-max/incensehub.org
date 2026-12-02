@@ -15,7 +15,7 @@ related: ["cinnamon", "clove"]
 
 <img src="/images/star-anise-raw-material-800x533.webp" alt="Star anise fruit" width="800" height="533" loading="lazy">
 
-**Direct answer:** The spice called 八角 (bājiǎo) is the dried fruit of *Illicium verum*. The tree is evergreen and is grown across southern China and northern Vietnam. The fruit is shaped like an eight-pointed star, smells of licorice and warmth, and belongs to the kitchen far more than to the classical incense bench. Those two facts — a powerful sweet spice and a latecomer to the incense formula — explain most of how it is bought, dosed, and confused.
+**Direct answer:** The spice called 八角 (bājiǎo) is the dried fruit of *Illicium verum*. The tree is evergreen and is grown across southern China and northern Vietnam. The fruit is shaped like an eight-pointed star, smells of licorice and warmth, and belongs to the kitchen far more than to the classical incense bench. Those two facts, a powerful sweet spice and a latecomer to the incense formula, explain most of how it is bought, dosed, and confused.
 
 ## Key facts
 
@@ -38,7 +38,7 @@ related: ["cinnamon", "clove"]
 
 ## The star is a fruit
 
-**Direct answer:** The eight points are not petals. Each point is a follicle — a small seed pod — arranged around a centre, and the whole cluster is the fruit. The shape is a botanical structure, not a decorative accident.
+**Direct answer:** The eight points are not petals. Each point is a follicle, a small seed pod, arranged around a centre, and the whole cluster is the fruit. The shape is a botanical structure, not a decorative accident.
 
 A star anise looks engineered. Eight woody arms radiate from a central hub, each arm splitting along one side to release a glossy brown seed. The symmetry is regular enough that the fruit is used as a visual motif in its own right, printed on packaging and carved into kitchen tools. The regularity is also a useful trade signal: a whole, unbroken star is easier to grade by eye than a bag of fragments.
 
@@ -156,7 +156,7 @@ The step that most affects a buyer is the dry. Fruit dried too fast can case-har
 
 **Direct answer:** Five-spice is a culinary balance built around warmth, sweetness, and savoury food. An incense blend is a scent structure built around volatility and dry-down. The same materials can appear in both, but the logic is different.
 
-The usual five-spice cupboard set — star anise, cassia or cinnamon, clove, fennel, and Sichuan pepper — is designed for meat, fat, and broth. The spices are cooked into food, where heat, water, and fat extract and transform them. The balance is tuned to taste, not to the order in which aromas evaporate.
+The usual five-spice cupboard set (star anise, cassia or cinnamon, clove, fennel, and Sichuan pepper) is designed for meat, fat, and broth. The spices are cooked into food, where heat, water, and fat extract and transform them. The balance is tuned to taste, not to the order in which aromas evaporate.
 
 An incense blend is smelled rather than eaten, and it is heated rather than boiled. The materials release in sequence, and the formula has to work at the top, the heart, and the base. A five-spice ratio that tastes balanced in a braise can smell harsh or muddy in a stick, because the clove and star anise arrive together and the fennel has nowhere to go.
 
@@ -192,7 +192,7 @@ The travel stage is kinder to whole fruit than to powder. A whole star is a smal
 
 A braise is a wet, fatty, slow environment. Water carries flavour, fat dissolves aromatic compounds, and hours of gentle heat transform the spice into something rounder and deeper than the raw fruit. The star anise in a braise is not the star anise in the jar. It has been cooked into a system, and its sharp anethole edge has been softened by fat and time.
 
-An incense stick is a dry system. The spice is heated in air, and there is no water or fat to round it. Anethole volatilizes early and intensely, and the food association arrives with it. The result can be pleasant — a warm sweetness at the top of a blend — or it can read as a kitchen note in a context that wanted something else.
+An incense stick is a dry system. The spice is heated in air, and there is no water or fat to round it. Anethole volatilizes early and intensely, and the food association arrives with it. The result can be pleasant, a warm sweetness at the top of a blend, or it can read as a kitchen note in a context that wanted something else.
 
 | Question | Kitchen | Incense |
 |---|---|---|
@@ -202,7 +202,7 @@ An incense stick is a dry system. The spice is heated in air, and there is no wa
 | Role of the spice | Build a savoury, warming base | Add a sweet-spice accent |
 | Failure mode | Bitterness from over-reduction | Cloying or food-like dominance |
 
-What translates between the two is the idea of warmth. What does not translate is the roundness that fat and water provide. A formulator who wants the braise effect has to build it from other materials — a resin for body, a wood for depth — because star anise alone will give the top note without the cushion.
+What translates between the two is the idea of warmth. What does not translate is the roundness that fat and water provide. A formulator who wants the braise effect has to build it from other materials (a resin for body, a wood for depth) because star anise alone will give the top note without the cushion.
 
 ## Dose, or the tyranny of anethole
 
@@ -278,7 +278,7 @@ The blend works in cooking because it is cooked. Fat carries the aromatics, wate
 
 Incense does not cook. The materials are heated dry, and they release in sequence rather than integrating into a sauce. A five-spice ratio that tastes balanced in a braise can smell harsh in a stick, because the clove arrives sharp and the star anise arrives sweet and the two do not have fat to soften them. The formulator has to rebuild the balance for the burner.
 
-That is why "five-spice incense" is usually a concept rather than a recipe. The idea can work — warmth, sweetness, a peppery edge — but only if the materials are re-dosed for dry heat. Copying a kitchen ratio is the most common way to get a stick that smells like a pantry.
+That is why "five-spice incense" is usually a concept rather than a recipe. The idea can work (warmth, sweetness, a peppery edge) but only if the materials are re-dosed for dry heat. Copying a kitchen ratio is the most common way to get a stick that smells like a pantry.
 
 ## A buyer's question list
 
@@ -352,7 +352,7 @@ Species verification is the one step that cannot be skipped. Keep the supplier's
 
 Each point of the star is a follicle: a dry, woody case that splits along one edge when the fruit is mature. Inside sits a single glossy seed. The follicles are arranged around a short central axis, and the whole cluster is what the tree produces as a fruit. The arrangement is regular enough that a damaged star is easy to spot: a missing point leaves a clean scar, while a broken point leaves a jagged edge.
 
-The pericarp — the wall of the follicle — is where most of the aromatic oil sits. It is thin, hard, and reddish-brown when sound, fading to grey when old. A star with thick, plump walls carries more oil than a star with thin, papery walls, which is why weight for size is a crude but useful quality signal.
+The pericarp, the wall of the follicle, is where most of the aromatic oil sits. It is thin, hard, and reddish-brown when sound, fading to grey when old. A star with thick, plump walls carries more oil than a star with thin, papery walls, which is why weight for size is a crude but useful quality signal.
 
 The seed contributes a different kind of aroma: nuttier, oilier, less sweet. In culinary use the seed is part of the package, and a star with its seeds intact smells fuller than a star that has lost them. In distillation, the pericarp does most of the work, and the seeds are a minor contributor.
 
@@ -389,7 +389,7 @@ One more storage habit is worth keeping: never store star anise beside a strongl
 **Direct answer:** Confirm the species, buy whole where possible, smell before committing, and keep the lot dry. The checklist is short because the risks are concentrated.
 
 1. **Species.** Ask for *Illicium verum* by name. "Star anise" alone is not an answer.
-2. **Origin.** Ask for a region — Guangxi, Yunnan, or a named district — rather than a country.
+2. **Origin.** Ask for a region (Guangxi, Yunnan, or a named district) rather than a country.
 3. **Form.** Whole stars for inspection and storage; powder only if you will use it quickly.
 4. **Aroma.** Crush a point. The smell should be strong, sweet, and clean, not dusty.
 5. **Integrity.** Look for whole points, plump follicles, and an absence of debris.
@@ -419,7 +419,7 @@ The spice sold as 八角 is the dried fruit of *Illicium verum*, a tree cultivat
 
 **How do Chinese and Japanese star anise differ?** The difference is safety, not flavour. *Illicium verum* is the edible fruit. *Illicium anisatum*, also called *I. religiosum*, is a toxic species that must not be eaten or burned. Appearance is a poor guide because the fruits are so similar, so the species should come from documentation or a proper botanical identification.
 
-**Why is star anise in five-spice?** It is one of the defining warm spices of the Chinese five-spice tradition, along with cassia or cinnamon, clove, fennel, and Sichuan pepper. Its sweetness and warmth suit braised meat and rich sauces. That culinary role — not an incense tradition — is why it is familiar and why it occasionally crosses into modern fragrance blends.
+**Why is star anise in five-spice?** It is one of the defining warm spices of the Chinese five-spice tradition, along with cassia or cinnamon, clove, fennel, and Sichuan pepper. Its sweetness and warmth suit braised meat and rich sauces. That culinary role, not an incense tradition, is why it is familiar and why it occasionally crosses into modern fragrance blends.
 
 **Are anise and fennel related to star anise?** No. Star anise is a tree fruit in Schisandraceae; anise (*Pimpinella anisum*) belongs to the carrot family, as does fennel (*Foeniculum vulgare*). The three share anethole, which is why they smell alike and why the Chinese names share the 茴 element, but they are different plants with different textures and different roles.
 

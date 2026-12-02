@@ -17,7 +17,7 @@ related: ["mugwort", "jasmine"]
 
 **Direct answer:** Chrysanthemum incense material is the dried flower head of *Chrysanthemum morifolium*, the same plant that fills a cup of 菊花茶 (chrysanthemum tea). Heated or burned, it gives a cool, dry, faintly bitter floral that sits at the top of a blend and almost never at its base. Its value to a formulator is as much subtraction as addition: it takes weight out of a heavy formula and puts air back in.
 
-This page is written for people who buy, test, or blend the material, so the emphasis falls on what can be checked in a lot and on what a name does or does not promise. A handful of dried heads on a tray shows the problem the material sets: paper-thin petals around a dense centre, drying unevenly and releasing scent in two different rhythms. Everything that follows — grading, grinding, dosing — is an attempt to manage that unevenness. The festival and the pharmacy are kept at arm's length here, because neither tells you how the flower burns.
+This page is written for people who buy, test, or blend the material, so the emphasis falls on what can be checked in a lot and on what a name does or does not promise. A handful of dried heads on a tray shows the problem the material sets: paper-thin petals around a dense centre, drying unevenly and releasing scent in two different rhythms. Everything that follows (grading, grinding, dosing) is an attempt to manage that unevenness. The festival and the pharmacy are kept at arm's length here, because neither tells you how the flower burns.
 
 ## Key facts
 
@@ -43,7 +43,7 @@ The family resemblance is real enough to explain the error: both are composite h
 | Nose | Hay, tea, bitter | Soft apple |
 | Standing in China | Tea, festival, pharmacy | Not a classical incense material |
 
-The practical point is a labelling one. "Chrysanthemum chamomile" is not a plant; it is a mood description attached to a bag. When a listing uses both words, the botanical name is the only part of the label worth trusting, and if the botanical name is missing, the listing has not told you what you are buying. This is a naming failure than a fraud pattern — nobody needs to counterfeit a cheap flower — but it still puts the wrong material in a formula.
+The practical point is a labelling one. "Chrysanthemum chamomile" is not a plant; it is a mood description attached to a bag. When a listing uses both words, the botanical name is the only part of the label worth trusting, and if the botanical name is missing, the listing has not told you what you are buying. This is a naming failure than a fraud pattern, nobody needs to counterfeit a cheap flower, but it still puts the wrong material in a formula.
 
 ## Reading the aroma: cool, dry, deliberately unsweet
 
@@ -116,7 +116,7 @@ None of this appears on an incense label, and all of it shapes the material. A l
 
 ## The tea grades, and what they imply for incense
 
-**Direct answer:** The tea trade sorts chrysanthemum by flower form and picking stage — unopened buds (胎菊), opened heads (朵菊), and named regional types — and those categories carry over into the incense market even though the two trades want different things.
+**Direct answer:** The tea trade sorts chrysanthemum by flower form and picking stage (unopened buds (胎菊), opened heads (朵菊), and named regional types) and those categories carry over into the incense market even though the two trades want different things.
 
 | Grade | What it is | Tea reputation | Behaviour in incense |
 |---|---|---|---|
@@ -130,13 +130,13 @@ Bud material is the interesting case. A bud is a compressed head, with the flore
 
 Opened heads are the opposite. The petals are spread, the surface area is large, and the oil is close to the air. A head that has been open for days before picking has already lost part of its top note in the field. That is one reason picking stage matters as much as variety: a 杭白菊 picked at the right moment and dried well will outperform a 贡菊 picked late.
 
-The medicinal types — 亳菊 and 滁菊 — were selected for the pharmacy rather than the tea table, and they tend to carry a stronger, more bitter profile. In a blend that is an asset at low dose: the bitterness gives the floral note a backbone. At high dose it turns the stick medicinal, which is a different smell from "herbal" and rarely what a formula wants.
+The medicinal types, 亳菊 and 滁菊, were selected for the pharmacy rather than the tea table, and they tend to carry a stronger, more bitter profile. In a blend that is an asset at low dose: the bitterness gives the floral note a backbone. At high dose it turns the stick medicinal, which is a different smell from "herbal" and rarely what a formula wants.
 
 For a buyer, the practical translation is simple. If the aim is a light, tea-like top note, start with 杭白菊 or bud material and dose small. If the aim is a bitter-herbal accent, the medicinal types give more character per gram. Neither choice replaces the lot test, because the same grade from two producers can differ more than two grades from one.
 
 ## Picking, drying, and the tea maker's craft
 
-**Direct answer:** The flower is picked at a chosen stage — tight bud, half-open, or fully open — and dried to a stable weight by sun, shade, or gentle heat. The picking stage and the drying curve decide the colour, the bitterness, and how much of the top note survives.
+**Direct answer:** The flower is picked at a chosen stage (tight bud, half-open, or fully open) and dried to a stable weight by sun, shade, or gentle heat. The picking stage and the drying curve decide the colour, the bitterness, and how much of the top note survives.
 
 Picking starts in autumn and runs for a few weeks. Bud material (胎菊) is taken before the head opens, when the florets are packed tight inside the involucre. Open material (朵菊) is taken when the ray florets have spread. The two are different products from the same plant, and a field may be picked twice to supply both.
 
@@ -176,7 +176,7 @@ An incense buyer looks at the same head and asks different questions. How much a
 
 The commercial consequence is a price mismatch. The tea trade sets the ceiling for clean, pale, whole flower, and the incense trade buys into that ceiling for the appearance and pays for qualities it does not need. A formulator who buys the most expensive tea grade is often buying uniformity and colour rather than aroma. A cheaper, slightly less even lot with a strong smell can be the better buy.
 
-The reverse is also true. The cheapest incense-grade material is often the broken flower and the sifted fines left after the tea grades have been taken. That material can be perfectly good — the aroma is in the tissue, not in the shape — but it is inconsistent, because it is a by-product assembled from many lots. Consistency, not purity, is what the buyer of fines is really purchasing.
+The reverse is also true. The cheapest incense-grade material is often the broken flower and the sifted fines left after the tea grades have been taken. That material can be perfectly good (the aroma is in the tissue, not in the shape) but it is inconsistent, because it is a by-product assembled from many lots. Consistency, not purity, is what the buyer of fines is really purchasing.
 
 There is a third market that complicates the picture: the medicinal trade, which buys the 亳菊 and 滁菊 types by traditional criteria that are neither culinary nor perfumery. Those criteria are appearance, cleanliness, and conformity to the materia-medica description, and they produce a flower that is stronger and more bitter than the tea types. For incense, that strength is useful in small doses and difficult in large ones.
 
@@ -281,9 +281,9 @@ Read the table as a map of expectations rather than a ranking. A blender who wan
 
 The route was through the continent, along with much of the rest of the early cultural package — writing, Buddhism, court ritual, and the seasonal festivals. By the time the imperial court had settled into its classical form, the chrysanthemum was already a court flower, and it has remained one of the few plants that carries an official weight in Japan rather than only a poetic one.
 
-The imperial association is the best-known fact. The sixteen-petalled chrysanthemum crest, the 菊紋, is the emblem of the Japanese imperial house and appears on official documents, passports, and the cover of the order of the chrysanthemum. That heraldic use fixed the flower in the public imagination as a symbol of the throne, and it also fixed a particular form — a neat, many-petalled, symmetrical head — as the "correct" chrysanthemum in Japanese visual culture.
+The imperial association is the best-known fact. The sixteen-petalled chrysanthemum crest, the 菊紋, is the emblem of the Japanese imperial house and appears on official documents, passports, and the cover of the order of the chrysanthemum. That heraldic use fixed the flower in the public imagination as a symbol of the throne, and it also fixed a particular form (a neat, many-petalled, symmetrical head) as the "correct" chrysanthemum in Japanese visual culture.
 
-The festival is the other anchor. Kiku no Sekku, the Chrysanthemum Festival, falls on the ninth day of the ninth month and is one of the five seasonal festivals inherited from the Chinese calendar. It arrived with the same Double Ninth observance that China keeps, and it kept the association with longevity and with the last warmth of autumn. In the Edo period the festival became a popular occasion for displaying potted chrysanthemums, and the cultivation of elaborate forms — cascades, dolls dressed in chrysanthemum, hundred-bloom trained plants — became a competitive craft.
+The festival is the other anchor. Kiku no Sekku, the Chrysanthemum Festival, falls on the ninth day of the ninth month and is one of the five seasonal festivals inherited from the Chinese calendar. It arrived with the same Double Ninth observance that China keeps, and it kept the association with longevity and with the last warmth of autumn. In the Edo period the festival became a popular occasion for displaying potted chrysanthemums, and the cultivation of elaborate forms (cascades, dolls dressed in chrysanthemum, hundred-bloom trained plants) became a competitive craft.
 
 Japanese breeding followed a different aesthetic from the Chinese tea trade. Where Chinese growers selected for a head that would dry well and infuse cleanly, Japanese growers selected for form, colour, and the discipline of training. The result is a horticultural tradition with a strong sense of line and restraint, and an incense culture that uses the flower far less than the tea culture does.
 
@@ -291,7 +291,7 @@ For a reader coming from the Chinese material, the useful correction is that "ch
 
 ## Painting the four gentlemen
 
-**Direct answer:** In Chinese painting, chrysanthemum is one of the Four Gentlemen — plum, orchid, bamboo, chrysanthemum — the four plants that literati painters used to embody character. Each has a recognised brush idiom, and chrysanthemum's is the most architectural: repeated petals built stroke by stroke, with the shape held even as the individual marks vary.
+**Direct answer:** In Chinese painting, chrysanthemum is one of the Four Gentlemen (plum, orchid, bamboo, chrysanthemum) the four plants that literati painters used to embody character. Each has a recognised brush idiom, and chrysanthemum's is the most architectural: repeated petals built stroke by stroke, with the shape held even as the individual marks vary.
 
 The Four Gentlemen are not a botanical group. They are a moral and seasonal set: plum for winter and endurance, orchid for spring and refinement, bamboo for summer and integrity, chrysanthemum for autumn and the scholar who withdraws. A painter who takes up the set is not illustrating plants; he is quoting a vocabulary of virtues that his audience already knows.
 
@@ -309,7 +309,7 @@ For a reader of incense material, the painting tradition explains the flower's p
 
 The tea is the everyday form: dried heads steeped alone or with goji, taken as a light, faintly bitter drink classed as cooling. In traditional Chinese medicine the flower is assigned to the liver and lung channels and credited with "dispersing wind-heat," with a particular reputation for the eyes. Read that as a system of correspondences, not as clinical findings; the same sentences appear in wellness marketing as though they were pharmacology, and they are not.
 
-The cultural layer is thicker than the medical one. Chrysanthemum belongs to the Four Gentlemen (四君子) — plum, orchid, bamboo, and chrysanthemum — the four plants painters used to embody literati virtues. It is also the flower of the Double Ninth Festival (重阳节), the ninth day of the ninth lunar month, when chrysanthemum viewing is customary. The association is with autumn, endurance, and longevity: it blooms when most others have finished.
+The cultural layer is thicker than the medical one. Chrysanthemum belongs to the Four Gentlemen (四君子) (plum, orchid, bamboo, and chrysanthemum) the four plants painters used to embody literati virtues. It is also the flower of the Double Ninth Festival (重阳节), the ninth day of the ninth lunar month, when chrysanthemum viewing is customary. The association is with autumn, endurance, and longevity: it blooms when most others have finished.
 
 Two classical lines show how far the association reaches. Qu Yuan's *Li Sao* has the speaker eating fallen chrysanthemum petals at dusk (夕餐秋菊之落英), a gesture of purity and withdrawal. Tao Yuanming, the poet most closely tied to the flower, wrote of picking chrysanthemum by the eastern hedge and seeing the southern mountains (采菊东篱下，悠然见南山) — the retired scholar's contentment, an image painters returned to for centuries. Neither line is about scent. Both are about character.
 
@@ -317,7 +317,7 @@ None of this makes the flower a classical incense material. The old canon is bui
 
 ## Misidentification: the daisies that share an old name
 
-**Direct answer:** The practical identification risk is not a counterfeit flower but a taxonomic one. Chamomile is a different genus in the same family, and pyrethrum — the insecticidal daisy — was once classified inside *Chrysanthemum*, so older literature can send a reader to the wrong plant.
+**Direct answer:** The practical identification risk is not a counterfeit flower but a taxonomic one. Chamomile is a different genus in the same family, and pyrethrum, the insecticidal daisy, was once classified inside *Chrysanthemum*, so older literature can send a reader to the wrong plant.
 
 Pyrethrum is the more interesting case. The plant long known as *Chrysanthemum cinerariifolium* is now placed in *Tanacetum*, and it is grown for pyrethrins, the natural insecticides that make it commercially valuable. Its flower heads are small, white, and daisy-like, and a dried sample could pass for a small chrysanthemum to anyone judging by shape alone. It is not a tea flower and not an incense flower; the compounds that make it useful as an insecticide are not the compounds a blender wants in a censer.
 
@@ -388,7 +388,7 @@ Judge a lot in the hand, not in the listing: whole heads, even colour, a clean n
 - [Chrysanthemum indicum in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=220002857) — the botanical description of the wild species, including its habit and size.
 - [Chrysanthemum morifolium on GBIF](https://www.gbif.org/species/3150767) — the taxonomic record for the cultivated species.
 
-*Identity follows the taxonomic records above. The traditional material — the tea, the liver and eye correspondences, "dispersing wind-heat," the Four Gentlemen, the Double Ninth — is recorded as traditional knowledge, not clinical evidence. Variety names are trade terms. This is editorial content, not medical advice.*
+*Identity follows the taxonomic records above. The traditional material (the tea, the liver and eye correspondences, "dispersing wind-heat," the Four Gentlemen, the Double Ninth) is recorded as traditional knowledge, not clinical evidence. Variety names are trade terms. This is editorial content, not medical advice.*
 
 ## Related Resources
 

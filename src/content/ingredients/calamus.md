@@ -15,7 +15,7 @@ related: ["angelica", "mugwort"]
 
 <img src="/images/calamus-raw-material-800x533.webp" alt="Cut dried calamus rhizome pieces on warm rice paper." width="800" height="533" loading="lazy">
 
-**Direct answer:** Calamus (菖蒲, chāngpú) is the dried rhizome of *Acorus calamus*, the wetland plant English speakers call sweet flag. It smells warm, spicy, earthy, and faintly sweet — a root note rather than a flower — and it is the one classical incense material whose regulatory story matters as much as its aroma, because the rhizome's oil can carry β-asarone.
+**Direct answer:** Calamus (菖蒲, chāngpú) is the dried rhizome of *Acorus calamus*, the wetland plant English speakers call sweet flag. It smells warm, spicy, earthy, and faintly sweet, a root note rather than a flower, and it is the one classical incense material whose regulatory story matters as much as its aroma, because the rhizome's oil can carry β-asarone.
 
 ## Key facts
 
@@ -143,7 +143,7 @@ There is a practical consequence that surprises people new to the material. Cala
 
 **Direct answer:** Calamus pairs best with materials that are either sweet and heavy or dry and herbal, and worst with anything delicate. Its function is to add weight, so a neighbour that already has weight can take it; a neighbour that depends on lightness cannot.
 
-The pairing logic follows from the note's position. Because calamus is slow and heavy, it works with resins that need grounding and with herbs that share its dry register. Angelica and cyperus are the obvious neighbours: both are rooty, both carry a bittersweet seam, and both sit low enough that calamus reinforces rather than competes. Mugwort belongs in the same company — dry, bitter-green, herbal — which is one reason the two herbs share a festival.
+The pairing logic follows from the note's position. Because calamus is slow and heavy, it works with resins that need grounding and with herbs that share its dry register. Angelica and cyperus are the obvious neighbours: both are rooty, both carry a bittersweet seam, and both sit low enough that calamus reinforces rather than competes. Mugwort belongs in the same company (dry, bitter-green, herbal) which is one reason the two herbs share a festival.
 
 Sweet resins pull in the other direction. Benzoin and storax have a sugared weight that can float; a small amount of calamus gives them a floor. Push it and the blend turns muddy, which is a different fault from bitterness: the resins lose their shape rather than gaining depth.
 
@@ -157,7 +157,7 @@ One editorial note on tradition. 菖蒲 and 艾 (mugwort) are linked in festival
 
 **Direct answer:** The same calamus behaves differently in a stick, a cone, a coil, and a censer of loose powder, because each format sets its own airflow and burn temperature. The root note is heavy, so it tolerates slow formats better than fast ones.
 
-A stick burns along a narrow front with air on one side. A cone burns from the apex with air on all sides, so it runs hotter and faster, and the volatile fraction leaves sooner. A coil smoulders at a lower temperature for hours, which suits a heavy root note: the material has time to release without being pushed. Loose powder burns according to how the heap is built — dense at the centre, open at the edge — and rewards a practised hand.
+A stick burns along a narrow front with air on one side. A cone burns from the apex with air on all sides, so it runs hotter and faster, and the volatile fraction leaves sooner. A coil smoulders at a lower temperature for hours, which suits a heavy root note: the material has time to release without being pushed. Loose powder burns according to how the heap is built (dense at the centre, open at the edge) and rewards a practised hand.
 
 The practical reading:
 
@@ -174,7 +174,7 @@ Format is therefore a fair question for a supplier, and a loose-powder sample sa
 
 ## Reading the paperwork
 
-**Direct answer:** For calamus, three items carry the weight: species, β-asarone figure, and the method behind the figure. A fourth — cytotype — is useful context but is not a substitute for the measurement.
+**Direct answer:** For calamus, three items carry the weight: species, β-asarone figure, and the method behind the figure. A fourth, cytotype, is useful context but is not a substitute for the measurement.
 
 A specification that says "calamus rhizome, food grade" tells you almost nothing. The useful version names the species (*Acorus calamus*, not merely *Acorus* sp.), states the plant part (rhizome), gives a β-asarone result with units and a method, and identifies the lot. Moisture, ash, and foreign-matter figures are ordinary quality data and belong there too, but they do not answer the question that matters most.
 
@@ -261,13 +261,13 @@ It is not separate. The rhizome that hangs beside a door at 端午 once lay scat
 
 **Direct answer:** 菖蒲 is tied to the Dragon Boat Festival (端午节) on the fifth day of the fifth lunar month, when bundles of calamus and mugwort are hung at doorways. The practice is cultural and traditional, and it is worth understanding as such rather than as a pharmacological instruction.
 
-The image is specific: calamus leaves are long and sword-shaped, so the bundle is read as a blade — 菖蒲剑, "calamus sword" — hung point-up beside a bundle of mugwort. The pairing is a folk defence against the season's pests and ill humour, expressed in the vocabulary of a household custom rather than a prescription.
+The image is specific: calamus leaves are long and sword-shaped, so the bundle is read as a blade (菖蒲剑, "calamus sword") hung point-up beside a bundle of mugwort. The pairing is a folk defence against the season's pests and ill humour, expressed in the vocabulary of a household custom rather than a prescription.
 
 Three traditions cluster around the plant:
 
 - **Hanging.** Bundles at the door, usually with mugwort, at the festival.
 - **Wine.** 菖蒲酒, calamus-steeped wine, is a traditional festival drink in parts of China. Given the β-asarone question, this is a tradition to understand rather than to revive; the regulatory position on ingestion is clear.
-- **Bathing.** In Japan, 菖蒲湯 — a bath with calamus leaves — is the same festival's counterpart, on the fifth day of the fifth month.
+- **Bathing.** In Japan, 菖蒲湯, a bath with calamus leaves, is the same festival's counterpart, on the fifth day of the fifth month.
 
 For an incense reader, the interesting part is how a plant's cultural role and its sensory role diverge. Calamus is hung for what it symbolises and for the smell it releases as it dries, not because anyone weighed its chemistry. The festival is a reminder that aromatic plants were household technology long before they were commodities — and that the household use was not a toxicity study.
 
@@ -297,7 +297,7 @@ Slices are the compromise most traders settle on. Cross-sections dry faster than
 
 Powder is what production actually uses, and it is where identity disappears. A ground sample offers smell and colour and nothing else; the shape that told you it was *Acorus* is gone. A musty rhizome and a sound one can look identical once milled. Buyers who care should either grind their own or buy from a supplier who documents the input lot.
 
-Tinctures — rhizome steeped in alcohol — belong to small-scale perfumery rather than stick production. They disperse beautifully at low dose, and bring the solvent problem with them: the alcohol must leave before the stick is formed, and it carries aroma away with it.
+Tinctures, rhizome steeped in alcohol, belong to small-scale perfumery rather than stick production. They disperse beautifully at low dose, and bring the solvent problem with them: the alcohol must leave before the stick is formed, and it carries aroma away with it.
 
 The through-line is that each step away from the whole rhizome trades verifiability for convenience. A buyer is always choosing where on that line to stand.
 
@@ -348,7 +348,7 @@ Nothing here is medical advice, and nothing here certifies an exposure as safe. 
 
 ## FAQ
 
-**Is calamus safe?** Split the question by route. Eaten, the plant is closed to food use in America, and Europe bounds its asarone content in defined food categories, because the oil can carry a compound that produced tumours in rodent work. Burned, the general case applies — fine particles, dose, ventilation — with one material-specific twist: β-asarone evaporates rather than decomposing, so it can ride the smoke. That is not a finding that burning is harmless, and it is not a finding that burning equals eating. Neither this page nor a supplier can settle the inhalation question, and anyone who claims otherwise is overselling.
+**Is calamus safe?** Split the question by route. Eaten, the plant is closed to food use in America, and Europe bounds its asarone content in defined food categories, because the oil can carry a compound that produced tumours in rodent work. Burned, the general case applies (fine particles, dose, ventilation) with one material-specific twist: β-asarone evaporates rather than decomposing, so it can ride the smoke. That is not a finding that burning is harmless, and it is not a finding that burning equals eating. Neither this page nor a supplier can settle the inhalation question, and anyone who claims otherwise is overselling.
 
 **Is calamus the same as sweet flag?** Yes — same plant, two names. *Acorus calamus* is the botanical name; "sweet flag" is the common English one, and 菖蒲 is the Chinese. The aromatic part is the rhizome, the jointed underground stem, which is dug, dried, and either sliced or ground. The plant itself is a wetland herb with sword-shaped leaves, easily taken for a grass at a distance.
 

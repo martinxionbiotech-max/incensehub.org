@@ -88,11 +88,11 @@ The distinction that matters is method, not authenticity. "Is this real lotus?" 
 
 ## Four bands, one label
 
-**Direct answer:** The part sorts the market into four bands — material, accord, component, structure — and each band says what kind of thing the label is selling.
+**Direct answer:** The part sorts the market into four bands (material, accord, component, structure) and each band says what kind of thing the label is selling.
 
-**Material.** Wood and resin names point at plant substance — sandalwood, agarwood, frankincense, benzoin — so the question is species and grade.
+**Material.** Wood and resin names point at plant substance (sandalwood, agarwood, frankincense, benzoin) so the question is species and grade.
 
-**Accord.** Flower names point at a reconstruction — jasmine, rose, lotus, osmanthus — so the question is extract or accord.
+**Accord.** Flower names point at a reconstruction (jasmine, rose, lotus, osmanthus) so the question is extract or accord.
 
 **Component.** Peel, bud and bark names point at a top note. A stick described only as "citrus" is a lift with little behind it.
 
@@ -104,7 +104,7 @@ The distinction that matters is method, not authenticity. "Is this real lotus?" 
 
 **Direct answer:** Makko is powdered *Machilus thunbergii* bark, and its job is combustion, not fragrance. It binds the aromatic powders, keeps the stick straight and burns cleanly enough to disappear.
 
-A stick is a composite. Fragrant powders — woods, resins, spices — do not hold together alone. The binder supplies adhesion while wet and a steady ember when lit.
+A stick is a composite. Fragrant powders (woods, resins, spices) do not hold together alone. The binder supplies adhesion while wet and a steady ember when lit.
 
 That is why "contains natural binder" is information rather than a confession. A stick without one is pressed under great pressure, dipped in a combustible carrier, or not a stick at all.
 
@@ -118,11 +118,11 @@ Three examples cover most of the confusion. "Cedar" can mean a true *Cedrus* or 
 
 The pattern is old and not going away, because common names travel with trade and translate badly. A buyer's defence is simple: find the binomial. *Santalum album* is unambiguous in a way that "sandalwood" is not.
 
-There is a second trap inside the first. A label naming the genus but not the species — " *Boswellia* resin" — is honest and still incomplete, because the species decides the aroma.
+There is a second trap inside the first. A label naming the genus but not the species, " *Boswellia* resin", is honest and still incomplete, because the species decides the aroma.
 
 ## The harvest calendar explains the price
 
-**Direct answer:** Each part becomes fragrant material on its own schedule — decades for heartwood, a season for resin, days for flowers — and that schedule quietly explains the price tags.
+**Direct answer:** Each part becomes fragrant material on its own schedule (decades for heartwood, a season for resin, days for flowers) and that schedule quietly explains the price tags.
 
 | Part | Example | When it is taken | Consequence |
 |---|---|---|---|
@@ -157,13 +157,13 @@ For a buyer, the result is simple: resin is the affordable classical material, a
 
 **Direct answer:** Citrus peel, clove buds and cassia bark are dry, thin-walled and loaded with volatile oil near the surface, so they release quickly and fade quickly.
 
-陈皮 — aged tangerine peel — is the classical Chinese citrus note, and it rounds off as the oil oxidizes. Clove buds carry eugenol, a heavy phenolic note that reads warm and dental and swamps anything beside it in quantity. Cassia bark brings cinnamon's heat with less floral softness than true cinnamon.
+陈皮, aged tangerine peel, is the classical Chinese citrus note, and it rounds off as the oil oxidizes. Clove buds carry eugenol, a heavy phenolic note that reads warm and dental and swamps anything beside it in quantity. Cassia bark brings cinnamon's heat with less floral softness than true cinnamon.
 
 None of these anchors a composition. Their role is the first minute, a bright opening before the heavier materials arrive; used as a base they collapse under the weight.
 
 ## Matching the part to the job
 
-**Direct answer:** Choose the part by the job — anchor, body, lift or structure — and the material follows. Choosing by scent name first is how blends end up unbalanced.
+**Direct answer:** Choose the part by the job (anchor, body, lift or structure) and the material follows. Choosing by scent name first is how blends end up unbalanced.
 
 | Job in the composition | Part to reach for | Why it works | Failure if overused |
 |---|---|---|---|

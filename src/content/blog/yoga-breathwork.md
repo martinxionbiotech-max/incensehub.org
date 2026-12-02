@@ -29,7 +29,7 @@ author: "IncenseHub Editorial Team"
 
 ## The notes that hold a practice together
 
-**Direct answer:** Three materials do the job for almost everyone — sandalwood, frankincense, and cedar — because all three stay out of the way. A practice does not need an interesting scent; it needs an unremarkable one that does not change.
+**Direct answer:** Three materials do the job for almost everyone (sandalwood, frankincense, and cedar) because all three stay out of the way. A practice does not need an interesting scent; it needs an unremarkable one that does not change.
 
 Why these three and not, say, jasmine or clove? Because a practice room is a low-stimulus environment by design, and a scent that develops, shifts, or announces itself becomes one more thing to track. Warm woods and quiet resins sit at a steady level for the length of a session, which is exactly what a background cue should do. Sharp spices spike and fade; heavy florals fill the room and stay in the nose; both compete with the thing you are attending to.
 
@@ -103,7 +103,7 @@ What the kit should not include is anything that needs arranging. A practice tha
 
 **Direct answer:** Incense does not replace an existing smell; it layers on top of one. A practice room that still carries last night's cooking will read as two smells fighting, and the fix is air, not a stronger stick.
 
-Airing the room for ten minutes before lighting does more than doubling the quantity of incense. The reason is straightforward: the nose reports the mixture, not the addition, so a warm wood over frying oil reads as neither. Open a window, let the room turn over, then light. If the outside air is worse than the inside air — a city street in summer, a rainy week — a short fan-assisted exchange followed by a pause works better than leaving the window open through the session.
+Airing the room for ten minutes before lighting does more than doubling the quantity of incense. The reason is straightforward: the nose reports the mixture, not the addition, so a warm wood over frying oil reads as neither. Open a window, let the room turn over, then light. If the outside air is worse than the inside air (a city street in summer, a rainy week) a short fan-assisted exchange followed by a pause works better than leaving the window open through the session.
 
 The same logic applies to the things stored in the room. Mats, blankets, and cushions hold smell, and a synthetic mat that lives in a cupboard can carry a plastic note that no sandalwood will cover. Air the mat as well, and store the sticks away from it: porous materials take up neighbouring odours, and a stick kept beside a rubber mat will smell faintly of it by the end of the month.
 
@@ -119,7 +119,7 @@ A sealed room and an open-window room are effectively two different setups, and 
 
 ## A decision table for the practice room
 
-**Direct answer:** Choosing a practice incense is a three-way decision — scent character, smoke level, and burn length — and the table lays out how the pieces fit.
+**Direct answer:** Choosing a practice incense is a three-way decision (scent character, smoke level, and burn length) and the table lays out how the pieces fit.
 
 | Your priority | Best scent | Best format | Watch out for |
 |---|---|---|---|
@@ -150,7 +150,7 @@ Reading the map, the trade runs cleanly: as the room gets smaller and the breath
 
 ## "Grounding" Is a Fragrance Word, Not an Energy Claim
 
-**Direct answer:** "Grounding" here describes how a scent reads — steady, warm, and unhurried — not an energy field, a chakra, or a measurable shift in your state.
+**Direct answer:** "Grounding" here describes how a scent reads (steady, warm, and unhurried) not an energy field, a chakra, or a measurable shift in your state.
 
 The word gets borrowed a lot, and the borrowing is where the category overreaches. When this page calls a sandalwood "grounding," it means the note sits low and warm in the room and does not pull your attention the way a bright citrus or a loud spice would. It does not mean the aroma rebalances your energy or opens a channel. Those are claims about the body and the subtle body, and there is no evidence behind them. Holding the word to its fragrance meaning keeps the page honest and keeps the product out of a space it cannot defend.
 
@@ -223,7 +223,7 @@ Not a different material, but different priorities. A still practice can carry a
 2. **Notice the note at mid-session.** Sit with it for ten minutes and check whether it fades into the background or keeps announcing itself. A practice scent should drop out of attention by the halfway point; a note that will not stop talking is the wrong one for a room built around focus.
 3. **Check the end.** When the session would end, does the smell feel finished, or is it hanging around long after? If it overstays, size down the burn or switch format rather than pushing through.
 
-The point of testing one stick before a box is to move the decision from the shop — where everything smells good cold — to the room, where the smoke and the room shape the result. One stick answers more than a dozen reviews.
+The point of testing one stick before a box is to move the decision from the shop, where everything smells good cold, to the room, where the smoke and the room shape the result. One stick answers more than a dozen reviews.
 
 ---
 
@@ -241,7 +241,7 @@ One practical note: use a short stick for this, not a long one. A stick still bu
 
 ## The One-Variable Rule: Change the Note or the Format, Never Both
 
-**Direct answer:** When a practice setup feels off, change one thing at a time — either swap the note or swap the format — so you know which one was the problem.
+**Direct answer:** When a practice setup feels off, change one thing at a time, either swap the note or swap the format, so you know which one was the problem.
 
 Most people adjust two things at once: they buy a different scent and a different stick and burn them in a newly rearranged room, then cannot say what fixed it or what did not. The fix is to hold two of the three variables still. If the room is fine and the format is fine, change only the note; if the note is fine, change only the format. The mechanism behind this is that each variable drives a different failure: the note drives distraction, the format drives smoke, and the room drives how long both hang around → changing one lets you trace the result to its cause → the next change is evidence-based instead of guesswork.
 
@@ -251,9 +251,9 @@ In practice, this is the same discipline as the earlier trade-off: treat note, s
 
 ## A quick check on note, smoke, and room
 
-**Direct answer:** Before you light anything, read the three variables in order — note, smoke, room — and the setup usually sorts itself out.
+**Direct answer:** Before you light anything, read the three variables in order (note, smoke, room) and the setup usually sorts itself out.
 
-The three are ranked by how much they tend to ruin a session. A sharp note distracts you, so it comes first and is the easiest to fix by swapping the wood. Smoke affects the breath, so it comes second and gets fixed by choosing a thinner stick or a heater. The room — its size, its seal, its airflow — shapes both, so it comes last and is the thing you work around rather than against. Walking the list in that order keeps you from blaming the scent for a smoke problem or the smoke for a room problem.
+The three are ranked by how much they tend to ruin a session. A sharp note distracts you, so it comes first and is the easiest to fix by swapping the wood. Smoke affects the breath, so it comes second and gets fixed by choosing a thinner stick or a heater. The room (its size, its seal, its airflow) shapes both, so it comes last and is the thing you work around rather than against. Walking the list in that order keeps you from blaming the scent for a smoke problem or the smoke for a room problem.
 
 Most "which incense" debates flatten all three into a single question about fragrance. Keeping them separate is what turns the question into a decision you can actually make — and it is the same separation the decision table above is built on.
 

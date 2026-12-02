@@ -27,7 +27,7 @@ The five layers are independent. A material can be botanically correct and heavi
 - **Identity is the only layer with a hard answer.** Species can be tested. "Premium" cannot.
 - **Form predicts failure.** Whole chips fail on treatment; powders fail on dilution; oils fail on both.
 - **Grade language is local.** 沉水, 老山, first grade, and "A+" are not comparable across materials or markets.
-- **Concealed substitution is the fraud.** Open substitution — declared, priced, and used deliberately — is normal trade.
+- **Concealed substitution is the fraud.** Open substitution (declared, priced, and used deliberately) is normal trade.
 - **The certificate is a scope document.** It proves what was tested on the sample submitted, nothing more.
 - **Price per kilogram is the wrong denominator.** Price per unit of aroma-bearing fraction is the number that travels.
 
@@ -90,7 +90,7 @@ None of those questions requires a laboratory. All of them require a supplier wi
 
 **Age grades** dominate sandalwood and some roots. "Old mountain" 老山 refers to a trade category of mature Indian material; it is not a botanical name and not a certificate. Vetiver and spikenard gain depth with age, and age claims are almost never documented.
 
-**Particle grades** dominate powders. Mesh number is a real measurement — 80 mesh, 100 mesh, 200 mesh — and it changes burn behaviour, extraction yield, and how much material you need per stick. A powder sold as "fine" without a mesh figure is unspecified, not premium.
+**Particle grades** dominate powders. Mesh number is a real measurement (80 mesh, 100 mesh, 200 mesh) and it changes burn behaviour, extraction yield, and how much material you need per stick. A powder sold as "fine" without a mesh figure is unspecified, not premium.
 
 **Prestige grades** dominate flower absolutes and specialty oils. "Grand cru," "first flush," "absolute vs concrete" carry real process differences, then get stretched into price language that outruns the process.
 
@@ -124,7 +124,7 @@ The ladder also has a blind spot worth naming. Rungs 1–3 test the sample in fr
 
 **Microscopy** identifies tissue and can reveal foreign starch, dye crystals, and wood anatomy inconsistent with the declared species. It is cheap, underused in the incense trade, and limited by the skill of the operator.
 
-**Chromatography** — GC-MS for volatiles, LC-MS for the less volatile chromones and polar compounds — gives a molecular fingerprint. It is the standard method for essential oil authentication and the reason adulterated oils are detectable at all. It cannot tell you whether a piece of wood was wild or planted, and it cannot certify "vintage."
+**Chromatography** (GC-MS for volatiles, LC-MS for the less volatile chromones and polar compounds) gives a molecular fingerprint. It is the standard method for essential oil authentication and the reason adulterated oils are detectable at all. It cannot tell you whether a piece of wood was wild or planted, and it cannot certify "vintage."
 
 **DNA barcoding** answers species, and it has become practical for agarwood specifically: Tanaka and Ito used *trnL–trnF* and *matK* sequences to identify source species in commercial samples, and a follow-up study applied barcoding to Indonesian agarwood. The limitation is the material itself. Wood is dead tissue with degraded DNA, and processed powders and oils often contain none that is amplifiable. Barcoding works best on chips and unfinished wood; it is weakest exactly where fraud is easiest.
 
@@ -197,7 +197,7 @@ The fourth signal is silence. A supplier who will not break a price into materia
 
 **National rules.** India restricts sandalwood harvest and export; Indonesia and Malaysia regulate agarwood harvest and quota; China regulates the use of protected species and certain animal materials. These rules change, and they bind the buyer as well as the seller in most jurisdictions.
 
-**Pharmacopoeia.** Where a material is also a medicine — 沉香, 檀香, 乳香, 没药 — the national pharmacopoeia sets identity tests and marker assays. The Chinese Pharmacopoeia monograph for 沉香 specifies thin-layer identification and a chromatographic assay, which is a useful benchmark even for incense buyers: it tells you what a competent laboratory would test.
+**Pharmacopoeia.** Where a material is also a medicine (沉香, 檀香, 乳香, 没药) the national pharmacopoeia sets identity tests and marker assays. The Chinese Pharmacopoeia monograph for 沉香 specifies thin-layer identification and a chromatographic assay, which is a useful benchmark even for incense buyers: it tells you what a competent laboratory would test.
 
 **Combustible product rules.** Finished incense is regulated as a consumer product in some markets, with labelling and safety requirements that have nothing to do with the material's botanical identity. Material compliance does not imply product compliance.
 
@@ -250,9 +250,9 @@ Ask what happens when a batch fails your incoming check. A supplier with a real 
 
 ## The author's take
 
-**Position:** I think the incense trade's obsession with "natural" is a distraction from the only question that changes outcomes — identity — and buyers who keep asking "is it natural?" will keep being sold blends as single materials.
+**Position:** I think the incense trade's obsession with "natural" is a distraction from the only question that changes outcomes, identity, and buyers who keep asking "is it natural?" will keep being sold blends as single materials.
 
-**Reasoning:** First, "natural" has no enforceable definition for a burning stick in most markets, so it costs a seller nothing to print and gives a buyer nothing to test. Second, the fraud patterns that actually hurt people — species substitution, oil loading, spent material — are all committed with natural ingredients, so the adjective cannot exclude any of them. Third, identity is the one claim that can be settled with a named test, a reference sample, or a DNA sequence, which means it is the one claim worth negotiating over.
+**Reasoning:** First, "natural" has no enforceable definition for a burning stick in most markets, so it costs a seller nothing to print and gives a buyer nothing to test. Second, the fraud patterns that actually hurt people (species substitution, oil loading, spent material) are all committed with natural ingredients, so the adjective cannot exclude any of them. Third, identity is the one claim that can be settled with a named test, a reference sample, or a DNA sequence, which means it is the one claim worth negotiating over.
 
 **Disclosure:** This is an editorial judgment about how to buy, not a statement of law or a guarantee about any specific product. "Natural" still carries meaning in regulated categories such as food flavouring and cosmetics; it simply does not carry a testable meaning in unregulated incense retail.
 

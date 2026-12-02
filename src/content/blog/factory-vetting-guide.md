@@ -12,7 +12,7 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-**Direct answer:** Before you hand money to an incense plant, four questions deserve answers in a fixed sequence — who legally owns and runs the place, how much it can genuinely turn out, whether it polices its own output, and what papers it can show to back each of those assertions — and you probe each one harder or lighter to align with the size and danger of the purchase. You are not removing risk; you are choosing, with open eyes, which hazards you will hold.
+**Direct answer:** Before you hand money to an incense plant, four questions deserve answers in a fixed sequence (who legally owns and runs the place, how much it can genuinely turn out, whether it polices its own output, and what papers it can show to back each of those assertions) and you probe each one harder or lighter to align with the size and danger of the purchase. You are not removing risk; you are choosing, with open eyes, which hazards you will hold.
 
 ## Key facts
 
@@ -56,13 +56,13 @@ The pattern repeats every time: the screen you skipped was the cheap one, and th
 
 A genuine workmanship scheme has three stages, and a plant that actually runs one can explain all three without pausing to hunt for a brochure.
 
-**Direct answer:** A real QC scheme has three stages — inbound screening, in-line oversight, and end-of-line screening — and the probe of whether it exists is whether the maker can explain each stage in concrete, checkable detail.
+**Direct answer:** A real QC scheme has three stages (inbound screening, in-line oversight, and end-of-line screening) and the probe of whether it exists is whether the maker can explain each stage in concrete, checkable detail.
 
 1. **Inbound screening** — how raw ingredients are screened on arrival for species, grade, and adulteration. This is where an [authentication](/blog/incense-authentication-database/) step belongs.
 2. **In-line oversight** — how the blend, the moisture, and the forming stay consistent while the line runs.
 3. **End-of-line screening** — how the finished batch is measured versus the agreed requirements for format, burn time, aroma, and packaging.
 
-The case for insisting on a spoken walk-through is a short causal chain: a plant that controls workmanship has to observe it at each stage → those observations have to be written down somewhere → the person who can *recount* the stages is revealing that the files and the screens genuinely exist. A plant that can only gesture at a wall of framed papers is signalling that the screens may not exist at all, because a framed sheet is the one artefact that needs no method standing behind it. That contrast — a explained routine versus a displayed badge — is the most useful filter on this page.
+The case for insisting on a spoken walk-through is a short causal chain: a plant that controls workmanship has to observe it at each stage → those observations have to be written down somewhere → the person who can *recount* the stages is revealing that the files and the screens genuinely exist. A plant that can only gesture at a wall of framed papers is signalling that the screens may not exist at all, because a framed sheet is the one artefact that needs no method standing behind it. That contrast, a explained routine versus a displayed badge, is the most useful filter on this page.
 
 ---
 
@@ -74,7 +74,7 @@ A pilot lot is the cheapest genuine probe you can run, but its reach is narrower
 
 What a pilot lot reveals:
 - Whether the plant can hit your format, dimensions, and aroma on a single run.
-- Whether the paperwork — invoice, packing list, any lab finding — aligns with what you ordered.
+- Whether the paperwork (invoice, packing list, any lab finding) aligns with what you ordered.
 - Whether communication and shipping behave the way the sales pitch promised.
 
 What it cannot reveal:
@@ -108,7 +108,7 @@ The line to hold here is subtle: a credential does not mean the goods in *your* 
 
 To turn the four tiers into something you can actually score, here is a table to run versus any vendor. Most buying guides stop at "screen the referrals," so this framing is rarely spelled out.
 
-**Direct answer:** Score a vendor on four axes — who-they-are, capacity, QC description, and paperwork — and treat the *weakest* axis as the ceiling, because a plant is only as dependable as its thinnest tier.
+**Direct answer:** Score a vendor on four axes (who-they-are, capacity, QC description, and paperwork) and treat the *weakest* axis as the ceiling, because a plant is only as dependable as its thinnest tier.
 
 | Axis | Strong sign | Weak sign |
 |---|---|---|
@@ -175,7 +175,7 @@ A plant that answers a capacity sheet the way a manufacturer would — with figu
 
 Good vetting compounds. The questions you ask this quarter make the next quarter cheaper, because you only have to ask them once if you keep the answers somewhere you will actually look.
 
-**Direct answer:** Keep a one-page sheet per candidate — who they are, what they run, the QC narrative, and the papers they produced — so the second purchase does not start from zero.
+**Direct answer:** Keep a one-page sheet per candidate (who they are, what they run, the QC narrative, and the papers they produced) so the second purchase does not start from zero.
 
 - **The who-they-are block.** Legal name, licence, and the bank details you sent funds to, written down the day you confirmed them.
 - **The capacity block.** Formats and volumes they actually ran, with the recent job they named.
@@ -199,7 +199,7 @@ A concrete, repeatable sequence beats a vague checklist. Here is the actual sequ
 - **QC walk-through.** Have them narrate inbound screening to end-of-line screening in their own words; scripted answers sound scripted.
 - **Paper pull.** Ask for a scoped lab finding for a *recent* run, not a trophy credential from years ago.
 
-What you are really hunting for is not a perfect vendor — that does not exist — but a vendor whose past behaviour predicts the future. A vendor with an incentive to keep your repeat business behaves differently from one chasing a single transaction, and the protocol is built to surface that difference.
+What you are really hunting for is not a perfect vendor, that does not exist, but a vendor whose past behaviour predicts the future. A vendor with an incentive to keep your repeat business behaves differently from one chasing a single transaction, and the protocol is built to surface that difference.
 
 ### The Walk-Away Line
 
@@ -310,7 +310,7 @@ A call can establish the basics, but a walk through the building settles the que
 
 ## Summary
 
-- Vet in four ordered tiers — who-they-are, capacity, workmanship, paperwork — and scale the depth to the stakes.
+- Vet in four ordered tiers (who-they-are, capacity, workmanship, paperwork) and scale the depth to the stakes.
 - A describable three-stage QC scheme outweighs any wall of credentials.
 - Request credentials and lab findings per purchase, and confirm each versus its granting body.
 - Score a vendor on all four axes, and let the weakest axis set the ceiling.

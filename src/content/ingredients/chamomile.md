@@ -13,7 +13,7 @@ last_reviewed: "2026-09-27"
 related: ["lavender", "rose", "bergamot"]
 ---
 
-> **Direct answer:** Chamomile (洋甘菊, yánggānjú) is German chamomile, *Matricaria chamomilla* — also published as *Matricaria recutita* — an annual herb of the daisy family (Asteraceae) from Europe and western Asia. Its dried flower heads give the sweet, apple-like, hay-warm smell most readers know from tea, and steam distillation turns the same flowers into an essential oil. Nothing in the classical Chinese incense record mentions the plant; its standing here is modern, and led by tea and aromatherapy rather than by the 香材 (incense-material) canon.
+> **Direct answer:** Chamomile (洋甘菊, yánggānjú) is German chamomile, *Matricaria chamomilla*, also published as *Matricaria recutita*, an annual herb of the daisy family (Asteraceae) from Europe and western Asia. Its dried flower heads give the sweet, apple-like, hay-warm smell most readers know from tea, and steam distillation turns the same flowers into an essential oil. Nothing in the classical Chinese incense record mentions the plant; its standing here is modern, and led by tea and aromatherapy rather than by the 香材 (incense-material) canon.
 
 <img src="/images/chamomile-raw-material-800x533.webp" alt="Raw Chamomile (Matricaria chamomilla) flower material, editorial still life" width="800" height="533" loading="lazy">
 
@@ -59,7 +59,7 @@ Chinese names foreign plants in a few recognisable ways, and this encyclopedia h
 | Phonetic | 依兰 (yīlán), ylang-ylang | Borrows the sound of the foreign word |
 | Prefixed | 洋甘菊 (yánggānjú), chamomile | Borrows a native flower's name, then marks it foreign |
 
-The prefixed pattern is the most transparent of the three for a buyer, because the marker is a single character that cannot be mistaken for poetry. 洋 does the same work in everyday Chinese plant and food names — 洋葱 ("foreign onion", the onion), 洋白菜 ("foreign cabbage", cabbage in northern usage) — where it simply means "this came from outside". Applied to 甘菊, "sweet chrysanthemum", it produces a name that is simultaneously a description of the scent, a link to a familiar native flower, and a disclaimer.
+The prefixed pattern is the most transparent of the three for a buyer, because the marker is a single character that cannot be mistaken for poetry. 洋 does the same work in everyday Chinese plant and food names (洋葱 ("foreign onion", the onion), 洋白菜 ("foreign cabbage", cabbage in northern usage)) where it simply means "this came from outside". Applied to 甘菊, "sweet chrysanthemum", it produces a name that is simultaneously a description of the scent, a link to a familiar native flower, and a disclaimer.
 
 What the prefix does **not** say is anything about quality. 洋 marks origin, not grade. Reading it as "inferior import" is a misconception with no botanical basis; reading it as "not part of the classical canon" is correct and useful. The distinction matters because the two readings lead to opposite commercial decisions.
 
@@ -155,7 +155,7 @@ The working rule is to let the flower change the smell, not the burn. If a trial
 
 > **Direct answer:** Both are quiet, soft florals used to calm a blend, but they sit in different registers and are not interchangeable.
 
-Formulators reach for chamomile and lavender for the same reason — each softens a composition without dominating it — which is exactly why they get swapped. The two are close in function and quite different in effect.
+Formulators reach for chamomile and lavender for the same reason, each softens a composition without dominating it, which is exactly why they get swapped. The two are close in function and quite different in effect.
 
 | Attribute | Chamomile (洋甘菊) | Lavender (薰衣草) |
 |---|---|---|
@@ -258,7 +258,7 @@ Three judgments, offered as editorial rather than as fact:
 
 **"Modern crossover" does not mean "not usable".** A material can be absent from the 香材 canon and still be a legitimate ingredient in a contemporary blend. The honest position is to say what it is: a soft floral accent with a tea association, used in modern work, with no historical Chinese incense record. That framing is more useful to a formulator than either inflated tradition or blanket dismissal.
 
-**Species beats adjectives.** Descriptions like "premium", "wild", "select" and "pharmaceutical grade" carry no defined meaning for this material. The line that changes what you receive is the binomial — *Matricaria chamomilla* versus *Chamaemelum nobile* — followed by the form. For a buyer, that is the whole game; everything else is negotiation.
+**Species beats adjectives.** Descriptions like "premium", "wild", "select" and "pharmaceutical grade" carry no defined meaning for this material. The line that changes what you receive is the binomial, *Matricaria chamomilla* versus *Chamaemelum nobile*, followed by the form. For a buyer, that is the whole game; everything else is negotiation.
 
 ## FAQ
 

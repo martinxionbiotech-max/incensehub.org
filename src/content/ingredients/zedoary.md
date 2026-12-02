@@ -179,7 +179,7 @@ There is also a structural limit. A corrective cannot fix a formula that has no 
 
 A protocol that works for a home bench:
 
-**Materials.** A base powder you know well — a soft wood or a simple resin blend — plus the milled rhizome, a binder, water, and a scale that reads small increments. A notebook is not optional.
+**Materials.** A base powder you know well, a soft wood or a simple resin blend, plus the milled rhizome, a binder, water, and a scale that reads small increments. A notebook is not optional.
 
 **Batch size.** Small enough that a failure costs little. Three or four sticks is plenty for a first trial.
 
@@ -225,7 +225,7 @@ There is no formal grading system for this material in the incense trade, and th
 
 ## Forms and preparation states
 
-> **Direct answer:** The rhizome moves as whole dried pieces, slices, powder, and — historically — as honey-and-licorice cakes. Whole and sliced forms keep better; powder is convenient but fades faster; the cake is a classical dosing form rather than a retail product.
+> **Direct answer:** The rhizome moves as whole dried pieces, slices, powder, and, historically, as honey-and-licorice cakes. Whole and sliced forms keep better; powder is convenient but fades faster; the cake is a classical dosing form rather than a retail product.
 
 | Form | What it is | Best use | What to watch |
 |---|---|---|---|
@@ -330,7 +330,7 @@ The better answer, if the formula depends on 莪术, is to find a reliable suppl
 
 The distinction between "recorded" and "proven" is the heart of this section. A Ming recipe tells us what people did. It does not tell us that the material treats anything. Traditional Chinese medicine describes 莪术 in its own vocabulary of warming and moving; that vocabulary is a historical system of explanation, not a set of tested outcomes.
 
-For a reader, the practical significance is simple. Use the material for its aroma and its craft history if that interests you. Do not use it, or any incense, as a substitute for medical care, and do not accept a seller's health claim as evidence of quality. The two questions — does it smell right, and does it cure something — are unrelated.
+For a reader, the practical significance is simple. Use the material for its aroma and its craft history if that interests you. Do not use it, or any incense, as a substitute for medical care, and do not accept a seller's health claim as evidence of quality. The two questions (does it smell right, and does it cure something) are unrelated.
 
 ## Safety
 

@@ -28,13 +28,13 @@ related: ["frankincense", "benzoin"]
 - **In the censer** — melts before it chars, so gentle heat beats an open flame.
 - **In 合香** — ballast and fixative (佐/使), never the lead.
 
-The single most useful fact on this page is that myrrh is a *mixture*, not a single substance. It contains a volatile fraction that carries the smell, a resin fraction that gives it body and solubility in alcohol, and a gum fraction that is water-soluble and largely tasteless. Almost every practical behaviour that surprises a first-time user — why it melts instead of burning cleanly, why a tincture works and a water infusion does not, why the powder cakes in humid weather — follows from that three-part structure.
+The single most useful fact on this page is that myrrh is a *mixture*, not a single substance. It contains a volatile fraction that carries the smell, a resin fraction that gives it body and solubility in alcohol, and a gum fraction that is water-soluble and largely tasteless. Almost every practical behaviour that surprises a first-time user (why it melts instead of burning cleanly, why a tincture works and a water infusion does not, why the powder cakes in humid weather) follows from that three-part structure.
 
 ## What myrrh is, materially
 
 > **Direct answer:** Three materials arrive in one mass: an aromatic oil, a hard resin, and a gum that swells in water. Nothing about the substance is wood, and nothing about it is simple — the composite structure is the reason it behaves the way it does.
 
-The tree does the manufacturing. When the bark of a *Commiphora* trunk or branch is wounded — by a knife, by an insect, by wind-driven grit — the tree responds by pushing out a fluid that seals the wound. That fluid is the raw material of myrrh. It leaves the tree pale and slightly sticky, and it darkens as it dries and oxidises in the air.
+The tree does the manufacturing. When the bark of a *Commiphora* trunk or branch is wounded (by a knife, by an insect, by wind-driven grit) the tree responds by pushing out a fluid that seals the wound. That fluid is the raw material of myrrh. It leaves the tree pale and slightly sticky, and it darkens as it dries and oxidises in the air.
 
 Each of the three behaves on its own terms, and the practical advice later on this page only makes sense once that separation is clear:
 
@@ -76,7 +76,7 @@ A reader should resist the temptation to treat the pair as a formula. Naming two
 
 > **Direct answer:** The scent is low and thick: old resin, damp earth, a bitter tang at the back of the throat, and something faintly antiseptic underneath. Nothing in it sparkles, and that is the point — it works as ballast for lighter materials.
 
-The first impression is sweetness of a dark kind — balsamic, like old resin or dried fruit — and then the bitterness arrives underneath it. There is a dusty, almost mineral quality in the background, and on some lots a faint anise or liquorice shadow. The overall shape is low and round, with very little sparkle at the top.
+The first impression is sweetness of a dark kind (balsamic, like old resin or dried fruit) and then the bitterness arrives underneath it. There is a dusty, almost mineral quality in the background, and on some lots a faint anise or liquorice shadow. The overall shape is low and round, with very little sparkle at the top.
 
 Several variables move the profile:
 
@@ -101,7 +101,7 @@ The ecology matters for quality. Trees in harsh, dry conditions produce resin sl
 
 ## Forms, and how each behaves
 
-> **Direct answer:** Four forms reach the market — whole tears, milled grains, distilled oil, spirit tincture — and each one holds a different portion of what the tree produced. Treating them as interchangeable is the most common formulation error with this resin.
+> **Direct answer:** Four forms reach the market (whole tears, milled grains, distilled oil, spirit tincture) and each one holds a different portion of what the tree produced. Treating them as interchangeable is the most common formulation error with this resin.
 
 | Form | Composition | How it behaves on heat | Where it earns its place |
 |---|---|---|---|
@@ -151,9 +151,9 @@ The order matters, and it is deliberately cheap to expensive. Breaking a tear co
 
 Two cautions on interpretation. A hard, glossy tear is not automatically a rich one; hardness reflects curing and resin chemistry, not volatile content. And a cloudy water test is not a defect; it is the gum fraction doing what gum does. The test describes the material, not its grade.
 
-What the ten minutes cannot do is predict a blend. That requires the resin in company — with a wood powder, a binder, and a heat source — and it requires more than one burn. A sample protocol narrows the field; it does not close the decision.
+What the ten minutes cannot do is predict a blend. That requires the resin in company (with a wood powder, a binder, and a heat source) and it requires more than one burn. A sample protocol narrows the field; it does not close the decision.
 
-One habit turns the protocol into a system. Keep a notebook page per lot — supplier, date, weight, fracture, nose, melt, and a two-line verdict — and photograph the tears beside a ruler under the same lamp. Six months later the page is worth more than memory, because the question that matters then is not "is this good myrrh" but "is this the same myrrh I approved in spring." Comparison, not judgement, is what protects a formula.
+One habit turns the protocol into a system. Keep a notebook page per lot (supplier, date, weight, fracture, nose, melt, and a two-line verdict) and photograph the tears beside a ruler under the same lamp. Six months later the page is worth more than memory, because the question that matters then is not "is this good myrrh" but "is this the same myrrh I approved in spring." Comparison, not judgement, is what protects a formula.
 
 ## The Commiphora confusion map
 
@@ -222,7 +222,7 @@ Three practical consequences follow.
 
 **The aromatic window is early.** Most of the pleasant scent is released in the first part of the burn, while the resin is melting. After that, the material is mostly charring, and charring smells like charring. This is why a resin burner that holds a steady low temperature produces a longer pleasant phase than a live coal, which drives straight through the melt into the burn.
 
-**Temperature control is the whole skill.** On charcoal, the coal's surface is far hotter than the resin needs. The traditional workarounds — a bed of ash, a mica plate, a metal screen, a small piece at a time — all exist to insert distance or thermal mass between the coal and the resin. On an electric heater, the control is a dial, and the same principle applies: start low, let the resin melt, raise the temperature only when the scent fades.
+**Temperature control is the whole skill.** On charcoal, the coal's surface is far hotter than the resin needs. The traditional workarounds (a bed of ash, a mica plate, a metal screen, a small piece at a time) all exist to insert distance or thermal mass between the coal and the resin. On an electric heater, the control is a dial, and the same principle applies: start low, let the resin melt, raise the temperature only when the scent fades.
 
 **Bitter smoke is a signal, not an inevitability.** When myrrh turns harsh, the usual cause is overheating, and the usual fix is less heat or less material. Adding more resin to compensate for a fading scent does the opposite of what is wanted: it adds mass that will char and produce more harsh smoke.
 
@@ -383,7 +383,7 @@ Myrrh (没药) is a tree exudate: part volatile oil, part resin, part gum, harde
 
 Inside a 合香 it does structural work rather than decorative work: a floor beneath brighter materials, a hold on the lighter notes, a bitter weight that reads as depth when sparing and as a chemist's drawer when not. 乳香 is the usual partner for the plain reason that the two pull in opposite directions, and opposition is what makes a pair useful.
 
-Judgement rests on four checks a buyer can make in person: species named, tear sound and dry, dust and bark minimal, smell warm and bitter without a cellar note. Colour helps as a secondary signal and misleads as a primary one. Everything else — grade names, origin stories, claims about health — is either bookkeeping or marketing.
+Judgement rests on four checks a buyer can make in person: species named, tear sound and dry, dust and bark minimal, smell warm and bitter without a cellar note. Colour helps as a secondary signal and misleads as a primary one. Everything else (grade names, origin stories, claims about health) is either bookkeeping or marketing.
 
 ## Sources
 

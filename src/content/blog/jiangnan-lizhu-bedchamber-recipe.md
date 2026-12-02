@@ -11,7 +11,7 @@ brand: "IncenseHub"
 author: "IncenseHub Editorial Team"
 ---
 
-> **Direct answer:** 江南李主帐中香 belongs to the classical 合香 (hé xiāng, layered blending) tradition and carries the name of 李煜 (Li Yu), the Southern Tang's last ruler — "江南李主" being "the Lord of Jiangnan" — and in its best-known form agarwood powder and a trace of sandalwood are packed into hollowed goose pears, steamed three times, and left with a clean, sweet fruit character that enters the wood before burning.
+> **Direct answer:** 江南李主帐中香 belongs to the classical 合香 (hé xiāng, layered blending) tradition and carries the name of 李煜 (Li Yu), the Southern Tang's last ruler, "江南李主" being "the Lord of Jiangnan", and in its best-known form agarwood powder and a trace of sandalwood are packed into hollowed goose pears, steamed three times, and left with a clean, sweet fruit character that enters the wood before burning.
 
 ## Key facts
 
@@ -20,14 +20,14 @@ author: "IncenseHub Editorial Team"
 - **Ratio:** 10:1 agarwood to sandalwood by weight; the proportion is the durable instruction, while the gram values behind 两 and 钱 drifted by dynasty.
 - **Record:** the 香乘 (Xiang Cheng), a Ming compilation, preserves several versions of the formula, which makes this one of the best-documented recipes in the classical canon.
 - **Attribution:** the link to Li Yu is traditional rather than documented, and the pear cultivar named in the text is not fixed today.
-- **Variants:** three deliveries of one idea — pear infusion, pear juice steamed into wick-sized wood, and a resin-and-spice base — plus a hundred-day storax soak.
+- **Variants:** three deliveries of one idea (pear infusion, pear juice steamed into wick-sized wood, and a resin-and-spice base) plus a hundred-day storax soak.
 
 <img src="/images/recipe-jiangnan-pear-bedchamber-800x533.webp" alt="A pear with a small censer and silk cloth in soft window light" width="800" height="533" loading="lazy">
 
 ## Key Takeaways
 
 - Ten parts agarwood to one part sandalwood: that ratio, not the pear count, is what keeps the chief in charge.
-- The manuals hold three deliveries of one idea — pear infusion, pear juice, and a resin-spice base — with agarwood central in all of them.
+- The manuals hold three deliveries of one idea (pear infusion, pear juice, and a resin-spice base) with agarwood central in all of them.
 - The pear works as a vehicle; its juice enters the wood and lifts the top of the scent rather than adding a competing material.
 - 两 and 钱 are proportions in disguise. Their gram values changed with the dynasty, so exact weights promise more than the text can deliver.
 
@@ -37,9 +37,9 @@ author: "IncenseHub Editorial Team"
 
 > **沉香末一两，檀香末一钱，鹅梨十枚** — one liǎng agarwood powder, one qián sandalwood powder, ten goose pears.
 
-The method is compact. Hollow each pear through the top as though making a small jar, fill the cavity with the pre-mixed powders, and replace the pear's own top as a lid. Steam the filled fruit three times — 蒸三溜, "three steamings" — then strip the peel, grind and blend the softened contents, and set the result aside to age (久窨) before burning.
+The method is compact. Hollow each pear through the top as though making a small jar, fill the cavity with the pre-mixed powders, and replace the pear's own top as a lid. Steam the filled fruit three times (蒸三溜, "three steamings") then strip the peel, grind and blend the softened contents, and set the result aside to age (久窨) before burning.
 
-Every instruction closes a failure path. Filling without sealing lets steam flood the cavity and wash the powder out. Steaming once leaves the infusion at the surface. Peeling before the third pass exposes the fruit to direct heat and drives off the volatiles the process is trying to trap. That pattern — each step preventing a specific error — is characteristic of formulas refined by practice rather than composed at a desk.
+Every instruction closes a failure path. Filling without sealing lets steam flood the cavity and wash the powder out. Steaming once leaves the infusion at the surface. Peeling before the third pass exposes the fruit to direct heat and drives off the volatiles the process is trying to trap. That pattern, each step preventing a specific error, is characteristic of formulas refined by practice rather than composed at a desk.
 
 ## Four roles, one fruit
 
@@ -74,11 +74,11 @@ Run the balance as a chain. Agarwood supplies the dark, resinous spine → sanda
 
 Ten to one is not a magic number, and the text makes no claim that it is optimal in any measurable sense. It is a discipline expressed numerically: the minister exists to support, and at a tenth of the weight it can support without speaking over the chief. The same pattern runs through the classical corpus, where the chief's share dominates and the supporting materials divide a much smaller remainder.
 
-For a modern blender, the practical consequence is direct. If a substitution pushes the sandalwood share upward — because the available agarwood is thin or the sandalwood unusually loud — balance is the first thing lost, and ageing will not restore a chief that was dosed too low.
+For a modern blender, the practical consequence is direct. If a substitution pushes the sandalwood share upward, because the available agarwood is thin or the sandalwood unusually loud, balance is the first thing lost, and ageing will not restore a chief that was dosed too low.
 
 ## Three versions, three deliveries
 
-**Direct answer:** The 香乘 preserves the same idea in three forms — fruit infused into powder, juice steamed into wood, and a resin-and-spice base — and they are variations on a theme rather than rival recipes.
+**Direct answer:** The 香乘 preserves the same idea in three forms (fruit infused into powder, juice steamed into wood, and a resin-and-spice base) and they are variations on a theme rather than rival recipes.
 
 | Feature | Goose-pear | Juice-steamed | Resin-and-spice |
 |---|---|---|---|
@@ -111,7 +111,7 @@ So the instruction worth carrying forward is a proportion, not a weight: ten par
 
 ## Ageing, and the Hundred-Day Variant
 
-**Direct answer:** 久窨 — prolonged sealing and rest — lets infused volatiles redistribute, and the storax variant shows the same principle stretched over months instead of days.
+**Direct answer:** 久窨, prolonged sealing and rest, lets infused volatiles redistribute, and the storax variant shows the same principle stretched over months instead of days.
 
 Ageing works quietly. After steaming, the fruit's sugars and aromatic compounds sit unevenly through the agarwood, concentrated where the liquid entered → sealed in a container, those compounds keep migrating along the gradient → the sharp, freshly steamed edges soften as surface and interior equilibrate → the blend reads unified rather than layered in patches. Mixing works between particles; diffusion works within them.
 
@@ -123,7 +123,7 @@ Read 久窨 as a test as much as a step. A batch that has rested and still smell
 
 **Direct answer:** The link to Li Yu is traditional and widely repeated, but no signed document ties the formula to him, and the recipe does not need one.
 
-The formula survives in Ming-era manuals compiled centuries after the Southern Tang, which means the text passed through many hands before it reached print. "江南李主" points clearly at Li Yu — last ruler of the Southern Tang, a poet whose work defined the fall of a kingdom — and the name carries a specific atmosphere: courtly, refined, elegiac. That atmosphere is part of why the recipe is remembered.
+The formula survives in Ming-era manuals compiled centuries after the Southern Tang, which means the text passed through many hands before it reached print. "江南李主" points clearly at Li Yu (last ruler of the Southern Tang, a poet whose work defined the fall of a kingdom) and the name carries a specific atmosphere: courtly, refined, elegiac. That atmosphere is part of why the recipe is remembered.
 
 My position, stated as editorial judgment: keep the attribution as a pointer and decline to defend it as a deed. The name tells you what world the recipe came from and what kind of scent it was meant to be. It does not tell you who wrote the proportions, and treating it as authorship sets up a test the evidence cannot pass.
 
@@ -141,11 +141,11 @@ Reading the name as a specification explains choices that otherwise look arbitra
 
 ## Reconstructing it today
 
-**Direct answer:** The structure can be followed today, but three things cannot be recovered exactly — the pear cultivar, the original wood, and the classical weights — so a modern attempt is an interpretation rather than a reproduction.
+**Direct answer:** The structure can be followed today, but three things cannot be recovered exactly (the pear cultivar, the original wood, and the classical weights) so a modern attempt is an interpretation rather than a reproduction.
 
 What is stable is the ratio, the sequence, and the role assignments. Agarwood powder with a tenth of its weight in sandalwood is workable at any scale, and hollowing, sealing, and steaming three times can be repeated with ordinary equipment — the text's silver vessel is a heat-conduction choice, not a magic ingredient.
 
-What cannot be matched is the material. Old-growth agarwood with dense resin is not plantation wood, and the 鹅梨 is gone as a named cultivar. Judge the result against the formula's logic — does the chief dominate, does the fruit sit above rather than beside, does the blend read as one thing — rather than against a memory of how the original might have smelled. [need-source] on exact modern substitutions for 鹅梨.
+What cannot be matched is the material. Old-growth agarwood with dense resin is not plantation wood, and the 鹅梨 is gone as a named cultivar. Judge the result against the formula's logic (does the chief dominate, does the fruit sit above rather than beside, does the blend read as one thing) rather than against a memory of how the original might have smelled. [need-source] on exact modern substitutions for 鹅梨.
 
 ## Evidence status
 
@@ -167,7 +167,7 @@ Each cycle drives the juice deeper: the first pass wets the surface, the cooling
 
 ### Q: Are the gram conversions reliable?
 
-Only as a rough guide. One liǎng was around 37 g in the Song–Ming period, with period values spanning roughly 31–41 g, and 钱 and 分 scale down from there. Because the unit drifted, a literal conversion reproduces one copy of the text rather than the recipe. Work from the proportion — ten parts agarwood to one of sandalwood in the pear version — and the design survives the change in measures.
+Only as a rough guide. One liǎng was around 37 g in the Song–Ming period, with period values spanning roughly 31–41 g, and 钱 and 分 scale down from there. Because the unit drifted, a literal conversion reproduces one copy of the text rather than the recipe. Work from the proportion, ten parts agarwood to one of sandalwood in the pear version, and the design survives the change in measures.
 
 ### Q: Can this be made at home, and will it smell the same?
 
@@ -190,6 +190,6 @@ The procedure can be repeated with ordinary equipment, and the ratio can be scal
 
 - 江南李主帐中香 sets ten parts agarwood against one part sandalwood, with ten goose pears delivering the fruit note.
 - Its assistant is a fruit and its guide is a procedure, which exposes the 君臣佐使 structure more plainly than a formula built from rare woods.
-- The manuals hold three deliveries — pear-infused, juice-steamed, and resin-and-spice — and one long storax soak, all organised around agarwood.
+- The manuals hold three deliveries (pear-infused, juice-steamed, and resin-and-spice) and one long storax soak, all organised around agarwood.
 - Dynastic weights drifted, so the ratio is the durable instruction and grams are only an approximation.
 - Heat moves juice into the wood and rest settles it; neither can compensate for a chief dosed too low.

@@ -14,9 +14,9 @@ author: "IncenseHub Editorial Team"
 <img src="/images/scent-by-intention-scenes-1200x675.webp" alt="Three calm scenes of incense use: meditation, evening rest, and a work desk." width="1200" height="675" loading="lazy">
 
 
-**Direct answer:** Choosing incense by intention means picking the atmosphere first and the material second. You decide what kind of hour you are trying to make — alert, settled, welcoming, quiet — and then choose a smell whose character points that way, plus a format whose length fits the hour. It is a mapping from purpose to aroma, not a claim that any fragrance produces a state of mind.
+**Direct answer:** Choosing incense by intention means picking the atmosphere first and the material second. You decide what kind of hour you are trying to make (alert, settled, welcoming, quiet) and then choose a smell whose character points that way, plus a format whose length fits the hour. It is a mapping from purpose to aroma, not a claim that any fragrance produces a state of mind.
 
-**Key facts:** Think of the range as a line with brightness at one end — citrus peel, frankincense — and density at the other, where agarwood and the heaviest woods sit; soft florals and dry cedars occupy the middle. Every adjective on this page describes an impression and a habit, never a bodily outcome. Length belongs to the object: roughly half an hour for a slim stick, an hour for a heavier one, a quarter of an hour for a cone, and hours for a coil.
+**Key facts:** Think of the range as a line with brightness at one end (citrus peel, frankincense) and density at the other, where agarwood and the heaviest woods sit; soft florals and dry cedars occupy the middle. Every adjective on this page describes an impression and a habit, never a bodily outcome. Length belongs to the object: roughly half an hour for a slim stick, an hour for a heavier one, a quarter of an hour for a cone, and hours for a coil.
 
 ## Key facts
 
@@ -115,7 +115,7 @@ A workable minimum looks like this. One bright material for daytime focus — a 
 
 What to resist is the sampler trap: a box of twelve miniature scents, each burned once, none repeated. Sampling is a legitimate way to choose the three, and a poor way to run a practice, because nothing in a sampler gets paired often enough to become a signal. Buy the sampler to decide, then buy the three decisions.
 
-Storage follows the same principle. Keep the assigned materials where the hour happens — the work stick near the desk, the evening stick near wherever you sit at the end of a day — because friction decides more habits than enthusiasm does. A stick that requires a trip to another room will be lit less often than one within arm's reach, and a cue that is not lit does not attach to anything.
+Storage follows the same principle. Keep the assigned materials where the hour happens (the work stick near the desk, the evening stick near wherever you sit at the end of a day) because friction decides more habits than enthusiasm does. A stick that requires a trip to another room will be lit less often than one within arm's reach, and a cue that is not lit does not attach to anything.
 
 ---
 
@@ -198,13 +198,13 @@ The spectrum follows the [scent guide](/blog/scent-guide/), and each scenario pa
 - [Incense for Meditation](/blog/incense-for-meditation/) — the sitting, and the burn-as-clock idea.
 - [How to Choose Incense](/blog/how-to-choose-incense/) — the buying sequence from brief to first box.
 
-**Natural next step:** name your hour, then follow the page that matches it — [evening unwinding](/blog/evening-unwinding/) or [study and deep work](/blog/study-deep-work/) are the two most people start with — and read the [format comparison](/blog/which-incense-format/) before buying anything.
+**Natural next step:** name your hour, then follow the page that matches it, [evening unwinding](/blog/evening-unwinding/) or [study and deep work](/blog/study-deep-work/) are the two most people start with, and read the [format comparison](/blog/which-incense-format/) before buying anything.
 
 ---
 
 ## Summary
 
-- Intention-first buying means writing the brief — hour, length, room, company — before choosing a material.
+- Intention-first buying means writing the brief (hour, length, room, company) before choosing a material.
 - Five briefs cover most use; each points to a family rather than a single note.
 - Families behave predictably: citrus fades fast, soft woods stay even, deep resins change as they heat.
 - Format belongs in the brief, because a scent that ends early cannot carry the hour.

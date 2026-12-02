@@ -77,13 +77,13 @@ Method note: a wide jar is useless for small chips, since a millilitre of rise v
 
 **Direct answer:** 奇楠 is a separate condition of the material, not a higher step on the ordinary ladder. In it, resin has occupied the fibre rather than merely lining passages inside it.
 
-Ordinary wood behaves like a hard board with dark threads running through it. Sellers name that 木包油 — oil held inside wood — and a sawn face shows the logic plainly: cream fibre with dark matter between. 奇楠 flips the arrangement. 油包木, wood held inside oil, points to material so completely taken over that the grain turns pliable. It peels into curls, presses into a pellet under the fingertip (削之成卷、捏之成丸), and gives scent with no heat at all.
+Ordinary wood behaves like a hard board with dark threads running through it. Sellers name that 木包油, oil held inside wood, and a sawn face shows the logic plainly: cream fibre with dark matter between. 奇楠 flips the arrangement. 油包木, wood held inside oil, points to material so completely taken over that the grain turns pliable. It peels into curls, presses into a pellet under the fingertip (削之成卷、捏之成丸), and gives scent with no heat at all.
 
 As a screening rule, the physical difference is useful. Resistance under the thumbnail suggests ordinary stock; a little give plus a cold smell is worth a second look. Neither observation settles the grade, and a vendor who says it does is selling certainty he cannot have.
 
 Colour supplies a second set of labels — white, green, purple, yellow, black. Whether the middle names mark distinct grades or merely stages as green material darkens remains argued, which leaves the ranking customary rather than fixed. Weight of evidence should come from the invoice and the permit, not from the adjective.
 
-The name's origin is contested. One camp reads it from Sanskrit *kāla*, "black"; another from *tagara*, a scented plant; a third from liturgical usage. A minority argues *tagara* was a translator's error and that *agaru* — or *aguru* — came first. No derivation has won, and a vendor who presents one as settled is offering assurance in place of evidence.
+The name's origin is contested. One camp reads it from Sanskrit *kāla*, "black"; another from *tagara*, a scented plant; a third from liturgical usage. A minority argues *tagara* was a translator's error and that *agaru*, or *aguru*, came first. No derivation has won, and a vendor who presents one as settled is offering assurance in place of evidence.
 
 ## Four Labels About Circumstance
 
@@ -141,7 +141,7 @@ Region shapes character the way soil shapes wine: broadly, never absolutely. Hai
 
 **Direct answer:** Cultivation turned a scarce material into an affordable one, and in doing so filled the market with stock of wildly uneven quality. The word on the label predicts little.
 
-Wild stock comes from trees hurt by accident and left to accumulate for decades; legal wild material needs harvest documents, and the supply is small. Cultivated stock comes from planted trees wounded on purpose — by boring, cutting, or inoculation — then harvested after a grow-out period.
+Wild stock comes from trees hurt by accident and left to accumulate for decades; legal wild material needs harvest documents, and the supply is small. Cultivated stock comes from planted trees wounded on purpose (by boring, cutting, or inoculation) then harvested after a grow-out period.
 
 The plantation sequence deserves attention, because every stage suggests a question for a supplier. Growers plant, then wait until a trunk can survive being hurt. Wounding follows: holes drilled, cuts opened, or a culture introduced to trigger the defence. Around those injuries the aromatic tissue builds over the next several years. At harvest, trunks are sectioned and sorted by eye, by heft, and by nose. Loaded lengths go to incense and carving; cream stock goes to the still, to powder, or to the bottom of the list.
 
@@ -217,7 +217,7 @@ Portioning is the discipline beginners skip. Buy a modest quantity, split it int
 
 **Direct answer:** A stick is manufactured, and the manufacturing steps decide how much agarwood you actually receive. Chips and sticks are different products that happen to share a name.
 
-A producer starts by milling the wood. The powder is sieved, and the mesh matters: a fine flour-like fraction packs tightly and travels through the extruder as a smooth ribbon, while coarse grit leaves voids that burn unevenly and drop ash. The sieved powder is mixed with a binder — plant mucilage from bark, guar, or the Japanese makko powder — plus water, until it holds a shape. Some sticks are pressed around a thin bamboo core; others are extruded coreless. The core adds strength and a little smoke of its own. After forming, sticks dry slowly, because a fast dry sets the outside before the middle has given up its water, and the shrink that follows opens cracks along the length.
+A producer starts by milling the wood. The powder is sieved, and the mesh matters: a fine flour-like fraction packs tightly and travels through the extruder as a smooth ribbon, while coarse grit leaves voids that burn unevenly and drop ash. The sieved powder is mixed with a binder (plant mucilage from bark, guar, or the Japanese makko powder) plus water, until it holds a shape. Some sticks are pressed around a thin bamboo core; others are extruded coreless. The core adds strength and a little smoke of its own. After forming, sticks dry slowly, because a fast dry sets the outside before the middle has given up its water, and the shrink that follows opens cracks along the length.
 
 The consequence is arithmetic. A stick holds powder, binder, water that has since evaporated, and sometimes a charcoal or char filler. Aromatic stock is one input among several, and a thin resin share can be stretched with scent compounds that never saw a tree. That is why "agarwood stick" on a box says almost nothing about dose, and why a stick can smell strongly while carrying very little of the material this page describes.
 
@@ -257,7 +257,7 @@ The lesson is about form. Small pieces heated gently reward complexity over volu
 
 **Direct answer:** The same material appears in Gulf hospitality under another set of words, and that usage explains a further slice of demand.
 
-Bakhoor names fragrant material burned in a mabkhara, the small censer passed among guests so clothing and hair take on the scent. Chips and oil both enter that practice, and the majlis — the sitting room where guests are received — is the setting. The aroma is expected to cling to fabric for hours, which puts a premium on a heavy, persistent tail rather than a delicate opening.
+Bakhoor names fragrant material burned in a mabkhara, the small censer passed among guests so clothing and hair take on the scent. Chips and oil both enter that practice, and the majlis, the sitting room where guests are received, is the setting. The aroma is expected to cling to fabric for hours, which puts a premium on a heavy, persistent tail rather than a delicate opening.
 
 Demand follows that preference. A piece that disappoints on a mica plate can still be prized for bakhoor, since the burning method and the social function differ. Buyers in that market often want a strong, resinous, slightly smoky profile, and the trade supplies it.
 
@@ -269,7 +269,7 @@ For a buyer, the lesson is that quality is not one scale. A piece judged by Japa
 
 Spice cargo and agarwood rode the same water. For centuries the routes linking the South China Sea with the Mediterranean carried aromatics west, and the ports of the Malay coast, the straits off Sumatra, and the Indian Ocean harbors worked as collection points. There, wood from many forests was pooled, sorted, and given a new name. A parcel reaching Alexandria or Venice had usually lost its origin to a quality label, since a label fetched more than a coordinate.
 
-European traders entered the same network and added vocabulary of their own. Words in older herbals and travel accounts — aloeswood, lign aloes, eaglewood, agalloch — are attempts to fit an unfamiliar material into a familiar frame. None implies a species, and several were applied to more than one wood.
+European traders entered the same network and added vocabulary of their own. Words in older herbals and travel accounts (aloeswood, lign aloes, eaglewood, agalloch) are attempts to fit an unfamiliar material into a familiar frame. None implies a species, and several were applied to more than one wood.
 
 The pattern repeats today. A famous port becomes a style name, the style becomes a price band, and the band attracts stock from everywhere. That history is the best defence against a romantic origin story, because the story has been told for five hundred years and the material has always travelled further than its name.
 
@@ -331,7 +331,7 @@ Keep pieces out of sunlight, away from heat, and away from anything strongly sce
 
 Lift with tweezers or clean fingers, and avoid touching the face you intend to warm, since skin oil oxidizes and turns rancid on the surface. Do not wash agarwood: water raises the grain, can mobilize the deposit, and encourages mould in softer tissue. Do not refrigerate or freeze; condensation cycles do more harm than room temperature. If a piece arrives damp, let it dry slowly in shade and moving air before sealing it away.
 
-Time alone does little damage, yet the lightest aromatic share — the one that carries the opening — leaves slowly through any container. Daylight, warmth, and moving air accelerate that loss, and a fragment kept near a scent source trades its own character for a foreign one. Nothing is decaying in the way food decays; the object is shedding the most volatile part of what it was bought for. Dark, dry, sealed, and away from the kitchen is the whole method.
+Time alone does little damage, yet the lightest aromatic share, the one that carries the opening, leaves slowly through any container. Daylight, warmth, and moving air accelerate that loss, and a fragment kept near a scent source trades its own character for a foreign one. Nothing is decaying in the way food decays; the object is shedding the most volatile part of what it was bought for. Dark, dry, sealed, and away from the kitchen is the whole method.
 
 ## Reading a Listing
 
@@ -420,8 +420,8 @@ A stick burner is a convection device: it drags air past a lit ember and never h
 - [Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=102387) — species limits and the genus description.
 - Naef's review of agarwood volatiles in *Flavour and Fragrance Journal* — [DOI](https://doi.org/10.1002/ffj.2034) — the volatile chemistry that explains staged release.
 - [CITES database](https://checklist.cites.org/#/en/search/output_layout=alphabetical&level_of_listing=0&show_synonyms=1&show_author=1&show_english=1&show_spanish=1&show_french=1&scientific_name=Aquilaria) — the current trade listing for *Aquilaria*.
-- 本草纲目 — read as a formulary, quoted as history — [text](https://zh.wikisource.org/wiki/本草綱目).
-- 香乘, Ming — grade language and the substitution problem — [text](https://zh.wikisource.org/wiki/香乘).
+- 本草纲目 (read as a formulary, quoted as history) [text](https://zh.wikisource.org/wiki/本草綱目).
+- 香乘, Ming, grade language and the substitution problem, [text](https://zh.wikisource.org/wiki/香乘).
 - Trade literature on 奇楠 for the descriptive categories and their disputes.
 
 ## Related Resources

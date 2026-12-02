@@ -108,7 +108,7 @@ That decline is part of the practice. The 清供 arrangement is seasonal; it is 
 
 **Direct answer:** A quince is hard, wet, and sugary, and it does not smoulder. Put a flame to it and the surface chars and hisses; the result is acrid smoke rather than perfume. The tradition keeps it on the table for that reason.
 
-The logic of combustion is unforgiving. Incense materials that work — woods, resins, barks — are dry, structured, and rich in compounds that decompose into pleasant-smelling smoke. A fresh fruit is none of those things. Its tissue is mostly water, its sugars caramelise and burn, and its aromatic compounds are released in a rush at low temperature rather than steadily through a controlled ember.
+The logic of combustion is unforgiving. Incense materials that work (woods, resins, barks) are dry, structured, and rich in compounds that decompose into pleasant-smelling smoke. A fresh fruit is none of those things. Its tissue is mostly water, its sugars caramelise and burn, and its aromatic compounds are released in a rush at low temperature rather than steadily through a controlled ember.
 
 The chain runs like this:
 

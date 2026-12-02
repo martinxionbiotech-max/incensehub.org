@@ -33,7 +33,7 @@ related: ["cardamom", "clove"]
 
 ## The rhizome, not the root
 
-> **Direct answer:** The part sold as 山柰 is a rhizome — an underground stem — not a root. *Kaempferia galanga* is a low tropical herb whose leaves sit close to the ground and whose flowers open at soil level, which is why the useful part is the swollen stem tissue under the surface.
+> **Direct answer:** The part sold as 山柰 is a rhizome, an underground stem, not a root. *Kaempferia galanga* is a low tropical herb whose leaves sit close to the ground and whose flowers open at soil level, which is why the useful part is the swollen stem tissue under the surface.
 
 This is a small plant with a large underground presence. Unlike common ginger, it does not build a tall pseudostem of tightly rolled leaf sheaths. Its leaves are broad, oval and held low, often nearly flat, and the white flowers with purple markings emerge straight from the rhizome at ground level rather than on a raised stalk. The visual effect in a planting bed is a carpet rather than a clump.
 
@@ -73,7 +73,7 @@ There is also a character trap that catches even native readers: the second char
 
 The compound most often named as the character of this rhizome is ethyl *p*-methoxycinnamate, a cinnamate ester that reads sweet, balsamic and faintly anisic rather than hot. It is the reason the spice smells "warm" instead of "sharp", and it is also the reason the material behaves like a resin in a blend: it volatilizes cleanly on heat and then leaves a heavy, sweet-woody residue behind. The cineole and camphene fractions supply the camphoraceous top that makes the first sniff feel cool.
 
-That combination is unusual in one rhizome. Most warm spices are warm because of phenols — clove's eugenol, cinnamon's cinnamaldehyde — which read sweet and pungent and slightly numbing. Sand ginger's warmth comes from a cinnamate plus camphoraceous terpenes, so it is warm without being sweet-hot and camphoraceous without being cold. The result is a spice that smells like medicine and dessert at the same time, which is exactly why it divides people.
+That combination is unusual in one rhizome. Most warm spices are warm because of phenols (clove's eugenol, cinnamon's cinnamaldehyde) which read sweet and pungent and slightly numbing. Sand ginger's warmth comes from a cinnamate plus camphoraceous terpenes, so it is warm without being sweet-hot and camphoraceous without being cold. The result is a spice that smells like medicine and dessert at the same time, which is exactly why it divides people.
 
 The floral note is real but thin. It sits at the edge of the sweetness, more like dried flower petals than like a fresh blossom, and it is the first thing lost when the rhizome is ground and left open. A ground sample that smells only of camphor and starch has likely lost its middle.
 
@@ -99,7 +99,7 @@ The practical identification test is smell plus shape. Sand ginger rhizomes are 
 
 > **Direct answer:** Sand ginger functions as a warm spice accent — a supporting note that gives a blend depth and a sweet-camphoraceous middle. It is not a base material and does not carry a formula on its own.
 
-Think about what a spice accent does in a burning blend. A base material — agarwood, sandalwood, a resin — supplies the body and the long, slow development. A bright material supplies the opening. A spice accent sits between them and glues the two registers together, adding warmth where the base is dry and weight where the opening is thin. Sand ginger is built for that middle job: its volatiles arrive early enough to shape the opening, and its heavy cinnamate residue lingers into the heart.
+Think about what a spice accent does in a burning blend. A base material (agarwood, sandalwood, a resin) supplies the body and the long, slow development. A bright material supplies the opening. A spice accent sits between them and glues the two registers together, adding warmth where the base is dry and weight where the opening is thin. Sand ginger is built for that middle job: its volatiles arrive early enough to shape the opening, and its heavy cinnamate residue lingers into the heart.
 
 The classical logic behind using aromatics like this is the 香药 (xiāngyào, aromatic-medicine) idea: a material that is both spice and medicine enters a formula for its warming character as much as for its smell. Sand ginger fits that description, which is why it appears in traditional aromatic contexts rather than only in kitchens. The material's dual identity is old; the specific formulas are not something this page can reconstruct, and it does not try.
 
@@ -145,7 +145,7 @@ There is a second, less obvious loss: contamination by smell. Ground spice takes
 The order is predictable:
 
 1. Heat → moisture leaves → the slice or powder darkens.
-2. The volatile fraction — ethyl *p*-methoxycinnamate, ethyl cinnamate, cineole, camphene, borneol — vaporizes → the sweet, camphoraceous, faintly floral note fills the air.
+2. The volatile fraction (ethyl *p*-methoxycinnamate, ethyl cinnamate, cineole, camphene, borneol) vaporizes → the sweet, camphoraceous, faintly floral note fills the air.
 3. Starch and lignin break down → fine particulate, carbon monoxide, and a mixed organic load → visible smoke with a toastier, heavier smell.
 4. The residue chars → from here the note is smoke and tar, not spice.
 
@@ -299,7 +299,7 @@ For the site's general combustion guidance, see the [safety guide](/safety/).
 
 ## Summary
 
-Sand ginger (山柰 / 沙姜, *Kaempferia galanga*) is a small tropical rhizome with an outsized aromatic profile: camphoraceous on top, sweet-balsamic in the middle, earthy at the base, built largely on ethyl *p*-methoxycinnamate and camphoraceous terpenes. It is a spice before it is an incense material, a Cantonese and Southeast Asian kitchen staple before it is a fragrance note, and its traditional standing rests on materia-medica classification rather than clinical evidence. Its two real risks are confused identity — common ginger and galangal are different plants — and storage loss, because the top note that makes it interesting is the first thing drying, grinding and time take away. Use it small, use it fresh, and name the species on the label.
+Sand ginger (山柰 / 沙姜, *Kaempferia galanga*) is a small tropical rhizome with an outsized aromatic profile: camphoraceous on top, sweet-balsamic in the middle, earthy at the base, built largely on ethyl *p*-methoxycinnamate and camphoraceous terpenes. It is a spice before it is an incense material, a Cantonese and Southeast Asian kitchen staple before it is a fragrance note, and its traditional standing rests on materia-medica classification rather than clinical evidence. Its two real risks are confused identity, common ginger and galangal are different plants, and storage loss, because the top note that makes it interesting is the first thing drying, grinding and time take away. Use it small, use it fresh, and name the species on the label.
 
 ## Sources
 

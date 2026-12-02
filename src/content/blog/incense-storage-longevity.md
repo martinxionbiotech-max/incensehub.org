@@ -16,7 +16,7 @@ author: "IncenseHub Editorial Team"
 ## Key facts
 
 - Incense has no fixed expiry date; decline follows conditions, not a calendar — and water is the cruelest enemy because it blocks ignition rather than rotting the material.
-- Sealing does two jobs — keeps moisture and odours out, keeps the contents from children and pets — and a plain container in a good location beats an expensive one in a bad one.
+- Sealing does two jobs (keeps moisture and odours out, keeps the contents from children and pets) and a plain container in a good location beats an expensive one in a bad one.
 
 ---
 
@@ -39,7 +39,7 @@ The four breakdowns feel unrelated but share one origin: an unsealed environment
 
 **Direct answer:** Damp ruins incense by blocking ignition, not by rotting it — trapped water has to boil away before the fuel can burn, so a wet stick smoulders feebly or never lights.
 
-Run the chain: water seeps into the material → it must turn to vapour before the dough reaches combustion temperature → the flame spends its energy drying the stick instead of igniting it → the burn comes out weak, patchy, or dead. The same water carries odour molecules and leaves the humid surface mould needs, so a mildewed stick is both reluctant to light and unpleasant once it does. That is why the bathroom cupboard — warm, steamy, and sealed tight — is the fastest way to kill a decent stick.
+Run the chain: water seeps into the material → it must turn to vapour before the dough reaches combustion temperature → the flame spends its energy drying the stick instead of igniting it → the burn comes out weak, patchy, or dead. The same water carries odour molecules and leaves the humid surface mould needs, so a mildewed stick is both reluctant to light and unpleasant once it does. That is why the bathroom cupboard (warm, steamy, and sealed tight) is the fastest way to kill a decent stick.
 
 ---
 
@@ -89,7 +89,7 @@ There is no expiry date, only an expiry environment. The identical stick that fa
 
 ## Why "Went Off" and "Faded" Are Two Different Failures
 
-**Direct answer:** What people call "the scent went off" is usually oxidation — air and warmth breaking volatile oils into heavier, stale compounds — and it runs on a chain you can slow but never fully stop.
+**Direct answer:** What people call "the scent went off" is usually oxidation (air and warmth breaking volatile oils into heavier, stale compounds) and it runs on a chain you can slow but never fully stop.
 
 Run the chain on an open jar of resin: oxygen reaches the surface → unsaturated bonds in the oil fraction react with it → bright aromatics convert into duller, heavier oxidation products → the top note dies first, leaving a flat, sometimes sour base. Warmth speeds every step, so a jar in a warm cabinet ages faster than the same jar in a cool drawer. That is why "sour" and "faded" are different complaints: sour is oxidation, faded is simple evaporation of the lightest molecules. Sealing slows both, but a sealed warm jar still oxidises faster than a sealed cool one.
 
@@ -224,7 +224,7 @@ A desiccant helps in genuinely humid air, but it is blunt: it pulls moisture fro
 
 ## Summary
 
-- The four forces are damp, warmth, light, and stray odours; one cure — sealed, cool, shaded — answers all of them.
+- The four forces are damp, warmth, light, and stray odours; one cure (sealed, cool, shaded) answers all of them.
 - Dampness blocks ignition rather than rotting the material.
 - Resins endure longest; dipped fragrance-oil sticks fade fastest once opened.
 - There is no fixed expiry date — decline is a condition problem, not a calendar one.

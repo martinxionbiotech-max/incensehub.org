@@ -31,14 +31,14 @@ related: ["chrysanthemum", "plum-blossom"]
 
 ## What 金银花 is, and what it is not
 
-> **Direct answer:** It is a flower — the bud and blossom of a common climbing vine — sold through herb channels and burned for the sweet scent it carries. It is not a resin, not a heartwood, and not a canonical incense material.
+> **Direct answer:** It is a flower, the bud and blossom of a common climbing vine, sold through herb channels and burned for the sweet scent it carries. It is not a resin, not a heartwood, and not a canonical incense material.
 
 The fastest way to misunderstand honeysuckle is to treat it as a rare aromatic that happens to be pretty. The plant is a vigorous vine, the flower is abundant, and the supply chain is agricultural rather than exotic. That has consequences for how the material should be judged, priced and used.
 
 Three facts do most of the work on this page:
 
 - **Identity.** The species is *Lonicera japonica*, not one of the many other honeysuckles in the genus.
-- **Part.** What enters trade is the flower — bud or blossom — not the vine, leaf or root.
+- **Part.** What enters trade is the flower, bud or blossom, not the vine, leaf or root.
 - **Pedigree.** The flower belongs to the materia-medica record; it does not belong to the classical incense canon.
 
 The last point is where most writing about this material goes soft. A page can either repeat that 金银花 is "an ancient incense herb" or admit that the incense use is recent and borrowed. The second choice is less flattering and more useful. A reader who knows the material is a crossover will dose it as a floral accent, not as the spine of a formula, and will not pay a canonical-material price for a hedgerow flower.
@@ -108,7 +108,7 @@ The practical consequence is a matter of timing. A top-note material is most leg
 
 ## Harvest stage decides the lot
 
-> **Direct answer:** The stage at which the flower is picked — tight bud, just-opening bud, or full bloom — changes colour, scent and behaviour in a blend more than most buyers expect. Bud-stage material is the conventional choice; open blooms are cheaper and flatter.
+> **Direct answer:** The stage at which the flower is picked (tight bud, just-opening bud, or full bloom) changes colour, scent and behaviour in a blend more than most buyers expect. Bud-stage material is the conventional choice; open blooms are cheaper and flatter.
 
 This is the single most useful quality lens for honeysuckle, and it is almost never discussed in retail listings. The same vine, picked a week apart, produces materially different goods.
 
@@ -149,7 +149,7 @@ Milling a flower is not a neutral act. The same material behaves differently as 
 
 **Light floral powder → low bulk density and no resin to hold a coal → the powder needs a wood or makko base to keep burning → the base and binder together raise the smoke load → the delicate honeyed top note is buried under the base → the maker adds more flower to compensate → the stick becomes dusty and weak.**
 
-That loop is the most common formulation failure with this material. The intuitive fix — more honeysuckle — makes the physical problem worse without recovering the scent. The better fix is structural: keep the flower fraction modest, choose a base with a clean burn, and accept that a light floral is a seasoning rather than a fuel.
+That loop is the most common formulation failure with this material. The intuitive fix, more honeysuckle, makes the physical problem worse without recovering the scent. The better fix is structural: keep the flower fraction modest, choose a base with a clean burn, and accept that a light floral is a seasoning rather than a fuel.
 
 Grind size matters for a second reason. Fine floral powder tends to float and segregate in a dry mix, so a stick can vary from one end to the other even when the batch was weighed correctly. A coarser cut, or a brief re-mix before rolling, produces a more even result. The general mechanics belong to the wider [how incense is made](/blog/how-incense-is-made/) process, and the behaviour of floral powders is treated in [incense powder & resin](/blog/incense-powder-resin/).
 
@@ -210,7 +210,7 @@ None of this makes 山银花 worthless. It makes it a different material with a 
 
 ## Screening a lot: a practical sequence
 
-> **Direct answer:** Screen honeysuckle in a fixed order — species and part, then bud proportion, colour, cleanliness, smell and moisture — because each step rules out a different failure. No single test replaces the sequence.
+> **Direct answer:** Screen honeysuckle in a fixed order (species and part, then bud proportion, colour, cleanliness, smell and moisture) because each step rules out a different failure. No single test replaces the sequence.
 
 A workable sequence for a sample on the bench:
 

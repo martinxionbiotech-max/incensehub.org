@@ -94,7 +94,7 @@ The word deodar comes from Sanskrit *devadāru*, usually rendered "divine wood."
 
 Most planted cedars are ornamentals — street trees, park specimens, windbreaks. Timber and oil come from managed stands and from trees felled for other reasons. A supplier who cannot say whether the material is planted or wild, or which species it is, has described a garden tree and a guess.
 
-Inside the genus the oil is cohesive: all four produce sesquiterpene-rich heartwood with a warm resin sweetness. The differences are of degree — deodar softer, Atlas a little drier, Lebanon dense and slow — and a blender can often substitute one for another without rebuilding a formula. That is exactly what cannot be done with a juniper.
+Inside the genus the oil is cohesive: all four produce sesquiterpene-rich heartwood with a warm resin sweetness. The differences are of degree (deodar softer, Atlas a little drier, Lebanon dense and slow) and a blender can often substitute one for another without rebuilding a formula. That is exactly what cannot be done with a juniper.
 
 ## The conifers that borrowed the name
 
@@ -116,7 +116,7 @@ The pattern is consistent: names cluster by use. A wood that smells resinous, re
 
 **Direct answer:** "Cedar" reached English through Latin and Greek names for fragrant conifers of the Levant. As trade and settlement moved, the word attached itself to American trees with similar wood, and the habit outlived the botany.
 
-Greek *kedros* and Latin *cedrus* named fragrant conifers of the eastern Mediterranean, and the exact plants behind those words are still argued over. The pattern matters more than the philology: the name described a kind of wood — fragrant, durable, resinous — before it described a species.
+Greek *kedros* and Latin *cedrus* named fragrant conifers of the eastern Mediterranean, and the exact plants behind those words are still argued over. The pattern matters more than the philology: the name described a kind of wood (fragrant, durable, resinous) before it described a species.
 
 When European naturalists met American trees with red heartwood and a resinous smell, they reused the familiar word. Later classification split the genera into different families. Trade vocabulary did not follow, because traders buy smells and uses, not phylogenies.
 
@@ -304,7 +304,7 @@ Ageing is a different process. Over time, extractives oxidize and the more volat
 
 The sequence runs: fresh cut → high moisture → mould and off-note risk in storage → seasoning removes the water → over-drying makes the wood brittle and dusty → the usable window is a range, not a number. A chip that snaps cleanly and smells resinous at the break is in that window. A chip that crumbles and smells of nothing is past it.
 
-"Aged" is a claim to test, not a guarantee. Ask what was aged — the whole log, the cut chips, or the powder — because powder ages on a different timescale from solid wood. A sealed sample and a fresh cut will tell a buyer more than a year count on a label.
+"Aged" is a claim to test, not a guarantee. Ask what was aged (the whole log, the cut chips, or the powder) because powder ages on a different timescale from solid wood. A sealed sample and a fresh cut will tell a buyer more than a year count on a label.
 
 ## Telling true cedar from red cedar
 
@@ -412,7 +412,7 @@ The English word names a family of smells, not a plant. The true genus, *Cedrus*
 ## FAQ
 
 **Does "cedarwood" mean a true cedar?**
-No. In the oil trade the bare word usually means eastern redcedar, a juniper, not a member of *Cedrus*. The true genus is a pine-family group — deodar, Atlas, Lebanon, Cyprus — and it costs more and smells warmer. Western red cedar, incense-cedar, Japanese cedar, and Spanish cedar are four more plants behind the same English word, drawn from three families. A label that stops at "cedarwood" has named a smell, not a species. Ask for the binomial before comparing two prices.
+No. In the oil trade the bare word usually means eastern redcedar, a juniper, not a member of *Cedrus*. The true genus is a pine-family group (deodar, Atlas, Lebanon, Cyprus) and it costs more and smells warmer. Western red cedar, incense-cedar, Japanese cedar, and Spanish cedar are four more plants behind the same English word, drawn from three families. A label that stops at "cedarwood" has named a smell, not a species. Ask for the binomial before comparing two prices.
 
 **What is cedar incense like, and why does it smell of pencils?**
 The wood is dry rather than creamy, with a resinous sweetness and no animal depth. The pencil note belongs to red cedar: its heartwood was pencil stock for a century, and the oil keeps a sharp, slightly camphoraceous edge. True cedar is rounder and warmer. If the smell takes you to a sharpener rather than a resin box, red cedar is the likely source — which may be exactly what the maker bought.

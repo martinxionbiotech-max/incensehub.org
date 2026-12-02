@@ -36,7 +36,7 @@ related: ["benzoin", "borneol"]
 
 **Direct answer:** 枫香 names the tree, 枫香脂 names the resin that is actually traded, and 白胶香 is an older literary name for that same resin. A label that stops at 枫香 leaves the part unspecified; the longer word is the one worth looking for.
 
-The Chinese naming here is layered rather than sloppy. Botanists needed a term for the organism, traders needed a term for the exudate, and the classical pharmacopoeia preferred a third, more poetic option. 白胶香 — best rendered as "fragrant white gum" — is the label the Ming *Xiangcheng* (香乘) uses, and the same text records a Buddhist transliteration, 须萨析罗婆, from the *Golden Light Sutra*. That second name is a useful reminder that the material moved along textual and religious routes as well as along trade routes.
+The Chinese naming here is layered rather than sloppy. Botanists needed a term for the organism, traders needed a term for the exudate, and the classical pharmacopoeia preferred a third, more poetic option. 白胶香, best rendered as "fragrant white gum", is the label the Ming *Xiangcheng* (香乘) uses, and the same text records a Buddhist transliteration, 须萨析罗婆, from the *Golden Light Sutra*. That second name is a useful reminder that the material moved along textual and religious routes as well as along trade routes.
 
 For anyone buying, the practical reading is simple. When a listing says 枫香脂, the seller is naming the part with fragrance value. When a listing says only 枫香, the part is left open, and the wood of the tree is not the thing you want in a burner.
 
@@ -52,7 +52,7 @@ This matters for anyone searching Chinese-language listings. A search on 枫 alo
 
 Translation adds a second distortion. English keeps "maple" and "sweetgum" apart as separate words for separate genera, so a literal rendering of 枫香 can emerge as "maple fragrance" — a phrase that names no traded material at all. When a listing reaches you through translation, treat the English as a paraphrase and go back to the binomial before anything else.
 
-One character in the resin's name carries a quiet hint about handling. 脂 in Chinese normally means fat or grease, and in material names it marks an exudate that behaves like one — soft, meltable, faintly greasy to the touch — rather than a wood, a leaf or a mineral. 枫香脂 is named for physical behaviour as much as for origin, and the name predicts the workshop problem: the lump will soften in a warm hand long before it ever meets a flame.
+One character in the resin's name carries a quiet hint about handling. 脂 in Chinese normally means fat or grease, and in material names it marks an exudate that behaves like one (soft, meltable, faintly greasy to the touch) rather than a wood, a leaf or a mineral. 枫香脂 is named for physical behaviour as much as for origin, and the name predicts the workshop problem: the lump will soften in a warm hand long before it ever meets a flame.
 
 ## The tree behind the resin
 
@@ -138,7 +138,7 @@ The classical record arrives at the same conclusion from a different angle: 枫�
 
 ## Three burn results and what each one says
 
-**Direct answer:** Read a burn in three parts — how the piece moves, what the smoke looks like, what is left behind — and trust the combination rather than any single sign.
+**Direct answer:** Read a burn in three parts (how the piece moves, what the smoke looks like, what is left behind) and trust the combination rather than any single sign.
 
 Three patterns cover most of what a buyer will meet:
 
@@ -176,7 +176,7 @@ Nothing in the trial is clever, which is the point:
 
 **Record four facts while they are fresh.** How quickly the piece slumps, the tint of its smoke, the note at its steadiest stretch, and the look of what remains. An hour later, memory has already flattened the differences that mattered.
 
-What the results mean depends on which observations move together. If A slumps sooner, smells sweeter through the plateau and leaves little behind, while B holds its shape and turns acrid, that is a material difference and worth acting on. If the two behave almost identically under heat and differ only in cold smell, the cold difference is more likely surface contamination — dust, handling, storage — than a difference in the resin itself.
+What the results mean depends on which observations move together. If A slumps sooner, smells sweeter through the plateau and leaves little behind, while B holds its shape and turns acrid, that is a material difference and worth acting on. If the two behave almost identically under heat and differ only in cold smell, the cold difference is more likely surface contamination (dust, handling, storage) than a difference in the resin itself.
 
 The limit of the method deserves stating. This protocol ranks two lots against each other; it does not name a species. Identification still comes from the paperwork, and a burn test can only tell you that a lot is not what it claims to be, never that it is.
 
@@ -262,7 +262,7 @@ None of this is a laboratory method, and it does not identify a species with cer
 
 The physical reason is simple. A balsamic resin softens as it warms, and a grinder generates warmth at the cutting edge, so the material deforms instead of shattering. The result is a sticky film on the blades and a lump that has absorbed heat without reducing in size.
 
-Two routes work. The cold route: chill the resin until it is brittle, work quickly in small batches, and sieve at once. The warm route: melt gently and stir powdered aromatics into the melt, which is exactly the operation the *Xiangcheng* describes with cassia. The warm route costs volatiles — heat that melts the resin also drives off the aromatic fraction — so it rewards short exposure and low temperature.
+Two routes work. The cold route: chill the resin until it is brittle, work quickly in small batches, and sieve at once. The warm route: melt gently and stir powdered aromatics into the melt, which is exactly the operation the *Xiangcheng* describes with cassia. The warm route costs volatiles, heat that melts the resin also drives off the aromatic fraction, so it rewards short exposure and low temperature.
 
 A workshop note that is not in the classical text: melted resin sets hard on cooling, and a blend that was stirred warm will not re-powder evenly. Decide the final form before you melt anything.
 
@@ -318,7 +318,7 @@ Portion size belongs in the same chain. A large piece insulates itself, heats un
 
 ## Across a session: arrival, peak, decline
 
-**Direct answer:** A piece of sweetgum does not release evenly — it opens slowly, holds for a while, thins into a resinous tail, then chars — and planning around that curve beats loading on more material.
+**Direct answer:** A piece of sweetgum does not release evenly (it opens slowly, holds for a while, thins into a resinous tail, then chars) and planning around that curve beats loading on more material.
 
 The sequence runs: gentle heat → the outer surface softens → volatiles begin to leave → sweetness climbs → the note steadies for a stretch → the volatile fraction thins → a flat resinous tail remains → continued heat turns that tail to char and acrid smoke.
 
@@ -401,7 +401,7 @@ One material, three labels: 枫香 names the tree, 枫香脂 the balsam that wee
 
 **What does it smell like when warmed?** Nearly mute cold; soft and sweet once heated. What arrives is balsamic weight sitting under a low resinous hum, with the bright top end simply absent. Beside benzoin it lacks the vanilla, beside frankincense the citrus lift. Treat it as a base note, because that is the only register it occupies.
 
-**Did sellers really pass 枫香 off as frankincense?** Documented, not legendary. The *Xiangcheng* (香乘), quoting Li Shizhen, records "乳香，今人多以枫香杂之，惟烧时可辨" — the cut was habitual and flame was the tell — and names pine resin as a second stand-in, with 枫香 showing a faint yellow-white cast. Five centuries later the same test catches the same trick.
+**Did sellers really pass 枫香 off as frankincense?** Documented, not legendary. The *Xiangcheng* (香乘), quoting Li Shizhen, records "乳香，今人多以枫香杂之，惟烧时可辨", the cut was habitual and flame was the tell, and names pine resin as a second stand-in, with 枫香 showing a faint yellow-white cast. Five centuries later the same test catches the same trick.
 
 **Can sweetgum resin be ground into a powder?** Only awkwardly. Friction warms the balsam before the blades can break it, so you end up with a film on the grinder and a lump that has changed shape without shrinking. Chill it brittle for small batches, or follow the classical route and melt it, accepting that heat spends part of the aromatic fraction.
 
@@ -409,7 +409,7 @@ One material, three labels: 枫香 names the tree, 枫香脂 the balsam that wee
 
 **How should it be kept?** Cold, dark, sealed, clear of flame. Warmth softens the outside; a soft outside gathers grit; grit is either cut away or burned. Portion while cold, so the piece snaps instead of smearing.
 
-The near neighbours each have their own entry — [styrax-resin](/ingredients/styrax-resin/) for storax, then [benzoin](/ingredients/benzoin/), [borneol](/ingredients/borneol/) and [frankincense](/ingredients/frankincense/) — and the [scent guide](/blog/scent-guide/) sets out how base and top notes are arranged.
+The near neighbours each have their own entry ([styrax-resin](/ingredients/styrax-resin/) for storax, then [benzoin](/ingredients/benzoin/), [borneol](/ingredients/borneol/) and [frankincense](/ingredients/frankincense/)) and the [scent guide](/blog/scent-guide/) sets out how base and top notes are arranged.
 
 ## Sources
 

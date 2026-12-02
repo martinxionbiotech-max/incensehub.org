@@ -66,7 +66,7 @@ Each arrow is a step you can watch. The dry tuber is hard and horn-like; pounded
 
 The drying step is where the bond becomes permanent. As water evaporates, the polymer chains are forced together, entangle, and deposit as a film at every particle contact point. The stick is now a composite: aromatic particles locked in a continuous, very thin mucilage matrix. Nothing about that matrix is fragrant, and that is the design requirement.
 
-A useful way to think about it is that the binder is the only component of a stick that is judged after the stick is finished rather than while it burns. You notice it when it fails — a stick that snaps in the box, a coil that sags, a cake that crumbles at the edge — and you never notice it when it works. Most of the material's reputation rests on that silence.
+A useful way to think about it is that the binder is the only component of a stick that is judged after the stick is finished rather than while it burns. You notice it when it fails (a stick that snaps in the box, a coil that sags, a cake that crumbles at the edge) and you never notice it when it works. Most of the material's reputation rests on that silence.
 
 ## The 君臣佐使 slot: why "guide" is a job, not a rank
 
@@ -133,7 +133,7 @@ Paste should be treated as a bench-made intermediate, not a stock item. It is a 
 
 ## Buying: the questions a bletilla spec should answer
 
-> **Direct answer:** A useful bletilla specification names the species, the plant part, the physical form, the moisture condition, and the binding behaviour the buyer expects. Anything less leaves the most important property — whether the powder will hold a shape — untested until the batch is already on the bench.
+> **Direct answer:** A useful bletilla specification names the species, the plant part, the physical form, the moisture condition, and the binding behaviour the buyer expects. Anything less leaves the most important property, whether the powder will hold a shape, untested until the batch is already on the bench.
 
 Most material specifications are written for materials whose value is chemical: purity, assay, volatile content. A binder resists that format, because its value is rheological. It is worth asking for the properties that actually predict performance, even when the supplier has to describe them in plain language rather than quote a certificate.
 
@@ -287,7 +287,7 @@ Both links lead to a reference page a reader can check directly, which is the po
 
 > **Direct answer:** The pages worth reading next cover the blending framework, the binder alternatives, and the fragrant materials that sit in the chief slot.
 
-For the blending framework that gives 白及 its 使 role, see [how the 合香 blending system works](/blog/hexiang-blending-system/). For the wider binder question, [natural binders in incense](/blog/makko-natural-binders/) compares the alternatives. The fragrant materials that usually sit in the chief slot have their own entries — [sandalwood](/ingredients/sandalwood/) and [agarwood](/ingredients/agarwood/) — and [beeswax](/ingredients/beeswax/) covers the other classical waxy binder. New readers may want the [scent guide](/blog/scent-guide/) before diving into formulation.
+For the blending framework that gives 白及 its 使 role, see [how the 合香 blending system works](/blog/hexiang-blending-system/). For the wider binder question, [natural binders in incense](/blog/makko-natural-binders/) compares the alternatives. The fragrant materials that usually sit in the chief slot have their own entries, [sandalwood](/ingredients/sandalwood/) and [agarwood](/ingredients/agarwood/), and [beeswax](/ingredients/beeswax/) covers the other classical waxy binder. New readers may want the [scent guide](/blog/scent-guide/) before diving into formulation.
 
 ## Summary
 

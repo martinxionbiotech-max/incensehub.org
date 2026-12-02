@@ -133,7 +133,7 @@ Ritual practitioners have burned resins while airing a house for a very long tim
 
 What the practice does not do is remove particles, kill microbes, or alter anything measurable about the air. Burning adds particulate matter; it does not subtract it. Anyone selling "purifying" incense is borrowing the language of the ritual and attaching it to a physical claim the material cannot support.
 
-That is not a reason to abandon the ritual. It is a reason to describe it accurately. A house that has been aired and lightly scented genuinely feels better to walk into, and the honest explanation — fresh air plus a clean resin — is more useful than the mystical one, because it tells you what to actually do.
+That is not a reason to abandon the ritual. It is a reason to describe it accurately. A house that has been aired and lightly scented genuinely feels better to walk into, and the honest explanation, fresh air plus a clean resin, is more useful than the mystical one, because it tells you what to actually do.
 
 ---
 
@@ -172,7 +172,7 @@ The wrong move is to treat a "natural" product as a smoke exemption. Plant mater
 
 **Position:** Ambiance is a hospitality craft, and its measure is the guest's first ten seconds, not the host's enthusiasm. Under-burning is almost always the better error.
 
-Two judgments follow. The first is about restraint: the best compliment a room can receive is that it smells good without the visitor being able to say why, and that result comes from a modest burn of a heavy material placed well. The second is about honesty: describing what a scent does — fills a room, reads clean, fades slowly — is more useful to a reader than describing what it supposedly does to their energy, their health, or their fortune.
+Two judgments follow. The first is about restraint: the best compliment a room can receive is that it smells good without the visitor being able to say why, and that result comes from a modest burn of a heavy material placed well. The second is about honesty: describing what a scent does (fills a room, reads clean, fades slowly) is more useful to a reader than describing what it supposedly does to their energy, their health, or their fortune.
 
 The distinction matters commercially as much as editorially. A buyer who understands that ambiance is a distribution and duration problem will make better choices at every price point, and will stop paying for claims that no product can deliver.
 
@@ -202,7 +202,7 @@ It changes what the room smells like. It does not remove odours, filter air, or 
 A coil, if the evening will run long, because it holds a steady background without anyone tending it. A stick suits a shorter visit or a smaller room, and it has the advantage of ending on its own, which prevents the room from becoming over-scented late in the evening. Both need a holder that catches ash and a room with some air movement. The choice is about duration rather than quality — the same material is available in either format.
 
 ### Q: Why does my incense smell strong for a minute and then disappear?
-Because you are smelling the volatile fraction, which leaves quickly, rather than the material as a whole. Light notes — citrus, light florals, some synthetics — disperse faster than a room's air can hold them, so the impression is bright and brief. A wood or resin releases its heavier compounds slowly, which is why the scent builds rather than flashes. If you want persistence, change the material; burning more of a volatile note only makes a louder two minutes.
+Because you are smelling the volatile fraction, which leaves quickly, rather than the material as a whole. Light notes (citrus, light florals, some synthetics) disperse faster than a room's air can hold them, so the impression is bright and brief. A wood or resin releases its heavier compounds slowly, which is why the scent builds rather than flashes. If you want persistence, change the material; burning more of a volatile note only makes a louder two minutes.
 
 ### Q: Can I burn incense in a bedroom?
 You can, with the same caveats as anywhere else and a little more care, because bedrooms are usually smaller, more sealed, and occupied for longer. Keep the burn short, ventilate before and after, and do not leave anything burning while you sleep. If the aim is a scent that lingers into the evening, scenting earlier and letting the room air is a better pattern than burning beside the bed.
@@ -228,4 +228,4 @@ You can, with the same caveats as anywhere else and a little more care, because 
 
 ## Summary
 
-Ambiance is a fill problem with a hospitality deadline. Heavy notes — cedar, sandalwood, frankincense — carry across a room because their molecules leave slowly; light notes vanish in the time it takes to greet someone. Format sets duration, placement sets distribution, and ventilation decides whether the result reads as fresh or used. Burn less than feels necessary, place the burner where air moves, and stop before the room is saturated.
+Ambiance is a fill problem with a hospitality deadline. Heavy notes (cedar, sandalwood, frankincense) carry across a room because their molecules leave slowly; light notes vanish in the time it takes to greet someone. Format sets duration, placement sets distribution, and ventilation decides whether the result reads as fresh or used. Burn less than feels necessary, place the burner where air moves, and stop before the room is saturated.

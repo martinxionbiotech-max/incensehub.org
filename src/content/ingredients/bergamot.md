@@ -25,7 +25,7 @@ related: ["finger-citron", "citron", "neroli"]
 - **Botany.** *Citrus × bergamia*, family Rutaceae. A cultivated hybrid, generally treated as a sour-orange × lemon cross.
 - **Modern taxonomy.** GBIF lists *Citrus bergamia* as a synonym of *Citrus × limon*, which is where the naming instability starts.
 - **Geography.** Calabria, in southern Italy, supplies the bulk of commercial bergamot; the species has no native Chinese range.
-- **Part used.** The flavedo — the coloured outer peel — cold-pressed for essential oil. The juice is a by-product at best.
+- **Part used.** The flavedo, the coloured outer peel, cold-pressed for essential oil. The juice is a by-product at best.
 - **Aroma.** Citrus, floral-green, fresh, faintly bitter, with a tea-like edge.
 - **Classical status.** None. Bergamot is absent from the Chinese incense canon.
 - **Safety flag.** Expressed bergamot oil is phototoxic on skin because of its furocoumarin content, chiefly bergapten.
@@ -36,7 +36,7 @@ related: ["finger-citron", "citron", "neroli"]
 
 The word arrives in English through French and Italian, and it has never been a precise botanical label. In a perfumery brief it means the oil. In a tea catalogue it means the flavour. In a nursery it means the tree. Those are not three products so much as three stages of one supply chain, and each stage has its own failure modes: a tree can be mislabelled, an oil can be adulterated, a flavour can be built from synthetic components that never saw a rind.
 
-Chinese adds a second layer of confusion, because the label most often attached to the fruit — 佛手柑 — is a borrowed name that fits a different plant better. The modern trade also uses 香柠檬 for the oil, which at least describes the smell rather than borrowing a religious image. Neither label is a taxonomic statement.
+Chinese adds a second layer of confusion, because the label most often attached to the fruit, 佛手柑, is a borrowed name that fits a different plant better. The modern trade also uses 香柠檬 for the oil, which at least describes the smell rather than borrowing a religious image. Neither label is a taxonomic statement.
 
 For a reader arriving from an incense background, the useful move is to separate the questions. Is this plant classical? No. Is this oil useful? Yes, as a modern top note. Is this name reliable? Only if the species is written next to it.
 
@@ -86,7 +86,7 @@ Read down the fifth column and the substitution logic becomes obvious. A top not
 
 Peel oils are chemically similar across the citrus family, which is why so many of them smell like variations on a theme. Bergamot's distinctiveness comes from the balance: enough floral softness to suggest neroli, enough bitterness to keep the sweetness from flattening, and a green edge that reads fresh rather than sharp. The overall impression is elegant, a word the fragrance trade uses when a citrus note has complexity rather than simple juiciness.
 
-Against lemon, bergamot is less straightforwardly sweet and more perfumed. Against citron, it is brighter and less heavy. Against neroli — which comes from the blossom, not the peel — it is less floral and more resinous-green. The three are easy to confuse in description and hard to confuse in a smelling strip.
+Against lemon, bergamot is less straightforwardly sweet and more perfumed. Against citron, it is brighter and less heavy. Against neroli (which comes from the blossom, not the peel) it is less floral and more resinous-green. The three are easy to confuse in description and hard to confuse in a smelling strip.
 
 This is also why bergamot survives in fine fragrance while lemon often reads as household. A lemon top note says clean; a bergamot top note says composed. The difference is that bitter-green shadow under the sweetness, and it is the first thing an adulterated oil loses.
 
@@ -94,7 +94,7 @@ This is also why bergamot survives in fine fragrance while lemon often reads as 
 
 > **Direct answer:** Commercial bergamot comes overwhelmingly from Calabria, the toe of Italy, where the climate suits the tree and the industry grew up around the fruit. The plant has no native Chinese range, which is consistent with its absence from the Chinese classical record.
 
-The bergamot orange is a cultivated tree, not a wild species with a natural distribution. Its commercial heartland is a narrow coastal strip of Calabria, and the reason is agricultural rather than mystical: the tree wants mild winters, hot summers and consistent moisture, and that region supplies them. Groves elsewhere exist — the fruit is grown in a few other Mediterranean and subtropical places — but the trade's reference material comes from the Italian south.
+The bergamot orange is a cultivated tree, not a wild species with a natural distribution. Its commercial heartland is a narrow coastal strip of Calabria, and the reason is agricultural rather than mystical: the tree wants mild winters, hot summers and consistent moisture, and that region supplies them. Groves elsewhere exist, the fruit is grown in a few other Mediterranean and subtropical places, but the trade's reference material comes from the Italian south.
 
 That concentration has a practical consequence for buyers. Origin statements on bergamot oil usually mean Calabrian, and a non-Italian origin is worth a question rather than an assumption of inferiority. What matters is the chemistry of the batch and the honesty of the label, not a postcard image of the coast.
 
@@ -118,7 +118,7 @@ The cold-press route is mechanical, and the sequence explains the result:
 
 fruit arrives → peel is separated from the juice → the flavedo is scarified or pressed so the oil sacs burst → oil and aqueous phase form an emulsion → centrifugation separates the oil → the oil is filtered and stored cool.
 
-Nothing in that chain is hot, which is the point. Heat rearranges the volatile fraction: the most delicate top-note molecules are also the most reactive, and a distillation step that saves time can cost the fresh-green character that makes bergamot worth buying. Expressed oil also carries the heavier, non-volatile peel constituents — including the furocoumarins — into the bottle.
+Nothing in that chain is hot, which is the point. Heat rearranges the volatile fraction: the most delicate top-note molecules are also the most reactive, and a distillation step that saves time can cost the fresh-green character that makes bergamot worth buying. Expressed oil also carries the heavier, non-volatile peel constituents, including the furocoumarins, into the bottle.
 
 That last sentence is the hinge between process and safety. A distilled bergamot oil can be considerably lower in furocoumarins than an expressed one, and a "furocoumarin-free" grade is made by removing them after expression. Those are three different products with three different risk profiles, sold under one name. A buyer who does not know which process produced the bottle does not know what they have.
 
@@ -132,7 +132,7 @@ furocoumarin on skin → absorbs UVA → forms adducts with skin cell DNA → a 
 
 Three practical consequences follow. First, a leave-on skin product dosed with expressed bergamot oil is not the same risk category as an incense stick that contains a trace of the oil. Second, a wash-off product is a different case again, because contact time is short. Third, a furocoumarin-free grade exists precisely because formulators want the smell without the light sensitivity, and it is the grade to specify when skin contact is intended.
 
-For incense, the risk sits elsewhere: the oil is present in small amounts in a matrix that is burned, and the exposure of concern is smoke and particulate matter rather than phototoxicity. That does not make the oil safe to handle carelessly — essential oils are concentrated materials and should be treated as such — but it does mean the phototoxicity warning is often repeated in contexts where it does not apply. Precision matters more than alarm.
+For incense, the risk sits elsewhere: the oil is present in small amounts in a matrix that is burned, and the exposure of concern is smoke and particulate matter rather than phototoxicity. That does not make the oil safe to handle carelessly, essential oils are concentrated materials and should be treated as such, but it does mean the phototoxicity warning is often repeated in contexts where it does not apply. Precision matters more than alarm.
 
 ## Safety, stated precisely
 
@@ -148,7 +148,7 @@ One more boundary is worth marking. Bergamot oil is not a medicine, and nothing 
 
 > **Direct answer:** Bergamot works in incense as a modern top note, usually added as an oil rather than as a dry ingredient. It brightens the opening and then leaves; it cannot carry a blend.
 
-A citrus peel oil is volatile by design — the plant made it to evaporate — and that volatility is the whole reason it reads as "fresh". In a burning stick the same property means the note appears early and fades fast, often before the stick has finished its burn. What remains is the base, which is why bergamot in incense is a brightener rather than a structure.
+A citrus peel oil is volatile by design, the plant made it to evaporate, and that volatility is the whole reason it reads as "fresh". In a burning stick the same property means the note appears early and fades fast, often before the stick has finished its burn. What remains is the base, which is why bergamot in incense is a brightener rather than a structure.
 
 There is also a manufacturing issue. Oils added to a dry incense mass affect how the paste binds, how fast the stick dries, and how much of the aroma survives the curing period. A highly volatile oil loses a proportion of its top note during drying, so the amount that reaches the customer is not the amount that went into the mixer. This is one of the reasons oil-forward sticks are formulated with a heavier hand than the finished smell suggests.
 
@@ -194,7 +194,7 @@ The distinction has practical value for anyone writing about incense. Describing
 
 The order matters because the checks are not equally weighted. A fresh, honest oil with a modest aroma is a usable material; a stale oil with a beautiful label is not. Freshness is the one property that cannot be restored, and it is the first thing a buyer should test.
 
-The bitterness check is the one most often skipped. Aroma descriptions in catalogues are written to sell, and "sweet citrus" sells better than "bitter citrus". Yet the bitter edge is precisely what distinguishes bergamot from lemon, so an oil that has lost it — through oxidation, dilution, or reconstruction — has lost its identity along with its flavour.
+The bitterness check is the one most often skipped. Aroma descriptions in catalogues are written to sell, and "sweet citrus" sells better than "bitter citrus". Yet the bitter edge is precisely what distinguishes bergamot from lemon, so an oil that has lost it (through oxidation, dilution, or reconstruction) has lost its identity along with its flavour.
 
 ## Reading a label: what the words commit the seller to
 

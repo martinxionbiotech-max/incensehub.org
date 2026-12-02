@@ -20,7 +20,7 @@ author: "IncenseHub Editorial Team"
 - **Source:** 香乘 (Xiang Cheng), compiled by 周嘉胄 in the Ming dynasty — 卷十八 records this formula, and the manual keeps 梅花香一, 二, and 三 alongside it, versions that do not agree on a single recipe.
 - **Materials:** nine in total — 甘松, 白芷, 牡丹皮, and 藁本 at 半两 each; 茴香, 丁皮, and 檀香 at 一两 each; 降真香 at 二钱; 白梅 at 一百枚.
 - **Method:** dry-roast every material except the clove bark, reduce the rest to a coarse powder, then rest it (窨) in a closed jar for a month.
-- **Structure:** the roles follow 君臣佐使 — chief, minister, assistant, guide — with sandalwood as chief and the fruit and bark carrying the plum signature.
+- **Structure:** the roles follow 君臣佐使 (chief, minister, assistant, guide) with sandalwood as chief and the fruit and bark carrying the plum signature.
 - **Units:** one 两 ran roughly 37 g in the Song–Ming period, within a range of about 31–41 g; a 两 divides into ten 钱 of about 3.7 g.
 - **Textual snag:** the sandalwood is marked 不见火 ("does not see fire"), which sits oddly against the instruction to roast everything except the clove bark.
 - **Attribution:** the princess connection is legend, tied to the 梅花妆 (plum-blossom makeup) story in 《太平御览》, not documented authorship.
@@ -35,7 +35,7 @@ author: "IncenseHub Editorial Team"
 
 Read it as a list of materials first: spikenard (甘松), angelica (白芷), peony bark (牡丹皮), and lovage (藁本) at half a liǎng apiece; fennel (茴香), clove bark (丁皮), and sandalwood (檀香) at a full liǎng; rosewood or lakawood (降真香) at two qián; and one hundred white plums (白梅). The instruction that follows is short enough to miss: everything except the clove bark is roasted dry, ground to a coarse powder, and left in a sealed vessel for a month before use.
 
-Three verbs — roast, grind, seal — and two of them are the ones a modern maker is most likely to compress. Roasting removes water before the powder goes into a jar; sealing gives the ground materials time to stop smelling like separate ingredients. Neither step adds a material, which is why a formula this short still takes a month to finish.
+Three verbs (roast, grind, seal) and two of them are the ones a modern maker is most likely to compress. Roasting removes water before the powder goes into a jar; sealing gives the ground materials time to stop smelling like separate ingredients. Neither step adds a material, which is why a formula this short still takes a month to finish.
 
 ## Four roles, one structure
 
@@ -48,7 +48,7 @@ Three verbs — roast, grind, seal — and two of them are the ones a modern mak
 | 佐 (assistant) | 白梅 and 牡丹皮 | Carries the tart-sweet signature the nose reads as plum |
 | 使 (guide) | 茴香, 丁皮, 降真香 | Binds the registers and lifts the top of the scent |
 
-The structure is not decoration. A chief at a full liǎng against ministers at half that weight tells you the intended balance before you smell anything: the wood is the body, the herbs are a shading layer, and the fruit is a signature that has to be loud enough to be recognized without displacing the wood. The guides sit at the edges — fennel and clove bark in full-liǎng doses, the rosewood at a fifth of that — where they act on the blend's surface rather than its centre.
+The structure is not decoration. A chief at a full liǎng against ministers at half that weight tells you the intended balance before you smell anything: the wood is the body, the herbs are a shading layer, and the fruit is a signature that has to be loud enough to be recognized without displacing the wood. The guides sit at the edges (fennel and clove bark in full-liǎng doses, the rosewood at a fifth of that) where they act on the blend's surface rather than its centre.
 
 A reader who knows the ladder can predict what a change will do. Raise the sandalwood and the blend gets heavier and slower; raise the plum and the tart note sharpens but the wood recedes; cut the guides and the whole thing smells flatter at the top. That predictive use is the reason the classical manuals bother to name the roles at all.
 
@@ -94,7 +94,7 @@ The sandalwood is the harder case. The weight table marks 檀香 as 不见火 �
 
 ## The month in the jar
 
-**Direct answer:** 窨 — sealing the ground blend for a month — is the step that turns a pile of powders into one material, and it is the step most often skipped.
+**Direct answer:** 窨, sealing the ground blend for a month, is the step that turns a pile of powders into one material, and it is the step most often skipped.
 
 The rationale is equilibration rather than chemistry. Freshly ground particles each release their own volatiles at their own rate → in a closed jar those volatiles distribute through the headspace and re-adsorb across the whole mass → the sharper materials lose their isolation and the blend begins to smell like one thing → after a month, the first impression on opening the jar is the accord rather than the individual herbs. Grinding coarsely, as the text specifies, leaves enough particle structure for that exchange to happen without turning the blend into dust.
 
@@ -102,11 +102,11 @@ In practice the step costs nothing but patience and a labelled jar. Keep it clos
 
 ## One idea, several recipes
 
-**Direct answer:** 梅花香 is a theme rather than a single formula, and the manual preserves several settings of it — including this one — without treating any of them as definitive.
+**Direct answer:** 梅花香 is a theme rather than a single formula, and the manual preserves several settings of it, including this one, without treating any of them as definitive.
 
 香乘 lists 梅花香一, 梅花香二, 梅花香三, and 寿阳公主梅花香 as separate entries. Each assembles a different set of woods, herbs, and plum materials to reach the same impression, which is what a named incense was in this tradition: a recognizable idea that a maker adapted to the materials at hand. The variation is not sloppiness in the sources; it is evidence that the name described a target rather than a recipe card.
 
-That has a practical consequence for anyone reading the manual today. Comparing two 梅花香 entries tells you which materials the tradition considered interchangeable for the plum effect — which barks, which fruits, which woods — and that comparison is more useful than hunting for the one "correct" version.
+That has a practical consequence for anyone reading the manual today. Comparing two 梅花香 entries tells you which materials the tradition considered interchangeable for the plum effect (which barks, which fruits, which woods) and that comparison is more useful than hunting for the one "correct" version.
 
 ## The legend and the craft
 
@@ -118,7 +118,7 @@ My position is that the legend is the least interesting thing about the recipe a
 
 ## Accord Versus Flower: A Confusion Table
 
-**Direct answer:** The recipe invites one specific mix-up — reading "plum incense" as "incense made from plum blossoms" — and the confusion resolves cleanly once you separate the note from the material.
+**Direct answer:** The recipe invites one specific mix-up, reading "plum incense" as "incense made from plum blossoms", and the confusion resolves cleanly once you separate the note from the material.
 
 | Question | This recipe's answer | What a flower-only reading assumes |
 |---|---|---|
@@ -138,7 +138,7 @@ A classical plum-blossom compound incense from 香乘 卷十八, attributed by t
 
 ### Q: Does the recipe use real plum flowers?
 
-No, and the omission is deliberate. Plum blossom fragrance is faint even on the branch and does not survive a smouldering ember, so the manual uses 白梅 — dried or pickled white plum — for the tart note and peony bark for the dry edge that makes it read as blossom. The result smells of plum because the contrast is engineered, not because a flower was included.
+No, and the omission is deliberate. Plum blossom fragrance is faint even on the branch and does not survive a smouldering ember, so the manual uses 白梅, dried or pickled white plum, for the tart note and peony bark for the dry edge that makes it read as blossom. The result smells of plum because the contrast is engineered, not because a flower was included.
 
 ### Q: Why does the manual keep several 梅花香 recipes?
 
@@ -175,6 +175,6 @@ What this page reports as recorded is a text: the 香乘 entry, its nine weights
 ## Summary
 
 - 寿阳公主梅花香 is a 香乘 formula built on sandalwood, four herbal middles, three spice-and-wood materials, a small rosewood accent, and a hundred white plums.
-- The plum note is an accord — fruit plus peony bark over warm wood — not an extract of plum blossom.
+- The plum note is an accord, fruit plus peony bark over warm wood, not an extract of plum blossom.
 - A month sealed in a jar lets the blend stop smelling like separate ingredients.
 - The princess attribution is legend; the construction is the real subject.

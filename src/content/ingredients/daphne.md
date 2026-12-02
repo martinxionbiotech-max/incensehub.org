@@ -15,7 +15,7 @@ related: ["wintersweet", "plum-blossom"]
 
 <img src="/images/daphne-raw-material-800x533.webp" alt="Raw Daphne (Daphne odora) material, editorial still life" width="800" height="533" loading="lazy">
 
-> **Direct answer:** 瑞香 (ruìxiāng) is the flower of *Daphne odora*, a small evergreen shrub in the mezereum family, Thymelaeaceae, native to China. It opens in late winter, carries a sweet, spicy, almost heady scent from a cluster of small blooms, and earns its name — "auspicious fragrance" — from that timing as much as from the smell. In the incense record it is a flower to be *scented into* a base by steaming, not a material to burn.
+> **Direct answer:** 瑞香 (ruìxiāng) is the flower of *Daphne odora*, a small evergreen shrub in the mezereum family, Thymelaeaceae, native to China. It opens in late winter, carries a sweet, spicy, almost heady scent from a cluster of small blooms, and earns its name, "auspicious fragrance", from that timing as much as from the smell. In the incense record it is a flower to be *scented into* a base by steaming, not a material to burn.
 
 ## Key facts
 
@@ -88,9 +88,9 @@ The plant has other names in garden writing, and they vary by region and by cent
 
 > **Direct answer:** The Ming *Xiangcheng* (香乘) names 瑞香 among the fragrant blossoms of the south, and separately includes it in the list of flowers that "can all be steamed" to scent an incense base. One citation is a reputation; the other is a technique.
 
-The first passage — 闡香瑞香稱勝士 — places 瑞香 in a company of southern fragrant flowers, the kind of material a connoisseur would know by reputation. That is a statement about standing, and it tells us the flower was familiar to the circles the *Xiangcheng* was written for.
+The first passage, 闡香瑞香稱勝士, places 瑞香 in a company of southern fragrant flowers, the kind of material a connoisseur would know by reputation. That is a statement about standing, and it tells us the flower was familiar to the circles the *Xiangcheng* was written for.
 
-The second passage is the operational one. It lists flowers that can be steamed — plum blossom, 瑞香, 酴醿, 梔子, 茉莉, 木犀 (osmanthus), and the blossoms of orange and tangerine — with the phrase 皆可蒸, "can all be steamed." That is not a description of a scent; it is an instruction for a process. The distinction between the two citations is exactly the distinction this page keeps making: a flower can be famous for its smell and still enter incense by a route other than the censer.
+The second passage is the operational one. It lists flowers that can be steamed (plum blossom, 瑞香, 酴醿, 梔子, 茉莉, 木犀 (osmanthus), and the blossoms of orange and tangerine) with the phrase 皆可蒸, "can all be steamed." That is not a description of a scent; it is an instruction for a process. The distinction between the two citations is exactly the distinction this page keeps making: a flower can be famous for its smell and still enter incense by a route other than the censer.
 
 Reading the list as a whole is instructive. The flowers named are all delicate, all seasonal, and all poor candidates for direct burning. Plum blossom opens in the cold, osmanthus in autumn, jasmine in summer, citrus in spring. What unites them is not a family or a region but a physical property: their scent is worth having and would not survive a flame.
 
@@ -100,13 +100,13 @@ Reading the list as a whole is instructive. The flowers named are all delicate, 
 
 The technique is a solution to a physical problem, and the problem is worth stating clearly. A flower's scent is a mixture of volatile compounds held in wet tissue. Put that tissue on a coal and two things happen at once: the water flashes off, and the aromatic molecules are exposed to temperatures high enough to break them apart. What reaches the nose is not the flower's scent plus smoke; it is a set of combustion products with a faint memory of the original. The flower is destroyed in the act of trying to enjoy it.
 
-Steaming avoids the destruction. The flower is heated gently, in the presence of the base material, and the volatiles leave the tissue as vapour rather than as combustion products. The warm base — a powder, a prepared incense mixture, sometimes a fatty or waxy medium depending on the tradition — takes up those volatiles at its surface. The flower is then removed. What remains is the base, carrying a softened version of the flower's scent.
+Steaming avoids the destruction. The flower is heated gently, in the presence of the base material, and the volatiles leave the tissue as vapour rather than as combustion products. The warm base (a powder, a prepared incense mixture, sometimes a fatty or waxy medium depending on the tradition) takes up those volatiles at its surface. The flower is then removed. What remains is the base, carrying a softened version of the flower's scent.
 
 **Chain — how the transfer works, as the technique is described.** Fresh flowers are gathered at their peak → gentle heat drives volatiles out of the petals without burning them → the vapour surrounds the base material → the base's surface adsorbs the aromatic molecules → the spent flowers are discarded → the base is stored in a sealed container so the acquired scent does not escape. Each step is a boundary: heat but not fire, vapour but not smoke, surface uptake but not saturation.
 
 The method has limits that follow from the same physics. A steam-scented base is never as strong as the living flower, because the transfer is partial and the base can only hold so much. The scent it carries is softer and rounder — the green top note is the first thing lost, since it is the most volatile fraction. What survives is the sweet, spicy heart. Anyone expecting a steam-scented base to smell like a handful of fresh blooms will be disappointed; anyone expecting a warm, faint floral sweetness in the base will not be.
 
-The comparison with Western enfleurage is unavoidable and fair. Both traditions found the same answer to the same problem — that delicate floral scent does not survive heat — and both answered by transferring the scent to a holding medium at low temperature. The Chinese technique uses steam and a solid base; enfleurage uses cold fat and time. The principle is shared; the hardware differs.
+The comparison with Western enfleurage is unavoidable and fair. Both traditions found the same answer to the same problem, that delicate floral scent does not survive heat, and both answered by transferring the scent to a holding medium at low temperature. The Chinese technique uses steam and a solid base; enfleurage uses cold fat and time. The principle is shared; the hardware differs.
 
 ## Three routes a flower can take into incense
 

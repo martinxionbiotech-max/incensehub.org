@@ -19,7 +19,7 @@ author: "IncenseHub Editorial Team"
 
 ## Entity Map
 
-> The core of the knowledge base is 150 botanical incense ingredient entities — woods, resins, flowers, herbs, spices, roots, fruits, seeds, peels, and animal-derived materials — each with a Chinese name, pinyin, scientific name, aroma profile, and evidence-tiered sources.
+> The core of the knowledge base is 150 botanical incense ingredient entities (woods, resins, flowers, herbs, spices, roots, fruits, seeds, peels, and animal-derived materials) each with a Chinese name, pinyin, scientific name, aroma profile, and evidence-tiered sources.
 
 The 150 ingredient entities break down by material family as recorded in the ingredient dataset:
 

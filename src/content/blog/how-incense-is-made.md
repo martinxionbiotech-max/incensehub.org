@@ -40,7 +40,7 @@ Whether the output is loose powder, a thin rod (线香), a spiral (盘香), a py
 
 ## What Sits in the Mix: Four Roles, Not Four Ingredients
 
-**Direct answer:** A burnable incense has four functional slots — aromatic load, structural fuel, water, and sometimes a core — and each slot can be filled by more than one material.
+**Direct answer:** A burnable incense has four functional slots (aromatic load, structural fuel, water, and sometimes a core) and each slot can be filled by more than one material.
 
 | Role | What it contributes | Materials in use | What the cheap version looks like |
 |---|---|---|---|
@@ -51,7 +51,7 @@ Whether the output is loose powder, a thin rod (线香), a spiral (盘香), a py
 
 The aromatic load gets all the marketing attention. The structural fuel is where grade is actually decided, and it is the slot a label is least likely to describe. Wood flour is wood: it adds fuel to the front instead of interrupting it, which is the point made at length in [makko and wood-flour binders](/blog/makko-natural-binders/). What can sensibly enter a mix is catalogued in the [material glossary](/blog/incense-ingredients-glossary/).
 
-Species is the question buyers ask first and it is rarely the decisive one. The decisive one is whether aroma travels inside the body as milled plant matter or arrives as a compound painted onto a blank. Everything downstream — burn behaviour, how the scent develops, what the label can honestly claim — forks at that point. That fork is the entire argument of [the natural question](/blog/what-makes-incense-natural/).
+Species is the question buyers ask first and it is rarely the decisive one. The decisive one is whether aroma travels inside the body as milled plant matter or arrives as a compound painted onto a blank. Everything downstream (burn behaviour, how the scent develops, what the label can honestly claim) forks at that point. That fork is the entire argument of [the natural question](/blog/what-makes-incense-natural/).
 
 ## Why the binding agent counts as fuel
 
@@ -141,9 +141,9 @@ The mechanism in the second case is worth spelling out, because it explains a de
 
 ## Tooling and the numbers a workshop actually watches
 
-**Direct answer:** The equipment is simple and the measurements are simpler — diameter, mass, moisture, and time — and the discipline lives in taking them often enough to see drift.
+**Direct answer:** The equipment is simple and the measurements are simpler (diameter, mass, moisture, and time) and the discipline lives in taking them often enough to see drift.
 
-Four instruments cover most of a small workshop's needs. A caliper checks diameter along a dozen pieces from a rack, because a single measurement hides the wander that matters. A scale checks piece mass, which is a proxy for density and therefore for how the piece will draw. A moisture meter — or, in cheaper shops, a drying oven and a scale — checks the dough at the press. A clock checks burn duration against the reference the batch was specified to hit.
+Four instruments cover most of a small workshop's needs. A caliper checks diameter along a dozen pieces from a rack, because a single measurement hides the wander that matters. A scale checks piece mass, which is a proxy for density and therefore for how the piece will draw. A moisture meter (or, in cheaper shops, a drying oven and a scale) checks the dough at the press. A clock checks burn duration against the reference the batch was specified to hit.
 
 The tooling itself wears in ways that show up as product variation. A die plate rounds at its edges after enough passes, so diameters creep upward and the extruded surface turns from matte to glossy. Rollers pick up resin and start dragging rather than releasing, which leaves a torn surface that dries into a hairline split. Screens blind over as fines pack into the mesh, so what drops through is coarser than the formula asked for.
 
@@ -172,13 +172,13 @@ Samples are useful, and they are routinely overread. What a physical sample genu
 
 What it does not establish is repeatability, and repeatability is the entire commercial question. A sample drawn from a pilot run, hand-selected, or rested longer than production stock will outperform what arrives in a container. The gap between sample and shipment is not usually dishonesty; it is the ordinary difference between a controlled demonstration and a production schedule.
 
-The way around this is procedural rather than rhetorical. Ask for the sample to be drawn from a production lot, not prepared for the occasion. Ask which lot, and ask whether a retained reference from that lot is held. Ask what the batch was specified to be — moisture at forming, nominal diameter, target burn duration — and then compare the delivered goods against those stated values instead of against your memory of the sample. A supplier who can answer the specification question has a process; one who answers only the aesthetic question has a showroom.
+The way around this is procedural rather than rhetorical. Ask for the sample to be drawn from a production lot, not prepared for the occasion. Ask which lot, and ask whether a retained reference from that lot is held. Ask what the batch was specified to be (moisture at forming, nominal diameter, target burn duration) and then compare the delivered goods against those stated values instead of against your memory of the sample. A supplier who can answer the specification question has a process; one who answers only the aesthetic question has a showroom.
 
 A sealed reference per lot is the same idea from the factory side: records outlive claims. The purchasing checklist in [the factory checklist](/blog/incense-manufacturing-quality-control/) is arranged to test exactly that difference.
 
 ## The workshop as a sequence of rooms
 
-**Direct answer:** A working incense shop is laid out as a one-way path — dry storage, milling, mixing, forming, drying, resting, packing — and the geometry of that path is itself a quality control.
+**Direct answer:** A working incense shop is laid out as a one-way path (dry storage, milling, mixing, forming, drying, resting, packing) and the geometry of that path is itself a quality control.
 
 Walk a small workshop from the door inward and the logic is legible. Raw material sits first, because it arrives damp and dusty and must not contaminate anything downstream. Milling follows, in its own room with its own extraction, because fine particulate travels and coats every surface it can reach. Mixing comes next, close to forming, since a wetted mass has a working life measured in minutes to hours and should not be carried across a yard. Forming opens onto the drying area. The resting room comes last, and it is the quietest space in the building.
 
@@ -223,7 +223,7 @@ Read backwards, the table turns a customer complaint into a diagnosis. A stick t
 
 **Case two: the stick goes out halfway down.** A self-extinguishing stick is usually a fuel-continuity problem rather than a scent problem. Suspects, cheapest test first: moisture picked up in storage, too little burnable meal in the formula, or a band of uneven density left by the press. The diagnostic sequence runs moisture first, then binder ratio, then forming pressure — cheapest test first. Note that "went out" is not evidence about the aromatic material at all, which is why replacing an expensive wood rarely solves it.
 
-**Case three: the scent is loud for two minutes and then gone.** This one is a material question with a process accent. A very volatile top note applied to the surface of a blank flashes off ahead of the ember and leaves nothing behind → the stick reads as strong then empty → the customer concludes the product is weak, when the real issue is that the aromatic load never had a structural role. A blend with a wood chief distributes release across the burn; a surface application cannot. Grinding fineness modulates this — finer particulate holds volatiles slightly longer — but it cannot compensate for a load that was never inside the body.
+**Case three: the scent is loud for two minutes and then gone.** This one is a material question with a process accent. A very volatile top note applied to the surface of a blank flashes off ahead of the ember and leaves nothing behind → the stick reads as strong then empty → the customer concludes the product is weak, when the real issue is that the aromatic load never had a structural role. A blend with a wood chief distributes release across the burn; a surface application cannot. Grinding fineness modulates this, finer particulate holds volatiles slightly longer, but it cannot compensate for a load that was never inside the body.
 
 The pattern across all three: the complaint names a symptom at the point of use, and the answer lives one or two operations earlier. Reading backwards is a learnable skill, and it is the practical payoff of the operation map rather than a rhetorical flourish.
 
@@ -263,7 +263,7 @@ Price is therefore informative but not decisive. An expensive stick can be expen
 
 Anything that smoulders releases fine particulate and combustion gases into the room, and a stick made from impeccable material is no exception. The honest framing is quantitative: how much is burned, in what volume of air, with what exchange. Burn briefly, burn where air moves, and treat a "natural" label as a statement about ingredients rather than about air quality. Two places to read further on indoor air: the [EPA indoor air programme](https://www.epa.gov/indoor-air-quality-iaq), and the [American Lung Association](https://www.lung.org/clean-air/indoor-air/indoor-air-pollutants) pages on pollutants.
 
-Material quality shifts the profile of the burn — wood flour and botanical load do not combust the way a fragrance-loaded blank does — while leaving the fact of combustion untouched. Anyone selling incense as harm-free is selling something other than information.
+Material quality shifts the profile of the burn, wood flour and botanical load do not combust the way a fragrance-loaded blank does, while leaving the fact of combustion untouched. Anyone selling incense as harm-free is selling something other than information.
 
 ## Regional routes through the same operations
 
@@ -273,7 +273,7 @@ Chinese practice leans hardest on compounding. A classical stick is expected to 
 
 Japanese practice leans toward refinement of the burn itself: thin coreless rods, precise diameters, and a low-smoke profile achieved by careful milling and density control rather than by dilution. Consistency is the product there, and the workshop discipline is aimed at dimensional repeatability.
 
-Indian practice — the masala tradition — leans toward the aromatic load, often building a paste from a wide palette of botanicals, gums, and oils, then rolling it onto a bamboo core. The result is generous and complex, and the manufacturing emphasis falls on getting a soft, tacky mass to behave on a stick.
+Indian practice, the masala tradition, leans toward the aromatic load, often building a paste from a wide palette of botanicals, gums, and oils, then rolling it onto a bamboo core. The result is generous and complex, and the manufacturing emphasis falls on getting a soft, tacky mass to behave on a stick.
 
 Tibetan and Himalayan compounding tends toward herbal and resinous mixtures with a ceremonial use pattern, where the recipe carries meaning beyond the scent.
 
@@ -341,7 +341,7 @@ Read the ash last. A coherent curl or a clean grey column is structural evidence
 
 ## Where a buyer's reading goes wrong
 
-**Direct answer:** Most bad judgments about incense come from four confounds — sample size, season, storage history, and batch drift — and each has a cheap correction.
+**Direct answer:** Most bad judgments about incense come from four confounds (sample size, season, storage history, and batch drift) and each has a cheap correction.
 
 **One stick is not a sample.** A single piece tells you about one piece. Judging a lot needs a handful at minimum, drawn from different parts of the bundle, because forming and drying variation is positional.
 
@@ -349,7 +349,7 @@ Read the ash last. A coherent curl or a clean grey column is structural evidence
 
 **Storage history is invisible.** A month in a hot warehouse leaves goods behaving unlike goods that went straight to a shelf, even from one pallet. When a sample disappoints, ask where it has been — the storage question has its own page, [incense storage and longevity](/blog/incense-storage-longevity/).
 
-**Batch drift is not a scandal.** Small shifts between lots — a slightly different wood parcel, a day's difference in drying weather — are normal in craft production. What matters is whether the shift is inside the tolerance the specification allows. A drift that stays inside tolerance is a sign of a controlled process, not a defect.
+**Batch drift is not a scandal.** Small shifts between lots (a slightly different wood parcel, a day's difference in drying weather) are normal in craft production. What matters is whether the shift is inside the tolerance the specification allows. A drift that stays inside tolerance is a sign of a controlled process, not a defect.
 
 Sort these four and the remaining signal is usually the one worth acting on: an actual change in materials or method.
 
@@ -383,7 +383,7 @@ Naming the fault is half the diagnosis; the other half is knowing which operatio
 **Reasoning:**
 - Most explanations stop at the romantic image of rolling paste. The operations are less photogenic and far more predictive.
 - The binder slot is a one-question audit. Wood flour or adhesive tells you more than the entire front label.
-- The invisible stages — milling tolerance, drying gradient, curing time, retention samples — are where craft reputations are actually made or lost.
+- The invisible stages (milling tolerance, drying gradient, curing time, retention samples) are where craft reputations are actually made or lost.
 
 *Editorial view, not a verified specification.*
 
@@ -419,11 +419,11 @@ A supplier who answers those conversions precisely, including the parts where th
 
 A **workshop** buys raw material and performs the four operations itself. It can answer questions about milling, binder ratio and drying, and it can change them on request. Its weakness is usually capacity and documentation rather than craft.
 
-A **repacker** buys finished goods in bulk — often coils or plain sticks — and puts them into its own cartons, sometimes adding a dip or a fragrance. It controls packaging and presentation, not the burn. Questions about drying schedule will get a polite non-answer because the repacker never saw the drying room.
+A **repacker** buys finished goods in bulk, often coils or plain sticks, and puts them into its own cartons, sometimes adding a dip or a fragrance. It controls packaging and presentation, not the burn. Questions about drying schedule will get a polite non-answer because the repacker never saw the drying room.
 
 A **trading house** does not touch the product at all. It sources, consolidates, and ships. It can be excellent at logistics and documentation, and it cannot tell you anything firsthand about construction.
 
-None of these is illegitimate, and the mistake is asking workshop questions of a trader, or trusting a repacker's assurance about a process it outsources. The way to locate a supplier on this map is to ask a question only a workshop could answer — say, how long the batch rested before packing — and then listen to whether the answer is specific, borrowed, or absent. A trader who says "I would have to ask the factory" is being more honest than a repacker who invents a number.
+None of these is illegitimate, and the mistake is asking workshop questions of a trader, or trusting a repacker's assurance about a process it outsources. The way to locate a supplier on this map is to ask a question only a workshop could answer (say, how long the batch rested before packing) and then listen to whether the answer is specific, borrowed, or absent. A trader who says "I would have to ask the factory" is being more honest than a repacker who invents a number.
 
 *Editorial observation; many firms combine roles and no ranking is intended.*
 
@@ -439,10 +439,10 @@ Because the product has to burn. An adhesive that holds the shape but does not c
 Not the aromatic proportions, usually, but it changes the forming mechanics and the burn. A coil holds a longer ember path in a smaller footprint; a cone concentrates heat at the tip and burns down into itself; a cored rod draws steadily because the splint supports the structure. Makers adjust binder ratio and moisture to suit the shape, so the same formula may appear in several formats with small processing differences. See [coil format](/blog/incense-coils/) and [format comparison](/blog/which-incense-format/).
 
 ### Q: Is machine-made always worse?
-No, and the framing does the reader a disservice. Machine forming solves a real problem — dimensional consistency at volume — and a well-run line with a good fragrance compound can produce a uniform, pleasant product. What machine dipping cannot do is carry botanical material as the scent source, because there is no material body to carry it. The honest statement is that the two routes optimize for different things, and the label usually does not tell you which one you are buying.
+No, and the framing does the reader a disservice. Machine forming solves a real problem, dimensional consistency at volume, and a well-run line with a good fragrance compound can produce a uniform, pleasant product. What machine dipping cannot do is carry botanical material as the scent source, because there is no material body to carry it. The honest statement is that the two routes optimize for different things, and the label usually does not tell you which one you are buying.
 
 ### Q: What is the single most useful thing to ask a supplier?
-Ask for a retained sample from the lot in front of you, then ask what the batch was specified to be. Those two questions test record-keeping and specification at once, and they are hard to answer convincingly without an actual process. Everything else — origin stories, species claims, craft language — is easier to produce than a sample drawer.
+Ask for a retained sample from the lot in front of you, then ask what the batch was specified to be. Those two questions test record-keeping and specification at once, and they are hard to answer convincingly without an actual process. Everything else (origin stories, species claims, craft language) is easier to produce than a sample drawer.
 
 ## Sources
 

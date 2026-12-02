@@ -11,12 +11,12 @@ brand: "\"IncenseHub\""
 author: "IncenseHub Editorial Team"
 ---
 
-> **Direct answer:** At a study desk, incense is a **cue and a clock**, not a stimulant. The scent worth choosing is bright and clean — citrus peel, frankincense resin, dry cedar — because it registers once and then leaves the room alone. Light it when the work begins, let it burn out, and the ritual supplies two things no aroma can manufacture: a start signal and an end signal.
+> **Direct answer:** At a study desk, incense is a **cue and a clock**, not a stimulant. The scent worth choosing is bright and clean (citrus peel, frankincense resin, dry cedar) because it registers once and then leaves the room alone. Light it when the work begins, let it burn out, and the ritual supplies two things no aroma can manufacture: a start signal and an end signal.
 
 ## Key facts
 
 - **What works:** structure, not scent chemistry — a fixed start, a fixed stop, repeated at the same desk.
-- **What to burn:** bright, low-sweetness material — citrus peel, frankincense, dry cedar — because it fills the room fast and stops competing after a minute or two.
+- **What to burn:** bright, low-sweetness material (citrus peel, frankincense, dry cedar) because it fills the room fast and stops competing after a minute or two.
 - **What to avoid:** deep sweet woods and heavy white florals, which keep releasing and re-announce themselves.
 - **Clock:** burn length is the timer. A thin coreless stick commonly runs twenty-five to thirty-five minutes; a bamboo-core stick forty-five to sixty.
 - **Cost:** smoke. One stick at a time, air on the move, and a shorter format for a longer session.
@@ -105,7 +105,7 @@ A workable pattern:
 3. **Short formats for long sessions.** If the block runs two hours, burn one stick at the start and let the room carry the rest.
 4. **Stop if the air goes stale.** A headache or a dry throat is the room telling you the dose is wrong.
 
-The low-smoke options — a heated resin piece, a covered burner, a well-cured stick with a clean binder — reduce the particle load without removing the ritual. For a desk in a shared space, that difference is often what makes the habit tolerable to the people around you.
+The low-smoke options (a heated resin piece, a covered burner, a well-cured stick with a clean binder) reduce the particle load without removing the ritual. For a desk in a shared space, that difference is often what makes the habit tolerable to the people around you.
 
 ## What to check on the stick itself
 
@@ -158,7 +158,7 @@ Choose the quietest format you can and burn it early, before the other person se
 
 ### Q: Does the ritual still work if I switch scents?
 
-Switching weakens the cue. The signal is built from repetition, and a different smell each day gives the brain nothing stable to attach to. Pick one note for work and keep it there; save the experiments for evenings and weekends. A small rotation within one family — two citrus varieties, say — is usually harmless, because the family resemblance carries the cue.
+Switching weakens the cue. The signal is built from repetition, and a different smell each day gives the brain nothing stable to attach to. Pick one note for work and keep it there; save the experiments for evenings and weekends. A small rotation within one family (two citrus varieties, say) is usually harmless, because the family resemblance carries the cue.
 
 ## Sources
 
@@ -174,7 +174,7 @@ Switching weakens the cue. The signal is built from repetition, and a different 
 - [Frankincense Incense Guide](/blog/frankincense-incense/) — resinous, clean, and the usual middle option.
 - [Which Incense Format Is Right for You?](/blog/which-incense-format/) — sticks, cones, coils, and heaters compared.
 
-**Natural next step:** read [evening unwinding](/blog/evening-unwinding/) for the reverse of this page — the scents that are supposed to be noticed — or settle the format question first with [which incense format](/blog/which-incense-format/).
+**Natural next step:** read [evening unwinding](/blog/evening-unwinding/) for the reverse of this page, the scents that are supposed to be noticed, or settle the format question first with [which incense format](/blog/which-incense-format/).
 
 ## Summary
 

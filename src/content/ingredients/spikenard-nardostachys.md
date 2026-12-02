@@ -155,7 +155,7 @@ The format is not a neutral container. It is part of the recipe, and a root that
 
 ## A quality screen you can actually run
 
-**Direct answer:** There is no official grade for 甘松. A buyer judges aroma when warmed, soundness, cleanliness, species, and moisture — in that order — and treats any grade name as sales language.
+**Direct answer:** There is no official grade for 甘松. A buyer judges aroma when warmed, soundness, cleanliness, species, and moisture, in that order, and treats any grade name as sales language.
 
 Start with the nose. Warm a small piece gently and smell it. A sound root gives a clear earthy-sweet-musky impression. A stale root smells flat, dusty, or like old cardboard. A root stored badly may smell of mould before it smells of anything else.
 
@@ -249,7 +249,7 @@ For a buyer, the lesson is that a Chinese name is not a specification. It may en
 
 ## Root, rhizome, and the trade's loose word
 
-**Direct answer:** The traded part is a rootstock — a thickened underground stem with roots attached — but the trade calls it a root. The shorthand is harmless in conversation and unhelpful in identification.
+**Direct answer:** The traded part is a rootstock, a thickened underground stem with roots attached, but the trade calls it a root. The shorthand is harmless in conversation and unhelpful in identification.
 
 Botanically, a root is an organ that absorbs water and nutrients; a rhizome is a horizontal stem that can produce roots and shoots. The piece sold as 甘松 is a mixture: a swollen underground stem, the roots that grow from it, and the remains of the stem base. "Rootstock" is the honest word for that mixture. "Root" is the trade's shorthand.
 
@@ -295,7 +295,7 @@ That understanding is useful to a modern formulator. A material that clings to c
 
 **Direct answer:** Nard travelled as a luxury because it was light, potent, and hard to substitute. The economics of the journey shaped the material's reputation more than any botanical property.
 
-A perfume material that loses half its value on the road is not worth carrying. Nard did not. A small quantity perfumed a large batch of oil or a chest of cloth, and the smell survived the journey in a sealed jar. That combination — high value per gram, stable in storage, easy to hide — made it a natural long-distance good.
+A perfume material that loses half its value on the road is not worth carrying. Nard did not. A small quantity perfumed a large batch of oil or a chest of cloth, and the smell survived the journey in a sealed jar. That combination (high value per gram, stable in storage, easy to hide) made it a natural long-distance good.
 
 The trade that carried it was layered. Growers and gatherers sold to local intermediaries; intermediaries sold to merchants who moved material between regions; merchants sold to perfumers and apothecaries at the far end. Each layer added cost and distance, and each layer had an incentive to stretch the material. Ancient writers on aromatics complain about adulteration, and the complaint is as old as the trade itself.
 
@@ -331,7 +331,7 @@ The comparison also clarifies what spikenard is not. It is not a resin, and it c
 
 **Direct answer:** "Wild," "premium," "AAA," and "hand-picked" are commercial words, not technical categories. They can describe a real difference or conceal the absence of one. The questions that matter are species, origin, harvest status, and behaviour in the nose.
 
-A grade name is a shortcut, and shortcuts are useful when the thing they point to is standardized. In coffee, tea, and timber, some grade terms are anchored to measurable criteria. In the aromatic trade they are often not. A seller who writes "AAA spikenard" has told you that the seller thinks highly of the lot. That is not nothing — a reputation is a kind of evidence — but it is not a specification.
+A grade name is a shortcut, and shortcuts are useful when the thing they point to is standardized. In coffee, tea, and timber, some grade terms are anchored to measurable criteria. In the aromatic trade they are often not. A seller who writes "AAA spikenard" has told you that the seller thinks highly of the lot. That is not nothing, a reputation is a kind of evidence, but it is not a specification.
 
 | Claim | What it could mean | What to ask | What it cannot prove |
 |---|---|---|---|
@@ -354,7 +354,7 @@ Wild material is variable by definition. It comes from plants that were not sele
 
 Cultivated material is more uniform, but uniformity is not the same as quality. A well-grown root can be excellent; a poorly grown one can be bland. Cultivation also changes the supply chain: a planted crop is easier to trace, easier to scale, and often easier to document. Those are practical advantages that have nothing to do with the romance of the wild.
 
-The boundary worth holding is that "wild" does not mean "organic," "sustainable," or "legal," and "cultivated" does not mean "inferior." Each word answers one question — how the plant was sourced — and leaves the other questions open. A buyer who treats either word as a complete specification has stopped asking.
+The boundary worth holding is that "wild" does not mean "organic," "sustainable," or "legal," and "cultivated" does not mean "inferior." Each word answers one question, how the plant was sourced, and leaves the other questions open. A buyer who treats either word as a complete specification has stopped asking.
 
 For a formula, the relevant test is behaviour: does the lot smell right, does it burn right, and will the next lot match? The harvest label is context for that test, not a substitute for it.
 
@@ -392,7 +392,7 @@ For a buyer, the routine is unglamorous: keep the permit reference in the lot fi
 
 The wine-review habit of piling on adjectives feels precise and is often the opposite. A description that says "notes of forest floor, antique leather, and dried fig" may be evocative, but it does not tell a buyer whether the next lot will match. A description built on three axes does: direction (earthy, woody, resinous), weight (light, medium, heavy), and texture (dry, creamy, musky). Those three can be checked against a reference sample without a poet.
 
-This is a boundary worth stating: a descriptor is not a grade. "Earthy" covers fresh roots and mouldy ones. "Musky" covers a clean animalic warmth and a stale, dusty base. The word only becomes useful when it is tied to a sample and a date. That is why a written note on the bag — three axes, plus a comparison to the reference — beats a paragraph of adjectives.
+This is a boundary worth stating: a descriptor is not a grade. "Earthy" covers fresh roots and mouldy ones. "Musky" covers a clean animalic warmth and a stale, dusty base. The word only becomes useful when it is tied to a sample and a date. That is why a written note on the bag (three axes, plus a comparison to the reference) beats a paragraph of adjectives.
 
 The practical consequence is modest but real. If two people on the same team use the same three-axis frame, a disagreement about a lot becomes a disagreement about a specific axis rather than about taste in general. That is easier to resolve, and easier to record for the next purchase.
 

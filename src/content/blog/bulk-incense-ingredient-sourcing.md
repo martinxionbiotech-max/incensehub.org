@@ -12,7 +12,7 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-**Direct answer:** Buying incense stock in bulk means ordering plant material by weight — heartwood, gum-resin, leaf, peel, seed — instead of by the packet, and holding the supplier to a written brief on every delivery after the first. The stock is the simple part. The difficult part is proving that sack ten still matches sack one.
+**Direct answer:** Buying incense stock in bulk means ordering plant material by weight (heartwood, gum-resin, leaf, peel, seed) instead of by the packet, and holding the supplier to a written brief on every delivery after the first. The stock is the simple part. The difficult part is proving that sack ten still matches sack one.
 
 ## Key facts
 
@@ -43,7 +43,7 @@ That shift creates the costliest failure mode. Nobody ships a deliberately wrong
 | Your remedy afterwards | Return it | Rework, write off, reformulate |
 | What protects you | The seller's name | The written brief |
 
-Reputation works as a proxy while the stakes stay small. At volume it becomes a story about the past. What replaces it is a document plus a jar: a written description of what the plant should be, and a sealed portion of the parcel you approved. Everything else — the visit, the photographs, the certificates — is commentary on those two objects.
+Reputation works as a proxy while the stakes stay small. At volume it becomes a story about the past. What replaces it is a document plus a jar: a written description of what the plant should be, and a sealed portion of the parcel you approved. Everything else (the visit, the photographs, the certificates) is commentary on those two objects.
 
 ---
 
@@ -91,7 +91,7 @@ Loss on drying is the test that makes the argument concrete. Weigh a sample, dry
 
 Two probes cut through rehearsed answers. Ask to see the reject log: a facility that has never turned anything away is either lucky or not measuring. Ask for a photograph of the storage room on an ordinary day — sacks on a damp floor say more than a certificate.
 
-The [authentication database](/blog/incense-authentication-database/) supplies the reference side of the identity question. The [storage and longevity guide](/blog/incense-storage-longevity/) explains why the room matters as much as the plant: water and aroma loss resurface later as a stick that will not stay lit. The four-layer view — identity, capability, checks, paperwork — is in the [factory vetting guide](/blog/factory-vetting-guide/).
+The [authentication database](/blog/incense-authentication-database/) supplies the reference side of the identity question. The [storage and longevity guide](/blog/incense-storage-longevity/) explains why the room matters as much as the plant: water and aroma loss resurface later as a stick that will not stay lit. The four-layer view (identity, capability, checks, paperwork) is in the [factory vetting guide](/blog/factory-vetting-guide/).
 
 ---
 
@@ -226,7 +226,7 @@ The questions change with the calendar. In season, ask about freshness and dryin
 
 **Direct answer:** Two crystalline materials sit at the cool end of the Chinese palette, and both are bought in small quantities where purity matters more than volume.
 
-Borneol — 龙脑 (lóngnǎo), also called 冰片 (bīngpiàn) — is a crystalline alcohol with a sharp, camphoraceous, slightly sweet smell. It occurs in several plants and is also produced synthetically, and the trade distinguishes the two because they behave differently in a blend. Camphor comes mainly from *Cinnamomum camphora* and is more aggressive: a little lifts a blend, too much dominates everything around it.
+Borneol (龙脑 (lóngnǎo), also called 冰片 (bīngpiàn)) is a crystalline alcohol with a sharp, camphoraceous, slightly sweet smell. It occurs in several plants and is also produced synthetically, and the trade distinguishes the two because they behave differently in a blend. Camphor comes mainly from *Cinnamomum camphora* and is more aggressive: a little lifts a blend, too much dominates everything around it.
 
 Both are volatile solids, which changes storage and handling. They sublime slowly at room temperature, so an open container loses weight and strength; sealed glass or a tight double bag is the usual answer. Both also carry a smell that migrates, and powder stored beside them picks it up.
 
@@ -236,7 +236,7 @@ The buying question is purity rather than grade. Ask what the material is, wheth
 
 **Direct answer:** Herbal ingredients bring the least predictable part of a botanical order, because leaf, stem, and flower dry at different rates and carry different amounts of dust.
 
-Mugwort — 艾草 (àicǎo) — is the familiar example: the leaf is useful, the stem is woody filler, and the ratio between them changes the smell and the burn. Material harvested late carries more stem and seed head; material dried too fast goes brittle and dusty; material dried too slowly can mould inside a bundle before anyone notices.
+Mugwort, 艾草 (àicǎo), is the familiar example: the leaf is useful, the stem is woody filler, and the ratio between them changes the smell and the burn. Material harvested late carries more stem and seed head; material dried too fast goes brittle and dusty; material dried too slowly can mould inside a bundle before anyone notices.
 
 What to check on arrival is visual and tactile. Leaf should look whole unless powder was ordered. Colour should be even, without dark patches that suggest damp. The smell should be green and herbal rather than musty, and a handful squeezed should feel dry rather than cool and clammy.
 
@@ -293,7 +293,7 @@ Species naming matters especially here because the genus spans several traded pl
 
 **Direct answer:** Sandalwood's scent differs by species, and the species name matters more than the grade letter printed beside it.
 
-*Santalum album* is the species most associated with the creamy, sweet heartwood scent that defines the material in perfumery. Other *Santalum* species carry their own profiles — drier, greener, closer to cedar — and are sold under the same English word. Heartwood versus sapwood is the second split: the pale outer wood carries little oil, and a sack that mixes the two smells weaker than its grade suggests.
+*Santalum album* is the species most associated with the creamy, sweet heartwood scent that defines the material in perfumery. Other *Santalum* species carry their own profiles (drier, greener, closer to cedar) and are sold under the same English word. Heartwood versus sapwood is the second split: the pale outer wood carries little oil, and a sack that mixes the two smells weaker than its grade suggests.
 
 For a buyer, the sequence is species, then part, then grade. Ask for the botanical name, ask whether the material is heartwood, and only then discuss the letter. A retained sample warmed on a plate will tell you more about oil content than any description.
 
@@ -340,7 +340,7 @@ None of these proves bad faith. Each removes a way for you to check, and a vendo
 
 ## Traditional language is not a specification
 
-**Direct answer:** Many plants carry traditional materia-medica descriptions — warming, calming, moving qi — and those record traditional belief rather than modern evidence. Sourcing rests on identity and sameness, never on the vocabulary.
+**Direct answer:** Many plants carry traditional materia-medica descriptions (warming, calming, moving qi) and those record traditional belief rather than modern evidence. Sourcing rests on identity and sameness, never on the vocabulary.
 
 The words are old and precise inside their own frame, and that history explains why a plant is prized. They name no species, no part, no water figure, no cut. Accept "warming" in place of those and the order rests on a story. No health claim appears on this page, and none belongs in a supplier's literature.
 
@@ -379,7 +379,7 @@ No. One is a rule, the other is a measurement. You write the rule — what the m
 
 ## Sources
 
-- Ordinary trading practice for plant material — hand grading, scoop sampling, room storage, parcel paperwork — rather than a single published study.
+- Ordinary trading practice for plant material (hand grading, scoop sampling, room storage, parcel paperwork) rather than a single published study.
 - [International Trade Administration — export solutions](https://www.trade.gov/export-solutions) — U.S. guidance on exporting and on checking a trading partner before committing to a contract.
 - [ISO 9001 quality management](https://www.iso.org/iso-9001-quality-management.html) — cited only as an illustration of a documented process-control framework; no supplier named here is claimed to hold it.
 - [Incoterms® rules (ICC)](https://iccwbo.org/business-solutions/incoterms-rules/) — the ICC's terms, which decide where cost and risk change hands in a shipment.

@@ -15,7 +15,7 @@ author: "IncenseHub Editorial Team"
 
 ## Key facts
 
-- **Members:** four — chrysanthemum, jasmine, osmanthus, rose — catalogued as one family in `aroma.json`.
+- **Members:** four (chrysanthemum, jasmine, osmanthus, rose) catalogued as one family in `aroma.json`.
 - **Shared register:** sweet and honeyed, with jasmine's narcotic weight at one pole and chrysanthemum's bitter-herbal edge at the other.
 - **Canon position:** floral entered Chinese incense late, mostly as an accent, a tea-scenting material, or a symbolic note; the burned base of the tradition is wood and resin.
 - **Role in a blend:** a top note. It opens a burn and fades early, so it sits over a base rather than under one.
@@ -53,7 +53,7 @@ The table is a working aid rather than a rulebook. Rose absolute and rose accord
 
 **Rose** is built from petals picked at a particular moment and handled fast, because the volatile fraction is fragile. Its yield is low enough that the oil and absolute command high prices, and that price is the single best clue when you are reading a supplier's list: a "rose" stick sold at the same price as a plain sandalwood stick is not carrying a meaningful load of rose absolute. The scent itself is round rather than sharp, sweet without being sugary, and it reads as a middle note because it takes a moment to bloom and then sits close. The [rose entity page](/ingredients/rose/) covers the material in more detail.
 
-**Jasmine** is the family's heavyweight. *Jasminum sambac* absolute carries a sweetness that becomes almost thick at high dose, with a faintly animalic undertone that perfumers describe as indolic. That undertone is why jasmine divides people: at a low dose it reads luxurious, at a high dose it reads overripe. Its cultural route into everyday use runs through tea rather than smoke — fresh buds layered with leaves — and that history explains why jasmine is often encountered as a scent idea before it is encountered as an incense material. See [jasmine](/ingredients/jasmine/).
+**Jasmine** is the family's heavyweight. *Jasminum sambac* absolute carries a sweetness that becomes almost thick at high dose, with a faintly animalic undertone that perfumers describe as indolic. That undertone is why jasmine divides people: at a low dose it reads luxurious, at a high dose it reads overripe. Its cultural route into everyday use runs through tea rather than smoke, fresh buds layered with leaves, and that history explains why jasmine is often encountered as a scent idea before it is encountered as an incense material. See [jasmine](/ingredients/jasmine/).
 
 **Osmanthus** is the lightest of the four and the easiest to like. The tiny golden flowers of *Osmanthus fragrans* carry an apricot-honey note that reads fruit-adjacent without being fruity, and it lifts a blend in the first minute rather than unfolding slowly. In tea and pastry it is a seasonal marker; in incense it works as a bright opening over a wood base. The [osmanthus entity page](/ingredients/osmanthus/) has the material detail.
 
@@ -84,7 +84,7 @@ The fourth row matters because jasmine and osmanthus are famous as tea scenters,
 
 ## Why floral works as an accent and fails as a base
 
-A base note has to survive the whole burn and hold the composition together. Floral volatiles are built to evaporate — that is their biological function in the flower — so they leave early and leave nothing behind.
+A base note has to survive the whole burn and hold the composition together. Floral volatiles are built to evaporate, that is their biological function in the flower, so they leave early and leave nothing behind.
 
 you load a stick with floral material → the light fraction leaves in the first minutes → the middle of the burn is carried by the wood or resin underneath → the end of the burn is the base alone → the floral exists only as an opening gesture
 
@@ -104,7 +104,7 @@ What the chemistry does explain is behaviour. Benzyl acetate and ionones are rel
 
 Chinese incense tradition was built on materials that could be stored, traded, and burned as a base: agarwood, sandalwood, frankincense, and the resinous gums. Flowers entered through other doors — as tea scenters, as seasonal foods, as symbols in poetry, and later as accents in composed blends. Treating floral as a foundation is a modern habit, and it is a legitimate one, but it is not an ancient one.
 
-On the modern scent wheel the family reads as "uplifting," a word that describes direction of travel rather than any effect on a person. Florals sit near the top of the wheel because they are light and volatile; woods sit at the base because they are heavy and slow. That arrangement is a description of physics — molecular weight and evaporation rate — dressed in the language of mood.
+On the modern scent wheel the family reads as "uplifting," a word that describes direction of travel rather than any effect on a person. Florals sit near the top of the wheel because they are light and volatile; woods sit at the base because they are heavy and slow. That arrangement is a description of physics, molecular weight and evaporation rate, dressed in the language of mood.
 
 The practical consequence: floral is the natural complement to the [woody family](/blog/woody-aroma-family/), a bright accent that keeps a heavy base from reading flat. It also pairs well with the [resinous family](/blog/resinous-aroma-family/), where a small floral load softens the sweetness of a gum. The full map lives on the [aroma families hub](/blog/incense-aroma-families/), and the broader logic of blending is in the [scent guide](/blog/scent-guide/).
 
@@ -148,7 +148,7 @@ Floral means the smell of blossoms specifically — petals rather than resin, wo
 
 ### Q: Why does cheap "rose" incense not smell like roses?
 
-Because a genuine rose absolute is expensive and a stick at a low price cannot carry much of it. Most inexpensive rose notes are composed from isolates that reproduce the recognizable parts of the smell — the sweet, waxy, slightly green surface — without the depth of the real absolute. That is a normal commercial practice. What is not normal is charging absolute prices for an accord, or describing a composed note as the natural material.
+Because a genuine rose absolute is expensive and a stick at a low price cannot carry much of it. Most inexpensive rose notes are composed from isolates that reproduce the recognizable parts of the smell (the sweet, waxy, slightly green surface) without the depth of the real absolute. That is a normal commercial practice. What is not normal is charging absolute prices for an accord, or describing a composed note as the natural material.
 
 ### Q: Is floral incense traditional in China?
 

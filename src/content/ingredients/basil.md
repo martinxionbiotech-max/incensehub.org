@@ -15,7 +15,7 @@ related: ["perilla", "mint"]
 
 <img src="/images/basil-raw-material-800x533.webp" alt="Fresh basil leaves and stems arranged on a pale surface, editorial still life" width="800" height="533" loading="lazy">
 
-> **Direct answer:** Basil (罗勒, luólè) is *Ocimum basilicum*, the sweet basil of kitchens and garden pots, and its Chinese name carries a philological story rather than an incense pedigree. The plant was renamed 兰香 (lánxiāng, "orchid fragrance") to avoid a ruler's taboo name, and that renaming — not a burning tradition — is its real link to the Chinese aromatic record.
+> **Direct answer:** Basil (罗勒, luólè) is *Ocimum basilicum*, the sweet basil of kitchens and garden pots, and its Chinese name carries a philological story rather than an incense pedigree. The plant was renamed 兰香 (lánxiāng, "orchid fragrance") to avoid a ruler's taboo name, and that renaming, not a burning tradition, is its real link to the Chinese aromatic record.
 
 ## Key facts
 
@@ -52,7 +52,7 @@ The *Bencao Gangmu* (本草纲目), in the vegetable section (菜之一), lists 
 
 > "禹锡曰：北人避石勒讳，呼罗勒为兰香。"
 
-The line says that northerners, avoiding the taboo on Shi Le's name, called 罗勒 by the name 兰香. Li Shizhen adds, drawing on the *Ye zhong ji* (鄴中記), that Shi Hu — Shi Le's successor — tabooed the character 勒 and changed 罗勒 to 香菜.
+The line says that northerners, avoiding the taboo on Shi Le's name, called 罗勒 by the name 兰香. Li Shizhen adds, drawing on the *Ye zhong ji* (鄴中記), that Shi Hu, Shi Le's successor, tabooed the character 勒 and changed 罗勒 to 香菜.
 
 The mechanics of 避讳 (bìhuì), the naming taboo, explain the whole sequence. A ruler's personal name could not be spoken or written casually, and objects whose names contained one of its characters were renamed by convention. The herb's name contained 勒. The court found a substitute. The substitute stuck long enough to be recorded in a materia medica centuries later.
 
@@ -184,7 +184,7 @@ Grade language in the trade tends to reduce to "premium" or "food grade," neithe
 
 ## Checks in the hand
 
-> **Direct answer:** Five checks cover most of what a buyer can learn without a laboratory: smell, colour, texture, stem content, and — for oil — clarity and chemotype.
+> **Direct answer:** Five checks cover most of what a buyer can learn without a laboratory: smell, colour, texture, stem content, and, for oil, clarity and chemotype.
 
 1. **Smell before you look.** Open the bag and wait a beat. Fresh, sweet, green aroma is the baseline. A hay smell means the top note is gone; a musty smell means storage failed.
 2. **Look at the colour with suspicion in both directions.** Dried basil should be olive-green to green, not neon. Vivid uniform green in an old crop is a question, and dull brown is an answer.
@@ -209,7 +209,7 @@ One check that cannot be done in the hand is species identity in oil. A bottle l
 
 The honest summary is that sweet basil is not easily replaced, because its specific combination of floral linalool and green leaf is the point. Substitution is a way of choosing which part of the profile to sacrifice, and the choice should be made deliberately rather than by availability.
 
-There is a commercial version of the same problem. Basil oil is expensive relative to dried leaf, and blends labelled "basil" may contain other Ocimum species or synthetic linalool. That is not necessarily dishonest — synthetic linalool is a legitimate material — but it is a different product, and a buyer who needs the whole herb's character will not get it from an isolate.
+There is a commercial version of the same problem. Basil oil is expensive relative to dried leaf, and blends labelled "basil" may contain other Ocimum species or synthetic linalool. That is not necessarily dishonest, synthetic linalool is a legitimate material, but it is a different product, and a buyer who needs the whole herb's character will not get it from an isolate.
 
 ## The classical record, read carefully
 
@@ -257,7 +257,7 @@ The retention habit matters more than the template. A buyer who keeps half of an
 
 > **Direct answer:** Fresh basil wants cool, humid, above-freezing conditions and a few days at most. Dried basil wants a sealed, dark, dry container and a season at most. Oil wants dark glass, a cool place, and as little headspace as possible.
 
-Fresh leaf is a living product and continues to respire after cutting. Chilling it too hard blackens the tissue; leaving it warm wilts it. The compromise most kitchens use — a damp cloth or a loosely closed bag in the warmest part of the refrigerator — is a compromise for good reason.
+Fresh leaf is a living product and continues to respire after cutting. Chilling it too hard blackens the tissue; leaving it warm wilts it. The compromise most kitchens use, a damp cloth or a loosely closed bag in the warmest part of the refrigerator, is a compromise for good reason.
 
 Dried leaf is hygroscopic and aromatic, which means it both absorbs water and gives up volatiles. A sealed jar in a dark cupboard is the standard answer. A jar on a sunny windowsill is the standard mistake: light accelerates the breakdown of chlorophyll and the oxidation of the oil, and the contents fade from green to brown while the smell flattens.
 

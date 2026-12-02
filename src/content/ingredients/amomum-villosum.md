@@ -65,7 +65,7 @@ The confusion is not a beginner's problem that disappears with experience. It su
 | 草果 (tsaoko) | *Amomum tsao-ko* / *Lanxangia tsao-ko* | Dried fruit | Dark, smoky, resinous | Yes, heavy | Yes | Smoke dominates; the formula reads as kitchen spice, not incense |
 | 高良姜 (galangal) | *Alpinia* species of the ginger family | Rhizome | Sharp, peppery, citrus-tinged heat | Slight | No | Heat arrives without the camphor; texture and burn change |
 
-Read the table down the "bitter" column and the pattern appears. Bitterness is the axis that separates 砂仁 from 白豆蔻, and smoke is the axis that separates 草果 from both. Galangal is a different organ altogether — a rhizome, not a fruit — and its pungency behaves differently on heat because the aromatic tissue is denser and wetter.
+Read the table down the "bitter" column and the pattern appears. Bitterness is the axis that separates 砂仁 from 白豆蔻, and smoke is the axis that separates 草果 from both. Galangal is a different organ altogether (a rhizome, not a fruit) and its pungency behaves differently on heat because the aromatic tissue is denser and wetter.
 
 A useful counter test: put a single fruit of each on a warm surface and smell them in sequence, from lightest to heaviest. 白豆蔻 opens sweet and airy, 砂仁 follows with a camphor note and a bitter edge, 草果 lands last with smoke. Doing this once fixes the distinction in a way that reading about it does not.
 
@@ -95,7 +95,7 @@ The Southeast Asian distribution matters for a practical reason: material enters
 
 **Direct answer:** 砂仁 works as an accent — it adds a cool-sharp top note and a bitter floor to a blend that is otherwise built from woods, resins, and sweeter spices. It is not a base and not a fixative.
 
-Chinese blended incense is often discussed through the 君臣佐使 (jūn chén zuǒ shǐ) frame — chief, minister, assistant, and guide — a way of describing how ingredients relate rather than a fixed recipe rule. In that frame, 砂仁 rarely takes the chief role. It behaves like an assistant with a specific job: modify the surface of the blend and keep the base from reading as heavy or sweet.
+Chinese blended incense is often discussed through the 君臣佐使 (jūn chén zuǒ shǐ) frame (chief, minister, assistant, and guide) a way of describing how ingredients relate rather than a fixed recipe rule. In that frame, 砂仁 rarely takes the chief role. It behaves like an assistant with a specific job: modify the surface of the blend and keep the base from reading as heavy or sweet.
 
 What does "modify the surface" mean in practice? A blend of sandalwood and a sweet resin can smell complete but dull, because both materials occupy a similar warm register. A small addition of 砂仁 introduces contrast at the top of the smell — a cool, slightly sharp note that makes the warmth underneath more legible. The same logic applies at the end of the burn, where the bitter tail gives the smoke a defined finish instead of letting it fade into ash.
 
@@ -167,7 +167,7 @@ There is a middle path worth mentioning: grind a batch coarse, store it in a sea
 
 ## A bench test for a new lot
 
-**Direct answer:** Test a new lot three ways — intact fruit, freshly cut fruit, and a pinch warmed on an indirect heater — because each reveals a different fault.
+**Direct answer:** Test a new lot three ways (intact fruit, freshly cut fruit, and a pinch warmed on an indirect heater) because each reveals a different fault.
 
 Start with the intact fruit. Weigh a handful in the hand and judge density rather than size: a well-filled fruit feels heavier than its dimensions suggest. Press one between thumb and forefinger; a husk that gives way easily usually hides a thin seed mass. Look for splits, damp patches, and any sign of insect entry, which shows as a small, clean hole rather than a tear.
 
@@ -268,7 +268,7 @@ Any incense, whatever it contains, releases smoke and fine particles when it bur
 
 ## Summary
 
-砂仁 is a small dried fruit with a large job in Chinese blended incense: it supplies a cool camphor top, a warm spice middle, and a bitter floor that gives a formula definition. Its identity is settled botanically — *Amomum villosum*, also listed as *Wurfbainia villosa* — but its trade identity is not, because three related materials are routinely confused with it. Buy on species and fruit fill, store whole, grind small, and dose it as an accent. The bitterness that makes it useful in a blend is the same bitterness that makes it disappointing alone, and that tension is the whole character of the material.
+砂仁 is a small dried fruit with a large job in Chinese blended incense: it supplies a cool camphor top, a warm spice middle, and a bitter floor that gives a formula definition. Its identity is settled botanically (*Amomum villosum*, also listed as *Wurfbainia villosa*) but its trade identity is not, because three related materials are routinely confused with it. Buy on species and fruit fill, store whole, grind small, and dose it as an accent. The bitterness that makes it useful in a blend is the same bitterness that makes it disappointing alone, and that tension is the whole character of the material.
 
 ## Sources
 

@@ -114,7 +114,7 @@ The corollary is worth stating plainly: a scent that "works" for someone else ma
 
 **Direct answer:** Two people can smell the same stick and describe different things, because receptor genes vary between individuals and because attention and context shape what reaches awareness.
 
-Specific anosmia — a blind spot for one particular molecule while the rest of the sense works normally — is documented for several odorants. Genetic variation in receptor genes produces these blind spots, and the same variation means a note that reads "warm and woody" to one person can read "faint and dusty" to another. Training matters too: perfumers learn to name and separate notes that untrained noses merge into a single impression.
+Specific anosmia, a blind spot for one particular molecule while the rest of the sense works normally, is documented for several odorants. Genetic variation in receptor genes produces these blind spots, and the same variation means a note that reads "warm and woody" to one person can read "faint and dusty" to another. Training matters too: perfumers learn to name and separate notes that untrained noses merge into a single impression.
 
 For a buyer, this has a practical consequence. A review that says a stick is "overpowering" and another that says it is "barely there" may both be accurate reports from different noses. The only reliable test is your own, on your own burner, in your own room.
 
@@ -160,7 +160,7 @@ If you want the wider frame for how scent and state get discussed in this field,
 ## Verification Notes
 
 - Molecule-to-odour mapping is standard aroma chemistry; the character descriptions are qualitative and deliberately broad.
-- The olfactory pathway description — bulb to piriform cortex, amygdala, and hippocampus without a thalamic relay — reflects textbook neuroanatomy.
+- The olfactory pathway description (bulb to piriform cortex, amygdala, and hippocampus without a thalamic relay) reflects textbook neuroanatomy.
 - Statements about mood research are characterised as preliminary and are not upgraded to effect claims anywhere in this article, including in the FAQ.
 - No therapeutic, cognitive, or medical benefit is asserted for any molecule, blend, or product.
 - The smoke discussion is about combustion products and ventilation, not about symptoms or disease.
@@ -185,7 +185,7 @@ Because the word describes a cultural category, not a chemical one. Sandalwood's
 Yes, and often do. Receptor genes vary between individuals, producing specific blind spots for particular molecules, and attention and training change what a person notices. One nose may pick out a smoky note that another never registers. This is why scent reviews disagree so violently and why a sample is worth more than any description. Your own nose, in your own room, is the only instrument that measures your experience.
 
 ### Q: Is burning incense bad for indoor air?
-Combustion always adds particles, and incense is combustion. The relevant variables are how much material burns, how large the space is, and how much fresh air moves through it. Studies of incense burning indoors report fine particulate matter, and indoor-air guidance treats combustion particles as something to limit. Practical measures — a window, a shorter session, a burner kept away from where people sit — change the exposure more than any choice of material does. A natural composition does not make the smoke benign.
+Combustion always adds particles, and incense is combustion. The relevant variables are how much material burns, how large the space is, and how much fresh air moves through it. Studies of incense burning indoors report fine particulate matter, and indoor-air guidance treats combustion particles as something to limit. Practical measures (a window, a shorter session, a burner kept away from where people sit) change the exposure more than any choice of material does. A natural composition does not make the smoke benign.
 
 ---
 

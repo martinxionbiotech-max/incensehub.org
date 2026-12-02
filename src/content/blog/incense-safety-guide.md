@@ -16,7 +16,7 @@ author: "IncenseHub Editorial Team"
 
 **Direct answer:** A burn becomes safe only when three conditions hold at the same moment — the support is fireproof and matched to the shape you are burning, the room can exchange air, and a person remains in the room until the ember has gone cold. Lose any one of the three and you are left managing either a fire hazard or a smoke hazard, which are the only two dangers the practice actually has.
 
-**Key facts:** Every lit format — stick, cone, coil, or resin — gives off fine particles (PM2.5) and volatile gases, and none of that changes whether the plant grew wild or was assembled in a laboratory. "Natural" is a statement about what went into the product; it has never been a statement about how clean the burn is.
+**Key facts:** Every lit format (stick, cone, coil, or resin) gives off fine particles (PM2.5) and volatile gases, and none of that changes whether the plant grew wild or was assembled in a laboratory. "Natural" is a statement about what went into the product; it has never been a statement about how clean the burn is.
 
 ---
 
@@ -51,7 +51,7 @@ Run the same logic in reverse and you land on the misconception that shows up mo
 
 ## A Pre-Light Check That Takes Less Time Than the Burn
 
-**Direct answer:** Before striking the match, confirm three things — the holder fits the shape, the surface is bare and fireproof, and someone will stay in the room — and if any one fails, reposition or skip the burn.
+**Direct answer:** Before striking the match, confirm three things (the holder fits the shape, the surface is bare and fireproof, and someone will stay in the room) and if any one fails, reposition or skip the burn.
 
 The full rule set collapses into five lines you can run in the time it takes to pick up a match:
 
@@ -85,7 +85,7 @@ Three situations deserve extra care, each handled in more depth elsewhere: long 
 
 ## Natural vs. Synthetic: Where They Actually Part Ways
 
-**Direct answer:** Natural and synthetic incense are identical on the one axis that matters for safety — the smoke — and differ only on what sits inside the stick.
+**Direct answer:** Natural and synthetic incense are identical on the one axis that matters for safety, the smoke, and differ only on what sits inside the stick.
 
 | Question | Natural stick | Synthetic stick |
 |---|---|---|
@@ -100,7 +100,7 @@ The lesson sits in the middle two rows being identical. The difference between a
 
 ## Reading a holder before you trust it
 
-**Direct answer:** Three visible checks — the mass and material of the holder, the fit of the stick socket or dish, and the size of the ash catcher — expose most fire risks before a single match is struck.
+**Direct answer:** Three visible checks (the mass and material of the holder, the fit of the stick socket or dish, and the size of the ash catcher) expose most fire risks before a single match is struck.
 
 A holder telegraphs its reliability the way a coil telegraphs its drying history. The checks are quick and mechanical:
 
@@ -131,7 +131,7 @@ The rule that ties the rows together: a holder that is too light, too small, or 
 Yes, with three conditions running at the same moment. The support has to be the correct one for the shape, sitting on a surface that cannot catch fire, with nothing flammable around it. The room has to exchange air during the burn and for a short while after it goes out. And a person stays put the entire time — never leave it going in an empty room. Two things can go wrong, fire and smoke, and each has its own fix: a solid holder plus no unattended burning handles the fire, while moving air plus burning in moderation handles the particles. In everyday use this is about on par with a lit candle.
 
 ### Q: Is a "natural" stick any safer to breathe?
-Not in a way that touches the smoke. The label names what the stick contains — plant powders, resins, a binder — not what those ingredients do when they burn. A natural stick still turns into smoke and fine particles the moment it ignites, just like a synthetic one, so the air-handling advice is identical for both. Whether the aroma started as a flower or as a lab molecule is an ingredient question, and it lives in a different conversation from the smoke that any lit stick gives off.
+Not in a way that touches the smoke. The label names what the stick contains (plant powders, resins, a binder) not what those ingredients do when they burn. A natural stick still turns into smoke and fine particles the moment it ignites, just like a synthetic one, so the air-handling advice is identical for both. Whether the aroma started as a flower or as a lab molecule is an ingredient question, and it lives in a different conversation from the smoke that any lit stick gives off.
 
 ### Q: What actually comes off a burning stick?
 The burn throws off fine particles — the size class called PM2.5 — along with volatile organic compounds, which are the same broad families a candle or a hot stovetop gives off. A rare burn in a room with moving air is a small exposure and nothing to lose sleep over; the worry grows with how much you burn, how often, and whether the room is sealed. Continuous burning in an enclosed space is what pushes the cumulative total up. The useful frame is management rather than alarm: open air, moderate amounts, and lower-smoke formats. This page describes the exposure and stops there — it makes no medical claim about it.

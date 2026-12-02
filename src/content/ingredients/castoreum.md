@@ -42,7 +42,7 @@ Two rows in that table decide the shape of the whole article. The material is an
 
 **Direct answer:** Castoreum is a waxy, strongly scented secretion that accumulates in a pair of castor sacs flanking the cloaca at the base of a beaver's tail, and both males and females produce it.
 
-The anatomy matters more than it might seem. The castor sacs are discrete, paired structures with their own ducts, sitting between the pelvis and the tail base. They are not the anal glands, and the secretion is not urine, though a great many popular descriptions blur the three together. A beaver marks territory by dragging and pressing this material onto scent mounds — piles of mud and vegetation at the water's edge — and the secretion carries individual and colony information in the way that scent marks do across mammals.
+The anatomy matters more than it might seem. The castor sacs are discrete, paired structures with their own ducts, sitting between the pelvis and the tail base. They are not the anal glands, and the secretion is not urine, though a great many popular descriptions blur the three together. A beaver marks territory by dragging and pressing this material onto scent mounds, piles of mud and vegetation at the water's edge, and the secretion carries individual and colony information in the way that scent marks do across mammals.
 
 The fresh secretion is soft and pale to reddish-brown, and it darkens and hardens as it dries. That physical history is why the historical trade unit was the dried sac rather than a bottled liquid: the material travels better as a solid, and the perfumer could re-soften or extract it at the point of use. Anyone who has handled old perfumery raw materials will recognise the pattern — the same logic applied to civet paste and to ambergris, both of which also moved as solids before they moved as tinctures.
 
@@ -54,7 +54,7 @@ The chain from animal behaviour to perfumer's bottle runs like this: a beaver ma
 
 **Direct answer:** 海狸香 reads literally as "beaver fragrance", but it is a modern descriptive material name rather than a classical Chinese term, and modern zoological Chinese more often calls the animal 河狸 (hélí).
 
-The word 海狸 is compounded from 海 (sea) and 狸 (a small wild mammal, used loosely for civets, raccoon dogs and similar animals). That is a description written by people encountering beaver material through trade, not a name inherited from a canon. Modern Chinese zoology prefers 河狸 — "river beaver" — for *Castor fibre*, while 海狸香 survives as the conventional name of the perfumery material. The split is a small thing with a large diagnostic value: a material whose animal has one name and whose product has another is usually a material that arrived as an object of commerce.
+The word 海狸 is compounded from 海 (sea) and 狸 (a small wild mammal, used loosely for civets, raccoon dogs and similar animals). That is a description written by people encountering beaver material through trade, not a name inherited from a canon. Modern Chinese zoology prefers 河狸, "river beaver", for *Castor fibre*, while 海狸香 survives as the conventional name of the perfumery material. The split is a small thing with a large diagnostic value: a material whose animal has one name and whose product has another is usually a material that arrived as an object of commerce.
 
 | Term | Literal reading | Status | What it signals |
 |---|---|---|---|
@@ -125,7 +125,7 @@ There is a further distinction that matters to anyone reading old formulas. Ambe
 
 Claims of classical standing are cheap and easy to test. Three checks settle most of them.
 
-The first is textual attestation. The Ming-dynasty incense compendium 香乘 (Xiangcheng), compiled by 周嘉胄, gathers the materials and recipes of the Chinese incense tradition, and the materia-medica literature — the 本草 line of texts — records the aromatics that entered Chinese medicine. Musk and civet appear in that record with measured units, preparation notes and recipe roles. Castoreum does not appear with any of them.
+The first is textual attestation. The Ming-dynasty incense compendium 香乘 (Xiangcheng), compiled by 周嘉胄, gathers the materials and recipes of the Chinese incense tradition, and the materia-medica literature, the 本草 line of texts, records the aromatics that entered Chinese medicine. Musk and civet appear in that record with measured units, preparation notes and recipe roles. Castoreum does not appear with any of them.
 
 The second is trade-route plausibility. A material enters a tradition through a route that leaves traces: a source region, a port, a commodity name, a tax record, a substitute that appears when supply fails. The beaver's range runs across northern Eurasia and North America, far from the maritime and overland aromatic trade that fed Chinese incense practice. There is no Chinese commodity history of beaver castor to match the well-documented flow of resins from the south and west.
 
@@ -254,7 +254,7 @@ Castoreum is a beaver secretion that spent roughly two centuries as a European p
 - **Provenance:** Western perfumery, not Chinese incense; the name 海狸香 is descriptive and modern.
 - **Physics:** a tincture material that works by slow evaporation on skin, not a combustible incense ingredient.
 - **Law:** national and regional protection rather than a CITES appendix, with the same commercial result.
-- **Practice:** substitute for the function — leathery warmth, tenacity, a heavy base — not for the molecule.
+- **Practice:** substitute for the function (leathery warmth, tenacity, a heavy base) not for the molecule.
 
 ## FAQ
 
@@ -270,7 +270,7 @@ Castoreum is a beaver secretion that spent roughly two centuries as a European p
 
 ## Sources
 
-The identity of the source animal and its taxonomy are documented in the Global Biodiversity Information Facility record for the Eurasian beaver, which is the reference used here for *Castor fibre*. The historical perfumery role and the modern substitution are drawn from the trade literature summarised on this page rather than from a single citable study, and the legal position is described at the level of instrument type — national and regional wildlife protection — because the specific statutes differ by jurisdiction.
+The identity of the source animal and its taxonomy are documented in the Global Biodiversity Information Facility record for the Eurasian beaver, which is the reference used here for *Castor fibre*. The historical perfumery role and the modern substitution are drawn from the trade literature summarised on this page rather than from a single citable study, and the legal position is described at the level of instrument type, national and regional wildlife protection, because the specific statutes differ by jurisdiction.
 
 - [Castor fibre (Eurasian beaver) on GBIF](https://www.gbif.org/species/4409131) — taxonomy, distribution and the accepted name for the Eurasian beaver; the page's identity claims rest on this record.
 

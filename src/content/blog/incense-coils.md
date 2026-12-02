@@ -83,7 +83,7 @@ The shared spiral is where the confusion comes from. A mosquito coil uses the id
 
 ## How to Burn One Without Regret
 
-**Direct answer:** The coil needs one of two supports — a stand threaded through its centre, or a heatproof plate with an ash bed — and it must be lit at the outer end so the ember crawls inward.
+**Direct answer:** The coil needs one of two supports (a stand threaded through its centre, or a heatproof plate with an ash bed) and it must be lit at the outer end so the ember crawls inward.
 
 The centre hole is the clue to the stand method: a wire or peg passes through it and lets the spiral hang clear of anything it could scorch. The plate method instead lays the coil flat over ash or sand, which both insulates the surface below and gives the falling ash somewhere to land. Start the fire at the outer tip, because that is the only end that feeds the ember a full inward path; lighting the middle just burns two short stubs.
 
@@ -101,7 +101,7 @@ The judgment here is conditional, and the condition is ventilation plus supervis
 
 ## Reading a coil before you light it
 
-**Direct answer:** Three visible checks — the spacing of the rings, the evenness of the dough colour, and the state of the centre hole — expose most manufacturing faults before a single match is struck.
+**Direct answer:** Three visible checks (the spacing of the rings, the evenness of the dough colour, and the state of the centre hole) expose most manufacturing faults before a single match is struck.
 
 A coil telegraphs its drying history on its surface, which makes shelf inspection a genuinely useful shortcut. It all follows from the wet-dough reasoning above.
 
@@ -129,7 +129,7 @@ The rule that ties these rows together: **a coil that dried unevenly will look u
 
 ## Evidence status
 
-The reasoning on this page — path length multiplied by consumption rate, spent ash acting as a mild heat blanket, differential drying pulling a crack open — is a physical account of how a wound dough spiral behaves. It is not a set of figures measured on a test bench. Burn-time ranges here are the ones manufacturers print, and they vary by product, so no independent test is being quoted. The safety points are precautions rather than findings: smoke from any burning incense adds particulate matter to indoor air, which is why ventilation and supervision are treated as conditions of use rather than optional habits. Nothing on this page is a health claim.
+The reasoning on this page (path length multiplied by consumption rate, spent ash acting as a mild heat blanket, differential drying pulling a crack open) is a physical account of how a wound dough spiral behaves. It is not a set of figures measured on a test bench. Burn-time ranges here are the ones manufacturers print, and they vary by product, so no independent test is being quoted. The safety points are precautions rather than findings: smoke from any burning incense adds particulate matter to indoor air, which is why ventilation and supervision are treated as conditions of use rather than optional habits. Nothing on this page is a health claim.
 
 ---
 
@@ -152,7 +152,7 @@ Plan on hours, with the spread set by the spiral's span and the ribbon's gauge a
 Almost always a manufacturing issue, not transit damage. Because the coil is wound while the dough is still damp and then dried flat, the outer rings lose moisture before the centre, and the differential shrinkage pulls the spiral apart at its inner radius. A formula that was too dry to wind, or a drying step that ran unevenly, is the usual culprit. See the section above on the wet-dough problem.
 
 ### Q: How is a coil different from a mosquito coil?
-The shape is the only thing they share, and it hides a real danger. An incense coil is aromatic material — woods, resins, botanicals — made to release fragrance; a mosquito coil is loaded with an insecticide and exists to repel pests. Lighting a mosquito coil indoors as fragrance is harmful, and expecting a fragrance coil to drive off insects does not work in the other direction either. Check the label before you light anything spiral-shaped.
+The shape is the only thing they share, and it hides a real danger. An incense coil is aromatic material (woods, resins, botanicals) made to release fragrance; a mosquito coil is loaded with an insecticide and exists to repel pests. Lighting a mosquito coil indoors as fragrance is harmful, and expecting a fragrance coil to drive off insects does not work in the other direction either. Check the label before you light anything spiral-shaped.
 
 ### Q: Coil or stick for a quick pause?
 For a ten-minute pause, a stick or a cone is the better tool; a coil is a commitment to hours. A stick runs roughly 20 to 60 minutes and stops on its own, whereas a coil keeps going whether you are still in the room or not. Save the coil for the times you want a scent held steady across an afternoon without tending it. See [incense sticks](/blog/incense-sticks/).

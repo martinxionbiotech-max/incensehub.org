@@ -28,7 +28,7 @@ author: "IncenseHub Editorial Team"
 
 ## The fork in the road
 
-**Direct answer:** Every agarwood product you can buy has already passed one decision point — whether the wood was cut or ground — and that decision was made for a commercial reason, not an aesthetic one.
+**Direct answer:** Every agarwood product you can buy has already passed one decision point, whether the wood was cut or ground, and that decision was made for a commercial reason, not an aesthetic one.
 
 Picture the bench. A piece of heartwood has come in, dark-veined and heavy, and someone has to decide what it will become. Cut it into slivers and it can be sold by weight to people who own small heaters and charcoal beds; they will warm one piece at a time, over an hour, and pay for the ritual as much as for the material. Mill it and it can be sold to people who make things: blenders, incense workshops, a factory that needs a scent to sit in a paste at two or three percent and carry through a hundred thousand sticks.
 
@@ -62,7 +62,7 @@ Know when to stop. When the note flattens and the smoke smells of scorched wood 
 
 **Direct answer:** Powder exists because a formula is a mixture, and a mixture needs a component that can be spread evenly through it.
 
-Consider what a maker is actually doing. A stick is a paste: aromatic powders, a binder, water, sometimes a fixative or a second aromatic, worked until it holds together and then formed and dried. The aromatic charge is usually small — a few percent of the total mass — and its job is to colour the whole stick rather than to be the stick. That only works if the aromatic component is fine enough to disperse without streaks and consistent enough that the next batch matches.
+Consider what a maker is actually doing. A stick is a paste: aromatic powders, a binder, water, sometimes a fixative or a second aromatic, worked until it holds together and then formed and dried. The aromatic charge is usually small, a few percent of the total mass, and its job is to colour the whole stick rather than to be the stick. That only works if the aromatic component is fine enough to disperse without streaks and consistent enough that the next batch matches.
 
 Two variables dominate the maker's attention. The first is particle size, because it sets how the powder packs, how much air is trapped between particles, and how the coal front advances through the finished stick. A coarse grind packs loosely, draws more air, and burns faster and hotter; a fine grind packs tight and burns slower, sometimes struggling to stay lit without a stronger binder. The second is moisture, because a damp powder weighs heavy, clumps in the mix, and dries unpredictably — a batch that leaves the workshop at one moisture can arrive at another.
 
@@ -91,7 +91,7 @@ Those final two rows carry the commercial weight. A piece fails in public — a 
 ---
 
 ## What grinding costs
-**Direct answer:** Grinding destroys two things at once — the piece's identity and its aromatic top — and what remains can be screened only by specification, comparison and paperwork.
+**Direct answer:** Grinding destroys two things at once, the piece's identity and its aromatic top, and what remains can be screened only by specification, comparison and paperwork.
 
 Start with the piece, because that is where evidence is richest. Genuine resin-bearing heartwood shows dark, irregular veining against paler fibre, and the distribution is never tidy: resin follows the injury that produced it, so it pools, streaks and thins. Weight is a rough proxy for resin load, and the water test formalises it — a piece dense enough with resin displaces more than its own weight and sinks. Warmth is the most informative check, because a real piece changes as it heats while a treated one tends to deliver one flat note, often with a burnt or chemical edge.
 
@@ -112,7 +112,7 @@ This rank is a different substance rather than the top of one ladder. Ordinary a
 
 Each of those signs belongs to a whole specimen. Reduce it to grains and softness means nothing, shaving is impossible, and the cold scent becomes one more note in a bag. What is left is brown meal with a figure attached and no way to test the claim. That is why the trade reads such a listing as a warning, and why the seller offering it carries a burden they cannot discharge: the form has deleted the evidence.
 
-The honest version of the same offer is a powder described by what it actually is — a blend, an ordinary grade, a cultivated material — at a price that matches. [奇楠 grading and identification](/blog/qinan-kyara/) covers the tests in full, and [qinan authentication](/blog/qinan-buying-authentication/) covers how to buy a piece without being taken.
+The honest version of the same offer is a powder described by what it actually is (a blend, an ordinary grade, a cultivated material) at a price that matches. [奇楠 grading and identification](/blog/qinan-kyara/) covers the tests in full, and [qinan authentication](/blog/qinan-buying-authentication/) covers how to buy a piece without being taken.
 
 ---
 
@@ -174,7 +174,7 @@ Chip work rewards patience and a good nose; powder work rewards bookkeeping and 
 
 **Direct answer:** For a protected material, paperwork is not an afterthought — it is part of what makes a purchase legitimate, and it differs between a piece and a lot.
 
-A whole-piece sale is usually a small transaction between two people who can inspect the thing in front of them. Documents still matter — species, origin, and whether the material is wild or cultivated — but the buyer's main instrument is their own eyes and nose.
+A whole-piece sale is usually a small transaction between two people who can inspect the thing in front of them. Documents still matter (species, origin, and whether the material is wild or cultivated) but the buyer's main instrument is their own eyes and nose.
 
 A lot sale is a commercial transaction between businesses, and it generates a file: an invoice that names the species and the grade, a packing list that matches the weight, a statement of origin, and any permit required for a protected species. *Aquilaria* is listed under CITES, which means cross-border movement of the material is regulated and the paperwork has to be consistent with the shipment. A supplier who cannot produce a coherent file is telling you something about how the material was obtained, whatever the material itself smells like.
 
@@ -190,7 +190,7 @@ Take a small chip and hold it above a controlled heat source — an electric hea
 
 Then take a small quantity of powder from the same claimed source, place it on a mica sheet or a piece of foil over the same heat, and repeat. Most people find that the powder arrives almost immediately and then holds one note, while the chip takes longer and moves through several. That is the geometry of surface area, and it is visible in a single afternoon with no equipment beyond a heater and a notebook.
 
-The exercise has a second use. If the two samples do not resemble each other at all — different sweetness, different smoke, one acrid where the other is clean — you have learned that at least one of them is not what it claims. That is not proof of which, but it is a reason to stop and ask.
+The exercise has a second use. If the two samples do not resemble each other at all (different sweetness, different smoke, one acrid where the other is clean) you have learned that at least one of them is not what it claims. That is not proof of which, but it is a reason to stop and ask.
 
 ---
 
@@ -262,7 +262,7 @@ A workable entry: the date, the seller, the form, the weight, the species claime
 
 The discipline pays off twice. On a repeat order, you compare the new lot against a description written before you had any reason to be generous. In a dispute, a note with a date and a lot number is a different kind of argument than a recollection.
 
-Photograph the label as well as the material, because handwriting fades and sellers rename their lots. Three shots cover a piece: the whole thing on a plain grey card with a scale rule in frame, a close view of the resin pattern, and the cut or broken face that shows the interior. Name the files with the date and the lot. Keep the physical reference beside the note — a few grams in a sealed vial, or a sliver of the piece — because agarwood is a material where small differences carry large price differences, and the only way to see a small difference is to have the earlier version in front of you.
+Photograph the label as well as the material, because handwriting fades and sellers rename their lots. Three shots cover a piece: the whole thing on a plain grey card with a scale rule in frame, a close view of the resin pattern, and the cut or broken face that shows the interior. Name the files with the date and the lot. Keep the physical reference beside the note (a few grams in a sealed vial, or a sliver of the piece) because agarwood is a material where small differences carry large price differences, and the only way to see a small difference is to have the earlier version in front of you.
 
 
 ---
@@ -313,7 +313,7 @@ Yes. Both are resin-bearing *Aquilaria* heartwood, and the difference is a decis
 Chips, for a structural reason. Warmth enters a solid object from outside, so its oils come away in sequence and the character shifts across the hour. Grains present almost no interior, so everything arrives together and the sequence collapses into one push.
 
 ### Q: Is agarwood powder usually adulterated?
-Not usually, but it is the form where adulteration hides best, and cheap lots concentrate the risk. A uniform grind conceals added wood and filler far better than a visible grain conceals anything. Protection is a specification — mesh, moisture, milling date, species — plus a sample burn against a reference and a price consistent with the claim.
+Not usually, but it is the form where adulteration hides best, and cheap lots concentrate the risk. A uniform grind conceals added wood and filler far better than a visible grain conceals anything. Protection is a specification (mesh, moisture, milling date, species) plus a sample burn against a reference and a price consistent with the claim.
 
 ### Q: Why is "qinan powder" treated as a red flag?
 Because the grade is identified by properties of a whole piece. 奇楠 is soft enough to shave, pliable enough to press, and fragrant without heat; none of that survives grinding. A powder labelled that way has removed the evidence, so the claim rests on the seller's word at a price that assumes the highest grade in the trade.

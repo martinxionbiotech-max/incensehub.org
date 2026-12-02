@@ -37,7 +37,7 @@ The two-line version: a spice that looks like a dried caterpillar, smells like h
 
 > **Direct answer:** Long pepper was the prestige pepper of the ancient trade before black pepper displaced it. Its decline was commercial and agricultural, not a judgement on its quality.
 
-It is easy to assume that the spice in widest use today was always the favourite. Long pepper breaks that assumption. In the trade routes that connected India with the Mediterranean world, long pepper was the pepper that carried value and status, and black pepper — easier to grow in volume, easier to ship, more uniform in size — gradually took the mass market. The older spice did not disappear; it retreated into regional cuisines, materia medica and specialty trade.
+It is easy to assume that the spice in widest use today was always the favourite. Long pepper breaks that assumption. In the trade routes that connected India with the Mediterranean world, long pepper was the pepper that carried value and status, and black pepper (easier to grow in volume, easier to ship, more uniform in size) gradually took the mass market. The older spice did not disappear; it retreated into regional cuisines, materia medica and specialty trade.
 
 That history is worth knowing for a reason beyond trivia. It explains why 荜茇 has its own name and its own classical identity instead of being filed as "a kind of pepper". It was not a variant. It was the reference material, and black pepper was the newcomer that eventually outgrew it.
 
@@ -104,7 +104,7 @@ There is a second layer beyond heat. Long pepper has an aromatic side that reads
 
 The sensory difference is easiest to hold in a comparison. Black pepper is a clean vertical line — sharp at the front, gone quickly. Long pepper is a curve: a sweet-hot opening, a broad middle where the resinous note appears, and a long tail that stays warm after the mouthful is finished. That shape is why cooks in older traditions treated it as a different ingredient rather than a substitute, and why a formulator who swaps one for the other should expect the blend to change character, not just intensity.
 
-There is also a caution about "hot". Heat is not a measure of quality. A spike that is aggressively pungent but thin in aroma is not a better spice than a milder one with a full, sweet, resinous profile. The two axes — pungency and aromatic depth — move somewhat independently, and a buyer who grades on burn alone will consistently choose the wrong material.
+There is also a caution about "hot". Heat is not a measure of quality. A spike that is aggressively pungent but thin in aroma is not a better spice than a milder one with a full, sweet, resinous profile. The two axes, pungency and aromatic depth, move somewhat independently, and a buyer who grades on burn alone will consistently choose the wrong material.
 
 ## Why long pepper appears in incense at all
 
@@ -167,7 +167,7 @@ The appearance of the spike itself is normal, not a defect. New buyers sometimes
 
 Ground spice is a trust product. Once the spike has been reduced to powder, the buyer can no longer see the fruit form, count the stem fragments, or judge the proportion of broken material. What remains is colour, smell and the supplier's assurance. Those are not nothing, but they are much weaker than the checks available on whole spice.
 
-The forms of dilution are ordinary and not especially exotic. Stem and central-axis material can travel with the spike and end up in the powder. Dust and fine fragments from handling accumulate. Spent spice — material that has already been distilled or extracted — can be dried and ground, and it looks like spice while carrying little aroma. None of this requires a criminal operation; it requires only a buyer who does not check.
+The forms of dilution are ordinary and not especially exotic. Stem and central-axis material can travel with the spike and end up in the powder. Dust and fine fragments from handling accumulate. Spent spice, material that has already been distilled or extracted, can be dried and ground, and it looks like spice while carrying little aroma. None of this requires a criminal operation; it requires only a buyer who does not check.
 
 | Signal | Whole spike | Ground powder |
 |---|---|---|
@@ -207,15 +207,15 @@ There is a judgement boundary worth stating. Long pepper is not a fixative, and 
 
 ## From kitchen to brazier: what cooking knows about this spice
 
-> **Direct answer:** Cooking treats long pepper as an aromatic to be warmed, not a powder to be dumped in cold. That instinct — heat first, then combine — is the same one an incense maker needs, translated into a dry medium.
+> **Direct answer:** Cooking treats long pepper as an aromatic to be warmed, not a powder to be dumped in cold. That instinct (heat first, then combine) is the same one an incense maker needs, translated into a dry medium.
 
 In a kitchen, spice aromatics are usually persuaded rather than commanded. Whole spices go into warm fat or a dry pan before the wet ingredients arrive, and the smell that rises is the point: volatile compounds are being driven out of the tissue and into the surrounding medium, where they can do their work. Long pepper responds to that treatment well, which is one reason it survives in cuisines that still use it.
 
 The mechanism is the same one that operates in a burning incense blend, with one important difference. In cooking, fat and water act as carriers: they dissolve and hold the aromatic compounds, then release them slowly as the dish cooks. In a dry incense mass there is no such carrier. Heat reaches the spice directly, the volatiles leave as fast as the temperature allows, and nothing holds them in the blend. The result is a faster, more front-loaded release and a shorter useful life.
 
-That difference explains a common disappointment. A blend can smell wonderful raw — warm, sweet, resinous — and then read thin and scratchy when burned, because the raw smell was the whole aromatic charge sitting in the powder, and the burn released it in one hurried burst. The fix is not more spice. It is a base that can hold and re-release aromatic material over time, which is a structural problem rather than a dosing problem.
+That difference explains a common disappointment. A blend can smell wonderful raw (warm, sweet, resinous) and then read thin and scratchy when burned, because the raw smell was the whole aromatic charge sitting in the powder, and the burn released it in one hurried burst. The fix is not more spice. It is a base that can hold and re-release aromatic material over time, which is a structural problem rather than a dosing problem.
 
-A practical inference follows for anyone testing formulas. Smell the raw blend, then smell the same blend on a warm plate — not burning, just warm — and then burn a small sample. Three readings, three different materials. The warm-plate reading is the closest analogue to the early burn, and it is a cheap way to catch a spice fraction that is too loud before committing the batch.
+A practical inference follows for anyone testing formulas. Smell the raw blend, then smell the same blend on a warm plate (not burning, just warm) and then burn a small sample. Three readings, three different materials. The warm-plate reading is the closest analogue to the early burn, and it is a cheap way to catch a spice fraction that is too loud before committing the batch.
 
 If a blender does pre-warm a spice fraction, the logic is to drive off moisture and open the tissue without scorching it, then let it cool before blending. Scorching is the failure mode: once the spice has browned past its aromatic point, the smell turns acrid and no proportion of resins will hide it. This is a judgement made by nose and by hand, not by a timer, and it should be tested on a small quantity before it is applied to a batch.
 
@@ -245,7 +245,7 @@ air and light reach the spice → volatile aromatic compounds evaporate and oxid
 
 Whole spikes slow that chain because most of their aromatic tissue is inside the fruit walls. Ground spice accelerates it because the surface area is enormous. A sealed jar in a dark cupboard is adequate for whole spice over a normal working horizon; a clear jar on a warm shelf is not.
 
-Moisture is the other risk, and it is worse than aroma loss because it can make the spice unsafe. Spikes that feel soft or bend rather than snap should not go into a blend. If a lot has been stored in humid conditions, the visible signs — dullness, a musty smell, patches of pale growth — are grounds for rejection, not for salvage.
+Moisture is the other risk, and it is worse than aroma loss because it can make the spice unsafe. Spikes that feel soft or bend rather than snap should not go into a blend. If a lot has been stored in humid conditions, the visible signs (dullness, a musty smell, patches of pale growth) are grounds for rejection, not for salvage.
 
 ## Safety
 

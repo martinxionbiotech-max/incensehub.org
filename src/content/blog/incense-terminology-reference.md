@@ -29,7 +29,7 @@ author: "IncenseHub Editorial Team"
 
 A reference page of this kind usually disappoints someone. A reader looking for a specific term wants the entry; a reader browsing wants a map. This page serves the second reader and points the first to the dataset. The distinction is not a dodge. A 249-term glossary printed as prose would be unreadable and unsearchable, while a structured file is useless to someone who does not yet know what to look for.
 
-The useful way to read what follows is as a set of doors. Each section names a direction, gives a handful of terms that show what the direction contains, and explains why that direction exists. When a term matters to your work, follow the link to the glossary or the dataset and read the record. That two-step movement — orient here, resolve there — is the intended use.
+The useful way to read what follows is as a set of doors. Each section names a direction, gives a handful of terms that show what the direction contains, and explains why that direction exists. When a term matters to your work, follow the link to the glossary or the dataset and read the record. That two-step movement (orient here, resolve there) is the intended use.
 
 What the page does not do is settle disputes about translation. It records the choices the dataset makes and explains the reasoning behind them. Where a term has competing English renderings, the page says so rather than pretending a single answer exists.
 
@@ -132,7 +132,7 @@ The specificity is useful. A buying list built from these terms is unambiguous i
 
 The textual group includes 香乘, the great compendium, 本草 for the materia medica tradition, and the manuals 陈氏香谱 and 洪芻香谱. These are the sources a term can be traced back to, and the reason the Chinese headword is treated as authoritative.
 
-Manufacturing terms describe the workshop — grinding, sieving, particle size, moisture — and a reader who knows them can follow a production description without guessing which step is which.
+Manufacturing terms describe the workshop (grinding, sieving, particle size, moisture) and a reader who knows them can follow a production description without guessing which step is which.
 
 Geography and trade terms name where material came from:
 
@@ -145,7 +145,7 @@ Geography and trade terms name where material came from:
 
 These are historical place-names as much as product labels, and they carry assumptions about quality that a modern buyer should treat as tradition rather than proof.
 
-Culture and ritual terms name the social setting — markets, gatherings, households, warmers — and they show incense as a practice embedded in daily life rather than a hobby isolated from it.
+Culture and ritual terms name the social setting (markets, gatherings, households, warmers) and they show incense as a practice embedded in daily life rather than a hobby isolated from it.
 
 ## The small list of fakes
 
@@ -182,7 +182,7 @@ Action terms are usually verb-like compounds: warming, sealing, blending, apprec
 
 A buyer who can name 沉水 has learned a word, not a test. The word describes a density property; confirming it requires the piece, a method and some experience. That gap between vocabulary and verification is the honest limit of a glossary, and it is worth stating because the possession of terms can feel like the possession of knowledge.
 
-The same limit applies to grade names. A label that uses a precise term is making a claim; the term's precision is evidence that the claim is specific, not that it is true. What the index does is shorten the path to a good question — which grade, which formation, which source — and a good question is where verification starts.
+The same limit applies to grade names. A label that uses a precise term is making a claim; the term's precision is evidence that the claim is specific, not that it is true. What the index does is shorten the path to a good question (which grade, which formation, which source) and a good question is where verification starts.
 
 ## A note on pinyin
 
@@ -206,7 +206,7 @@ For a researcher, the practical consequence is citation. A claim drawn from vers
 
 ## Three ways to use the index
 
-**Direct answer:** The vocabulary serves three practical jobs — buying, reading and building — and each one enters the index at a different point.
+**Direct answer:** The vocabulary serves three practical jobs (buying, reading and building) and each one enters the index at a different point.
 
 **For buying.** A label or a seller's description should resolve to a specific term with a specific sense. 白奇楠 is not "white agarwood" in some loose poetic sense; it is a named grade. If the seller cannot connect the English to a Chinese term, the description is marketing rather than specification.
 
@@ -229,7 +229,7 @@ For a researcher, the practical consequence is citation. A claim drawn from vers
 **Reasoning:**
 
 - A reader who can resolve 沉香 to agarwood and 奇楠 to qínán has cleared the two terms that cause the most expensive mistakes.
-- The direction index is more useful than an alphabetical list for a human, because the vocabulary clusters around activities — choosing, reading, building — rather than around the alphabet.
+- The direction index is more useful than an alphabetical list for a human, because the vocabulary clusters around activities (choosing, reading, building) rather than around the alphabet.
 - The "one word, several senses" rule is not a caveat appended to the glossary; it is the reason the glossary is structured the way it is.
 
 **A boundary worth stating:** having the vocabulary does not mean having the judgment. A buyer who can name 沉水 still cannot tell a genuine sinking piece from a treated one by reciting the term. The glossary shortens the path to a good question; it does not answer the question for you.
@@ -286,5 +286,5 @@ Yes, under CC BY-SA 4.0, with attribution and share-alike terms for derivative w
 - The page indexes 249 Chinese–English incense terms; the dictionary itself lives in a JSON dataset and two glossaries.
 - Every record carries a Chinese headword, pinyin, literal meaning and preferred English translation.
 - The vocabulary divides into about a dozen directions, with materials and agarwood grading the densest.
-- One word can carry several senses — 藿香 is the standard case — so context is stored rather than assumed.
+- One word can carry several senses, 藿香 is the standard case, so context is stored rather than assumed.
 - The glossary shortens the path to a good question; it does not replace the judgment needed to answer it.

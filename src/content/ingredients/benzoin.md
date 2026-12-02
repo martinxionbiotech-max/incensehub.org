@@ -21,7 +21,7 @@ related: ["frankincense", "myrrh"]
 
 > **Direct answer:** Nine facts carry the rest of the page: two species groups, one acid difference, one form problem, and one safety rule.
 
-- **Name.** 安息香 (ānxīxiāng), from 安息 — the old Chinese name for Parthia — plus 香, "fragrance".
+- **Name.** 安息香 (ānxīxiāng), from 安息, the old Chinese name for Parthia, plus 香, "fragrance".
 - **Plant.** *Styrax* species in the family Styracaceae; the resin comes from bark wounds, never from the wood.
 - **Siam type.** *Styrax tonkinensis*, tapped in Laos, northern Thailand and Vietnam; pale, powdery, vanilla-led.
 - **Sumatra type.** *Styrax benzoin* and *S. paralleloneurus*, from Sumatra; darker, spicier, more resinous.
@@ -35,7 +35,7 @@ related: ["frankincense", "myrrh"]
 
 > **Direct answer:** Benzoin is a resinous exudate produced by *Styrax* trees around a bark wound. It is not wood, not bark, and not a gum in the strict sense — the correct category is balsamic resin.
 
-Trees do not bleed resin for our convenience. The flow is a wound response: the bark is cut, the tree seals the injury with a sticky exudate, and that exudate slowly stiffens in the air. Benzoin is the sealed scab, harvested. This matters for the buyer because every quality signal — colour, cleanliness, how much bark is embedded, how the lump breaks — descends from how the wound was made and how long the exudate was left to set.
+Trees do not bleed resin for our convenience. The flow is a wound response: the bark is cut, the tree seals the injury with a sticky exudate, and that exudate slowly stiffens in the air. Benzoin is the sealed scab, harvested. This matters for the buyer because every quality signal (colour, cleanliness, how much bark is embedded, how the lump breaks) descends from how the wound was made and how long the exudate was left to set.
 
 The word *balsamic* is used loosely in the trade, but it carries a real meaning. A balsam is a resinous exudate rich in aromatic acids and their esters. Benzoin earns the label twice over: benzoic acid is present in both commercial types, and the Sumatra material adds cinnamic acid. Those acids are the reason the smell lands on vanilla and warm sweetness instead of the sharp, turpentine edge of a pine resin.
 
@@ -119,7 +119,7 @@ Think of a blend as a set of jobs rather than a list of ingredients. Something h
 | Minimal two-material blend | Acts as the base and the binder's partner | Nothing to support; the blend reads thin and sweet | A second resin with a different register |
 | Citrus-led summer blend | Softens the acidity; extends the tail | Weighs down a blend that wanted to stay bright | Keep the dose small; let the citrus lead |
 
-The pattern in that table is consistent: benzoin is a good citizen and a poor leader. It makes other materials last and makes them feel less exposed. The mistake is to reach for it when a blend feels thin, because thinness is usually a structural problem — too few materials, or materials that all sit in the same register — and adding a sweet resin will mask the gap for a day and then settle into a sticky monotone.
+The pattern in that table is consistent: benzoin is a good citizen and a poor leader. It makes other materials last and makes them feel less exposed. The mistake is to reach for it when a blend feels thin, because thinness is usually a structural problem (too few materials, or materials that all sit in the same register) and adding a sweet resin will mask the gap for a day and then settle into a sticky monotone.
 
 There is a useful test before you dose. Warm a chip on a heater and smell it alone for a full minute. If the smell turns from vanilla to a flat, waxy sweetness after thirty seconds, your material has a short sweet phase and will need support from something drier. If it stays sweet and slightly woody for several minutes, it can carry more of the base load on its own.
 
@@ -129,7 +129,7 @@ There is a useful test before you dose. Warm a chip on a heater and smell it alo
 
 In Christian incense, benzoin is a familiar companion to frankincense and myrrh. The logic is acoustic rather than doctrinal: frankincense gives a bright, resinous lift with a citrus edge, myrrh gives a darker, slightly bitter body, and benzoin fills the space between them with sweetness. A blend of the three is a recurring formula in church incense, and it works because each material occupies a different register.
 
-In the Arabic bakhoor tradition, fragrance is carried on wood chips that have been soaked or treated with an aromatic mixture and then placed on coals. Benzoin can appear in such mixtures as a sweet, fixative component. The application differs from church incense — the chip is the substrate, and the fragrance is a treatment — but the role is recognisable.
+In the Arabic bakhoor tradition, fragrance is carried on wood chips that have been soaked or treated with an aromatic mixture and then placed on coals. Benzoin can appear in such mixtures as a sweet, fixative component. The application differs from church incense (the chip is the substrate, and the fragrance is a treatment) but the role is recognisable.
 
 Japanese and Indian stick incense use benzoin as a sweetener and fixative in compounded sticks, where it contributes to the sweetness of the smoke and helps the aromatic load survive the manufacturing process. The form is different again: here the resin is a powder in a matrix, not a lump on a coal.
 
@@ -143,19 +143,19 @@ In perfumery, benzoin is a classic base note and fixative, and it is one of the 
 
 In flavouring, Siam benzoin has a documented history as a flavour material, which is one reason the Siam grade is sorted and described more carefully than the Sumatran. The two markets want different things: perfumery tolerates a darker, more resinous lot if the smell is right, while flavour work tends to want the cleanest, most consistent material available.
 
-In industry, benzoic acid — whether derived from the resin or produced synthetically — is used as a preservative in products that have nothing to do with incense. That fact gets borrowed in marketing to imply the resin is somehow medicinal. It does not follow. A preservative function in an industrial product is not evidence of a therapeutic effect from burning a resin, and this page makes no such claim.
+In industry, benzoic acid, whether derived from the resin or produced synthetically, is used as a preservative in products that have nothing to do with incense. That fact gets borrowed in marketing to imply the resin is somehow medicinal. It does not follow. A preservative function in an industrial product is not evidence of a therapeutic effect from burning a resin, and this page makes no such claim.
 
 ## 安息香: name, trade, and the Chinese record
 
 > **Direct answer:** 安息香 (ānxīxiāng) is built from 安息, the Chinese name for Parthia, plus 香 ("fragrance"). The name records an import route, not a Chinese plant. In the classical record it appears as an imported aromatic used as a sweet base in blended incense.
 
-The naming pattern is one of several in Chinese aromatics. Some materials are named by transliteration, some by description, and some — like this one — by the place the trade associated them with. 安息 was the Chinese designation for the Arsacid realm centred on the Iranian plateau, the middle ground of the overland routes. Calling the resin "the fragrance of Anxi" told a buyer where it came from and, implicitly, that it was foreign.
+The naming pattern is one of several in Chinese aromatics. Some materials are named by transliteration, some by description, and some, like this one, by the place the trade associated them with. 安息 was the Chinese designation for the Arsacid realm centred on the Iranian plateau, the middle ground of the overland routes. Calling the resin "the fragrance of Anxi" told a buyer where it came from and, implicitly, that it was foreign.
 
 That foreignness is not a small point. Benzoin does not grow in China. Every classical mention of 安息香 is a mention of something carried in, which places it in the same commercial class as frankincense and myrrh rather than in the class of Chinese-grown aromatics such as osmanthus or camphor. The material was known, used and valued; it was not local.
 
 The European word took a different road to the same resin. English *benzoin* comes through French *benjoin*, usually traced to Arabic *lubān jāwī*, "incense of Java" — where Java stood for the Indonesian trading world rather than for a botanical range. That etymology is a small lesson in how aromatics were named: the label followed the port and the middleman, not the tree. The Chinese name points west to Parthia; the Arabic-derived name points southeast to the archipelago. Both are trade geography, and neither is botany.
 
-In blended incense — 合香 (hé xiāng) — benzoin does the job a sweet resin always does: it softens, sweetens and holds the blend together. The classical framework for such formulas is 君臣佐使 (jūn chén zuǒ shǐ), chief, minister, assistant and guide. A resin of this kind is normally read as an assistant or guide rather than a chief: it supports the main aromatic instead of leading it. That reading is editorial, based on how the material behaves in reconstruction, not a quotation from a specific manual.
+In blended incense, 合香 (hé xiāng), benzoin does the job a sweet resin always does: it softens, sweetens and holds the blend together. The classical framework for such formulas is 君臣佐使 (jūn chén zuǒ shǐ), chief, minister, assistant and guide. A resin of this kind is normally read as an assistant or guide rather than a chief: it supports the main aromatic instead of leading it. That reading is editorial, based on how the material behaves in reconstruction, not a quotation from a specific manual.
 
 Anyone who wants the textual side in more depth should start with the incense-manual tradition rather than with a modern aromatherapy book; see [Chinese incense manuals](/blog/xiangpu-incense-manuals/) for how the 香谱 (xiāngpǔ) material is organised.
 
@@ -288,7 +288,7 @@ The same caution applies to "tears versus blocks". Siam is conventionally tears 
 | "Resinoid" | A solvent extract | Solvent, carrier, concentration | Ask for the extraction method |
 | "Natural" | Not a defined standard in this trade | Almost everything | Documentation, not the adjective |
 
-The column that matters is the third one. Grade language in the resin trade is descriptive rather than regulated, so each word carries a narrow claim and a wide silence. A seller who says "pale Siam tears" has told you three things — colour, type, shape — and nothing at all about how the lot smells. That is not dishonesty; it is how the vocabulary works. The buyer's job is to convert adjectives into questions.
+The column that matters is the third one. Grade language in the resin trade is descriptive rather than regulated, so each word carries a narrow claim and a wide silence. A seller who says "pale Siam tears" has told you three things (colour, type, shape) and nothing at all about how the lot smells. That is not dishonesty; it is how the vocabulary works. The buyer's job is to convert adjectives into questions.
 
 ## Reading a certificate of analysis for a resin
 
@@ -382,7 +382,7 @@ Benzoin resin itself is a fragrance and fixative material. It is not a food, not
 
 Botanical identity is not in dispute: the genus and the two commercial species groups appear in standard references. The Chinese record is documentary — 安息香 arrives as an imported aromatic whose name points at Parthia, and its use as a sweet base in 合香 belongs to that record. Grading words such as Siam, Sumatra, tears and pale describe sorting, not certification.
 
-The health layer is where restraint matters. Nothing here establishes a therapeutic effect from burning benzoin, and the industrial use of benzoic acid as a preservative does not transfer into a claim about the resin. Confirming a specific lot — species, adulterants, acid profile — needs laboratory work that a smell test cannot replace.
+The health layer is where restraint matters. Nothing here establishes a therapeutic effect from burning benzoin, and the industrial use of benzoic acid as a preservative does not transfer into a claim about the resin. Confirming a specific lot (species, adulterants, acid profile) needs laboratory work that a smell test cannot replace.
 
 ## Sources
 
@@ -406,7 +406,7 @@ The Siam/Sumatra split, the benzoic and cinnamic acid distinction, and the stora
 
 ## Summary
 
-> **Direct answer:** Benzoin is a *Styrax* bark resin with a sweet, vanilla-balsamic smell, sold as two types — Siam for polish, Sumatra for warmth — and used as a soft base and fixative.
+> **Direct answer:** Benzoin is a *Styrax* bark resin with a sweet, vanilla-balsamic smell, sold as two types (Siam for polish, Sumatra for warmth) and used as a soft base and fixative.
 
 Everything on this page follows from one fact: the material is a wound exudate, and its trade logic is built on that. Species and origin set the aroma; the harvest and the drying set the grade; the form sets how the material behaves in a mill and on a burner. Siam benzoin is the pale, powdery, vanilla-led reference; Sumatra is darker, spicier and carries cinnamic acid alongside benzoic acid. Neither outranks the other, and a formula that flips between them will drift.
 

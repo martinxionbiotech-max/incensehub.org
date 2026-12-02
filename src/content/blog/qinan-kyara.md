@@ -36,17 +36,17 @@ author: "IncenseHub Editorial Team"
 
 **Direct answer:** 奇楠 belongs on top of the agarwood grade ladder rather than beside it in the botany books — it is *Aquilaria* wood pushed to its most resin-charged extreme, not a parallel plant.
 
-The distinction stops sounding academic the moment a price is attached. Because 奇楠 is a rung on a ladder and not a separate botanical, any object sold under that name is asserting something about *degree* — how completely resin has infiltrated the fibre — rather than about identity. A real 奇楠 sliver and a cheap agarwood chip are the same species; what separates them is concentration, a property you cannot see until you probe it.
+The distinction stops sounding academic the moment a price is attached. Because 奇楠 is a rung on a ladder and not a separate botanical, any object sold under that name is asserting something about *degree*, how completely resin has infiltrated the fibre, rather than about identity. A real 奇楠 sliver and a cheap agarwood chip are the same species; what separates them is concentration, a property you cannot see until you probe it.
 
 That is why the [agarwood entity page](/ingredients/agarwood/) keeps the botanical identity in one place and treats 奇楠 as the ladder's summit. Species, formation, provenance — all of that lives on the entity page. The grade is a judgment draped over it, never a species of its own.
 
-A warning worth flagging early: the colour names people drape over 奇楠 — 白 (white), 绿 (green), 紫 (purple), 黄 (yellow), 黑 (black) — are *disputed market vocabulary*, not a botanical sorting system. I flag them as such instead of repeating them as fact, because calling a colour a "grade" is the exact move that misleads most buyers. Colour describes a look; the grade describes resin saturation; the two are not the same claim.
+A warning worth flagging early: the colour names people drape over 奇楠 (白 (white), 绿 (green), 紫 (purple), 黄 (yellow), 黑 (black)) are *disputed market vocabulary*, not a botanical sorting system. I flag them as such instead of repeating them as fact, because calling a colour a "grade" is the exact move that misleads most buyers. Colour describes a look; the grade describes resin saturation; the two are not the same claim.
 
 ---
 
 ## Why the classic tests resist forgery
 
-**Direct answer:** The traditional fingerprint of 奇楠 — it shaves into curls, kneads into a pellet, and smells while unheated — resists fakery because all three behaviours depend on resin lodged *inside* the cell walls, where a surface treatment cannot reach.
+**Direct answer:** The traditional fingerprint of 奇楠 (it shaves into curls, kneads into a pellet, and smells while unheated) resists fakery because all three behaviours depend on resin lodged *inside* the cell walls, where a surface treatment cannot reach.
 
 This mechanism is the single most useful idea for anyone handed a "奇楠" at a friendly price. Trace the chain end to end:
 
@@ -59,7 +59,7 @@ The same reasoning protects the unheated-aroma check:
 - Cold fragrance comes from volatile resin compounds distributed through the whole material → those volatiles escape steadily from every part, not just the outer face → the scent holds and stays layered over time.
 - A fake loaded with surface oil or synthetic perfume reads strong at first → the added volatiles sit only skin-deep → they dissipate fast or collapse into one flat note → the "aromatic even unheated" claim falls apart the moment you sniff for minutes instead of seconds.
 
-Neither test is unbeatable alone — pressure injection can push oil deeper — but both are hard to fake *cheaply*, and cheap fakery is what the 奇楠 trade runs on. That is the practical reward of understanding the mechanism instead of memorizing a checklist.
+Neither test is unbeatable alone, pressure injection can push oil deeper, but both are hard to fake *cheaply*, and cheap fakery is what the 奇楠 trade runs on. That is the practical reward of understanding the mechanism instead of memorizing a checklist.
 
 *This is editorial analysis; the touch and aroma tests are traditional trade descriptions, not laboratory methods.*
 
@@ -77,7 +77,7 @@ Where 奇楠 itself comes from is genuinely unsettled. Sanskrit roots, a possibl
 
 ## Confusion vs: 奇楠 Against Its Nearest Rivals
 
-**Direct answer:** Two mix-ups cost buyers money — 奇楠 versus ordinary agarwood, and 奇楠 versus treated fakes — and they differ in exactly one dimension: where the resin sits.
+**Direct answer:** Two mix-ups cost buyers money (奇楠 versus ordinary agarwood, and 奇楠 versus treated fakes) and they differ in exactly one dimension: where the resin sits.
 
 | Signal | Genuine 奇楠 | Ordinary agarwood | Treated fake |
 |---|---|---|---|
@@ -109,13 +109,13 @@ The practical significance for a collector: most of what is marketed as 奇楠 i
 
 What your hands can verify — curl, knead, unheated aroma held over time — tells you about resin depth. What your eyes cannot verify is species, resin percentage, or natural-versus-synthetic, and those are the very properties the grade depends on. Photographs, video, even a piece in your hand will not establish *Aquilaria* species or saturation level. Vision only flags gross fakery — a suspiciously uniform dyed colour, a compressed texture — but it cannot confirm the grade.
 
-That leaves a structural gap: every visible property can be imitated, while the defining properties sit below the surface. The gap is the argument for documentation — a written species claim, batch-linked test reports, CITES paperwork — and for a seller you can return to. The deep dives live in [qinan authentication](/blog/qinan-buying-authentication/) and the [incense authentication database](/blog/incense-authentication-database/).
+That leaves a structural gap: every visible property can be imitated, while the defining properties sit below the surface. The gap is the argument for documentation (a written species claim, batch-linked test reports, CITES paperwork) and for a seller you can return to. The deep dives live in [qinan authentication](/blog/qinan-buying-authentication/) and the [incense authentication database](/blog/incense-authentication-database/).
 
 ---
 
 ## Evidence status
 
-Every physical check described here is a traditional trade test, not a laboratory assay: curl, knead and cold aroma are recorded observations about how saturated wood behaves, and the page flags them as such. The name history is unsettled — Sanskrit roots and a possible confusion with *tagara* both circulate — so the etymology is offered as a label of convenience. What is documented is botanical identity (*Aquilaria*, Thymelaeaceae) and its CITES listing; what no photograph or hand inspection establishes is species, resin percentage, or natural-versus-synthetic aroma for a specific piece.
+Every physical check described here is a traditional trade test, not a laboratory assay: curl, knead and cold aroma are recorded observations about how saturated wood behaves, and the page flags them as such. The name history is unsettled, Sanskrit roots and a possible confusion with *tagara* both circulate, so the etymology is offered as a label of convenience. What is documented is botanical identity (*Aquilaria*, Thymelaeaceae) and its CITES listing; what no photograph or hand inspection establishes is species, resin percentage, or natural-versus-synthetic aroma for a specific piece.
 
 ---
 
@@ -147,13 +147,13 @@ Begin with agarwood and push the resin to its limit: the wood fibre becomes so f
 It does not. There is no 奇楠 species; the grade is a material condition of *Aquilaria* agarwood, reached when resin impregnation is complete. The plant stays the same; the degree of saturation is what shifts. This is why the [agarwood entity page](/ingredients/agarwood/) keeps the botanical identity in one place and files 奇楠 as the top rung of that one plant's ladder. Think of it as the difference between a fine cut and the animal it comes from — one creature, many degrees of quality.
 
 ### Q: Where did the name "kyara" come from?
-By way of Japan. The characters 奇楠 are read in Japanese as 伽羅, *kyara*, and Japanese kōdō (香道) writing reached English readers before the Chinese incense tradition was widely studied. So the familiar Western word for a Chinese grade is a Japanese reading of it. Where 奇楠 itself originates is genuinely unsettled — Sanskrit roots, a possible confusion with *tagara*, and other proposals all circulate — and the honest answer is that no single etymology is established. The [grading guide](/blog/agarwood-grading-guide/) lays the competing accounts side by side without picking a winner.
+By way of Japan. The characters 奇楠 are read in Japanese as 伽羅, *kyara*, and Japanese kōdō (香道) writing reached English readers before the Chinese incense tradition was widely studied. So the familiar Western word for a Chinese grade is a Japanese reading of it. Where 奇楠 itself originates is genuinely unsettled (Sanskrit roots, a possible confusion with *tagara*, and other proposals all circulate) and the honest answer is that no single etymology is established. The [grading guide](/blog/agarwood-grading-guide/) lays the competing accounts side by side without picking a winner.
 
 ### Q: Can a photograph confirm 奇楠 for me?
-It cannot, and that limitation is worth absorbing before you spend. A picture — or a piece in your hand — will not tell you the *Aquilaria* species, the resin percentage, or whether the aroma is natural, and those three properties are precisely what the grade is. The checks that do mean something are tactile and olfactory: does it curl and knead, and does the cold scent hold up over minutes instead of flattening? Vision only catches gross fakery, like a suspiciously uniform dyed colour. For anything costly, pair the physical checks with a seller who names species and origin and offers documentation. See [qinan authentication](/blog/qinan-buying-authentication/).
+It cannot, and that limitation is worth absorbing before you spend. A picture, or a piece in your hand, will not tell you the *Aquilaria* species, the resin percentage, or whether the aroma is natural, and those three properties are precisely what the grade is. The checks that do mean something are tactile and olfactory: does it curl and knead, and does the cold scent hold up over minutes instead of flattening? Vision only catches gross fakery, like a suspiciously uniform dyed colour. For anything costly, pair the physical checks with a seller who names species and origin and offers documentation. See [qinan authentication](/blog/qinan-buying-authentication/).
 
 ### Q: Why is the grade so difficult to fake convincingly?
-Because the grade is defined by where the resin sits, not by how the piece looks. A forger can coat, dye, or inject the surface of ordinary wood, but the defining behaviours — curling under a blade, kneading into a pellet, holding a layered cold scent — come from resin distributed through the full thickness, which a surface treatment never reaches. A convincing fake would require actually saturating the wood, which is slow and expensive, and at that point the counterfeiter is essentially producing a lower grade of the real thing rather than a cheap copy. The tests work because they probe depth; cheap fakes live only on the surface.
+Because the grade is defined by where the resin sits, not by how the piece looks. A forger can coat, dye, or inject the surface of ordinary wood, but the defining behaviours (curling under a blade, kneading into a pellet, holding a layered cold scent) come from resin distributed through the full thickness, which a surface treatment never reaches. A convincing fake would require actually saturating the wood, which is slow and expensive, and at that point the counterfeiter is essentially producing a lower grade of the real thing rather than a cheap copy. The tests work because they probe depth; cheap fakes live only on the surface.
 
 ---
 

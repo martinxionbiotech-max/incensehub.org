@@ -12,7 +12,7 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-**Direct answer:** Chinese incense is what happens when fragrant plant matter meets heat — resin-soaked heartwood, hardened sap, dried flower or root — either set alight in the ordinary way or warmed slowly over buried coal until scent rises without flame. The character 香 (xiāng) holds the smell and the substance in one syllable, and that doubling sets the tone of everything that follows: here the material is the subject, and the stick is one route to it among several.
+**Direct answer:** Chinese incense is what happens when fragrant plant matter meets heat (resin-soaked heartwood, hardened sap, dried flower or root) either set alight in the ordinary way or warmed slowly over buried coal until scent rises without flame. The character 香 (xiāng) holds the smell and the substance in one syllable, and that doubling sets the tone of everything that follows: here the material is the subject, and the stick is one route to it among several.
 
 <img src="/images/chinese-incense-sticks-bundle-1200x675.webp" width="1200" height="675" loading="lazy" alt="A bundle of incense sticks, hand-rolled and bound with cotton twine, resting on rice paper">
 
@@ -41,7 +41,7 @@ Four words then organise the field, and each points at a different kind of thing
 
 ## The physical layer: four families, four behaviours
 
-**Direct answer:** Almost everything the tradition heats comes from four groups — resinous heartwood, resin tears, dried botanicals, and the binders that hold a piece together — and each group answers heat in its own way, which is why swapping one material changes a formula more than swapping the fragrance does.
+**Direct answer:** Almost everything the tradition heats comes from four groups (resinous heartwood, resin tears, dried botanicals, and the binders that hold a piece together) and each group answers heat in its own way, which is why swapping one material changes a formula more than swapping the fragrance does.
 
 | Class | Typical members | Under heat | Role in a blend |
 |---|---|---|---|
@@ -51,7 +51,7 @@ Four words then organise the field, and each points at a different kind of thing
 | Holding agents | 抹香 makko, 蜂蜜 honey, 甲香 operculum | Barely smells; decides if the piece stays in one piece | Structure and pacing |
 | Fillers and ash | 羊脛灰 ash, 杉木炭 charcoal | Governs temperature and steadiness | Volume and control |
 
-Agarwood is the material most often described badly, so it earns a longer note. No tree species simply smells of agarwood. The wood comes from Aquilaria trees that have been wounded and then colonised by fungi; the tree walls the injury off with a resin-soaked layer, and that layer is the aromatic part. Grade therefore follows resin content rather than size or looks, and a pale, unremarkable block can beat a dark showpiece. The old water test — a chip that sinks is richer than one that floats — is a traditional belief about resin load, useful as a sorting habit and worthless as a certificate.
+Agarwood is the material most often described badly, so it earns a longer note. No tree species simply smells of agarwood. The wood comes from Aquilaria trees that have been wounded and then colonised by fungi; the tree walls the injury off with a resin-soaked layer, and that layer is the aromatic part. Grade therefore follows resin content rather than size or looks, and a pale, unremarkable block can beat a dark showpiece. The old water test, a chip that sinks is richer than one that floats, is a traditional belief about resin load, useful as a sorting habit and worthless as a certificate.
 
 Sandalwood sits at the other end of the scale. It is a genuine heartwood, aromatic in a steady way, far less variable between pieces, and far cheaper. That steadiness is why it turns up as the supporting material in so many formulas: it rounds off a temperamental chief without arguing with it.
 
@@ -78,7 +78,7 @@ None of those rows is a ranking in a hierarchy of taste. A coil burning in a tem
 
 ## Five ways to deliver the same material
 
-**Direct answer:** Loose material is the classical core, and the four formed types — stick, coil, cone, seal — are delivery systems that each trade something away.
+**Direct answer:** Loose material is the classical core, and the four formed types (stick, coil, cone, seal) are delivery systems that each trade something away.
 
 | Form | Built how | What it does well | Where it usually fails |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Seal incense deserves its own paragraph because it turns time into something vis
 
 **Direct answer:** The craft did not develop on a fixed ingredient list. What could be imported in a given century decided which materials a formula could assume, so the history is a history of supply as much as of taste.
 
-The earliest layer is domestic. 香 appears on Shang divination bone beside offerings; by the Han the ritual side is settled, and the 博山炉 censer — a hill-shaped lid, vents at the ridge — belongs to that moment. A vessel built so vapour drifts out of a landscape is made for watching, not only for burning.
+The earliest layer is domestic. 香 appears on Shang divination bone beside offerings; by the Han the ritual side is settled, and the 博山炉 censer (a hill-shaped lid, vents at the ridge) belongs to that moment. A vessel built so vapour drifts out of a landscape is made for watching, not only for burning.
 
 Trade then widens the palette. Between roughly 220 and 589, Buddhist observance and long-distance routes bring agarwood, sandalwood, frankincense, borneol, and clove into regular circulation, and formula-building starts to resemble the craft recorded later. Sui and Tang courts consume at scale, and the blended practice matures inside that demand. Song is where technique, writing, and social habit converge; Ming workshops fix recipes into stable texts, cast 宣德炉 bronzes, and settle the stick into its modern shape. Qing restriction, imported scent, and twentieth-century rupture break the chain; reprints and small workshops reopen it from about 2000.
 
@@ -114,7 +114,7 @@ Two dates need holding at arm's length. "Five thousand years" is a sales figure;
 
 ## Four terms, in the order that makes them make sense
 
-**Direct answer:** 合香, 香道, 香谱, and 四般闲事 each name a different kind of thing — a composition, a practice, a literature, a social setting — and starting from the composition is the quickest route into the rest.
+**Direct answer:** 合香, 香道, 香谱, and 四般闲事 each name a different kind of thing (a composition, a practice, a literature, a social setting) and starting from the composition is the quickest route into the rest.
 
 合香 (hé xiāng) is compound incense: several materials arranged on four roles borrowed from herbal prescribing, with a chief carrying the scent, a minister supporting it, an assistant giving it a signature turn, and a guide binding or directing the whole. Its unit is a formula, and its literature is a shelf of recipes rather than a list of ingredients. Everything else in the tradition assumes this idea — that a scent can be built, not just found.
 
@@ -132,13 +132,13 @@ Set the four side by side and the shape shows: a method of composition, a practi
 
 The confusion is easy to understand. Japan's incense culture is documented in English, taught in schools of practice, and exported with a vocabulary attached; China's is documented mostly in Chinese, in manuals that remain untranslated. Search in English and Japan arrives first, and the reasonable but wrong conclusion follows.
 
-The record runs the other way. Chinese practice is described centuries before kōdō appears as a named discipline, and the operation at kōdō's centre — material warmed over indirect heat, releasing scent without burning — is the Song method described above. Japan named it, drilled it, turned it into a pedagogy and a parlour game, and kept it alive through centuries when the Chinese practice was disrupted. Credit for preservation is real. Credit for invention is not, and loose versions of the claim get used as marketing in both countries.
+The record runs the other way. Chinese practice is described centuries before kōdō appears as a named discipline, and the operation at kōdō's centre (material warmed over indirect heat, releasing scent without burning) is the Song method described above. Japan named it, drilled it, turned it into a pedagogy and a parlour game, and kept it alive through centuries when the Chinese practice was disrupted. Credit for preservation is real. Credit for invention is not, and loose versions of the claim get used as marketing in both countries.
 
 Taste diverged as well, and the divergence is technical rather than patriotic. Japanese practice centres on one precious wood at a time, valued for purity, often inside an exercise that asks a group to tell one faint scent from another. Chinese practice reaches for composition, and the compounding tradition is where its distinctive engineering sits. One isolates a material; the other builds with several. A reader trained in the first will find the second strange in a specific way: the question stops being "which wood is this?" and becomes "how was this assembled?"
 
 ## Three traditions, three different jobs
 
-**Direct answer:** Agarbatti, Chinese 香, and Japanese kōh answer three different briefs — fill a space, develop a material, discriminate between woods — and judging one by another's brief produces false verdicts.
+**Direct answer:** Agarbatti, Chinese 香, and Japanese kōh answer three different briefs (fill a space, develop a material, discriminate between woods) and judging one by another's brief produces false verdicts.
 
 | Brief | What carries the scent | Smoke | What a good example does |
 |---|---|---|---|
@@ -176,13 +176,13 @@ Four habits cover most of the risk in practice:
 - Keep smoke away from children, pets, and anyone whose breathing is fragile.
 - Heat rather than burn where the material allows it; a plate produces far less smoke for the same scent.
 
-The evidence on smoke and indoor air is collected on the [smoke and air quality page](/blog/incense-smoke-air-quality-evidence/), and the handling rules — storage, ash, embers, what to do with a live coal — sit in the [safety guide](/blog/incense-safety-guide/). Neither page exists to talk anyone out of the practice. They exist because a tradition built on combustion should be honest about combustion.
+The evidence on smoke and indoor air is collected on the [smoke and air quality page](/blog/incense-smoke-air-quality-evidence/), and the handling rules (storage, ash, embers, what to do with a live coal) sit in the [safety guide](/blog/incense-safety-guide/). Neither page exists to talk anyone out of the practice. They exist because a tradition built on combustion should be honest about combustion.
 
 One further caution belongs here. Smoke is not the only hazard: an unattended coal, a hot plate on a varnished table, ash tipped into a waste bin, a child or a cat at exactly the wrong height. The refined method is still a fire method, and it repays being treated as one.
 
 ## Auditing a label in ninety seconds
 
-**Direct answer:** Two questions do most of the work — which species, and material or fragrance — and a label that answers neither has told you something by staying quiet.
+**Direct answer:** Two questions do most of the work (which species, and material or fragrance) and a label that answers neither has told you something by staying quiet.
 
 | The label says | What it actually establishes | What stays open |
 |---|---|---|
@@ -215,7 +215,7 @@ Price also carries information, though it reads best as a question rather than a
 
 The water test deserves proportion rather than dismissal. It has a long history in agarwood sorting, it takes a second to perform, and it separates very light material from denser material — information, if coarse. What it cannot do is measure resin chemistry, travel across species, or certify anything. A chip that floats may still be a good piece of a different material. Use it as one rough instrument among several, and treat anyone presenting it as a certificate with suspicion.
 
-Cold smell is the other skill worth building, and it is underrated. A wood that says nothing at room temperature is not thereby inferior; its aromatic fraction may simply need heat to lift. What cold smell does reveal is whether the surface has been dressed with something — an oil, a fragrance, a coating — because added material announces itself immediately while the wood's own scent waits for the plate.
+Cold smell is the other skill worth building, and it is underrated. A wood that says nothing at room temperature is not thereby inferior; its aromatic fraction may simply need heat to lift. What cold smell does reveal is whether the surface has been dressed with something (an oil, a fragrance, a coating) because added material announces itself immediately while the wood's own scent waits for the plate.
 
 ## The room is part of the instrument
 
@@ -275,7 +275,7 @@ One habit is worth resisting: chasing rarity early. Rare material teaches cautio
 
 ## A session you can repeat
 
-**Direct answer:** A sitting is short, quiet, and repeatable — prepare the heat, place the material, sit with it, put it out, air the room — and the ritual exists mainly to remove distractions so that small changes become noticeable.
+**Direct answer:** A sitting is short, quiet, and repeatable (prepare the heat, place the material, sit with it, put it out, air the room) and the ritual exists mainly to remove distractions so that small changes become noticeable.
 
 | Step | What you do | Why it matters |
 |---|---|---|
@@ -307,7 +307,7 @@ The list is short because the practice is minimal — heat, a plate, a dish, som
 
 ## How to read a 香谱 entry without classical Chinese
 
-**Direct answer:** An entry looks impenetrable and resolves into five parts — title, list, units, method, variants — and reading them in that order turns a wall of characters into a recipe.
+**Direct answer:** An entry looks impenetrable and resolves into five parts (title, list, units, method, variants) and reading them in that order turns a wall of characters into a recipe.
 
 Start with the title. It usually names the effect the maker wanted rather than the material that carries it: Snow in Spring, a bedchamber scent, a scholar's gathering. The title is a promise about character, and it is nearly always delivered by the smallest dose in the list.
 
@@ -342,7 +342,7 @@ Take the variants last, and treat them as evidence rather than noise. Where two 
 | 盘香 | pánxiāng | coil incense | Spiral form built for long burns |
 | 篆香 | zhuànxiāng | seal incense | Powder pressed into a pattern, lit at one end |
 
-Two things follow. First, the material vocabulary is small — roughly two dozen substances carry most of the literature — which is good news for a beginner, because the list is learnable across a week of evenings.
+Two things follow. First, the material vocabulary is small, roughly two dozen substances carry most of the literature, which is good news for a beginner, because the list is learnable across a week of evenings.
 
 Second, several English words cover more than one Chinese term, and several Chinese terms have no clean English equivalent. "Incense" collapses 香材, 线香, and 篆香 into a single word and hides the difference between a material, a formed product, and a ritual pattern. Keeping the Chinese term beside the English one keeps that difference, and the difference is where the practical information lives.
 
@@ -354,7 +354,7 @@ Sequence matters because the practice is comparative. Buy one material you can s
 
 For the [sandalwood](/blog/sandalwood-incense/) and [agarwood](/blog/agarwood-incense/) pages the same logic applies with one addition: buy small. Both materials vary enormously by species, origin, and grade, and a small sample from a disclosing seller teaches more than a large purchase from an anonymous one. The first buy is a question, not a commitment.
 
-Equipment can stay minimal — a heatproof dish, fine ash, small tongs, a disc of mica or silver — with an electric heater standing in for coal when convenience matters more than ritual. What no equipment list supplies is attention, and attention is the only thing the practice requires.
+Equipment can stay minimal (a heatproof dish, fine ash, small tongs, a disc of mica or silver) with an electric heater standing in for coal when convenience matters more than ritual. What no equipment list supplies is attention, and attention is the only thing the practice requires.
 
 ## Summary
 
@@ -389,7 +389,7 @@ They overlap, and they are not the same product. Temple stock means joss sticks 
 
 ### Q: What separates 合香 from a simple blend?
 
-Structure. A blend is several materials in one place; 合香 is several materials arranged on four roles — chief, minister, assistant, guide — with doses that create a hierarchy. The difference shows when you try to rebuild one: a blend gives you a list, a formula gives you proportions you can argue with. The [blending system](/blog/hexiang-blending-system/) covers the scheme.
+Structure. A blend is several materials in one place; 合香 is several materials arranged on four roles (chief, minister, assistant, guide) with doses that create a hierarchy. The difference shows when you try to rebuild one: a blend gives you a list, a formula gives you proportions you can argue with. The [blending system](/blog/hexiang-blending-system/) covers the scheme.
 
 ### Q: Why is the literature so poorly translated?
 

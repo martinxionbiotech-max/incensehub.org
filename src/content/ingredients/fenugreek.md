@@ -44,7 +44,7 @@ The plant is unremarkable in the field and unmistakable in the kitchen. It grows
 
 The binomial is worth unpacking because it describes the plant before roasting rather than after. *Foenum-graecum* means "Greek hay", a name that refers to the smell of the green herb — hay-like, mild, fodder-sweet. That is a different smell from the maple note of the roasted seed, and the gap between the two is the single most important thing to understand about this material. The plant smells of hay; the roasted seed smells of caramel and maple; the two descriptions are both correct and they describe different stages.
 
-Flora of China records the species as an introduced and cultivated plant in China rather than a native one, which fits the documentary picture: a crop that travelled with trade and cooking rather than a plant of the Chinese flora. It is grown widely now — North Africa, the Middle East, South Asia and China all produce it — and the seed moves through spice markets long before it reaches anyone interested in fragrance. That commercial identity as a food ingredient is not a footnote. It shapes the grades, the packaging, the moisture spec and the expectations that come with the material.
+Flora of China records the species as an introduced and cultivated plant in China rather than a native one, which fits the documentary picture: a crop that travelled with trade and cooking rather than a plant of the Chinese flora. It is grown widely now (North Africa, the Middle East, South Asia and China all produce it) and the seed moves through spice markets long before it reaches anyone interested in fragrance. That commercial identity as a food ingredient is not a footnote. It shapes the grades, the packaging, the moisture spec and the expectations that come with the material.
 
 ## The name as a passport: 葫芦巴 and the 胡 prefix
 
@@ -61,19 +61,19 @@ Chinese material names are compressed records, and this one is unusually legible
 
 The prefix is a signal, not a date. It tells you that the people who named the material perceived it as foreign; it does not tell you when it arrived, by which route, or whether an earlier name existed. Names can be folk-etymologised, re-spelled and reassigned, so the 胡 is best read as corroboration rather than proof. In this case the corroboration is unusually strong, because the *Bencao Gangmu* entry says the same thing in prose: the seed came from overseas.
 
-There is a practical payoff for a reader who learns the pattern. A 胡 name is a prompt to check provenance before repeating a claim about classical use. It is not a verdict — some 胡-named materials were absorbed so early that the distinction between "imported" and "classical" becomes academic — but it is the right first question, and it costs nothing to ask.
+There is a practical payoff for a reader who learns the pattern. A 胡 name is a prompt to check provenance before repeating a claim about classical use. It is not a verdict, some 胡-named materials were absorbed so early that the distinction between "imported" and "classical" becomes academic, but it is the right first question, and it costs nothing to ask.
 
 ## Why the seed smells of maple
 
 > **Direct answer:** The maple note comes from sotolone, a potent aroma compound present in the seed. It reads as caramel, maple syrup and lightly burnt sugar, and it is strong enough that a small amount of roasted seed can scent a whole dish or a blend.
 
-Sotolone — often written sotolon — is one of those compounds that behaves out of all proportion to its concentration. It is the reason a bag of roasted fenugreek smells sweet before anything has been added, and the reason the same bag can smell overpowering if it is left open in a small room. The note it produces is not generic sweetness. It has a distinct maple-caramel signature with a savoury undertone, which is why the seed reads as "maple syrup" to some noses and as "curry powder" to others depending on what else is in the air.
+Sotolone, often written sotolon, is one of those compounds that behaves out of all proportion to its concentration. It is the reason a bag of roasted fenugreek smells sweet before anything has been added, and the reason the same bag can smell overpowering if it is left open in a small room. The note it produces is not generic sweetness. It has a distinct maple-caramel signature with a savoury undertone, which is why the seed reads as "maple syrup" to some noses and as "curry powder" to others depending on what else is in the air.
 
 The raw seed is a different proposition. Bite one and the first sensation is bitterness, with a hay-like, slightly green follow-through and a lingering astringency. That bitterness is not a defect; it is the pre-roast state, and it belongs to the same seed that will smell sweet after a spell in a dry pan. The transformation is the material's defining process, and it is worth understanding as chemistry rather than as cookery.
 
 Two things happen during roasting. Water leaves the seed, which concentrates everything else. Heat drives browning reactions between amino acids and sugars, producing toasted and roasted notes — the family of smells that includes bread crust, coffee and malt. At the same time, the sharp volatile fraction that carries the raw bitterness is driven off or altered, so the sotolone character comes forward instead of competing. **Raw seed → heat → moisture driven off and browning reactions under way → harsh top notes reduced → the maple-caramel note becomes the dominant impression.** That is the sequence in one line.
 
-The maple note is also a register marker. Sweet, caramelised, food-adjacent smells belong to what fragrance writers call the gourmand family: the smells of kitchen and dessert rather than of forest and altar. Classical Chinese incense pursued a different set of values — clean, dry, woody, resinous, sometimes floral — and the gourmand register was not among them. This is the real reason fenugreek sits oddly in a classical frame, and it has nothing to do with whether the seed is good. It is a register mismatch, not a quality problem.
+The maple note is also a register marker. Sweet, caramelised, food-adjacent smells belong to what fragrance writers call the gourmand family: the smells of kitchen and dessert rather than of forest and altar. Classical Chinese incense pursued a different set of values (clean, dry, woody, resinous, sometimes floral) and the gourmand register was not among them. This is the real reason fenugreek sits oddly in a classical frame, and it has nothing to do with whether the seed is good. It is a register mismatch, not a quality problem.
 
 ## Roasting is the material
 
@@ -107,7 +107,7 @@ The distinction the entry draws is between "used" and "classical". 葫芦巴 was
 
 ## How to test a "classical" claim
 
-> **Direct answer:** Treat "classical" as a claim about documents, not about age or quality. Five checks — earlier formulas, earlier bencao, name morphology, the entry's own language, and incense manuals — will separate a documented classical material from a later arrival.
+> **Direct answer:** Treat "classical" as a claim about documents, not about age or quality. Five checks (earlier formulas, earlier bencao, name morphology, the entry's own language, and incense manuals) will separate a documented classical material from a later arrival.
 
 | Check | The question it asks | What a positive result suggests | Where it can mislead |
 |---|---|---|---|
@@ -127,17 +127,17 @@ Applied to a material with no such entry, the same checks produce a weaker answe
 
 The gourmand register is easy to recognise and hard to place. It reads as kitchen: caramel, toast, malt, dried fruit, coffee. In a modern fragrance composition that register can be the point of the whole piece, and fenugreek is a legitimate way to reach it from a plant material rather than from an isolate. In a classical-style composition it is an intruder, because the classical palette did not pursue edible sweetness. The same note that makes a modern blend interesting makes a classical reconstruction sound wrong.
 
-Within the gourmand register, the seed behaves like a middle note with a strong opening. The maple note is vivid when the material is fresh and exposed, then settles into a softer toastiness. It has some fixative company — resins and balsams hold it — but on its own it does not anchor a composition. A practical placement is a small proportion over a resin or wood base, where the maple note reads as a warm facet rather than as the subject.
+Within the gourmand register, the seed behaves like a middle note with a strong opening. The maple note is vivid when the material is fresh and exposed, then settles into a softer toastiness. It has some fixative company, resins and balsams hold it, but on its own it does not anchor a composition. A practical placement is a small proportion over a resin or wood base, where the maple note reads as a warm facet rather than as the subject.
 
 The dose question is the one that decides success. Fenugreek is potent, and potency is not the same as usefulness. **A small dose → a maple warmth that rounds the blend → the composition reads sweeter without reading edible. A large dose → the maple note dominates → the blend reads as flavouring rather than as fragrance.** The line between those outcomes is narrow, and it is found by dilution series rather than by percentage advice, because the starting material varies with roast level and age.
 
 For the wider comparison of how materials sit against one another in a formulation, see the [material comparison matrix](/blog/incense-material-comparison-matrix/). For the vocabulary of registers used across the site, see the [scent guide](/blog/scent-guide/).
 
-A classical reconstruction is a different kind of project, and fenugreek is the wrong tool for it. The classical palette was built from woods, resins, barks and a small set of florals, and its sweetness — where sweetness appears at all — comes from resins and balsams rather than from caramelised sugar. Dropping a maple note into that structure does not modernise it; it reads as an ingredient from another kitchen. A formulator who wants warmth in a classical register is better served by the materials the register already contains, and a formulator who wants maple should build a modern composition where maple is welcome.
+A classical reconstruction is a different kind of project, and fenugreek is the wrong tool for it. The classical palette was built from woods, resins, barks and a small set of florals, and its sweetness, where sweetness appears at all, comes from resins and balsams rather than from caramelised sugar. Dropping a maple note into that structure does not modernise it; it reads as an ingredient from another kitchen. A formulator who wants warmth in a classical register is better served by the materials the register already contains, and a formulator who wants maple should build a modern composition where maple is welcome.
 
 ## Cooking and fragrance are different briefs
 
-> **Direct answer:** A cook wants the whole seed — bitterness, body, maple note and all — because those elements balance against fat, acid and starch. A fragrance brief wants only the volatile fraction, in a dose small enough that the bitterness never surfaces. The same material is being asked for two different things.
+> **Direct answer:** A cook wants the whole seed (bitterness, body, maple note and all) because those elements balance against fat, acid and starch. A fragrance brief wants only the volatile fraction, in a dose small enough that the bitterness never surfaces. The same material is being asked for two different things.
 
 That difference explains a confusion that shows up whenever a food spice crosses into fragrance. A seed that is excellent in a curry can be a poor aromatic material, not because it is lower quality but because the qualities that make it good in food are the ones a blend cannot use. Bitterness, astringency and a heavy toasted body are assets on a plate and liabilities in a sachet. Judging the spice by its culinary reputation and then wondering why the blend smells harsh is a brief error, not a material error.
 
@@ -199,7 +199,7 @@ That has a handling consequence. If a blend needs roasted fenugreek, the sensibl
 
 The raw seed's bitterness is not a fault and should not be graded as one. It is the starting condition, and a sample that is not bitter before roasting is more likely to have been processed than to be superior. The meaningful comparison is always roasted against roasted, at the same roast level, because a dark roast and a light roast are different products.
 
-Uniformity is the signal buyers underrate. A batch with mixed roast levels will smell muddled — some seeds contributing raw hay, others contributing dark toast — and no amount of blending skill fixes a muddled base. Ask for a photograph of the roasted seed spread out, or ask for a sample and look at it in daylight. Colour variation across the batch is visible and it is diagnostic.
+Uniformity is the signal buyers underrate. A batch with mixed roast levels will smell muddled (some seeds contributing raw hay, others contributing dark toast) and no amount of blending skill fixes a muddled base. Ask for a photograph of the roasted seed spread out, or ask for a sample and look at it in daylight. Colour variation across the batch is visible and it is diagnostic.
 
 ## Seed spices compared
 
@@ -265,7 +265,7 @@ Burning plant material produces smoke and particulate matter. Burn in a well-ven
 
 ## Summary
 
-Fenugreek (葫芦巴) is the seed of *Trigonella foenum-graecum*, an annual legume native to the Mediterranean and western Asia. Its defining process is roasting, which converts a bitter, hay-like raw seed into a sweet, maple-like, nutty material through browning reactions and the release of sotolone. The *Bencao Gangmu* dates the material in its own words — 唐已前方不見用, 本草不著, 蓋是近出 — and places its origin overseas, which makes fenugreek a documented later arrival rather than a classical 香材. It is a legitimate warm accent in modern fragrance and a poor fit for classical reconstruction, and the distinction between those two uses is the practical point of the entry.
+Fenugreek (葫芦巴) is the seed of *Trigonella foenum-graecum*, an annual legume native to the Mediterranean and western Asia. Its defining process is roasting, which converts a bitter, hay-like raw seed into a sweet, maple-like, nutty material through browning reactions and the release of sotolone. The *Bencao Gangmu* dates the material in its own words (唐已前方不見用, 本草不著, 蓋是近出) and places its origin overseas, which makes fenugreek a documented later arrival rather than a classical 香材. It is a legitimate warm accent in modern fragrance and a poor fit for classical reconstruction, and the distinction between those two uses is the practical point of the entry.
 
 ## Sources
 

@@ -15,7 +15,7 @@ related: ["cinnamon", "cardamom"]
 
 <img src="/images/clove-raw-material-800x533.webp" alt="Whole dried clove buds in a shallow dish." width="800" height="533" loading="lazy">
 
-Clove is a small, dry, brown object that behaves like a concentrated liquid. The bud is the entire material — no wood, no resin, no bark — and almost all of its character comes from one compound, eugenol, held inside oil cells in the dried tissue. That combination of a single dominant molecule and a compact, easily shipped form explains both why clove has travelled so far for so long and why it is so easy to misuse in a blend.
+Clove is a small, dry, brown object that behaves like a concentrated liquid. The bud is the entire material (no wood, no resin, no bark) and almost all of its character comes from one compound, eugenol, held inside oil cells in the dried tissue. That combination of a single dominant molecule and a compact, easily shipped form explains both why clove has travelled so far for so long and why it is so easy to misuse in a blend.
 
 This page treats clove as a workshop material rather than a spice-jar curiosity. It covers what the bud is botanically, how the chemistry shapes the smell and the burn, how a lot is graded, where the material sits in Chinese 合香 (blended incense), and what a buyer can and cannot tell from appearance.
 
@@ -38,7 +38,7 @@ This page treats clove as a workshop material rather than a spice-jar curiosity.
 
 > **Direct answer:** What we call clove is a flower bud that never opened, taken from an evergreen tree in the myrtle family. Its "nail" shape is a dried calyx tube carrying four sepals, with four petals still folded into a button on top.
 
-The myrtle family is a large one, and it keeps good company: eucalyptus, guava, allspice and clove all belong to it. What unites them aromatically is a talent for storing volatile oils in specialised glands, and what separates clove is where those glands sit. In clove the oil is packed into the bud tissue itself — the sturdy calyx tube and the rounded head — rather than into bark, leaf or wood.
+The myrtle family is a large one, and it keeps good company: eucalyptus, guava, allspice and clove all belong to it. What unites them aromatically is a talent for storing volatile oils in specialised glands, and what separates clove is where those glands sit. In clove the oil is packed into the bud tissue itself, the sturdy calyx tube and the rounded head, rather than into bark, leaf or wood.
 
 Botanically, the structure that looks like a nail is a hypanthium: a hollow floral cup that will eventually become the fruit's outer layer. Four sepals spread from its rim, and between them sit four petals folded into a tight button. Stamens are folded inside, undeveloped. When the bud is picked at the right moment and dried, the whole assembly hardens into the familiar shape, dark brown and brittle, with a rough four-cornered stem and a rounded top. The English word arrived through Old French from Latin *clavus*, "nail", and the resemblance is not poetic licence — a good bud genuinely looks like a small hand-forged spike.
 
@@ -68,7 +68,7 @@ Eugenol is also made industrially, from guaiacol and allyl chloride, and synthet
 
 The first impression is heat without chilli's bite — a dry, radiating warmth rather than a burn. Behind it sits a faint floral-fruity sweetness from the acetate fraction, and behind that a woody dryness. In a well-built blend these layers stay separate: the clove sharpens the top of the composition, the sweetness fills the middle, and the woody shadow ties into the base.
 
-The dose curve is steep. Clove behaves less like a linear ingredient and more like a threshold: below a certain share it is a modifier that makes other materials seem larger and clearer; above it, the blend stops being about anything else. There is no universal number for that threshold because it depends on the base — a resinous, sweet formula tolerates more clove than a light floral one — so the only honest figure is the one a maker establishes against a fixed formula and records.
+The dose curve is steep. Clove behaves less like a linear ingredient and more like a threshold: below a certain share it is a modifier that makes other materials seem larger and clearer; above it, the blend stops being about anything else. There is no universal number for that threshold because it depends on the base (a resinous, sweet formula tolerates more clove than a light floral one) so the only honest figure is the one a maker establishes against a fixed formula and records.
 
 There is a second, less obvious problem with judging clove by nose. Eugenol dulls the sense of smell fairly quickly, in the same way a strong mint confection does. A blender who keeps leaning over the bowl to check the balance is progressively losing the ability to smell the thing being checked. The result is a mix that seems fine at the bench and smells aggressive the next morning.
 
@@ -104,7 +104,7 @@ The difference shows in the shape of the aroma. Clove is narrow and insistent, w
 
 A visual check settles it quickly. Allspice is a spherical berry with a rough, dull surface. Clove is a slender nail with a four-sided stem and a rounded head. A supplier who confuses the two at the sack level is not paying attention, and that is useful information about the rest of the order.
 
-There is a historical note worth recording, not as proof of anything but as evidence of how long the material has been valued. Han-era accounts describe court officials holding 鸡舌香 — "chicken-tongue fragrance", an old name for clove — in the mouth before speaking with the emperor, so that their breath would not offend. Whether the practice was as widespread as the anecdote suggests is a question for historians. What the story establishes is that clove arrived in China as a precious imported aromatic long before it became an everyday kitchen spice.
+There is a historical note worth recording, not as proof of anything but as evidence of how long the material has been valued. Han-era accounts describe court officials holding 鸡舌香 ("chicken-tongue fragrance", an old name for clove) in the mouth before speaking with the emperor, so that their breath would not offend. Whether the practice was as widespread as the anecdote suggests is a question for historians. What the story establishes is that clove arrived in China as a precious imported aromatic long before it became an everyday kitchen spice.
 
 ## From the Moluccas to the workshop
 
@@ -202,7 +202,7 @@ Star anise is closer to cassia in role than to clove, since anethole is sweet an
 | Powder behaviour | Free-flowing, strong when fresh | Clumps, dull colour, weak smell | Oil loss, damp, or dilution |
 | Price signal | Consistent with the grade | Far below the market for the grade | Spent or blended material |
 
-The most important test is also the simplest: crush a bud between finger and thumb and smell it immediately. A fresh, high-oil bud releases a sharp, almost stinging aroma that stays on the skin. A spent bud — one that has been through the still, then dried and sold on — looks convincing and crushes to a weak, woody smell with no sting. That material is the classic adulterant in the clove trade, and appearance alone will not catch it.
+The most important test is also the simplest: crush a bud between finger and thumb and smell it immediately. A fresh, high-oil bud releases a sharp, almost stinging aroma that stays on the skin. A spent bud (one that has been through the still, then dried and sold on) looks convincing and crushes to a weak, woody smell with no sting. That material is the classic adulterant in the clove trade, and appearance alone will not catch it.
 
 Powder carries a second set of risks. Ground clove can be extended with clove stem powder, with spent material, or with dust from cleaning. It can also be "boosted" with eugenol so that the first impression is strong while the body of the aroma is thin. A boosted powder often smells sharp and one-dimensional, with none of the sweet, woody undertone that a full bud oil carries. The tell is the dry-down: real clove powder keeps a warm sweetness after the first sharpness fades, while boosted material collapses into a flat chemical sharpness.
 
@@ -210,7 +210,7 @@ Powder carries a second set of risks. Ground clove can be extended with clove st
 
 > **Direct answer:** Clove is more stable than most spice materials, but it is not inert. Whole buds hold their aroma for a long time in sealed, dark, cool storage; powder loses it quickly; and moisture is a bigger threat than heat.
 
-Eugenol is heavy and slow to evaporate, which is why a bag of cloves forgotten at the back of a cupboard still smells of something a year later. The change that does occur is chemical rather than simply evaporative. Exposure to light and air oxidises eugenol and darkens the tissue, and the acetate fraction — the part that supplies sweetness — goes first. The result is a material that still smells "clovey" but has lost the roundness that made it good.
+Eugenol is heavy and slow to evaporate, which is why a bag of cloves forgotten at the back of a cupboard still smells of something a year later. The change that does occur is chemical rather than simply evaporative. Exposure to light and air oxidises eugenol and darkens the tissue, and the acetate fraction, the part that supplies sweetness, goes first. The result is a material that still smells "clovey" but has lost the roundness that made it good.
 
 Moisture is the practical enemy. Damp clove powder clumps, supports mould, and smells musty underneath the spice. Whole buds are more forgiving because the outer tissue sheds water, but a bag that has taken on humidity will still degrade from the inside. Keep the material in a sealed container, away from the steam of a kettle or a stove, and bring it to room temperature before opening if it has been stored cold.
 
@@ -303,7 +303,7 @@ Four kinds of statement sit on this page. Botanical identity — that the materi
 
 Take a small, unopened bud from *Syzygium aromaticum*, dry it hard, and you have clove: a myrtle-family spice from the Maluku Islands whose whole character comes from eugenol. That heavy phenol makes the material warm, sharp, faintly numbing and unusually persistent, and it explains the bud's long commercial life, its behaviour in a burn, and its capacity to overwhelm a blend that was dosed by nose rather than by weight.
 
-The material is easy to identify at the species level and surprisingly easy to adulterate at the lot level: spent buds, stem-heavy lots and re-odorised powder all pass a visual check. Grading rests on fullness, smell on crushing, moisture and stem share, with colour as a supporting signal only. In Chinese 合香, clove works as an assistant or guide — a small, sharp accent that gives a sweet or heavy formula an edge — and it is not interchangeable with cassia, star anise or nutmeg despite sharing their warm register. The traditional "warming herb" language belongs to materia medica, and the laboratory interest in eugenol is preliminary; this page makes no medical claim.
+The material is easy to identify at the species level and surprisingly easy to adulterate at the lot level: spent buds, stem-heavy lots and re-odorised powder all pass a visual check. Grading rests on fullness, smell on crushing, moisture and stem share, with colour as a supporting signal only. In Chinese 合香, clove works as an assistant or guide (a small, sharp accent that gives a sweet or heavy formula an edge) and it is not interchangeable with cassia, star anise or nutmeg despite sharing their warm register. The traditional "warming herb" language belongs to materia medica, and the laboratory interest in eugenol is preliminary; this page makes no medical claim.
 
 ## FAQ
 

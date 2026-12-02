@@ -31,7 +31,7 @@ author: "IncenseHub Editorial Team"
 
 **Direct answer:** A cone pressed around a tapered mandrel, leaving an internal void that opens through a pinhole in the base.
 
-An ordinary cone is solid: the ember sits at the point, and smoke escapes wherever the geometry allows. The backflow version is formed around a core, so the finished shell contains a cone-shaped cavity — broad near the apex, narrowing toward the foot — plus a small opening where that cavity reaches the base. Nothing else about the batch changes; a maker can press solid and hollow pieces from one mix.
+An ordinary cone is solid: the ember sits at the point, and smoke escapes wherever the geometry allows. The backflow version is formed around a core, so the finished shell contains a cone-shaped cavity (broad near the apex, narrowing toward the foot) plus a small opening where that cavity reaches the base. Nothing else about the batch changes; a maker can press solid and hollow pieces from one mix.
 
 The geometry has consequences you can feel. The wall between channel and outside is thin, so the piece is more brittle than a solid cone and less tolerant of a jolt in transit. The channel is a fixed-length chimney, which means the airflow it can carry was settled at the press and cannot be adjusted later. And the base has to sit flat and closed against the burner, so a chipped foot leaks — the most frequent reason a cascade never begins.
 
@@ -47,7 +47,7 @@ The geometry has consequences you can feel. The wall between channel and outside
 | Chamber under the seat | Catches the stream, kills its momentum, feeds the spill | A decorative hole with no volume behind it stages nothing |
 | Still air | Keeps the ribbon coherent | A draught shreds it into haze |
 
-The three are not equally obvious, and the second is the one buyers miss. A burner can look correct — hollow-looking, with an opening — and still have no enclosed volume, which turns the whole exercise into a cone burning on a stand.
+The three are not equally obvious, and the second is the one buyers miss. A burner can look correct (hollow-looking, with an opening) and still have no enclosed volume, which turns the whole exercise into a cone burning on a stand.
 
 ## The descent, link by link
 
@@ -189,7 +189,7 @@ No. This is a hard limit rather than a tuning problem. The fall is a ribbon of d
 
 ## Sources
 
-- The mechanism described here — smoke cooled in the channel, denser than room air, collected in a chamber and spilled over a lip — is the standard account of the format, restated rather than measured.
+- The mechanism described here (smoke cooled in the channel, denser than room air, collected in a chamber and spilled over a lip) is the standard account of the format, restated rather than measured.
 - Cone, stick, and coil burn windows are compared in our [format comparison](/blog/which-incense-format/).
 - [EPA indoor air quality](https://www.epa.gov/indoor-air-quality-iaq) — agency hub on combustion particles and room clearing.
 - [American Lung Association indoor air pollutants](https://www.lung.org/clean-air/indoor-air/indoor-air-pollutants) — reference on particulate from indoor flames.
@@ -205,4 +205,4 @@ No. This is a hard limit rather than a tuning problem. The fall is a ribbon of d
 
 ## Summary
 
-The object is simple: a pressed cone with a tapered channel and a pinhole foot, seated on a burner that has a hollow behind its opening. Smoke cools on the way down, becomes denser than the room, and spills over the lip. Every failure is a break in that line — seal, chamber, channel, air — which is why checking beats replacing. The economics are equally brief: you are paying for a shape and a piece of hardware, not for a better fragrance. Light one on a low table in still air, watch the ten or twenty minutes it lasts, air the room afterwards, and wipe the burner once it has cooled.
+The object is simple: a pressed cone with a tapered channel and a pinhole foot, seated on a burner that has a hollow behind its opening. Smoke cools on the way down, becomes denser than the room, and spills over the lip. Every failure is a break in that line (seal, chamber, channel, air) which is why checking beats replacing. The economics are equally brief: you are paying for a shape and a piece of hardware, not for a better fragrance. Light one on a low table in still air, watch the ten or twenty minutes it lasts, air the room afterwards, and wipe the burner once it has cooled.

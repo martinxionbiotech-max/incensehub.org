@@ -69,7 +69,7 @@ Botanically the fruit is a capsule: a dry, seeded container that opens when ripe
 
 The seed is the part the name points at. It is also the part that suffers least from handling, because the wall takes the abrasion of bags and scoops. A lot broken in transit loses the protection without losing the seed, and the mix of loose seed and shattered wall is what a buyer sees at the bottom of a sack.
 
-Processing is one step long: the fruit is harvested and dried. There is no distillation, no solvent, no pressing. That is unusual in this pantry, where so many materials arrive as oils, resins or extracts. 益智仁 is used as plant tissue — whole, or lightly crushed — and its behaviour in a blend is the behaviour of tissue rather than of a purified compound.
+Processing is one step long: the fruit is harvested and dried. There is no distillation, no solvent, no pressing. That is unusual in this pantry, where so many materials arrive as oils, resins or extracts. 益智仁 is used as plant tissue (whole, or lightly crushed) and its behaviour in a blend is the behaviour of tissue rather than of a purified compound.
 
 The absence of extraction sets a ceiling on intensity. A distilled material can be dosed in drops; a dried fruit can only be dosed in pinches. The material's role follows from that arithmetic. It can warm a sachet or round a spice fraction, but it cannot carry a formula the way a resin or an oil can, and no amount of careful sourcing changes the ceiling.
 
@@ -87,7 +87,7 @@ The first impression is dry spice rather than freshness, closer to a warm seed t
 
 Placement inside the family is the useful comparison. 高良姜 (galangal) is a rhizome with a sharp, penetrating bite that cuts through fat. 白豆蔻 (cardamom) is a seed with a cool, aromatic lift. 益智仁 sits between them in temperature and below both in force: a rounded warmth that supports without leading.
 
-The word "camphoraceous" misleads here. It describes a shape of sensation — cool, slightly medicinal, penetrating — and not a composition. Reading it as "contains camphor" is a category error, and the error has consequences: a formulator who expects camphor-like intensity will overdose the fruit and get a heavy, dusty blend instead of a bright one.
+The word "camphoraceous" misleads here. It describes a shape of sensation (cool, slightly medicinal, penetrating) and not a composition. Reading it as "contains camphor" is a category error, and the error has consequences: a formulator who expects camphor-like intensity will overdose the fruit and get a heavy, dusty blend instead of a bright one.
 
 A taster's report is also a report about the room. The note is faint at arm's length and gains strength when the fruit is crushed and warmed in the hand. Judging it from an open jar underestimates it; judging it from a freshly crushed seed is fairer, though still not the same as judging it in cloth.
 
@@ -190,7 +190,7 @@ Whole fruit stores better than crushed. The wall is a barrier, and every crack i
 
 Storage neighbours matter in both directions. 益智仁 is aromatic enough to taint a mild material beside it and porous enough to take on a strong neighbour. Glass, a tight lid, and a shelf away from resins and from anything that smells of smoke.
 
-Insects are a sign rather than a cause. A lot that attracts them was already damp or already broken. Inspection at intake — a handful spread on paper under good light — catches most of it before the sack goes into stock.
+Insects are a sign rather than a cause. A lot that attracts them was already damp or already broken. Inspection at intake, a handful spread on paper under good light, catches most of it before the sack goes into stock.
 
 ## In the classical record
 
@@ -263,7 +263,7 @@ Storage safety belongs to the same picture. A damp sack is a mould culture, and 
 
 ## Summary
 
-益智仁 is the dried fruit of *Alpinia oxyphylla*, a ginger-family plant of southern China, Hainan and northern Vietnam, described by Flora of China with pseudostems of one to three metres and a white, red-striped labellum. The name is a medicine name — "benefit-the-mind kernel" — and it points at the seed, which is the aromatic part of a fruit that receives no processing beyond drying. The aroma is warm and spicy with a camphoraceous edge and a faint sweetness, softer than galangal and warmer than cardamom. Its documented scent role is a wearable sachet in the Ming *Xiangcheng*, not a burned material, and the difference between those applications explains most of what the page has to say about grading, storage and dose. Treat the medicinal language as traditional belief, buy on condition rather than colour, and keep the lot dry.
+益智仁 is the dried fruit of *Alpinia oxyphylla*, a ginger-family plant of southern China, Hainan and northern Vietnam, described by Flora of China with pseudostems of one to three metres and a white, red-striped labellum. The name is a medicine name, "benefit-the-mind kernel", and it points at the seed, which is the aromatic part of a fruit that receives no processing beyond drying. The aroma is warm and spicy with a camphoraceous edge and a faint sweetness, softer than galangal and warmer than cardamom. Its documented scent role is a wearable sachet in the Ming *Xiangcheng*, not a burned material, and the difference between those applications explains most of what the page has to say about grading, storage and dose. Treat the medicinal language as traditional belief, buy on condition rather than colour, and keep the lot dry.
 
 ## Sources
 

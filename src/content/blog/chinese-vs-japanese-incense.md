@@ -17,12 +17,12 @@ author: "IncenseHub Editorial Team"
 
 ## Key facts
 
-- **Scope:** 香道 names a whole field of practice in Chinese — sticks, formulas, wood grading — and a bounded, school-based discipline in Japanese; the comparison runs warm and layered on one side, spare and close to smokeless on the other.
+- **Scope:** 香道 names a whole field of practice in Chinese (sticks, formulas, wood grading) and a bounded, school-based discipline in Japanese; the comparison runs warm and layered on one side, spare and close to smokeless on the other.
 - **Method:** the covered-coal arrangement 隔火焚香 is documented in Song China, preserved in 周嘉胄's 香乘, and takes formal shape in Japan in the Muromachi period (c. 1336–1573).
 - **Direction:** the textual record supports a transfer eastward with monastic and tea traffic; no surviving document names who carried it or when.
 - **Verb:** kōdō's working verb is 聞, to listen, rather than 嗅, to smell, which makes reception something a sitter can be right or wrong about.
 - **Grading:** China sorts by density with 沉水 and places 奇楠 above that ladder; Japan uses the inherited sensory frame rikkoku gomi with kyara at the summit.
-- **Formats:** China multiplied forms — stick, coil, cone, pressed seal, loose powder — while Japan narrowed to the warmed chip and the coreless stick, with nerikō as the blended exception.
+- **Formats:** China multiplied forms (stick, coil, cone, pressed seal, loose powder) while Japan narrowed to the warmed chip and the coreless stick, with nerikō as the blended exception.
 - **Games:** kumikō, and especially genjikō, scores a sitter's ability to match one warmed chip to another; Chinese testing measured the material instead.
 
 ## Key Takeaways
@@ -54,9 +54,9 @@ Both roles are demanding, and neither is a lesser version of the other. The conf
 
 Three fixed points, then one inference.
 
-The fixed points are textual. The character 香 is cut into Shang oracle bones, which puts aromatic burning in the Chinese record long before any Japanese codification, and by the Han period the ritual use is unambiguous. The plate-over-coal arrangement — 隔火焚香, the setup that keeps flame away from the material — is set out in Song material and preserved in Ming compilations, among them 周嘉胄's 香乘.
+The fixed points are textual. The character 香 is cut into Shang oracle bones, which puts aromatic burning in the Chinese record long before any Japanese codification, and by the Han period the ritual use is unambiguous. The plate-over-coal arrangement (隔火焚香, the setup that keeps flame away from the material) is set out in Song material and preserved in Ming compilations, among them 周嘉胄's 香乘.
 
-The inference is the crossing. No surviving document is a travel diary: nothing says a named monk carried this method to a named temple in a named year. What survives is a pattern — the same liturgical traffic, the same tea culture, the same exchange among literate elites — and a Japanese practice that adopts the arrangement and then, in the Muromachi period, gives it schools, procedure, and a name. Assembled from several secondary accounts, that reading is stronger than any single line of evidence, and it remains a reading rather than an entry in a ledger.
+The inference is the crossing. No surviving document is a travel diary: nothing says a named monk carried this method to a named temple in a named year. What survives is a pattern (the same liturgical traffic, the same tea culture, the same exchange among literate elites) and a Japanese practice that adopts the arrangement and then, in the Muromachi period, gives it schools, procedure, and a name. Assembled from several secondary accounts, that reading is stronger than any single line of evidence, and it remains a reading rather than an entry in a ledger.
 
 One more Chinese frame is worth carrying across. 吴自牧's 梦粱录 sets incense beside tea, flowers, and painting among the cultivated pleasures of Song Hangzhou — four arts, none of them useful in the ordinary sense. The instinct that aroma belongs with the arts and not with the apothecary is the premise Japan later pushed to its end, by taking one of those arts and making a discipline of it.
 
@@ -66,7 +66,7 @@ Dynasty-level detail sits in the [history of Chinese incense](/blog/history-of-c
 
 ## Why burying the charcoal changes the art
 
-**Direct answer:** Covering a live coal with ash is a temperature instrument, not a safety measure. Everything else about the aesthetic — the low smoke, the staged release, the long quiet session — descends from that one arrangement.
+**Direct answer:** Covering a live coal with ash is a temperature instrument, not a safety measure. Everything else about the aesthetic (the low smoke, the staged release, the long quiet session) descends from that one arrangement.
 
 Run the chain. A coal is lit until it glows, then buried in sifted ash → the ash limits the oxygen reaching its surface → it burns cooler and more slowly than it would in open air → the heat arriving at the plate settles below the point where wood ignites → the resin leaves as vapour instead of burning → the aroma arrives in stages rather than as a single scorched event.
 
@@ -98,11 +98,11 @@ A useful way to read the Chinese range is by what each form does to time. Loose 
 
 The Japanese range answers a different question. The warmed chip gives no fixed duration either, but for the opposite reason: the practitioner is not trying to finish, only to follow. Around that chip sits a fixed apparatus — bed, press, chopsticks, plate, burner. The everyday form, the thin stick without a bamboo spine, exists because a core adds a woody note and a visible seam of ash; removing it gives a cleaner burn and a more even one. Nerikō, the kneaded pellet of powder and binder, goes the other way: it concentrates a blended formula into a single dense object that releases slowly over warmth.
 
-That pellet is the revealing case. It is composition in Japanese dress — several materials worked into one mass — but the destination is a single austere object rather than a repertoire of shapes. The Chinese instinct multiplied formats; the Japanese instinct reduced them until only the quietest remained. How old the pellet is, precisely, is not settled in the sources consulted here. [need-source]
+That pellet is the revealing case. It is composition in Japanese dress, several materials worked into one mass, but the destination is a single austere object rather than a repertoire of shapes. The Chinese instinct multiplied formats; the Japanese instinct reduced them until only the quietest remained. How old the pellet is, precisely, is not settled in the sources consulted here. [need-source]
 
 ## The Verb: Listen, Not Smell
 
-**Direct answer:** Kōdō's working verb is 聞 — to hear, to listen — rather than 嗅, to smell. The choice is not poetic decoration. It changes what counts as a mistake.
+**Direct answer:** Kōdō's working verb is 聞 (to hear, to listen) rather than 嗅, to smell. The choice is not poetic decoration. It changes what counts as a mistake.
 
 Listen to a piece of music and you can be wrong about it: you can miss the entry of a theme, confuse two movements, lose the thread. Smell a thing and there is nothing to be wrong about — the sensation is simply present. Once fragrance is treated as something heard, it becomes something that can be followed, remembered, compared, and scored, and a whole apparatus of training follows from that single verb.
 
@@ -202,7 +202,7 @@ Start from the material and the rest follows. Fine agarwood is limited, kyara mo
 
 Chinese practice faced a different constraint. Its materials span the cheap and the precious, so a maker can build a product for a temple, a household, a gift box, or a collector's cabinet without changing the underlying craft. Breadth follows, and with breadth comes the ordinary commercial noise that any broad market generates.
 
-The two now overlap on the shelf. A Chinese studio may sell a single-wood chip and a warming set; a Japanese house may sell a box of everyday sticks at a price that undercuts the local competition. Format stopped being a reliable label years ago, and the old shortcut — thin stick means Japan — now misleads more often than it helps.
+The two now overlap on the shelf. A Chinese studio may sell a single-wood chip and a warming set; a Japanese house may sell a box of everyday sticks at a price that undercuts the local competition. Format stopped being a reliable label years ago, and the old shortcut, thin stick means Japan, now misleads more often than it helps.
 
 What survives the overlap is the question each tradition asks. Ask what a blend is made of and how it was processed, and you are reading the Chinese side. Ask which wood, which grade, and how it is heated, and you are reading the Japanese side. Products have converged; the questions have not.
 
@@ -224,7 +224,7 @@ Five habits worth breaking.
 
 ## Choosing a starting point
 
-**Direct answer:** Pick the question you want to spend a year on, not the tradition that sounds more serious. Everything else — budget, kit, reading — follows from that choice.
+**Direct answer:** Pick the question you want to spend a year on, not the tradition that sounds more serious. Everything else (budget, kit, reading) follows from that choice.
 
 | If this is what you want | Begin here | What to expect |
 |---|---|---|
@@ -244,7 +244,7 @@ For the stick: light it, let the flame settle, and give it a minute before you s
 
 For the chip: start cooler than you think you should, and raise the heat in small steps. Note the temperature setting, or the depth of ash, at which aroma first appears, and the point at which it turns sharp. That second point is your working ceiling on that device, and it stays useful for years. Everything below it is the art; everything above it is a bonfire.
 
-Then put the two pages side by side. The stick gave you a structure someone else designed; the chip gave you a sequence you had to find. That contrast — designed versus discovered — is the comparison in miniature, and it is more convincing than any table in this article.
+Then put the two pages side by side. The stick gave you a structure someone else designed; the chip gave you a sequence you had to find. That contrast, designed versus discovered, is the comparison in miniature, and it is more convincing than any table in this article.
 
 ## Reading the evidence, not the marketing
 
@@ -270,7 +270,7 @@ Allegiance is the least useful thing to take away. Readers who decide they are "
 
 ## Evidence status
 
-The historical claims on this page divide into three kinds, and the page keeps them apart. The existence of the covered-coal method in Song China is textual: 隔火焚香 appears in Song material and in Ming compilations such as 香乘, so it is recorded practice rather than reconstruction. The crossing to Japan is an inference from converging secondary accounts — a pattern of monastic, mercantile, and tea traffic plus a Japanese practice that adopts the arrangement and later codifies it — and no surviving document names a carrier or a date. The grading vocabularies on both sides are inherited trade and connoisseurial frames, not assay results; a sink test measures density and says nothing about species or district. Nothing here is a health claim, and the smoke disclosure stands: indirect heating reduces particulate output against a burning stick, and it does not eliminate it.
+The historical claims on this page divide into three kinds, and the page keeps them apart. The existence of the covered-coal method in Song China is textual: 隔火焚香 appears in Song material and in Ming compilations such as 香乘, so it is recorded practice rather than reconstruction. The crossing to Japan is an inference from converging secondary accounts (a pattern of monastic, mercantile, and tea traffic plus a Japanese practice that adopts the arrangement and later codifies it) and no surviving document names a carrier or a date. The grading vocabularies on both sides are inherited trade and connoisseurial frames, not assay results; a sink test measures density and says nothing about species or district. Nothing here is a health claim, and the smoke disclosure stands: indirect heating reduces particulate output against a burning stick, and it does not eliminate it.
 
 ## FAQ
 

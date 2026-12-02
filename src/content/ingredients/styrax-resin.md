@@ -35,7 +35,7 @@ related: ["sweetgum", "benzoin"]
 - Storax is a **balsam from a sweetgum**, not a wood, not a gum in the culinary sense, and not a benzoin.
 - The English words **storax** and **styrax** point at different plants: one is *Liquidambar*, the other is the genus that yields benzoin.
 - Classical Chinese sources treat 苏合香 as an **import**, and the name itself records that origin.
-- The oldest quality rule in the literature — **only the oily fraction is aromatic** — is still the most useful test.
+- The oldest quality rule in the literature, **only the oily fraction is aromatic**, is still the most useful test.
 - Its role in a blend is **softening and fixing**, which is a different job from adding a top note.
 
 ---
@@ -79,9 +79,9 @@ Two further notes keep the table honest. First, "American storax" is a real comm
 
 **Direct answer:** 苏合香 does not parse as Chinese botanical description. It is a transcription, and the classical texts say so.
 
-The Song-dynasty *Xiangpu* (香譜) traces the name to 苏合国 and records a Sanskrit form, 咄鲁瑟剑 (*duruṣka*), glossed as storax. That double record — a place name and a foreign word — is the signature of an imported commodity. Compare 枫香, which is transparently Chinese: 枫 the maple-like tree, 香 aromatic. One name describes a plant; the other describes a supply route.
+The Song-dynasty *Xiangpu* (香譜) traces the name to 苏合国 and records a Sanskrit form, 咄鲁瑟剑 (*duruṣka*), glossed as storax. That double record, a place name and a foreign word, is the signature of an imported commodity. Compare 枫香, which is transparently Chinese: 枫 the maple-like tree, 香 aromatic. One name describes a plant; the other describes a supply route.
 
-This matters for identification because loanwords attract lookalikes. Once a name is detached from a plant, any sweet balsam from the right direction of travel can be sold under it. The classical literature fought that problem with physical description — density, colour, ash, oiliness — rather than with etymology. That is a more modern instinct than it looks.
+This matters for identification because loanwords attract lookalikes. Once a name is detached from a plant, any sweet balsam from the right direction of travel can be sold under it. The classical literature fought that problem with physical description (density, colour, ash, oiliness) rather than with etymology. That is a more modern instinct than it looks.
 
 ---
 
@@ -95,7 +95,7 @@ The Chinese texts knew the material long before they knew the plant. 苏合国, 
 
 There is a lesson here for anyone reading old material descriptions. **Origin claims in premodern texts are trade claims, not botanical ones.** "From 苏合国" means "entered the market through Sogdian intermediaries," not "harvested in Sogdiana." The plant's actual range is Asia Minor. Both statements can be true at once, and the difference between them is the difference between a supply chain and a herbarium.
 
-The same pattern appears with frankincense and myrrh, which were associated with named Arabian and African routes rather than with the specific hillsides where the trees grew. Aromatic materials travel well — they are light, valuable, and durable — so their trade geography is often much wider than their botany.
+The same pattern appears with frankincense and myrrh, which were associated with named Arabian and African routes rather than with the specific hillsides where the trees grew. Aromatic materials travel well (they are light, valuable, and durable) so their trade geography is often much wider than their botany.
 
 ---
 
@@ -147,7 +147,7 @@ The relevant classical observations are compact:
 - 烧之灰白者好 — the grade that burns to a white ash is considered good.
 - 重如石 — heavy as stone, a description of density.
 
-Read together, these lines describe a material graded by resin content, not by origin or by appearance alone. The aromatic value sits in the oily fraction. The residue left after extraction is still storax in a loose sense — it is the same plant, the same bark, the same process — but it has lost the part that smells. Selling it as storax is the ancient version of selling spent material under a premium name.
+Read together, these lines describe a material graded by resin content, not by origin or by appearance alone. The aromatic value sits in the oily fraction. The residue left after extraction is still storax in a loose sense (it is the same plant, the same bark, the same process) but it has lost the part that smells. Selling it as storax is the ancient version of selling spent material under a premium name.
 
 ### An editorial grading scheme
 
@@ -195,7 +195,7 @@ The wider handling of resins in incense is covered in [incense powder and resin]
 
 **Feel.** Warm a small piece between the fingers. It should soften and become tacky. A material that stays hard and crumbly at body temperature is either old, resin-poor, or not storax. A material that turns liquid immediately is likely cut with a softer resin or an oil.
 
-**Smell.** At room temperature, a resin-rich sample is clearly sweet and balsamic. Warm it gently — a hand-warm spoon is enough — and the cinnamon facet should open. If the scent only appears when the material is nearly burning, the volatile fraction is low.
+**Smell.** At room temperature, a resin-rich sample is clearly sweet and balsamic. Warm it gently, a hand-warm spoon is enough, and the cinnamon facet should open. If the scent only appears when the material is nearly burning, the volatile fraction is low.
 
 **Burn.** On a piece of charcoal, a small sample should melt, bubble gently, and release sweet smoke. The ash should be pale and light. Black, hard residue, spitting, or a sharp acrid note points to adulteration or to a residue-grade material.
 
@@ -230,7 +230,7 @@ The practical method is a ladder: make three small batches at increasing storax 
 
 ## Pairing and Substitution
 
-**Direct answer:** Storax pairs best with materials that need softening — frankincense, myrrh, sandalwood, agarwood — and substitutes only partially with benzoin, 枫香, labdanum, or Peru balsam. Each substitute changes the direction of the sweetness, not just its amount.
+**Direct answer:** Storax pairs best with materials that need softening (frankincense, myrrh, sandalwood, agarwood) and substitutes only partially with benzoin, 枫香, labdanum, or Peru balsam. Each substitute changes the direction of the sweetness, not just its amount.
 
 | Need in the blend | Storax | Benzoin | 枫香 | Labdanum | Peru balsam |
 |---|---|---|---|---|---|
@@ -240,9 +240,9 @@ The practical method is a ladder: make three small batches at increasing storax 
 | Classical Chinese context | 苏合香 | 安息香 | 枫香 | Not classical Chinese | Not classical Chinese |
 | Risk in overdose | Cloying | Powdery, flat | Thin, hay-like | Heavy, sticky | Sticky, sharp |
 
-The table is a decision aid, not a claim of equivalence. Benzoin is the closest substitute in function — it is also a resinous fixative with a sweet character — but it moves the blend toward vanilla and away from cinnamon. 枫香 is the closest substitute in botany and the furthest in scent: a related tree, a lighter resin, a different classical identity. Labdanum and Peru balsam are not substitutes at all in the classical sense; they are alternative ways of achieving sweetness and fixation in a modern formula.
+The table is a decision aid, not a claim of equivalence. Benzoin is the closest substitute in function, it is also a resinous fixative with a sweet character, but it moves the blend toward vanilla and away from cinnamon. 枫香 is the closest substitute in botany and the furthest in scent: a related tree, a lighter resin, a different classical identity. Labdanum and Peru balsam are not substitutes at all in the classical sense; they are alternative ways of achieving sweetness and fixation in a modern formula.
 
-**A reader's rule:** substitute by *function* first and by *scent* second. If the function is fixation, several materials will do. If the scent is the point — a classical recipe that names 苏合香 — substitution changes the recipe, and the honest move is to say so rather than to rename the result.
+**A reader's rule:** substitute by *function* first and by *scent* second. If the function is fixation, several materials will do. If the scent is the point, a classical recipe that names 苏合香, substitution changes the recipe, and the honest move is to say so rather than to rename the result.
 
 ---
 
@@ -273,7 +273,7 @@ The layers separate cleanly:
 - **Botanical and chemical record.** The identity of *Liquidambar orientalis*, its family placement, and the presence of cinnamyl esters and vanillin are established botanical and phytochemical facts.
 - **Clinical evidence.** No claim is made here that storax treats, cures, or prevents any condition. The page takes no position on medicinal use beyond noting that the tradition exists.
 
-**The boundary that matters:** describing a tradition accurately is not the same as endorsing it. A reader interested in the medical history should read it as history — what people believed, recorded, and traded — rather than as a protocol. Anyone considering a medicinal use should consult a qualified practitioner, and should not rely on an incense reference for guidance.
+**The boundary that matters:** describing a tradition accurately is not the same as endorsing it. A reader interested in the medical history should read it as history (what people believed, recorded, and traded) rather than as a protocol. Anyone considering a medicinal use should consult a qualified practitioner, and should not rely on an incense reference for guidance.
 
 ---
 
@@ -293,7 +293,7 @@ No claim is made that storax smoke is safe to inhale, and no claim is made that 
 
 ## Reading a supplier's claim
 
-**Direct answer:** Four words do most of the selling in this material — pure, Turkish, oily, and wild — and each one means less than it appears to. The useful move is to translate each claim into a question about evidence.
+**Direct answer:** Four words do most of the selling in this material (pure, Turkish, oily, and wild) and each one means less than it appears to. The useful move is to translate each claim into a question about evidence.
 
 **"Pure."** Pure relative to what? A balsam is a mixture by nature, so purity can only mean "no added material." That is a legitimate claim, and it is testable by burn and by smell, but it says nothing about resin content. A pure sample of spent residue is still pure.
 

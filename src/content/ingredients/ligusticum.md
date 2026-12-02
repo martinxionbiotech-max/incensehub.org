@@ -212,7 +212,7 @@ For the screening logic behind those comparisons, the site keeps a [substitution
 | Asarum (细辛) | A sharp, pungent top-middle | Adds a hard edge rather than filling a gap | Wrong direction, and dosed far smaller |
 | Nothing | A thinner middle | Exposes the join between top and base | Sometimes the cleanest answer |
 
-The table is a set of consequences rather than recommendations. Each row answers the same question — what happens to the join if I use this instead — and the answers are not interchangeable.
+The table is a set of consequences rather than recommendations. Each row answers the same question, what happens to the join if I use this instead, and the answers are not interchangeable.
 
 Omission deserves more respect than it usually gets. A blend with a thin middle is not automatically a broken blend; some compositions are built as a bright top over a deep base and are meant to have air between them. If the formula's identity lives at the top and the base, removing the herbal group may clarify it. The mistake is to fill every gap simply because a gap exists.
 
@@ -222,7 +222,7 @@ If substitution is unavoidable, change one thing and reduce the dose. A material
 
 > **Direct answer:** 藁本 is an assistant, not a chief. It supplies the herbal middle that joins a bright top to a heavy base, and its correct dose is the one that makes the join inaudible.
 
-Read through 君臣佐使 — chief, minister, assistant, guide — 藁本 belongs among the assistants. It does not carry the composition's identity, and it does not extend the chief's aroma. It fills a register. In the plum accord, the chief is the plum-over-wood idea; 藁本 joins the supporting group that gives it a body.
+Read through 君臣佐使 (chief, minister, assistant, guide) 藁本 belongs among the assistants. It does not carry the composition's identity, and it does not extend the chief's aroma. It fills a register. In the plum accord, the chief is the plum-over-wood idea; 藁本 joins the supporting group that gives it a body.
 
 The dose question follows from the role. Too little and the middle register thins, so the blend reads as a bright top sitting on a heavy base with a gap between them. Too much and the herbal note becomes the subject, which is a particular risk with 藁本 because its aroma is more insistent than its modest reputation suggests. The classical 半两 is a useful anchor: substantial enough to be structural, small enough to stay subordinate.
 
@@ -232,7 +232,7 @@ A practical rule for a modern bench is to tune the middle register last. Build t
 
 ## Tuning the middle register: three failure modes
 
-> **Direct answer:** A middle note fails in three recognisable ways — a gap, a muddle, or a harsh edge — and each has a different cause. Adding more material fixes only the first. The other two get worse when you add.
+> **Direct answer:** A middle note fails in three recognisable ways (a gap, a muddle, or a harsh edge) and each has a different cause. Adding more material fixes only the first. The other two get worse when you add.
 
 The gap is the simplest. The top notes lift and fade, the base settles in, and between them there is a stretch of smoke with nothing to hold the nose. The cause is usually too little of the herbal group, or a herbal group that was ground too coarse to release in the middle window. The correction is a small increase, ground finer, added to the batch rather than to the finished stick.
 
@@ -240,7 +240,7 @@ The muddle is the opposite failure and the more common one in amateur work. The 
 
 The harsh edge is a processing failure more often than a dosing failure. Raw root, ground coarse and burned hot, can throw a prickle that reads as acrid rather than herbal. Roasted root taken too far does the same thing with a burnt note instead. The correction is at the pan, not the bench: lower heat, shorter time, and a sample tasted before the whole lot goes through.
 
-Diagnosis is easier in a model blend than in a finished formula. Build three materials — one bright top, one middle, one base — and change one variable at a time. A gap closes when the middle rises; a muddle deepens; a harsh edge persists whatever the dose. That test costs an hour and saves a week of guessing inside a complex formula.
+Diagnosis is easier in a model blend than in a finished formula. Build three materials (one bright top, one middle, one base) and change one variable at a time. A gap closes when the middle rises; a muddle deepens; a harsh edge persists whatever the dose. That test costs an hour and saves a week of guessing inside a complex formula.
 
 ## Sourcing and sustainability
 
@@ -288,7 +288,7 @@ The root's medicinal reputation belongs to the older materia-medica literature: 
 
 Taxonomy is the third strand, and the one most likely to mislead a present-day reader. The genus has been reorganized, and current treatments associate both 藁本 and 川芎 with *Conioselinum anthriscoides*. A reader who looks up the current binomial may conclude that the two drugs are the same plant. The Chinese drug tradition does not; it keeps the two apart, as the *Bencao Gangmu* did long before modern taxonomy. When the botanical name and the drug name disagree, the drug name is the safer guide to what a formula intended.
 
-Reading a classical formula responsibly means holding three things at once: the text, its date, and its purpose. The *Xiangcheng* is a Ming compilation, so a formula inside it may be older than the book, and the weights belong to the compiler's system rather than to the original author's. The purpose is practical — these are workshop instructions, not pharmacological arguments — which is why they give quantities and procedures rather than reasons. A reader who wants reasons has to infer them from the proportions, and that inference should be labelled as inference.
+Reading a classical formula responsibly means holding three things at once: the text, its date, and its purpose. The *Xiangcheng* is a Ming compilation, so a formula inside it may be older than the book, and the weights belong to the compiler's system rather than to the original author's. The purpose is practical (these are workshop instructions, not pharmacological arguments) which is why they give quantities and procedures rather than reasons. A reader who wants reasons has to infer them from the proportions, and that inference should be labelled as inference.
 
 ## FAQ
 

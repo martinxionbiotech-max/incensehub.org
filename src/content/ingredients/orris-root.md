@@ -35,7 +35,7 @@ related: ["vetiver", "sandalwood"]
 
 > **Direct answer:** A freshly dug iris rhizome smells of damp earth and little else. The violet-powder note appears only after the rhizome has been cleaned, dried, and stored for several years, during which non-volatile iridals break down into volatile irones. Ageing is not a marketing adjective here; it is the production step that creates the material.
 
-This is the fact that separates orris from almost every other aromatic root. Most plant materials carry their scent at harvest, and the processor's job is to dry the material without losing it. Orris works the other way around. The living rhizome holds precursors — iridals — that have little or no violet odour. Time, air, and the right storage conditions allow those precursors to fragment into irones, the ketones responsible for the powdery violet character. Harvest a rhizome and grind it immediately, and you get a pale, earthy powder with almost no perfume.
+This is the fact that separates orris from almost every other aromatic root. Most plant materials carry their scent at harvest, and the processor's job is to dry the material without losing it. Orris works the other way around. The living rhizome holds precursors, iridals, that have little or no violet odour. Time, air, and the right storage conditions allow those precursors to fragment into irones, the ketones responsible for the powdery violet character. Harvest a rhizome and grind it immediately, and you get a pale, earthy powder with almost no perfume.
 
 The sequence runs like this:
 
@@ -49,11 +49,11 @@ There is a common misconception worth correcting here. People smell iris flowers
 
 ## Which iris, exactly?
 
-> **Direct answer:** Orris comes from European iris species — primarily *Iris germanica*, *Iris pallida*, and *Iris florentina* — grown for their rhizomes around the Mediterranean. The Chinese 鸢尾 (*Iris tectorum*) is a different species in the same genus, an ornamental garden plant, and not a source of orris. A shared genus is not a shared material.
+> **Direct answer:** Orris comes from European iris species (primarily *Iris germanica*, *Iris pallida*, and *Iris florentina*) grown for their rhizomes around the Mediterranean. The Chinese 鸢尾 (*Iris tectorum*) is a different species in the same genus, an ornamental garden plant, and not a source of orris. A shared genus is not a shared material.
 
 *Iris germanica* is the bearded iris familiar from temperate gardens, a hybrid of uncertain wild origin that has been cultivated for centuries. *Iris pallida*, sometimes called the Dalmatian iris, is closely related and is associated with the Dalmatian coast and with perfumery cultivation. *Iris florentina*, the Florentine iris, is named for the Italian city long connected with orris production. The three names are used somewhat loosely in the trade, and botanical treatments have disagreed about whether some of them are species, hybrids, or forms of one complex. For a buyer, the practical point is that all three belong to the European orris group, and none of them is the Chinese ornamental iris.
 
-The plant structure matters for reading labels. What the trade calls a root is botanically a rhizome: a thick, creeping underground stem that stores nutrients and sends up sword-shaped leaves. It is not a taproot or a tuber. The rhizome is dug, trimmed of roots and leaves, and dried; the aromatic precursors are distributed through its tissue. This is why orris is sold as pieces, slices, or powder rather than as a liquid resin, and why the appearance of the dried rhizome — pale, hard, and woody — tells you little about its scent. The scent is invisible in the look of the material.
+The plant structure matters for reading labels. What the trade calls a root is botanically a rhizome: a thick, creeping underground stem that stores nutrients and sends up sword-shaped leaves. It is not a taproot or a tuber. The rhizome is dug, trimmed of roots and leaves, and dried; the aromatic precursors are distributed through its tissue. This is why orris is sold as pieces, slices, or powder rather than as a liquid resin, and why the appearance of the dried rhizome (pale, hard, and woody) tells you little about its scent. The scent is invisible in the look of the material.
 
 The Chinese iris is a genuinely different plant. Flora of China describes *Iris tectorum* as having creeping, thick rhizomes, broadly sword-shaped basal leaves measuring roughly 15–50 cm by 1.5–3.5 cm, and bluish-violet flowers about 10 cm across, opening in April and May. It is widespread as an ornamental and is not harvested for orris. The shared genus means the two plants can be confused by a non-specialist, and the shared word "iris" means a label can be technically true while remaining useless. Species identity is the first thing to establish, not the last.
 
@@ -160,13 +160,13 @@ The provenance check deserves scepticism without paranoia. Orris is a slow, low-
 
 The comparison is useful because "fixative" is often used as if all fixatives did the same thing. They do not. Vetiver and labdanum work from below, adding weight that makes the whole composition descend more slowly. Benzoin and sandalwood round and sweeten, changing the texture as much as the duration. Frankincense is the least fixative of the group in the strict sense; its contribution is lift, and its resinous body gives the top notes something to sit on. Orris is unusual in being a fixative that reads as dry and powdery rather than heavy or sweet.
 
-That difference matters when substituting. Replacing orris with sandalwood will not give a violet note; it will give a creamy wood. Replacing it with benzoin will add sweetness and balsam, not powder. Replacing it with vetiver will add earth and smoke. The materials can overlap in function — all can support a composition — but they are not interchangeable in scent. A formulator who treats the fixative slot as a generic hole will produce a blend that is technically held together and aesthetically confused.
+That difference matters when substituting. Replacing orris with sandalwood will not give a violet note; it will give a creamy wood. Replacing it with benzoin will add sweetness and balsam, not powder. Replacing it with vetiver will add earth and smoke. The materials can overlap in function, all can support a composition, but they are not interchangeable in scent. A formulator who treats the fixative slot as a generic hole will produce a blend that is technically held together and aesthetically confused.
 
 For incense specifically, the most useful comparison is between orris and sandalwood. Both are powders that can be worked into a stick or cone, both are described as smooth and rounding, and both are costly enough that substitution is tempting. Sandalwood brings a creamy, milky wood note; orris brings a dry, powdery violet note. They can coexist, and they can sometimes cover for each other in a blend where neither is the headline, but they are not the same material. The choice should follow the note the blend needs, not the price of the slot.
 
 ## Orris in Chinese incense: a modern crossover
 
-> **Direct answer:** Orris root does not appear in the classical Chinese fragrance manuals — the 香乘 (Xiang Cheng) and 香譜 (Xiang Pu) — as a 合香 material. Its presence in modern Chinese incense is a crossover from Western perfumery. This page records that status plainly rather than inventing an ancient pedigree.
+> **Direct answer:** Orris root does not appear in the classical Chinese fragrance manuals, the 香乘 (Xiang Cheng) and 香譜 (Xiang Pu), as a 合香 material. Its presence in modern Chinese incense is a crossover from Western perfumery. This page records that status plainly rather than inventing an ancient pedigree.
 
 The classical Chinese incense tradition is built around a recognizable family of materials: agarwood, sandalwood, frankincense, myrrh, benzoin, camphor, borneol, musk, and a long list of aromatic roots, seeds, and flowers. Orris is not part of that canon. The manuals discuss iris in passing as a plant, but the reference is botanical or literary rather than a recipe instruction. A single mention of 鸢尾 in a classical text is not evidence of an incense practice, and it should not be dressed up as one.
 
@@ -230,7 +230,7 @@ The health layer is the one to keep cleanest. Orris is not a medicine, and the p
 
 **Is orris root a Chinese incense ingredient?** Not classically. It is absent from the 香乘 and 香譜 as a 合香 material. Its use in modern Chinese incense is a crossover from Western perfumery, where it is a well-established fixative. The material is genuine; the claim of an ancient Chinese pedigree is not.
 
-**What is the difference between orris root and Chinese 鸢尾?** Orris comes from European species — *Iris germanica*, *Iris pallida*, and *Iris florentina* — grown for their rhizomes. Chinese 鸢尾 is *Iris tectorum*, a native ornamental with creeping rhizomes and bluish-violet flowers, and it is not an orris source. A label that says only "iris" or 鸢尾 does not distinguish them.
+**What is the difference between orris root and Chinese 鸢尾?** Orris comes from European species (*Iris germanica*, *Iris pallida*, and *Iris florentina*) grown for their rhizomes. Chinese 鸢尾 is *Iris tectorum*, a native ornamental with creeping rhizomes and bluish-violet flowers, and it is not an orris source. A label that says only "iris" or 鸢尾 does not distinguish them.
 
 **Why does orris need to be aged for years?** Because the violet note is not present at harvest. The fresh rhizome contains iridals, which slowly break down into irones during drying and storage. The irones are the molecules responsible for the powdery violet scent. Grinding and selling the root before that conversion has happened produces a material with little perfume.
 
@@ -240,7 +240,7 @@ The health layer is the one to keep cleanest. Orris is not a medicine, and the p
 
 > **Direct answer:** These references support the botanical identity, the ageing chemistry, and the perfumery role. They do not support a classical Chinese incense pedigree or any medical claim.
 
-The botanical record for the European orris species is held by [GBIF for *Iris germanica*](https://www.gbif.org/species/5298069) and [GBIF for *Iris pallida*](https://www.gbif.org/species/5298086); the Chinese ornamental species is described in the [Flora of China treatment of *Iris tectorum*](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028218). The ageing chemistry — iridals converting to irones — and the use of orris as a Western perfumery fixative are drawn from standard perfumery accounts and treated as industry practice. The claim that orris is absent from the classical Chinese incense manuals as a 合香 material is a historical-category judgment, not a laboratory finding. The safety note on combustion smoke is an established exposure concern.
+The botanical record for the European orris species is held by [GBIF for *Iris germanica*](https://www.gbif.org/species/5298069) and [GBIF for *Iris pallida*](https://www.gbif.org/species/5298086); the Chinese ornamental species is described in the [Flora of China treatment of *Iris tectorum*](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028218). The ageing chemistry, iridals converting to irones, and the use of orris as a Western perfumery fixative are drawn from standard perfumery accounts and treated as industry practice. The claim that orris is absent from the classical Chinese incense manuals as a 合香 material is a historical-category judgment, not a laboratory finding. The safety note on combustion smoke is an established exposure concern.
 
 ## Related Resources
 
@@ -252,7 +252,7 @@ The botanical record for the European orris species is held by [GBIF for *Iris g
 
 > **Direct answer:** Orris is a time-made material: species, age, and form decide what it is, and its role is to smooth and support rather than to lead.
 
-- Orris root is the dried, aged rhizome of European irises — *Iris germanica*, *Iris pallida*, and *Iris florentina* — not the Chinese ornamental 鸢尾 (*Iris tectorum*).
+- Orris root is the dried, aged rhizome of European irises (*Iris germanica*, *Iris pallida*, and *Iris florentina*) not the Chinese ornamental 鸢尾 (*Iris tectorum*).
 - The powdery violet scent is created by ageing: iridals in the fresh rhizome convert to irones over several years. Fresh or poorly aged material is nearly scentless.
 - Orris is a Western perfumery fixative and a modern crossover into Chinese incense; it is absent from the classical 香乘 and 香譜 as a 合香 material.
 - Powder, butter (concrete), and absolute are different products with different strengths and uses. They are not interchangeable.

@@ -11,7 +11,7 @@ brand: "\"IncenseHub\""
 author: "IncenseHub Editorial Team"
 ---
 
-> **Direct answer:** Counterfeit incense wood is usually plain timber that has been cooked in oil, loaded with oil under pressure, or soaked in dye and chemicals, then sold as agarwood or sandalwood. Three checks still do useful work — the plume when it burns, the smell it gives off on mild heat, and whether it goes down in water — but they read different properties, so none of them closes the case alone.
+> **Direct answer:** Counterfeit incense wood is usually plain timber that has been cooked in oil, loaded with oil under pressure, or soaked in dye and chemicals, then sold as agarwood or sandalwood. Three checks still do useful work (the plume when it burns, the smell it gives off on mild heat, and whether it goes down in water) but they read different properties, so none of them closes the case alone.
 
 **Scope:** Everything below is a market heuristic with a long Chinese pedigree, not an analytical method. The only definitive route is a vendor who will state the species and the growing region, backed by laboratory work when the piece is worth the fee.
 
@@ -58,7 +58,7 @@ That same chain sets the limit. A careful operator can tune a batch to burn pale
 
 Follow the mechanism one way. Resin is denser than water → wood carrying a high resin load becomes denser than water → the piece sinks → the test has measured density correctly. Now run it the other way. Oil is also denser than water → an operator injects oil to manufacture exactly that density → the fake sinks → the test now reports "heavy," not "resinous."
 
-That asymmetry is the useful part. A chip that floats is a strong rule-out: it is not resin-heavy agarwood. A chip that sinks is a weak rule-in: it is heavy, and heavy can be bought. The mistake to avoid is promoting a rule-out into a rule-in — "it sank, so it is real" — because that promotion is the exact behaviour injection is built to reward. The [agarwood grading guide](/blog/agarwood-grading-guide/) sets out the 沉水 bands in full.
+That asymmetry is the useful part. A chip that floats is a strong rule-out: it is not resin-heavy agarwood. A chip that sinks is a weak rule-in: it is heavy, and heavy can be bought. The mistake to avoid is promoting a rule-out into a rule-in ("it sank, so it is real") because that promotion is the exact behaviour injection is built to reward. The [agarwood grading guide](/blog/agarwood-grading-guide/) sets out the 沉水 bands in full.
 
 ## An order of work that spends attention before money
 
@@ -103,7 +103,7 @@ The reasoning runs in one direction. Genuine top-grade agarwood is scarce and co
 
 ## The label's grading vocabulary
 
-**Direct answer:** The trade grades agarwood with a short vocabulary — 沉水 for sinking, 半沉 for half-sinking, 奇楠 for kyara — and a label using those words is at least speaking the trade's language.
+**Direct answer:** The trade grades agarwood with a short vocabulary (沉水 for sinking, 半沉 for half-sinking, 奇楠 for kyara) and a label using those words is at least speaking the trade's language.
 
 沉水 marks resin-heavy wood that goes down in water, the top density band. 半沉半浮 names the middle, partly resinous and mid-priced. Floating wood sits at the low end with little resin. 奇楠 is the structural outlier: oil-rich enough to feel soft, and the most expensive material in the market. For a buyer, a label that says only "agarwood" leaves the grade unstated, which is not the same as having no grade — it means the seller chose silence.
 
@@ -130,7 +130,7 @@ For mass, yes. For identity, no. Resin-heavy wood goes down and low-grade wood f
 
 ### Q: Why is fake sandalwood so common?
 
-Because the real thing is slow and scarce. *Santalum album* needs years to build heartwood oil and has been heavily harvested, so genuine material is expensive. That gap pays for substitution — a cheaper *Santalum*, a pale unrelated wood, a synthetic blend — and the buyer who shops by name or by the lowest price absorbs the difference. Species and origin, confirmed rather than assumed, are the defence. See the [sandalwood guide](/blog/sandalwood-incense/).
+Because the real thing is slow and scarce. *Santalum album* needs years to build heartwood oil and has been heavily harvested, so genuine material is expensive. That gap pays for substitution (a cheaper *Santalum*, a pale unrelated wood, a synthetic blend) and the buyer who shops by name or by the lowest price absorbs the difference. Species and origin, confirmed rather than assumed, are the defence. See the [sandalwood guide](/blog/sandalwood-incense/).
 
 ### Q: Does a darker colour mean a higher grade?
 
@@ -162,4 +162,4 @@ The checks on this page are trade heuristics with a long Chinese pedigree, not l
 
 ## Summary
 
-Counterfeits arrive in four shapes — boiled, injected, soaked, and substituted — and each is aimed at a check the buyer already trusts. The plume, the warmed scent, and the water test work as a set because they read different properties of one piece, and the water test in particular must stay a rule-out rather than being promoted to a rule-in. The sequence of work is what makes the exercise affordable: vendor, price, senses, laboratory. Every method here is a traditional heuristic, good for reducing risk and incapable of removing it, and the question that filters more fakes than any test is whether the seller can name the species, the region, and the grade.
+Counterfeits arrive in four shapes (boiled, injected, soaked, and substituted) and each is aimed at a check the buyer already trusts. The plume, the warmed scent, and the water test work as a set because they read different properties of one piece, and the water test in particular must stay a rule-out rather than being promoted to a rule-in. The sequence of work is what makes the exercise affordable: vendor, price, senses, laboratory. Every method here is a traditional heuristic, good for reducing risk and incapable of removing it, and the question that filters more fakes than any test is whether the seller can name the species, the region, and the grade.

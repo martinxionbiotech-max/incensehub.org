@@ -68,7 +68,7 @@ For anyone arriving through incense, the consequence is direct. A taste name sel
 
 > **Direct answer:** The fruit is built for eating: sugars, acids, and heavy lignans dominate, and the volatile oil that could travel in smoke is a small fraction. Smoke carries volatiles. A material rich in taste and poor in volatiles cannot make a loud note, no matter how famous it is.
 
-The mechanism is not mysterious. A ripening berry loads its flesh with sugars and organic acids; those molecules are heavy and non-volatile, and they stay put unless heat breaks them apart. The aromatic fraction — the part light enough to rise with hot gas — is small beside what a resin or a citrus peel carries.
+The mechanism is not mysterious. A ripening berry loads its flesh with sugars and organic acids; those molecules are heavy and non-volatile, and they stay put unless heat breaks them apart. The aromatic fraction, the part light enough to rise with hot gas, is small beside what a resin or a citrus peel carries.
 
 Follow the chain: little volatile oil → little material available to vaporise → a thin signal in the smoke → the berry reads as background even at a substantial dose. Nothing is wrong with the fruit. It is simply not built for the nose.
 
@@ -109,7 +109,7 @@ Reading the layers apart is more useful than folding them into one phrase about 
 
 **The origin note.** The 別錄 places the drug in the Qishan valleys and in Daijun, says the fruit is taken in the eighth month, and specifies drying in shade. That is agricultural geography: a district, a season, a method.
 
-**The ranking of sources.** Tao Hongjing (陶弘景) puts Goryeo (高麗) first — fleshy and sweet-sour — with Qingzhou and Jizhou behind it, where the fruit runs too sour. This is a trade judgment about which supply was worth buying, and it shows a graded commodity rather than a wild harvest.
+**The ranking of sources.** Tao Hongjing (陶弘景) puts Goryeo (高麗) first, fleshy and sweet-sour, with Qingzhou and Jizhou behind it, where the fruit runs too sour. This is a trade judgment about which supply was worth buying, and it shows a graded commodity rather than a wild harvest.
 
 **The plant description.** Su Song (苏颂) reports it as plentiful in Hedong and Shaanxi and present around Hangzhou and Yue; fruit in the seventh month, clustered at the stem ends, about pea-sized, green when unripe and red-purple at maturity, used raw and sun-dried with seeds left in. That is a recognisable portrait of the vine.
 
@@ -147,7 +147,7 @@ There is a second consequence for readers of the old literature. Praise for nort
 
 > **Direct answer:** The five flavours work as a classical organising scheme as much as a sensory report. Five is the number of the five phases, and the account arranges the fruit's tastes so that the set comes out complete. Reading the name as a laboratory result claims more than the text does.
 
-This is an editorial reading and should be marked as one. The passage is precise about location — sweet and sour in the flesh, bitter and pungent in the seed, salty in the whole — but completeness is also rhetorically satisfying in a way that five-phase cosmology rewards.
+This is an editorial reading and should be marked as one. The passage is precise about location (sweet and sour in the flesh, bitter and pungent in the seed, salty in the whole) but completeness is also rhetorically satisfying in a way that five-phase cosmology rewards.
 
 None of that makes the observation false. The flesh really is sour and sweet; the seed really is bitter and pungent. What the scheme adds is a claim of completeness: all five tastes meeting in one fruit, which is a statement about significance as much as about chemistry.
 
@@ -159,7 +159,7 @@ For an incense reader the point is simpler. A name built on taste tells you wher
 
 The genus name is usually explained as a compound of Greek roots for splitting and for the male part of a flower, a reference to the separated anthers that distinguish the genus. That is a taxonomic observation, made with a lens. It has nothing to do with the fruit's aroma, its taste, or its trade.
 
-Set the two naming systems side by side and the pattern is clear. One names the plant by flower anatomy, the other names the drug by sensory experience in the mouth. A third naming system — the trade's — names it by colour and origin, which is where 北 and 南 enter. Three systems, three questions, and only one of them is about scent.
+Set the two naming systems side by side and the pattern is clear. One names the plant by flower anatomy, the other names the drug by sensory experience in the mouth. A third naming system, the trade's, names it by colour and origin, which is where 北 and 南 enter. Three systems, three questions, and only one of them is about scent.
 
 | Naming system | What it encodes | What it answers |
 |---|---|---|
@@ -264,7 +264,7 @@ The method is deliberately simple.
 4. **Look for two thresholds.** The dose where the fruit first becomes perceptible, and the dose where burnt sugar takes over. The useful range sits between them.
 5. **Write down what disappeared first.** If the fruit vanishes after the opening, the dose is too low for the format, or the format is wrong for the material.
 
-The test answers a narrow question — where the window is — and that is exactly the question this fruit raises. It cannot tell you whether the lot is *S. chinensis*, whether it was dried slowly, or whether the supplier's paperwork is accurate. Those require documents and a reference sample.
+The test answers a narrow question, where the window is, and that is exactly the question this fruit raises. It cannot tell you whether the lot is *S. chinensis*, whether it was dried slowly, or whether the supplier's paperwork is accurate. Those require documents and a reference sample.
 
 One caution belongs with the method. A faint material invites the nose to work harder, and a nose searching for a note will find one. Testing against a blank is the discipline that keeps the search from inventing its result.
 
@@ -325,7 +325,7 @@ The gap between "documented" and "demonstrated" carries most of the weight in th
 
 ## Safety
 
-> **Direct answer:** The risks are the ordinary ones for botanical incense — smoke, particulates, ventilation — plus the handling care that dried fruit and fine powder require. The fruit's medicinal reputation changes none of that.
+> **Direct answer:** The risks are the ordinary ones for botanical incense (smoke, particulates, ventilation) plus the handling care that dried fruit and fine powder require. The fruit's medicinal reputation changes none of that.
 
 - **Smoke and particulates.** Burn in a ventilated space, keep sessions short, and do not read a sweet smell as evidence of clean air.
 - **Sugar-rich material.** The fruit chars readily; a heavy dose produces acrid notes along with more visible smoke.
@@ -337,7 +337,7 @@ The [safety guide](/safety/) covers the general case. The material-specific addi
 
 ## FAQ
 
-**What is schisandra (五味子)?** The dried ripe fruit of *Schisandra chinensis*, a woody climber in Schisandraceae native to China, Korea, and the Russian Far East. The name refers to five tastes — sour, sweet, salty, bitter, pungent — and the aroma is a faint dried-fruit note.
+**What is schisandra (五味子)?** The dried ripe fruit of *Schisandra chinensis*, a woody climber in Schisandraceae native to China, Korea, and the Russian Far East. The name refers to five tastes (sour, sweet, salty, bitter, pungent) and the aroma is a faint dried-fruit note.
 
 **Why "five-flavour berry"?** The *Bencao Gangmu*, 草之七, preserves Su Gong's account: sweet and sour in the skin and flesh, pungent and bitter in the seed, a salty note in the whole. Five tastes meet in one fruit. The name describes the mouth, not the air.
 

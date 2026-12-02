@@ -98,7 +98,7 @@ That reading is editorial, but it is testable in practice. Remove the fennel fro
 
 ## Where it sits in 君臣佐使
 
-> **Direct answer:** In the 君臣佐使 (chief–minister–assistant–guide) framework, fennel works as an assistant — 佐 — that softens and sweetens. It does not have the weight to act as chief, and treating it as one produces a blend that smells like a sweet shop rather than an incense.
+> **Direct answer:** In the 君臣佐使 (chief–minister–assistant–guide) framework, fennel works as an assistant, 佐, that softens and sweetens. It does not have the weight to act as chief, and treating it as one produces a blend that smells like a sweet shop rather than an incense.
 
 | Role | Function in a blend | Typical materials | Where fennel fits |
 |---|---|---|---|
@@ -217,7 +217,7 @@ The same logic applies to the finished stick. A fennel-forward stick loses its t
 
 > **Direct answer:** Fennel's note arrives early in a burn and fades early. The aromatic fraction is light and volatile, so the first heated centimetres of a stick release most of what the material has to give, and the long dry-down belongs to the woods and resins around it.
 
-A burning incense stick is not a gentle warm bath for aromatics. The coal front runs hot, far above the point at which anethole leaves the fruit, and the material closest to the front gives up its volatiles in a rush. What reaches the nose first is therefore the lightest fraction of the blend — the citrus, the sweet spices, the floral top notes — while the heavier resins and woods come later as the front retreats and the charred matrix smoulders.
+A burning incense stick is not a gentle warm bath for aromatics. The coal front runs hot, far above the point at which anethole leaves the fruit, and the material closest to the front gives up its volatiles in a rush. What reaches the nose first is therefore the lightest fraction of the blend (the citrus, the sweet spices, the floral top notes) while the heavier resins and woods come later as the front retreats and the charred matrix smoulders.
 
 For fennel this has a concrete consequence. Its sweetness is a **top-note event**, not a background hum. A stick that smells strongly of fennel from beginning to end is usually dosed high enough that the note is masking something, or built with a fixative that holds the volatile fraction longer than the fruit alone would. Neither is automatically wrong, but a buyer should know which effect is intended.
 
@@ -279,7 +279,7 @@ The absence of an official grade is not an excuse for a vague purchase order. It
 
 Two fields deserve emphasis. The **grinding date** is more useful than a best-before date for powder, because the decline that matters is aromatic, not microbiological. The **mesh range** is more useful than "fine" or "coarse", because the same word means different things to different mills.
 
-A spec sheet is also a test of the supplier's honesty. Ask for a field the supplier cannot know — the grinding date of a lot bought from a third party, for instance — and see whether the answer is "I will find out" or an instant number. The first is normal; the second is a guess dressed as a record.
+A spec sheet is also a test of the supplier's honesty. Ask for a field the supplier cannot know (the grinding date of a lot bought from a third party, for instance) and see whether the answer is "I will find out" or an instant number. The first is normal; the second is a guess dressed as a record.
 
 ## Sample evaluation, scored
 
@@ -330,7 +330,7 @@ Each of these myths has the same shape: a real observation (fennel is sweet, fen
 
 > **Direct answer:** Chinese sources use 小茴香 in three registers: food, traditional medicine, and blended incense. Food and incense are documented practice; the medical register is traditional language and carries no clinical claim here.
 
-Start with the kitchen, because that is where the material's public identity was formed. 小茴香 is a standard braising spice and a component of five-spice mixtures, and its culinary job — sweetening the edge of stronger flavours without taking over — is the same job it does in a blend. A cook who knows how fennel behaves in a braise already understands most of what it will do in a stick.
+Start with the kitchen, because that is where the material's public identity was formed. 小茴香 is a standard braising spice and a component of five-spice mixtures, and its culinary job, sweetening the edge of stronger flavours without taking over, is the same job it does in a blend. A cook who knows how fennel behaves in a braise already understands most of what it will do in a stick.
 
 The medical register is older and more formal, and it is easy to overread. Traditional materia medica lists 小茴香 as a warming aromatic, and Flora of China records the stem, leaves, and fruit as the dietary herb "xiao hui xiang." That is a record of how the plant was used, not a demonstration that it works. This page keeps the distinction: traditional use is history, not prescription.
 
@@ -409,7 +409,7 @@ There is an economic angle too. Kitchen fennel is bought in large lots and rotat
 
 **It cannot be swapped with star anise by weight.** The two fruits carry very different aromatic loads. A formulator who replaces one with the other at the same weight will either lose the note or overwhelm the blend. If star anise is the substitute, start at a fraction of the fennel weight and taste upward.
 
-**It cannot survive rough heat.** Anethole leaves the fruit at modest temperatures, long before a stick reaches its coal front. That is why fennel is a top note rather than a base, and why a blend that depends on it for the dry-down will disappoint. The fix is structural — add a resin or a fixative — not more fennel.
+**It cannot survive rough heat.** Anethole leaves the fruit at modest temperatures, long before a stick reaches its coal front. That is why fennel is a top note rather than a base, and why a blend that depends on it for the dry-down will disappoint. The fix is structural, add a resin or a fixative, not more fennel.
 
 **It cannot be judged by the unlit stick alone.** A sweet cold smell can hide a stale lot, and a modest cold smell can bloom in the burn. The only reliable test is a burn comparison against a reference sample, ideally blind, with the first third and the tail scored separately.
 

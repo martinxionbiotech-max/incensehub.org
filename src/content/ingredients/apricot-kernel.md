@@ -15,7 +15,7 @@ related: ["plum-blossom", "peony", "licorice"]
 
 <img src="/images/apricot-kernel-raw-material-800x533.webp" alt="Raw Apricot Kernel (Prunus armeniaca) botanical material, editorial still life" width="800" height="533" loading="lazy">
 
-**Direct answer:** 杏仁 (xìngrén) is the seed that sits inside an apricot's stone. The tree is *Prunus armeniaca*, a rose-family fruit species with a long history of cultivation in China and Central Asia, and the kernel — not the flesh — is the material this page describes. It smells sweet, nutty and marzipan-like, with a bitter edge that comes from the same chemistry as the sweetness. The classical record files 杏仁 as a food and a materia-medica item, not as a staple of the incense burner, and this page keeps that distinction.
+**Direct answer:** 杏仁 (xìngrén) is the seed that sits inside an apricot's stone. The tree is *Prunus armeniaca*, a rose-family fruit species with a long history of cultivation in China and Central Asia, and the kernel, not the flesh, is the material this page describes. It smells sweet, nutty and marzipan-like, with a bitter edge that comes from the same chemistry as the sweetness. The classical record files 杏仁 as a food and a materia-medica item, not as a staple of the incense burner, and this page keeps that distinction.
 
 ## Key takeaways
 
@@ -32,17 +32,17 @@ related: ["plum-blossom", "peony", "licorice"]
 | Behaviour in fire | Fatty and ember-poor: smokes, spits, and gives little structure |
 | Safety flag | Cyanogenic; the bitter type carries the higher load |
 
-Three habits cause most of the confusion around this material. The first is reading an almond smell as proof of almond content, when the smell is a molecule that several stone-fruit kernels produce. The second is reading the word "sweet" as a safety grade, when it only describes a lower — not absent — cyanogenic load. The third is reading a line in a materia medica as an incense pedigree, when the two genres of writing describe different uses of the same plant.
+Three habits cause most of the confusion around this material. The first is reading an almond smell as proof of almond content, when the smell is a molecule that several stone-fruit kernels produce. The second is reading the word "sweet" as a safety grade, when it only describes a lower, not absent, cyanogenic load. The third is reading a line in a materia medica as an incense pedigree, when the two genres of writing describe different uses of the same plant.
 
 ## What the kernel actually is
 
-> **Direct answer:** 杏仁 is the embryo inside the apricot's stony pit. The apricot is a drupe, and its layers — skin, flesh, stone, seed — are four different materials with four different uses and four different risk profiles.
+> **Direct answer:** 杏仁 is the embryo inside the apricot's stony pit. The apricot is a drupe, and its layers (skin, flesh, stone, seed) are four different materials with four different uses and four different risk profiles.
 
 A drupe is a fruit built around a single hard pit, and the apricot is a textbook example. The outer skin (exocarp) is thin and downy. The flesh (mesocarp) is the part eaten fresh, dried, or cooked, and it is where the fruit's own perfume sits. The stone (endocarp) is the woody shell that protects the seed. Inside that stone sits the kernel: two fat cotyledons wrapped in a thin brown seed coat, rich in oil and protein, and carrying the bitter chemistry that gives the material its character.
 
 The Chinese name is precise about which of those layers is meant. 杏 (xìng) is the apricot; 仁 (rén) means a seed or kernel. 杏仁 therefore points at the seed itself, leaving out the fruit and the pit. That precision matters for a buyer, because apricot flesh is a bland, sugary fruit material while the seed is fatty and cyanogenic. They are not interchangeable in any application, and a supplier who ships one when the other was ordered has shipped a different material with a different hazard.
 
-There is a second layer of terminology worth fixing early. The hard "stone" or "pit" is the endocarp. The thin brown skin directly around the kernel is the seed coat. The pale kernel beneath it is the part used. When a specification talks about "shell" it may mean either the woody pit or the seed coat, and the two are removed by different steps — cracking versus blanching — so ambiguous language in a purchase order can hide a processing difference.
+There is a second layer of terminology worth fixing early. The hard "stone" or "pit" is the endocarp. The thin brown skin directly around the kernel is the seed coat. The pale kernel beneath it is the part used. When a specification talks about "shell" it may mean either the woody pit or the seed coat, and the two are removed by different steps, cracking versus blanching, so ambiguous language in a purchase order can hide a processing difference.
 
 Composition explains behaviour. A kernel is roughly half oil, a substantial share protein, with sugars and fibre making up the rest, which is why it tastes rich and why it does not burn like a wood or a resin. Fat melts before it chars, and melting fat produces a greasy, acrid smoke. No amount of blending skill turns a fatty seed into a self-supporting incense material; the fat is the reason the material belongs in the kitchen and the perfumer's palette more than in the censer.
 
@@ -60,7 +60,7 @@ For a buyer, the by-product origin explains a pattern of complaints that otherwi
 
 ## Names, labels, and the sweet–bitter split in the trade
 
-> **Direct answer:** The written name is stable — 杏仁 for the kernel, 甜梅 as a classical name for the fruit — while the trade labels are regional. Chinese kitchens commonly separate 南杏 ("southern apricot") from 北杏 ("northern apricot"), and the pair describes sweet versus bitter kernels, not two botanical species.
+> **Direct answer:** The written name is stable (杏仁 for the kernel, 甜梅 as a classical name for the fruit) while the trade labels are regional. Chinese kitchens commonly separate 南杏 ("southern apricot") from 北杏 ("northern apricot"), and the pair describes sweet versus bitter kernels, not two botanical species.
 
 The old name 甜梅, glossed as "sweet plum", stands in the *Bencao Gangmu* entry for 杏, and it tells a reader what the fruit was valued for: sweetness, at a time when that was a luxury in a fruit. The name attaches to the fruit, not to the kernel, and it says nothing about the seed's bitterness. Reading 甜梅 as a promise that the kernel is sweet is exactly the kind of small misreading that a name-based purchase decision runs on.
 
@@ -82,7 +82,7 @@ intact kernel → amygdalin and β-glucosidase held in separate compartments →
 
 The two products explain two things at once. Benzaldehyde is the note the perfumer wants: sweet, cherry-almond, slightly woody, with a hint of marzipan. Hydrogen cyanide is the reason the same kernel is a regulated food material. They are not side products of each other; they are fragments of the same molecule, released by the same reaction, in the same moment. A material that smells more strongly of almond is, other things equal, a material that has released more of both.
 
-That chemistry is shared across the genus. Bitter almond (*Prunus dulcis* var. *amara*) is the classic high-amygdalin source. Peach kernel (桃仁) carries the same glycoside and has its own classical record. Cherry laurel foliage bruises to the same smell. Even sweet almond, eaten by the handful, contains a trace of the same compound. The differences between them are quantitative — how much glycoside, how much enzyme activity, how the material is processed — rather than a difference in kind.
+That chemistry is shared across the genus. Bitter almond (*Prunus dulcis* var. *amara*) is the classic high-amygdalin source. Peach kernel (桃仁) carries the same glycoside and has its own classical record. Cherry laurel foliage bruises to the same smell. Even sweet almond, eaten by the handful, contains a trace of the same compound. The differences between them are quantitative (how much glycoside, how much enzyme activity, how the material is processed) rather than a difference in kind.
 
 Which leads to a correction worth stating plainly: a marzipan smell in a finished product is not evidence that apricot kernel is present. Benzaldehyde is a standard aroma chemical, made synthetically at industrial scale and used in flavours and fragrances without any plant material at all. The smell tells you which molecule is in the air. It does not tell you which plant, which part, or which process put it there. For a buyer, that means the specification has to be documentary and chemical, not olfactory.
 
@@ -92,11 +92,11 @@ Which leads to a correction worth stating plainly: a marzipan smell in a finishe
 
 Benzaldehyde is a small molecule with a low boiling point relative to the oils around it, so it leaves the material readily at room temperature and leaves even faster when the kernel is heated. That is why a bowl of ground kernel perfumes a kitchen within minutes and why the same bowl smells flat a day later. The note is a top note by physics, not by fashion.
 
-The fixed oil provides the body. Apricot kernel oil is mostly triglycerides of oleic and linoleic acids, with a bland, faintly nutty taste and almost no odour of its own once refined. It carries the mouthfeel of the kernel and the sense of richness that a taster reads as "nutty", but it contributes little to the aroma. This split — volatile note in the meal, fixed oil in the press — is the single most useful fact for anyone trying to use the material in a fragrance context.
+The fixed oil provides the body. Apricot kernel oil is mostly triglycerides of oleic and linoleic acids, with a bland, faintly nutty taste and almost no odour of its own once refined. It carries the mouthfeel of the kernel and the sense of richness that a taster reads as "nutty", but it contributes little to the aroma. This split (volatile note in the meal, fixed oil in the press) is the single most useful fact for anyone trying to use the material in a fragrance context.
 
 Bitterness is a separate channel. The tongue detects it, and it persists after the aroma has gone. Part of the bitterness comes from amygdalin and its fragments, part from the kernel's own bitter principles, and the balance varies with type and processing. A kernel can therefore smell sweet and taste bitter, which is not a contradiction but two different chemical systems reporting at once.
 
-Heat complicates the picture. Warming a kernel drives off benzaldehyde, which lowers the aroma, and at the same time promotes oxidation of the oil, which adds stale, cardboard-like notes. Roasting therefore moves the material in two directions at once: less fresh marzipan, more toasted fat. The result can smell pleasant — toasted nuts are a familiar and welcome aroma — but it is no longer the same note, and a formulator who substitutes roasted meal for raw meal will find the blend reads differently after a week.
+Heat complicates the picture. Warming a kernel drives off benzaldehyde, which lowers the aroma, and at the same time promotes oxidation of the oil, which adds stale, cardboard-like notes. Roasting therefore moves the material in two directions at once: less fresh marzipan, more toasted fat. The result can smell pleasant, toasted nuts are a familiar and welcome aroma, but it is no longer the same note, and a formulator who substitutes roasted meal for raw meal will find the blend reads differently after a week.
 
 ## Sweet versus bitter: the axis that decides everything
 
@@ -126,7 +126,7 @@ The *Bencao Gangmu* is a late-16th-century materia medica compiled by Li Shizhen
 
 What the record supports is narrow and solid. 杏仁 was known, named, and used. It was understood as a seed with a bitter character and a preparation step. It belonged to the food-and-medicine world rather than to the world of costly aromatics. None of that is in dispute.
 
-What the record does not support is the modern habit of treating any classical mention as a quality certificate for incense. The incense canon — the *Xiang Cheng* (香乘) and the formulas around it — is a different genre with a different logic. Its materials are chosen for how they smoulder, how they hold a note, and how they behave in a compounded mixture. A fatty food seed does not fit that logic, and its absence from the canon is not an accident of history. It is a consequence of the material's physical behaviour.
+What the record does not support is the modern habit of treating any classical mention as a quality certificate for incense. The incense canon, the *Xiang Cheng* (香乘) and the formulas around it, is a different genre with a different logic. Its materials are chosen for how they smoulder, how they hold a note, and how they behave in a compounded mixture. A fatty food seed does not fit that logic, and its absence from the canon is not an accident of history. It is a consequence of the material's physical behaviour.
 
 There is an honest way to state the position, and it is the one this page takes: 杏仁 has a real classical record as food and as materia medica, and it is not a classical 香材. Its aroma can be used as a nuance in modern perfumery. Its history belongs to the kitchen and the medicine cabinet. Both statements are true, and neither needs the other to be inflated.
 
@@ -224,11 +224,11 @@ solid kernel → heat arrives → fat melts and migrates to the surface → the 
 
 Two consequences follow. First, the aromatic window is short: the note a maker wants is front-loaded, and a long burn gives mostly the fat-and-char tail. Second, the material needs a substrate. A resin or a wood holds an ember because its structure supports a slow smouldering front; a fatty meal collapses, spatters, and goes out. In a stick or a cone, ground kernel can be carried by the binder and the wood powder, but it is a passenger, not the engine.
 
-This is the technical reason the page keeps insisting that 杏仁 is not a 香材. It is not a judgement about the plant's dignity or the depth of its record. It is a statement about combustion: the material's physical form works against the way incense burns. Where the note is wanted, the perfumer's route — a small amount of the aldehyde, on a structure that can carry it — is the route that works.
+This is the technical reason the page keeps insisting that 杏仁 is not a 香材. It is not a judgement about the plant's dignity or the depth of its record. It is a statement about combustion: the material's physical form works against the way incense burns. Where the note is wanted, the perfumer's route (a small amount of the aldehyde, on a structure that can carry it) is the route that works.
 
 ## If you use it in a blend
 
-> **Direct answer:** Use 杏仁 as a small accent on a structure that can burn, not as a base or a lead note. In 君臣佐使 terms it is a 佐 or 使 — an assistant that rounds a sweet accord — and its usefulness is measured in restraint.
+> **Direct answer:** Use 杏仁 as a small accent on a structure that can burn, not as a base or a lead note. In 君臣佐使 terms it is a 佐 or 使, an assistant that rounds a sweet accord, and its usefulness is measured in restraint.
 
 The note pairs naturally with materials that share its edible-sweet register: benzoin and other balsams, sandalwood, vanilla-like notes, and soft florals. It also has an affinity with bitter partners, because the kernel's own bitterness gives the sweetness an edge; a green herbal note or a citrus peel keeps the accord from collapsing into dessert. What it does not pair with is a heavy smoke-forward blend, where the fat simply adds weight and acridity.
 

@@ -16,7 +16,7 @@ author: "IncenseHub Editorial Team"
 
 ## Key facts
 
-Steam distillation makes the bulk of the world's essential oil. Citrus peel gets cold-pressed instead, and a few woods get dry-distilled. A solvent route yields a related product called an absolute, which is not the same thing. The label "essential" traces back to "essence" — the plant's signature smell — and has no tie to nutritional necessity.
+Steam distillation makes the bulk of the world's essential oil. Citrus peel gets cold-pressed instead, and a few woods get dry-distilled. A solvent route yields a related product called an absolute, which is not the same thing. The label "essential" traces back to "essence", the plant's signature smell, and has no tie to nutritional necessity.
 
 ---
 
@@ -36,7 +36,7 @@ Steam distillation makes the bulk of the world's essential oil. Citrus peel gets
 
 A plant scatters its fragrance across different organs instead of storing it in a single compartment. Leaf tissue supplies eucalyptus and patchouli; the blossoms give rose and jasmine; bark contributes cinnamon; heartwood supplies sandalwood and cedar; roots give vetiver; and citrus rind carries its oil in tiny surface sacs. Each tissue builds its own mixture of volatile molecules, which is why a leaf oil and a root oil can be almost unrelated in character.
 
-The name is an antique. Here "essential" reads as "the essence — the characteristic smell — of the plant," not "something you must consume." The term only ever meant fragrance, yet people keep reading a health promise into it.
+The name is an antique. Here "essential" reads as "the essence, the characteristic smell, of the plant," not "something you must consume." The term only ever meant fragrance, yet people keep reading a health promise into it.
 
 How the oil is pulled out matters, because it decides which molecules survive into the bottle:
 
@@ -62,7 +62,7 @@ ISO confines the "essential oil" label to steam distillation, cold pressing, and
 | Scent over time | Bright, then thin | Slow, deepening, "cooked" | Often flat, "perfume"-sharp |
 | Job in a stick | Scents a carrier | Is the fragrant body | Scents a carrier |
 
-At the point of purchase this means: a stick labelled "sandalwood essential oil" is a **base carrying oil**, while one labelled "sandalwood powder" is **the wood itself**. They smell related but not identical, because the oil concentrates the light, quick-evaporating molecules while the wood lets its heavier resins out slowly as heat builds. That "oil vs wood" gap is what enthusiast reviews keep flagging, and it is why one word — "sandalwood" — can point at several different products. See the [sandalwood guide](/blog/sandalwood-incense/).
+At the point of purchase this means: a stick labelled "sandalwood essential oil" is a **base carrying oil**, while one labelled "sandalwood powder" is **the wood itself**. They smell related but not identical, because the oil concentrates the light, quick-evaporating molecules while the wood lets its heavier resins out slowly as heat builds. That "oil vs wood" gap is what enthusiast reviews keep flagging, and it is why one word, "sandalwood", can point at several different products. See the [sandalwood guide](/blog/sandalwood-incense/).
 
 ---
 
@@ -123,7 +123,7 @@ For incense this matters in a subtle way: citrus oils are among the most volatil
 
 ## From Plant to Bottle: Why Some Oils Cost More
 
-**Direct answer:** The price gap between two oils is mostly a story of yield — how much raw plant material must be processed to produce a single kilogram of oil — plus how hard that material is to grow and harvest.
+**Direct answer:** The price gap between two oils is mostly a story of yield, how much raw plant material must be processed to produce a single kilogram of oil, plus how hard that material is to grow and harvest.
 
 Yield is the number that explains the economics of the whole shelf. A peel oil like orange gives up its essence easily, because the rind is rich in tiny oil sacs that rupture under pressure; the same weight of rose petals yields only a trace, which is why rose and jasmine oils sit at the top of the price ladder while citrus oils sit at the bottom. The chain runs: low yield → more raw material per bottle → more labour and land per bottle → a higher price → a stronger incentive to dilute or substitute. That final link is why expensive names attract adulteration more than cheap ones do.
 
@@ -147,7 +147,7 @@ For a reader deciding what to buy, the difference becomes a checklist instead of
 | A low-cost, widely available option | Oil-scented base | Filler plus fragrance is cheap to make |
 | To know exactly what you are burning | Whole material | Fewer hidden layers |
 
-Neither column is dishonest on its own. A well-labelled oiled stick can be a fine product, and a whole-material stick can be poorly made. The disclosure — naming the wood, the binder, and the base — is what turns the table above from guesswork into a decision. My own habit is to start from the material name and work outward: if a label names a specific wood and a plant binder, I trust it further than a label that names only "fragrance."
+Neither column is dishonest on its own. A well-labelled oiled stick can be a fine product, and a whole-material stick can be poorly made. The disclosure (naming the wood, the binder, and the base) is what turns the table above from guesswork into a decision. My own habit is to start from the material name and work outward: if a label names a specific wood and a plant binder, I trust it further than a label that names only "fragrance."
 
 *Editorial judgment, not a verified fact.*
 
@@ -155,7 +155,7 @@ Neither column is dishonest on its own. A well-labelled oiled stick can be a fin
 
 ## Quick checks you can run without a lab
 
-**Direct answer:** A handful of low-tech checks — label specificity, price sanity, and how fast the scent dies — give a rough read on an oil's quality even with no instrument.
+**Direct answer:** A handful of low-tech checks (label specificity, price sanity, and how fast the scent dies) give a rough read on an oil's quality even with no instrument.
 
 | Signal | Leans trustworthy | Leans questionable |
 |---|---|---|
@@ -211,9 +211,9 @@ The result is two lineages that share a vocabulary but not a process. The older 
 
 ## How a supplier proves an oil is real
 
-**Direct answer:** The credible evidence for an oil's identity is an analytical test — gas chromatography, mass spectrometry, or similar — that separates the mixture and matches it against the named plant's known profile.
+**Direct answer:** The credible evidence for an oil's identity is an analytical test (gas chromatography, mass spectrometry, or similar) that separates the mixture and matches it against the named plant's known profile.
 
-A nose is a weak instrument for verification. Two mixtures can smell close while being chemically different, because a single dominant compound can carry the impression of a scent. That is exactly what makes substitution possible. Lab methods get around the nose by separating the oil into its individual compounds and comparing the pattern — which molecules, in which proportions — against a reference for the named plant. An oil that fails this match is either a different plant or a doctored one.
+A nose is a weak instrument for verification. Two mixtures can smell close while being chemically different, because a single dominant compound can carry the impression of a scent. That is exactly what makes substitution possible. Lab methods get around the nose by separating the oil into its individual compounds and comparing the pattern (which molecules, in which proportions) against a reference for the named plant. An oil that fails this match is either a different plant or a doctored one.
 
 The consequence for a buyer is not "demand a lab report on every stick." It is that transparency is a spectrum: a supplier that names the botanical, states the origin, and can produce test data is making falsifiable claims; a supplier that will not say what the oil is, is not. The chain runs one way: analytical testing → a verifiable mixture → a label you can trust. Absent the test, the label is an assertion, not evidence.
 
@@ -247,11 +247,11 @@ The boundary, not the ban, is the point. An oil-scented stick becomes a problem 
 
 ## Where the buying decisions actually break down
 
-**Direct answer:** The three questions that matter — aromatic, binder, base — are the same three that cheap listings refuse to answer, which is itself the most useful signal.
+**Direct answer:** The three questions that matter (aromatic, binder, base) are the same three that cheap listings refuse to answer, which is itself the most useful signal.
 
 A label is a short document, and what it omits is often louder than what it prints. When a listing names a specific wood and a plant binder, it has committed to something you can check. When it leans on "fragrance," "parfum," and "natural" without a single plant name, it has committed to nothing. The practical rule I use: **a specific ingredient list is a claim that can be falsified; a vague one is a claim that cannot.** That asymmetry is why the vague label deserves less trust — not because vague means fake, but because vague means unverifiable.
 
-The second trap is price. Real aromatic material costs real money, so a very cheap "sandalwood" stick is, almost by arithmetic, a filler-and-fragrance product wearing a wood's name. Price alone is not proof — a cheap product can be honestly made from a modest botanical — but when a low price and a famous wood name appear together, the burden of proof sits with the label.
+The second trap is price. Real aromatic material costs real money, so a very cheap "sandalwood" stick is, almost by arithmetic, a filler-and-fragrance product wearing a wood's name. Price alone is not proof, a cheap product can be honestly made from a modest botanical, but when a low price and a famous wood name appear together, the burden of proof sits with the label.
 
 *Editorial judgment, not a verified fact.*
 
@@ -259,7 +259,7 @@ The second trap is price. Real aromatic material costs real money, so a very che
 
 ## Four ways people misread this topic
 
-1. **Treating "essential" as a health word.** The term points at smell — the plant's essence — never at nutrition or necessity.
+1. **Treating "essential" as a health word.** The term points at smell, the plant's essence, never at nutrition or necessity.
 2. **Swapping the oil for the raw material.** Oil and wood are different fractions with different heat behaviour; they are not the same ingredient under two names.
 3. **Reading "essential oil" as an automatic purity badge.** Dilution, adulteration, and outright synthetic substitution all happen under that label.
 4. **Carrying aromatherapy into treatment territory.** Scent is ambiance and ritual, not a cure for anything.
@@ -297,7 +297,7 @@ Two boundaries keep the report honest. First, a percentage is a share of what wa
 
 **Direct answer:** An essential oil is not a stable, forever product — oxidation, heat, and light slowly degrade its lighter molecules, and an old oiled stick loses its opening notes long before the carrier stops burning.
 
-The driver is the same volatility that gives oil its brightness. The lightest, most reactive molecules — the terpenes that make citrus and green notes sparkle — are also the first to react with air. Trace the sequence: a bottle or a scented stick sits exposed to oxygen → the small, unsaturated molecules oxidize and recombine into heavier, duller compounds → the fresh top notes fade and a flat, sometimes resinous smell takes their place → the stick still burns, but the character it was sold for is gone. Heat and direct light speed every step of that chain, which is why oils are bottled in dark glass and why a scented stick kept on a sunny shelf goes flat faster than one kept sealed and cool.
+The driver is the same volatility that gives oil its brightness. The lightest, most reactive molecules, the terpenes that make citrus and green notes sparkle, are also the first to react with air. Trace the sequence: a bottle or a scented stick sits exposed to oxygen → the small, unsaturated molecules oxidize and recombine into heavier, duller compounds → the fresh top notes fade and a flat, sometimes resinous smell takes their place → the stick still burns, but the character it was sold for is gone. Heat and direct light speed every step of that chain, which is why oils are bottled in dark glass and why a scented stick kept on a sunny shelf goes flat faster than one kept sealed and cool.
 
 For a buyer the lesson is a habit, not a rule: treat an oiled product as a perishable aromatic, and prefer stock that is fresh, sealed, and stored away from heat and light. A well-kept whole-material stick outlasts a poorly kept oiled one on the shelf, for the same reason wood's heavier fraction is slower to degrade. Fragrance does not go bad like food, but it does go dim — and the dimming starts at the lightest note first.
 
@@ -307,7 +307,7 @@ For a buyer the lesson is a habit, not a rule: treat an oiled product as a peris
 
 ## How much oil is actually in a stick
 
-**Direct answer:** The share of essential oil in a finished stick is tiny — fragrance is dosed in drops per batch, not percentages of the visible body — and most of the stick's mass is the carrier, the binder, and the combustible base.
+**Direct answer:** The share of essential oil in a finished stick is tiny (fragrance is dosed in drops per batch, not percentages of the visible body) and most of the stick's mass is the carrier, the binder, and the combustible base.
 
 It is easy to picture a "sandalwood" stick as a rod of sandalwood. It is not. The fragrant dose sits on the surface or is folded into a carrier paste, while the bulk of the stick is wood powder, charcoal, and a binder like makko that keeps the ember steady. When a label names a precious oil, that oil may be present at well under one percent of the total weight, because aromatic molecules are potent at very low concentration and the job is scent, not mass.
 
@@ -319,11 +319,11 @@ The practical consequence is a reading habit: a named oil tells you the directio
 
 ## Fixatives and Tenacity: Why Some Notes Outlast Others
 
-**Direct answer:** A heavy, slow-evaporating molecule — or a resin that locks lighter ones in place — is what makes a fragrance last, and the trade name for that staying power is tenacity.
+**Direct answer:** A heavy, slow-evaporating molecule, or a resin that locks lighter ones in place, is what makes a fragrance last, and the trade name for that staying power is tenacity.
 
 Perfumers measure staying power partly through vapor pressure and molecular weight. A small molecule with high vapor pressure leaves the material almost immediately; a large one with low vapor pressure clings for hours. The fixative is the trick that bridges the two: a heavy resin or base note holds the light, flighty molecules against the surface, slowing their escape so the opening does not vanish all at once. In a stick, a fixative like a dense resin or a high-boiling wood note does the same job — it anchors the top notes and stretches the burn's arc.
 
-For a buyer the practical read is sillage versus tenacity. Sillage is how far the scent throws into the room; tenacity is how long it stays. An oil-heavy stick can throw wide for a few minutes and then fall silent, while a resin-rich stick throws more modestly but holds its note across the whole session. Neither is better in the abstract; the choice is whether you want a bright burst or a long, steady presence. The same volatility physics from earlier — light leaves first, heavy lingers — is the whole story, just told through the perfumer's words for it.
+For a buyer the practical read is sillage versus tenacity. Sillage is how far the scent throws into the room; tenacity is how long it stays. An oil-heavy stick can throw wide for a few minutes and then fall silent, while a resin-rich stick throws more modestly but holds its note across the whole session. Neither is better in the abstract; the choice is whether you want a bright burst or a long, steady presence. The same volatility physics from earlier (light leaves first, heavy lingers) is the whole story, just told through the perfumer's words for it.
 
 *Editorial judgment, not a verified fact.*
 
@@ -335,7 +335,7 @@ For a buyer the practical read is sillage versus tenacity. Sillage is how far th
 
 Every aromatic material can be placed somewhere on a spectrum from fleeting to fixed. Citrus and green herbals sit at the fleeting end; florals and spice notes land in the middle; woods, resins, and balsams cluster at the heavy end. A useful habit is to sort a candidate by that spectrum before buying, rather than by the word on the box. The reason is predictive: a material's position on the volatility spectrum tells you roughly how long its smell will survive a lit ember, independent of how nice it smells in the package.
 
-That predictive step saves money in a way a name cannot. A buyer who wants a scent that holds across a whole session reaches for the heavy end — resin, wood, balsam — while a buyer who only wants a five-minute opening burst is well served by a citrus or green oil. The name promises identity; the volatility class promises behaviour. Read both, and the label stops being a guess.
+That predictive step saves money in a way a name cannot. A buyer who wants a scent that holds across a whole session reaches for the heavy end (resin, wood, balsam) while a buyer who only wants a five-minute opening burst is well served by a citrus or green oil. The name promises identity; the volatility class promises behaviour. Read both, and the label stops being a guess.
 
 *Editorial judgment, not a verified fact.*
 
@@ -344,7 +344,7 @@ That predictive step saves money in a way a name cannot. A buyer who wants a sce
 ## FAQ
 
 ### Q: What separates an essential oil from a fragrance oil?
-The two are built in opposite directions. One is lifted out of a growing plant — most often through steam distillation, or cold-pressing for citrus rind — so it carries the plant's genuine volatile molecules. The other is put together in a laboratory, sometimes wholly synthetic and sometimes assembled from natural isolates, and its only job is to resemble a target smell rather than to be the thing itself. Collapsing them into one word is how buyers get misled: a product labelled "sandalwood fragrance oil" is not the distilled oil, and "natural fragrance" can still describe a constructed mixture. The word "oil" by itself decides nothing.
+The two are built in opposite directions. One is lifted out of a growing plant (most often through steam distillation, or cold-pressing for citrus rind) so it carries the plant's genuine volatile molecules. The other is put together in a laboratory, sometimes wholly synthetic and sometimes assembled from natural isolates, and its only job is to resemble a target smell rather than to be the thing itself. Collapsing them into one word is how buyers get misled: a product labelled "sandalwood fragrance oil" is not the distilled oil, and "natural fragrance" can still describe a constructed mixture. The word "oil" by itself decides nothing.
 
 ### Q: Is the oil the same thing as the plant itself?
 No. What ends up in the bottle is only the plant's volatile, odor-carrying portion, concentrated and stripped of its water, waxes, and cellulose. That separation is why a vial of sandalwood oil and a sliver of sandalwood heartwood smell related yet perform differently under heat: the oil releases bright, fast top notes, while the wood lets go of a slower, deeper, evolving "cooked" scent across a long burn. Same species, two distinct materials, two distinct behaviours in the burner.
@@ -356,7 +356,7 @@ Those two words name two different constructions of the stick. A label reading "
 No. Here the word reads as "carrying the essence or fragrance of the plant" — an old usage about smell, never a claim about necessity or benefit. It has no link to nutrition or health, no matter how often it gets read that way. A given oil can be pleasant and useful in a fragrance, but its name promises nothing about being "essential" to your diet or wellbeing.
 
 ### Q: Can I mix my own incense from essential oils?
-You can add them, but the older method starts from dry plant material — milled wood, ground herbs, or resins — held together by a natural combustible binder such as makko, with the oil folded in only to raise or soften a note. A stick built from nothing but oil resting on a filler base is a separate kind of object entirely. See [what makes incense natural](/blog/what-makes-incense-natural/) for the parts binder and base play in a properly built stick.
+You can add them, but the older method starts from dry plant material (milled wood, ground herbs, or resins) held together by a natural combustible binder such as makko, with the oil folded in only to raise or soften a note. A stick built from nothing but oil resting on a filler base is a separate kind of object entirely. See [what makes incense natural](/blog/what-makes-incense-natural/) for the parts binder and base play in a properly built stick.
 
 ### Q: Why does an oiled stick fade while a wood stick deepens?
 The answer sits in volatility. On an oiled stick the lightest molecules leave the material first, so the scent opens bright and then grows thin as the heavier ones are spent. On a whole-wood stick the dense resins need steady heat before they begin to let go, so the aroma gathers rather than drains. Neither behaviour is fake; the two simply occupy different places on the same volatility curve.

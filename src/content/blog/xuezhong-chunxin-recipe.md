@@ -26,7 +26,7 @@ author: "IncenseHub Editorial Team"
 
 ## The formula, and the trick inside it
 
-**Direct answer:** The camphor-forward version reads 香附子四两、鬱金二两、檀香一两、麝香少许、樟脑一钱、羊脛灰四两 — four liǎng of cyperus, two of turmeric, one of sandalwood, a trace of musk, one qián of camphor, and four liǎng of sheep-shin-bone ash — ground fine, bound with refined honey, aged, and burned in the usual way.
+**Direct answer:** The camphor-forward version reads 香附子四两、鬱金二两、檀香一两、麝香少许、樟脑一钱、羊脛灰四两 (four liǎng of cyperus, two of turmeric, one of sandalwood, a trace of musk, one qián of camphor, and four liǎng of sheep-shin-bone ash) ground fine, bound with refined honey, aged, and burned in the usual way.
 
 Read the roles rather than the shopping list:
 
@@ -68,7 +68,7 @@ The two versions also teach different things. A has nowhere to hide → one cool
 
 ## Reading the old units without pretending to precision
 
-**Direct answer:** The quantities are written in 两, 钱, and 分, and the defensible reading is relational — ratios between materials — because the absolute weight of a 两 drifted across dynasties and regions.
+**Direct answer:** The quantities are written in 两, 钱, and 分, and the defensible reading is relational, ratios between materials, because the absolute weight of a 两 drifted across dynasties and regions.
 
 The ladder itself is simple: one 两 divides into ten 钱, and one 钱 into ten 分. The gram value is the unstable part. In the Song–Ming window a 两 sat somewhere near 37 g, within a broad range of roughly 31–41 g depending on period and place. Any single modern gram figure is therefore an editorial convenience, not a fact recovered from the page.
 
@@ -78,7 +78,7 @@ The same discipline applies to the ash. Four 两 of 羊脛灰 is not a spice mea
 
 ## The ash that looks like filler
 
-**Direct answer:** 羊脛灰 — ash from burned sheep shin bones — reads as a medieval oddity to a modern eye, but in this formula it is a mineral base with a thermal job, not inert padding.
+**Direct answer:** 羊脛灰, ash from burned sheep shin bones, reads as a medieval oddity to a modern eye, but in this formula it is a mineral base with a thermal job, not inert padding.
 
 Bone ash is largely calcium phosphate, a fine, non-combustible powder. Its function follows from that: it does not burn, so it holds heat and spreads it → the aromatic particles sit against a slow, even mineral bed instead of a fast, uneven one → the camphor's volatility is moderated and the woods release over a longer window → the burn stays cooler and more controlled than the same aromatics would manage alone. The ash also gives the oils a large surface to cling to, which helps carry the scent rather than merely dilute it.
 
@@ -106,7 +106,7 @@ The boundary is worth stating plainly: "traditional attribution" is not a synony
 
 ## Reconstructing the structure, not the recipe
 
-**Direct answer:** A modern maker can build a workable study version by keeping the skeleton — warm wood body, herbal middle, trace cool note, mineral base, honey binder — and marking every restricted or archaic part as a substitution.
+**Direct answer:** A modern maker can build a workable study version by keeping the skeleton (warm wood body, herbal middle, trace cool note, mineral base, honey binder) and marking every restricted or archaic part as a substitution.
 
 The skeleton translates cleanly. Sandalwood powder carries the 君 role. Cyperus and turmeric, both obtainable, carry the herbal middle. Camphor stays, at a fraction of the total; borneol is the finer substitute if camphor's sharpness is too coarse. A clean mineral powder replaces the bone ash. Musk is the one material to drop or replace outright: it is restricted or unavailable in most markets, and modern reproductions commonly omit it or use a tiny synthetic accord. The blend still works, because musk was the 使 role, not the identity.
 

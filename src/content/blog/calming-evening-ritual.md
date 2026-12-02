@@ -46,7 +46,7 @@ Strip the claim back and three plain statements survive:
 
 - A short routine, repeated at a steady hour, marks the end of the day.
 - One fixed fragrance gives that routine a stable anchor (the mechanism is sketched in [how aromatherapy works](/blog/how-aromatherapy-works/)).
-- Notes most people read as warm and low-key — sandalwood, lavender, the quieter florals — get chosen through habit and association, not through any drug-like action.
+- Notes most people read as warm and low-key (sandalwood, lavender, the quieter florals) get chosen through habit and association, not through any drug-like action.
 
 The dividing line is the verb. "Wind down," "unwind" and "calm" describe a state you guide yourself toward. "Treats insomnia" promises a clinical outcome no scent can deliver.
 
@@ -62,11 +62,11 @@ Holding that line is not pedantry; it changes what you do next. If you believed 
 
 ## Why repetition does the work
 
-**Direct answer:** The ritual works by association — the fragrance becomes a learned signal for a quiet state — rather than by changing anything chemically.
+**Direct answer:** The ritual works by association, the fragrance becomes a learned signal for a quiet state, rather than by changing anything chemically.
 
 The mechanism is the ordinary one behind any learned cue. You run the same small sequence each night → the same soft smell arrives just before the same quiet state → the brain files the two together → after enough repetitions the scent alone announces the wind-down. Association, not pharmacology.
 
-A second mechanism rides along, and it has nothing to do with smell. The ritual gives the evening a fixed shape — lamp down, stick lit, one page read — and that shape fills the transition hour with deliberate, low-arousal movement. Most of the calming weight sits in the shape. The fragrance is the label you stick on it, so the brain recognises the shape faster each time.
+A second mechanism rides along, and it has nothing to do with smell. The ritual gives the evening a fixed shape (lamp down, stick lit, one page read) and that shape fills the transition hour with deliberate, low-arousal movement. Most of the calming weight sits in the shape. The fragrance is the label you stick on it, so the brain recognises the shape faster each time.
 
 What follows is a build order. Fix the trigger first: a time you can actually keep, plus an environment cue you can produce on demand — a lamp turned low, a phone charging in another room. Then run the same small routine inside it. The loop tightens with repetition, which is why a ritual that feels flat in week one feels automatic by week four.
 
@@ -88,7 +88,7 @@ Practical reading: if you want a room that smells good, rotate freely. If you wa
 
 ## The smallest ritual that survives a tired week
 
-**Direct answer:** Two steps — light the scent, do one quiet thing — are enough, and a small ritual kept nightly beats a longer one kept rarely.
+**Direct answer:** Two steps (light the scent, do one quiet thing) are enough, and a small ritual kept nightly beats a longer one kept rarely.
 
 Scale is the quiet enemy. People design a ten-step sequence with a playlist, a particular tea and a particular cushion, then drop the whole thing in the first tired week. A sequence earns its keep only through repetition, so the version you will actually run is the version that works. Strip it to the floor: one scent, one quiet action, one closing moment. Hold those for a month and you can add a step back.
 
@@ -149,7 +149,7 @@ A backflow cone belongs in a different category again — it pours a thick ribbo
 
 Any burning plant material releases smoke and fine particulate into the room (the evidence is gathered on [incense smoke and air quality](/blog/incense-smoke-air-quality-evidence/)). An evening habit concentrates that release into the hour before sleep, in the very room where you will spend the night. Dropping incense is not the remedy; shrinking the dose is, and so is moving the air:
 
-- Choose the brief format — one slim stick or a cone — over anything that burns for hours.
+- Choose the brief format, one slim stick or a cone, over anything that burns for hours.
 - Leave a window or door ajar, so the smoke has somewhere to go instead of pooling.
 - Put the ember out completely, then let the room clear before you get into bed.
 
@@ -194,7 +194,7 @@ The practical consequence is resilience. A claim built on chemistry collapses wh
 
 ## What This Borrows From Older Wind-Down Habits
 
-**Direct answer:** The evening ritual is a modern recombination of very old habits — a warm drink, low light, a screen-free pause — and it works for the same reason those habits always did.
+**Direct answer:** The evening ritual is a modern recombination of very old habits (a warm drink, low light, a screen-free pause) and it works for the same reason those habits always did.
 
 Across cultures, the last hour of the day has long been built from the same few gestures: something warm to drink, a dimmed lamp or a candle, a task done by hand, a deliberate slowing of pace. Tea, a bath, a book, candlelight — none of them is a sedative, and none needed to be. Each signals what the incense stick signals: the work of the day is over, and the body can downshift.
 
@@ -204,7 +204,7 @@ The stick slots into that older pattern rather than replacing it, adding a scent
 
 ## Adapting the hour to the season
 
-**Direct answer:** The hour can drift with the season — earlier when daylight shortens, later in summer — because the anchor is a steady relative moment, not a fixed clock reading.
+**Direct answer:** The hour can drift with the season (earlier when daylight shortens, later in summer) because the anchor is a steady relative moment, not a fixed clock reading.
 
 Daylight shapes when the body reads the day as closing, and the ritual works best when it tracks that shift. In dark months the same sequence can start a little sooner; in long summer evenings it can slide later without harm, provided the cue stays regular week to week. Keep the scent, the order of steps and the closing moment glued together, and let the clock hand move.
 
@@ -254,7 +254,7 @@ No — and this is the misconception the page exists to undo. A stronger or more
 
 ## Related Resources
 
-The wider thread — scent paired with routine, and the safety rules around any burn — continues here:
+The wider thread (scent paired with routine, and the safety rules around any burn) continues here:
 
 - [Daily ritual practice](/blog/incense-in-daily-ritual/)
 - [Breathwork with incense](/blog/incense-and-breathwork/)

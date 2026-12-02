@@ -11,9 +11,9 @@ brand: "\"IncenseHub\""
 author: "IncenseHub Editorial Team"
 ---
 
-**Direct answer:** Walk into a shop and the inventory resolves into five physical formats — 线香 sticks, 盘香 coils, 塔香 cones, 香脂 or 香片 resin, and loose 香粉 powder — alongside prepared variants such as coreless sticks and 倒流香 backflow cones. Shape decides how the piece burns, how long it lasts, what holds it, and how much smoke it releases.
+**Direct answer:** Walk into a shop and the inventory resolves into five physical formats (线香 sticks, 盘香 coils, 塔香 cones, 香脂 or 香片 resin, and loose 香粉 powder) alongside prepared variants such as coreless sticks and 倒流香 backflow cones. Shape decides how the piece burns, how long it lasts, what holds it, and how much smoke it releases.
 
-**Key facts:** What follows is **format and practice vocabulary**. Material words — sandalwood, frankincense, makko — are covered in the [ingredients glossary](/blog/incense-ingredients-glossary/), and the long Chinese–English list in the [terminology reference](/blog/incense-terminology-reference/). One rule applies throughout: a format word describes shape and heat, never quality.
+**Key facts:** What follows is **format and practice vocabulary**. Material words (sandalwood, frankincense, makko) are covered in the [ingredients glossary](/blog/incense-ingredients-glossary/), and the long Chinese–English list in the [terminology reference](/blog/incense-terminology-reference/). One rule applies throughout: a format word describes shape and heat, never quality.
 
 ## Three tiers, not one list
 
@@ -68,7 +68,7 @@ The seal is also a visual form. A stick can be left alone; a seal asks to be wat
 
 香道 is a discipline of preparation and appreciation: the material, the tools, the room and the act of smelling all count. 合香 is the method underneath it — several materials composed into one formula, traditionally ranked by the 君臣佐使 (chief, minister, assistant, guide) principle rather than combined at random. For the structure itself, see [the blending system](/blog/hexiang-blending-system/).
 
-四般闲事 — the "four leisure arts" — places incense beside tea, hanging scrolls and flower arrangement. The list comes from 吴自牧's 梦粱录, a Song-dynasty record of urban life, and it is a compact statement of what a cultivated household was expected to enjoy. It also corrects a modern assumption: incense was not always a solitary sensory hobby. It belonged to a social and aesthetic setting, and it was judged in company.
+四般闲事, the "four leisure arts", places incense beside tea, hanging scrolls and flower arrangement. The list comes from 吴自牧's 梦粱录, a Song-dynasty record of urban life, and it is a compact statement of what a cultivated household was expected to enjoy. It also corrects a modern assumption: incense was not always a solitary sensory hobby. It belonged to a social and aesthetic setting, and it was judged in company.
 
 ## Look-Alikes that cost money
 
@@ -83,7 +83,7 @@ The seal is also a visual form. A stick can be left alone; a seal asks to be wat
 
 The stick pair carries the largest practical consequence. A bamboo core adds a woody, neutral note and keeps the stick straight; a coreless stick gives a cleaner perfume at the cost of fragility. Neither is better in the abstract — a coreless stick suits a short, precise session, a cored one suits a longer, sturdier burn. See [incense sticks](/blog/incense-sticks/) for the full comparison.
 
-The coil pair is mostly a retail problem. A coil is engineered for duration; a spiral-shaped stick is engineered for appearance. If a listing shows a spiral and omits the burn time, the buyer cannot tell which object is for sale. The cone pair works the same way: a backflow cone is a cone with a hole, and the hole redirects airflow rather than improving the material. Resin and powder are two states of the same substance — one solid, one particulate — and the format name describes the state, not the source.
+The coil pair is mostly a retail problem. A coil is engineered for duration; a spiral-shaped stick is engineered for appearance. If a listing shows a spiral and omits the burn time, the buyer cannot tell which object is for sale. The cone pair works the same way: a backflow cone is a cone with a hole, and the hole redirects airflow rather than improving the material. Resin and powder are two states of the same substance (one solid, one particulate) and the format name describes the state, not the source.
 
 ## Matching format to session
 
@@ -139,7 +139,7 @@ Heat divides the five formats: stick, coil and cone are self-sufficient once lit
 ## FAQ
 
 ### Q: How many formats count as incense in the Chinese trade?
-A handful of shapes cover the trade: straight stick, wound spiral, standing cone, solid resin or chip, loose powder. Coreless sticks and backflow cones are refinements of the first and third, not new categories. Each shape tells you the ignition method, the approximate duration, and the accessory — holder, stand, dish or heater — that has to come with it.
+A handful of shapes cover the trade: straight stick, wound spiral, standing cone, solid resin or chip, loose powder. Coreless sticks and backflow cones are refinements of the first and third, not new categories. Each shape tells you the ignition method, the approximate duration, and the accessory (holder, stand, dish or heater) that has to come with it.
 
 ### Q: What does 隔火焚香 mean in practice?
 "Incense across fire." Charcoal is covered with ash, a thin mica or silver plate sits on the ash, and the aromatic material rests on the plate. Heat arrives without flame, so the scent rises slowly and the smoke stays low. The method is old, associated with Song-dynasty practice, and it is the direct ancestor of the Japanese kōdō ceremony.

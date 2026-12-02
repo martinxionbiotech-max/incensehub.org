@@ -49,7 +49,7 @@ A buyer who collects all five is not being bureaucratic. Each one closes a diffe
 
 ## What belongs on a spec sheet
 
-**Direct answer:** Eight fields carry a workable sheet: identity down to species, the plant part used, physical form, size grading, moisture with a tolerance, foreign-matter limit, provenance, and — where the goods are finished — how they burn. Each exists because a consignment can fail on exactly that field.
+**Direct answer:** Eight fields carry a workable sheet: identity down to species, the plant part used, physical form, size grading, moisture with a tolerance, foreign-matter limit, provenance, and, where the goods are finished, how they burn. Each exists because a consignment can fail on exactly that field.
 
 - **Binomial, not trade name.** *Santalum album* is a species; "sandalwood" is a category containing several, with different densities and prices. *Aquilaria* is a genus whose resinous heartwood is called agarwood by condition rather than by species.
 - **Plant part.** Heartwood, sapwood, bark, resin, flower, root. The same species yields materials of very different value, and substituting one part for another is the cheapest adulteration available.
@@ -134,7 +134,7 @@ Steps one and three cost nothing but a sentence in the purchase order. Steps fou
 | No retention sample | Dispute becomes one word against another | Require a retained reference per lot |
 | Re-test skipped on arrival | Problem surfaces after the material is blended | Sample and test before release to production |
 
-The pattern behind the table is that documentation failures are cheap to prevent and expensive to discover late. A purchase order with four extra lines — lot number, binomial, method, retention sample — removes most of the exposure.
+The pattern behind the table is that documentation failures are cheap to prevent and expensive to discover late. A purchase order with four extra lines (lot number, binomial, method, retention sample) removes most of the exposure.
 
 ---
 
@@ -153,7 +153,7 @@ A second boundary is worth naming. Producing documentation is not the same as be
 ## Verification Notes
 
 - This is buyer-guidance content and makes no scientific claim of its own. Statements about CITES-listed genera refer to the [CITES species checklist](https://checklist.cites.org/).
-- Test methods are named at the level of common practice — chromatography, gravimetry, titrimetry, plate counts, plasma spectrometry — without asserting specific limits, which vary by material, market, and contract.
+- Test methods are named at the level of common practice (chromatography, gravimetry, titrimetry, plate counts, plasma spectrometry) without asserting specific limits, which vary by material, market, and contract.
 - No claim is made that any particular certificate format is legally required; requirements differ by destination and product category. Confirm them for your market, and see [export considerations](/blog/incense-export-considerations/) for the trade side.
 - Nothing here is legal advice about species protection or import permits.
 
@@ -162,7 +162,7 @@ A second boundary is worth naming. Producing documentation is not the same as be
 ## FAQ
 
 ### Q: Is a COA legally required for incense materials?
-Rarely as a general rule. Finished consumer products face market-specific obligations — combustion safety, labelling, restricted substances — while raw botanicals sold business to business are usually governed by contract rather than statute. The exception is regulated species, where species-level documentation is mandatory regardless of what the contract says. Check the destination market's requirements before the shipment leaves, because a document that satisfies one jurisdiction may be irrelevant in another.
+Rarely as a general rule. Finished consumer products face market-specific obligations (combustion safety, labelling, restricted substances) while raw botanicals sold business to business are usually governed by contract rather than statute. The exception is regulated species, where species-level documentation is mandatory regardless of what the contract says. Check the destination market's requirements before the shipment leaves, because a document that satisfies one jurisdiction may be irrelevant in another.
 
 ### Q: How can I tell whether a certificate is genuine?
 Four checks, in ascending order of effort. Does the lot number match the shipment documents? Does each line name a method? Does the issuing laboratory have a verifiable identity and an accreditation scope covering the tests performed? Can the certificate number be confirmed with the issuer directly, through a channel you found yourself rather than one the supplier provided? A document that fails the first check is not worth the remaining three.
@@ -181,7 +181,7 @@ Certificates describe a lot at a moment. They do not carry a general expiry, but
 ## Sources
 
 - Buyer guidance, with no independent scientific claim asserted; species-legality statements reference the [CITES species checklist](https://checklist.cites.org/) for *Aquilaria* and *Pterocarpus santalinus*.
-- Method names — chromatography, gravimetry, titrimetry, plate counting, plasma spectrometry — are used at the level of general laboratory practice, not as recommendations for a specific material.
+- Method names (chromatography, gravimetry, titrimetry, plate counting, plasma spectrometry) are used at the level of general laboratory practice, not as recommendations for a specific material.
 
 ## Related Resources
 

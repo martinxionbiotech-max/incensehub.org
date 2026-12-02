@@ -98,7 +98,7 @@ The volatile families behind that impression are the usual rosy-floral suspects.
 
 Two practical notes follow. First, peony scent is often strongest in the morning, when the flower is freshly open and the air is cool and still; it fades as the day warms and the petals age. Second, the scent does not survive drying well. A dried peony petal smells of hay, dust and old paper far more than of the flower, because the light volatiles that carry the rosy impression evaporate during drying and the heavier, less pleasant compounds remain.
 
-That is why peony is a poor candidate for the incense jar. The material that smells wonderful on the plant is mostly water and delicate volatiles, and the processes that make plant material storable — drying, ageing, grinding — destroy exactly the fraction that made it worth keeping.
+That is why peony is a poor candidate for the incense jar. The material that smells wonderful on the plant is mostly water and delicate volatiles, and the processes that make plant material storable (drying, ageing, grinding) destroy exactly the fraction that made it worth keeping.
 
 ## Peony in the burner: an honest answer
 
@@ -124,7 +124,7 @@ A useful question follows from all of this: if China had so many fragrant flower
 
 The filter runs like this: a material must be harvestable in quantity → stable enough to store for months without rotting or losing its scent → dense enough in volatile compounds to justify transport → and workable by the techniques a workshop actually has, whether grinding, moulding, distilling or ageing. Resins pass. Heartwoods pass. Roots and barks pass. A soft petal that wilts in a day and smells of water fails at the first step.
 
-That is the structural reason 芍药 is absent. The flower is not obscure, and it was never neglected; it simply belongs to a different economy — the garden, the vase, the poem — where value is delivered fresh and locally. Incense is a preservation technology as much as a fragrance technology. It rewards materials whose smell can be banked.
+That is the structural reason 芍药 is absent. The flower is not obscure, and it was never neglected; it simply belongs to a different economy (the garden, the vase, the poem) where value is delivered fresh and locally. Incense is a preservation technology as much as a fragrance technology. It rewards materials whose smell can be banked.
 
 This reframing matters for readers who go looking for a lost flower tradition. When a plant is famous and absent from the canon, the interesting question is rarely "what did they hide?" It is usually "what property did this material lack?" For 芍药 the missing property is keeping quality: the scent lives in delicate petal tissue, and the moment you try to bank it, it is gone. The same logic explains why so many canonical materials are woods, resins and roots, and so few are blossoms.
 
@@ -146,11 +146,11 @@ For a buyer, three checks cover most of the ground. Ask for the species name in 
 
 ## Growing and cutting notes
 
-For a gardener, 芍药 is a long-lived, low-drama perennial provided two conditions are met: full sun and a real winter chill. Plant the crown shallow — deep planting is the classic reason a healthy-looking root refuses to flower — and expect the first season to be about establishment rather than display. Clumps can be left undisturbed for years; division is a renewal operation, not an annual chore, and it is best done when the plant is dormant.
+For a gardener, 芍药 is a long-lived, low-drama perennial provided two conditions are met: full sun and a real winter chill. Plant the crown shallow, deep planting is the classic reason a healthy-looking root refuses to flower, and expect the first season to be about establishment rather than display. Clumps can be left undisturbed for years; division is a renewal operation, not an annual chore, and it is best done when the plant is dormant.
 
 For a cut-flower buyer, the useful checks are stem condition, bud stage and scent. Stems should be firm and green, not slimy at the cut end. Buds should be coloured and beginning to open, not hard green marbles, which may never open after a long cold chain. Scent, where a cultivar has any, is best judged in the morning on a freshly opened flower; a bunch that smells of nothing in the shop will not develop a scent at home.
 
-The seasonal honesty is worth repeating. Field-grown 芍药 is a late-spring flower in the northern hemisphere. Supply outside that window comes from forced or imported production, and the fragrance — already cultivar-dependent — is the first thing to suffer. A consumer who wants the smell should buy in season, from a grower who can name the cultivar, and should not expect the cut stem to match the garden.
+The seasonal honesty is worth repeating. Field-grown 芍药 is a late-spring flower in the northern hemisphere. Supply outside that window comes from forced or imported production, and the fragrance, already cultivar-dependent, is the first thing to suffer. A consumer who wants the smell should buy in season, from a grower who can name the cultivar, and should not expect the cut stem to match the garden.
 
 ## Where the evidence ends
 
@@ -171,7 +171,7 @@ The pattern in that table is common across ornamental plants: strong identity ev
 
 **Is 芍药 the same plant as 牡丹?** No. 芍药 is the herbaceous peony, *Paeonia lactiflora*, which dies back to the ground each winter. 牡丹 is the tree peony, *Paeonia × suffruticosa*, a woody shrub that keeps a trunk and branches. They are different species with different growth habits, and their materia-medica parts differ too — root for 芍药, root bark for 牡丹.
 
-**Why is 芍药 called 将离?** 将离 means "about to part." The *Bencao Gangmu* records the name directly — "芍药一名将离" — and the *Shijing* poem 溱洧 ends with lovers giving each other 勺药, an old written form associated with the flower. The name records a farewell custom, not an aromatic or medicinal property.
+**Why is 芍药 called 将离?** 将离 means "about to part." The *Bencao Gangmu* records the name directly, "芍药一名将离", and the *Shijing* poem 溱洧 ends with lovers giving each other 勺药, an old written form associated with the flower. The name records a farewell custom, not an aromatic or medicinal property.
 
 **Does peony make a real essential oil?** Not as a mainstream perfumery material. The flowers are seasonal, delicate and low-yielding, and there is no established distillation tradition for *Paeonia lactiflora*; a rare specialty extract aside, products sold as peony oil are compounded fragrance oils or accords built to suggest the flower.
 

@@ -73,7 +73,7 @@ Muscone is a macrocyclic ketone — a large ring, fifteen carbons around a keton
 
 Muscopyridine is a different kind of molecule: a nitrogen-containing macrocycle, basic rather than neutral, and associated in perfumery writing with the sharp, animalic, almost ammoniacal facet of the raw material. The nitrogen chemistry is also a clue to the material's behaviour. Basic volatiles read to the nose as "animal" rather than "sweet", and they are the part that ageing and dilution tame first.
 
-The matrix is the third component and the one most often forgotten. Natural musk is a secretion in a fatty, waxy, steroid-containing medium, not a pure chemical. That matrix does three things: it slows evaporation, it holds odorants in a form that releases them gradually, and it carries faint background notes — honeyed, fecal, leathery — that vary with species, season and preparation. A single synthetic molecule can imitate the headline note. It cannot imitate the matrix, because the matrix is not a note; it is a delivery system.
+The matrix is the third component and the one most often forgotten. Natural musk is a secretion in a fatty, waxy, steroid-containing medium, not a pure chemical. That matrix does three things: it slows evaporation, it holds odorants in a form that releases them gradually, and it carries faint background notes (honeyed, fecal, leathery) that vary with species, season and preparation. A single synthetic molecule can imitate the headline note. It cannot imitate the matrix, because the matrix is not a note; it is a delivery system.
 
 ## Why a fixative works from below
 
@@ -112,7 +112,7 @@ The rule that follows holds for every fixative on this site, not only this one:
 
 hotter format → more pyrolysis → less intact fixative reaching the nose → shorter tail and a sharper edge → the blend needs a different dose, not a different material.
 
-That rule is why the historical number cannot simply be transplanted. A Ming recipe assumes the formats of its own century — a sealed sachet, a pressed cake, a powder burned on a bed of ash — not an extruded modern stick with a binder load and a paper wrapper. The number describes a ratio inside a specific delivery system. Copy the ratio without the system and the result is the mismatch that makers usually blame on the material.
+That rule is why the historical number cannot simply be transplanted. A Ming recipe assumes the formats of its own century (a sealed sachet, a pressed cake, a powder burned on a bed of ash) not an extruded modern stick with a binder load and a paper wrapper. The number describes a ratio inside a specific delivery system. Copy the ratio without the system and the result is the mismatch that makers usually blame on the material.
 
 There is a second, quieter consequence. Because the format destroys part of the fixative, a maker who wants a given tail length must overdose relative to a heater test, and a maker who judges only by heater will under-dose a stick. Calibrating across formats is a matter of matching the observed tail, not the weighed number. That is an editorial judgment rather than a laboratory rule: the nose sets the target, and the scale only records what was tried.
 
@@ -166,7 +166,7 @@ The family resemblance is real but easily overstated. All three are animal secre
 
 A second distinction is worth marking. In the Chinese record musk is the court's animal accent; civet and castoreum belong more to other perfumery lineages and reach Chinese formulas later and less centrally. That asymmetry is cultural, not chemical. It reflects which animals lived within reach of which courts, and which trade routes supplied them.
 
-Each sibling has its own entry — [civet](/ingredients/civet/) and [castoreum](/ingredients/castoreum/) — and the ambergris comparison follows below, because the other great animal fixative belongs in the same conversation. For the broader logic of swapping one aromatic material for another, see [natural vs synthetic incense](/blog/natural-vs-synthetic-incense/).
+Each sibling has its own entry, [civet](/ingredients/civet/) and [castoreum](/ingredients/castoreum/), and the ambergris comparison follows below, because the other great animal fixative belongs in the same conversation. For the broader logic of swapping one aromatic material for another, see [natural vs synthetic incense](/blog/natural-vs-synthetic-incense/).
 
 ## The legal picture, stated plainly
 
@@ -188,7 +188,7 @@ The position taken here is narrower than it may look: the material is treated as
 
 ## What a catalogue entry has to record
 
-**Direct answer:** A historical musk object is only as useful as its documentation; the object without a record is an anecdote, and the record without the object is a claim. Five fields carry the weight — identity, custody, condition, legal status and analysis — plus the line between what was observed and what was inferred.
+**Direct answer:** A historical musk object is only as useful as its documentation; the object without a record is an anecdote, and the record without the object is a claim. Five fields carry the weight (identity, custody, condition, legal status and analysis) plus the line between what was observed and what was inferred.
 
 Identity is the first field and the one most often overstated. A dried pod fragment or a smear of grains can support a genus-level attribution in practised hands; a species-level attribution usually cannot be defended from morphology alone, and a label that asserts one should be read as a claim rather than a finding. The honest entry separates "labelled as" from "consistent with".
 
@@ -281,7 +281,7 @@ In this encyclopedia's vocabulary the pattern has a name: a naming trap. The wor
 | Ambrette / musk seed | Seed of *Abelmoschus moschatus* | Plant kingdom | A plant stand-in for the note |
 | Musk pod | The dried gland itself | Animal kingdom | How the material once moved in trade |
 
-The table's lesson is that the same four letters attach to a historical animal product, a modern synthetic accord, a garden flower and a seed. Only two of the five — the pod and, by substitution, ambrette — have any real relationship to the material this page describes. The rest are word-borrowing.
+The table's lesson is that the same four letters attach to a historical animal product, a modern synthetic accord, a garden flower and a seed. Only two of the five (the pod and, by substitution, ambrette) have any real relationship to the material this page describes. The rest are word-borrowing.
 
 ## How to smell it, and what dilution teaches
 
@@ -291,7 +291,7 @@ A practical sequence for anyone who wants to understand the material's reputatio
 
 - **Work from a dilution.** Even a synthetic macrocyclic musk is overpowering neat. A weak dilution on a paper strip shows the character; a neat smear shows only saturation.
 - **Read it twice.** The first minute gives the volatile, ammoniacal or solvent edge. Thirty minutes later gives the body. The body is what the historical writers were describing.
-- **Compare across families.** Smell a nitromusk, a polycyclic and a macrocyclic side by side. The differences — powder, volume, skin — map directly onto the substitution matrix above.
+- **Compare across families.** Smell a nitromusk, a polycyclic and a macrocyclic side by side. The differences (powder, volume, skin) map directly onto the substitution matrix above.
 - **Smell it in a blend, not alone.** A fixative's effect is relational. The same dose reads differently against citrus, against sandalwood, against a resin. The question is never "what does musk smell like" but "what does musk do to this".
 
 Here is where the chemistry pays off in practice. Once the three families have been smelled side by side, the old descriptions lose their mystique. "Warm, sweet, skin-like" describes a macrocyclic musk at low dose; "harsh and animalic" describes the same material fresh or neat.
@@ -314,11 +314,11 @@ What the nose is genuinely good for is the question that matters in a workshop: 
 
 The practical significance is a boundary. Sensory skill tells a maker when to stop adding; it does not tell a buyer what was added. Confusing the two is how a confident nose becomes a bad provenance certificate.
 
-Calibration is a habit rather than a talent. Keep a small set of reference materials — one nitro, one polycyclic, one macrocyclic, one botanical — and smell them on the same paper, at the same dilution, on the same day as the sample under test. The references need to be stable and familiar, not expensive or rare. A nose calibrated against a changing set of references is measuring itself, not the sample.
+Calibration is a habit rather than a talent. Keep a small set of reference materials (one nitro, one polycyclic, one macrocyclic, one botanical) and smell them on the same paper, at the same dilution, on the same day as the sample under test. The references need to be stable and familiar, not expensive or rare. A nose calibrated against a changing set of references is measuring itself, not the sample.
 
 ## Ageing, storage and the drift of an animal note
 
-**Direct answer:** An animalic material drifts in storage along three routes — volatile loss, oxidation of the fatty fraction, and adsorption into whatever surrounds it — and each route moves the smell away from the sweet middle, toward sharpness at one end and soapiness at the other.
+**Direct answer:** An animalic material drifts in storage along three routes (volatile loss, oxidation of the fatty fraction, and adsorption into whatever surrounds it) and each route moves the smell away from the sweet middle, toward sharpness at one end and soapiness at the other.
 
 A sealed vessel is a small closed system. The material evaporates until the air above it is saturated, and then the exchange nearly stops. That head-space is a record of everything the object has been through, and it is also why opening a sealed container changes the object permanently: the saturated air leaves, a fresh charge of oxygen enters, and the equilibrium restarts from a different point.
 
@@ -342,7 +342,7 @@ Two clarifications specific to this material. First, "synthetic" is not a safety
 
 ## FAQ
 
-**Is musk a plant?** No. What the word describes historically is a secretion collected from a pouch on the belly of the male musk deer, an animal in the genus *Moschus*. That animal is not a true deer either: it sits in Moschidae, and the males grow tusks instead of antlers. Plants with a similar smell — ambrette seed above all — imitate the register; they are not the historical material.
+**Is musk a plant?** No. What the word describes historically is a secretion collected from a pouch on the belly of the male musk deer, an animal in the genus *Moschus*. That animal is not a true deer either: it sits in Moschidae, and the males grow tusks instead of antlers. Plants with a similar smell, ambrette seed above all, imitate the register; they are not the historical material.
 
 **Is natural musk still sold?** Legally, only within narrow frameworks: CITES permits for the limited Appendix II populations, national permits, and in some cases pre-convention or inherited objects. In consumer products, essentially never. When a modern stick or perfume says "musk", the material behind the word is a synthetic or a botanical substitute, and the honest suppliers say so.
 
@@ -350,7 +350,7 @@ Two clarifications specific to this material. First, "synthetic" is not a safety
 
 **How does musk differ from ambergris?** Both are animal-derived fixatives under trade restriction, and beyond that they diverge. The deer's secretion reads warm, sweet and skin-like; the whale's concretion reads marine, salty-sweet and ambered. A historical palette used the two as complements, never as interchangeable options. See [ambergris](/ingredients/ambergris/).
 
-**Why does this page refuse to say where to buy it?** Because the material comes from a CITES-listed animal and the encyclopedia's job is to describe, not to source. The information a reader actually needs — what the material was, how it was dosed, why it worked, what replaced it and how the law treats it — is all here. A buying route would add nothing to that and would compromise the rest.
+**Why does this page refuse to say where to buy it?** Because the material comes from a CITES-listed animal and the encyclopedia's job is to describe, not to source. The information a reader actually needs (what the material was, how it was dosed, why it worked, what replaced it and how the law treats it) is all here. A buying route would add nothing to that and would compromise the rest.
 
 ## Musk vs ambergris: two fixatives, two chemistries
 
@@ -389,7 +389,7 @@ The page rests on five separable claims, and each has its own kind of support.
 
 **Chemistry.** Muscone is the signature large-ring ketone; muscopyridine and a fatty-steroid matrix complete the picture; the nitro, polycyclic and macrocyclic families plus ambrette seed are standard trade categories. Standing: established.
 
-**Law.** The genus sits in the CITES appendices — Appendix I bars commercial international trade, Appendix II permits it only under permit for named populations — and national statutes add their own rules. Standing: regulatory fact.
+**Law.** The genus sits in the CITES appendices (Appendix I bars commercial international trade, Appendix II permits it only under permit for named populations) and national statutes add their own rules. Standing: regulatory fact.
 
 **Combustion.** Burning incense emits smoke and particulates; ventilation and distance are the ordinary precautions. Standing: established.
 
@@ -420,4 +420,4 @@ Both were consulted for identity and legal status; the historical and chemical s
 
 ## Summary
 
-A belly pouch on the male musk deer produces a waxy secretion that, once dried, became the most valued animal material in the Chinese incense canon. Its smell is composite: muscone, a large-ring ketone, gives the warm, skin-like core, while muscopyridine and a fatty-steroid matrix give the ammoniacal edge, and time moves the balance from one toward the other. In 合香 practice it was an anchor rather than a note, measured at a fraction of the aromatic mass — a single 钱 against several 两 of wood — because an anchor earns its place by changing the evaporation curve. The genus is listed under CITES and commercial international trade is restricted, so the page documents a history rather than a supply route. What carries the name today is a synthetic or botanical substitute, and the useful question for a reader is which part of the original each substitute reproduces.
+A belly pouch on the male musk deer produces a waxy secretion that, once dried, became the most valued animal material in the Chinese incense canon. Its smell is composite: muscone, a large-ring ketone, gives the warm, skin-like core, while muscopyridine and a fatty-steroid matrix give the ammoniacal edge, and time moves the balance from one toward the other. In 合香 practice it was an anchor rather than a note, measured at a fraction of the aromatic mass, a single 钱 against several 两 of wood, because an anchor earns its place by changing the evaporation curve. The genus is listed under CITES and commercial international trade is restricted, so the page documents a history rather than a supply route. What carries the name today is a synthetic or botanical substitute, and the useful question for a reader is which part of the original each substitute reproduces.

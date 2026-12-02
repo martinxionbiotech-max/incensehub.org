@@ -65,7 +65,7 @@ The gate structure matters because it tells you where a project is stuck. A proj
 - **Aroma direction.** A family plus a modifier beats a mood word. "Resinous-woody, dry rather than sweet" gives a formulator a direction to move in; "calming" gives them a licence to guess.
 - **Reference and anti-reference.** Name a product you want to sit near, and name the quality you want to avoid. The second half is the part buyers forget, and it is often the more useful half.
 - **Material constraints.** Natural-only, a named botanical, an exclusion (clove, for instance, if you are sensitive to eugenol character), or a regulatory limit you already know applies to your market.
-- **Format and burn.** Which physical form — stick, cone, coil — and whether it is cored or coreless; how long a single piece should last; how much visible smoke you will accept. A formula tuned for a cone behaves differently in a thin stick, because the burn temperature and the airflow around the ember both change.
+- **Format and burn.** Which physical form (stick, cone, coil) and whether it is cored or coreless; how long a single piece should last; how much visible smoke you will accept. A formula tuned for a cone behaves differently in a thin stick, because the burn temperature and the airflow around the ember both change.
 - **Intensity.** Background scent and room-filling scent are different design problems, not different doses of the same formula.
 - **Intended use.** The room, the time of day, the ritual. This is the slot that decides whether the final product feels right even when the chemistry is correct.
 
@@ -183,7 +183,7 @@ The pattern behind the table: failures that appear at scale are almost always sp
 
 ---
 
-The wider commercial picture — wholesale terms, OEM structures, private-label mechanics — sits in [Incense for Business: A Buyer's Guide to Wholesale, OEM, and Private Label](/blog/incense-for-business/).
+The wider commercial picture (wholesale terms, OEM structures, private-label mechanics) sits in [Incense for Business: A Buyer's Guide to Wholesale, OEM, and Private Label](/blog/incense-for-business/).
 
 ## FAQ
 

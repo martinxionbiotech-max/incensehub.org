@@ -21,11 +21,11 @@ author: "IncenseHub Editorial Team"
 
 ## Key facts
 
-"Atmosphere" is a cultural and sensory description — bright, airy, warm, enveloping — not a claim about the body. The wheel is a choosing aid. It describes how a material reads and when people want that reading; it says nothing about what a scent does inside a person.
+"Atmosphere" is a cultural and sensory description (bright, airy, warm, enveloping) not a claim about the body. The wheel is a choosing aid. It describes how a material reads and when people want that reading; it says nothing about what a scent does inside a person.
 
 ## Key Takeaways
 
-- The map has a single spine — brightness at one end, depth at the other — and four labelled stretches. They are positions, not four systems.
+- The map has a single spine (brightness at one end, depth at the other) and four labelled stretches. They are positions, not four systems.
 - Each stretch has a working example: citrus peel and frankincense for brightness, lotus, lavender and osmanthus for the airy middle, sandalwood for the steady middle-deep, agarwood for the far end.
 - Release speed separates the ends: light molecules quit early, heavy ones stay.
 - Smoke and depth are unrelated. Resin on a heater gives almost nothing visible; a thin stick gives off some whatever it is made from.
@@ -33,9 +33,9 @@ author: "IncenseHub Editorial Team"
 
 ## What the wheel sorts
 
-**Direct answer:** It sorts by atmosphere — how a material reads in a room — using one bright-to-deep axis with four labelled stretches.
+**Direct answer:** It sorts by atmosphere, how a material reads in a room, using one bright-to-deep axis with four labelled stretches.
 
-A practical question — what should I burn tonight — hides two smaller ones: what kind of room do I want, and which material builds it? A list answers the second only. A wheel answers both.
+A practical question, what should I burn tonight, hides two smaller ones: what kind of room do I want, and which material builds it? A list answers the second only. A wheel answers both.
 
 The axis is brightness against depth. Bright reads as fresh, clean, high, and quick; deep reads as resinous, sweet, low, and slow. Floral sits just bright of centre, woody just deep of centre. Nothing in the arrangement is a rank. A bright citrus is not a lesser agarwood, and a deep agarwood is not a stronger citrus. They are different kinds of room.
 
@@ -120,7 +120,7 @@ Brightness, weight, and smoke get used as if they were the same scale. They are 
 
 A deep agarwood warmed on an electric heater sits low on smoke and deep on character. A thick, resinated stick of a bright citrus blend sits high on smoke and bright on character. Neither position predicts the other. Keep the axes apart and most bad purchases become explicable: the buyer wanted depth, was sold smoke, and got a headache.
 
-Smoke itself deserves a plain statement. Burning anything — wood, resin, paper, charcoal — adds combustion particles to indoor air, and the American Lung Association's guidance on indoor air pollutants applies to incense regardless of which family you choose. Ventilation, short sessions, and a heater instead of a flame all reduce exposure. None of them eliminates it. Anyone with respiratory sensitivity should treat incense as an exposure to manage, not a harmless habit.
+Smoke itself deserves a plain statement. Burning anything (wood, resin, paper, charcoal) adds combustion particles to indoor air, and the American Lung Association's guidance on indoor air pollutants applies to incense regardless of which family you choose. Ventilation, short sessions, and a heater instead of a flame all reduce exposure. None of them eliminates it. Anyone with respiratory sensitivity should treat incense as an exposure to manage, not a harmless habit.
 
 ## Where scents get misplaced
 

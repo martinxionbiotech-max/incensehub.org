@@ -13,7 +13,7 @@ last_reviewed: "2026-09-27"
 related: ["orange-peel", "osmanthus"]
 ---
 
-> **Direct answer:** 荔枝壳 (lìzhī ké) — litchi husk — is the dried wall of the fruit, the leathery red casing left once the aril has been eaten. It is one of the few fruit peels with a named role in the classical incense literature: the Ming compendium 香乘 preserves a 荔枝香 made from it and calls it the clearest of the peels. Treat it as a light, fruit-forward top-note ingredient, judged on condition rather than on grade.
+> **Direct answer:** 荔枝壳 (lìzhī ké), litchi husk, is the dried wall of the fruit, the leathery red casing left once the aril has been eaten. It is one of the few fruit peels with a named role in the classical incense literature: the Ming compendium 香乘 preserves a 荔枝香 made from it and calls it the clearest of the peels. Treat it as a light, fruit-forward top-note ingredient, judged on condition rather than on grade.
 
 <img src="/images/litchi-husk-raw-material-800x533.webp" alt="Dried litchi husk (Litchi chinensis pericarp) on a neutral ground, editorial still life" width="800" height="533" loading="lazy">
 
@@ -34,7 +34,7 @@ Two facts organise everything else on this page. The first is that the material 
 
 ## What the husk is, precisely
 
-> **Direct answer:** The husk is the fruit wall — the pericarp — that surrounds the edible aril and the seed. It is thin, leathery, red when fresh, and rough with small protuberances; it is not a wood, a resin, a root, or a flower.
+> **Direct answer:** The husk is the fruit wall, the pericarp, that surrounds the edible aril and the seed. It is thin, leathery, red when fresh, and rough with small protuberances; it is not a wood, a resin, a root, or a flower.
 
 A litchi fruit has three parts that matter to a buyer. The outer wall is the pericarp, differentiated into a tough outer layer and a thinner inner membrane. Inside sits the aril, the translucent fleshy structure that people eat. At the centre is the seed. What incense uses is the outer wall, dried. The aril is food, the seed is a separate article in traditional pharmacy, and the wall holds the aromatic character described in the classical texts.
 
@@ -132,7 +132,7 @@ The colour changes during the same window. Anthocyanins fade and browning enzyme
 
 ## The freshness clock: three things that fade at different speeds
 
-> **Direct answer:** A dried husk carries three clocks — moisture, volatiles, and pigment — and they run at different rates. Moisture is measured in hours, aroma in months, colour in weeks to seasons, which is why colour is a poor proxy for smell.
+> **Direct answer:** A dried husk carries three clocks (moisture, volatiles, and pigment) and they run at different rates. Moisture is measured in hours, aroma in months, colour in weeks to seasons, which is why colour is a poor proxy for smell.
 
 The moisture clock starts the moment the fruit is opened. A fresh pericarp is wet, sugary, and warm from the orchard, and a pile of it is a microbial habitat. Drying has to begin the same day; a delay of a day in hot weather can decide whether a lot dries clean or ferments in the pile. This is the clock that decides whether the material exists at all, and it is the one a buyer never sees.
 
@@ -152,7 +152,7 @@ The contribution is an effect of contrast. A dense base supplies weight and dura
 
 The category is also small because the raw material is inconvenient. A peel must be dried quickly, stored dry, and used within a reasonable window, and none of those requirements fits a trade that prefers durable goods. A producer who has a fruit business already has the husk; a producer who does not has to source a perishable byproduct and build a drying operation around a short season. The barrier is not secrecy or rarity. It is logistics.
 
-That combination — real sensory value, poor logistics, seasonal supply — explains the peels' position: respected in the recipe record, minor in the market, and easy to misdescribe. Anyone who has internalised the logistics will ask better questions than one who has been told a romantic story about an ancient fruit.
+That combination (real sensory value, poor logistics, seasonal supply) explains the peels' position: respected in the recipe record, minor in the market, and easy to misdescribe. Anyone who has internalised the logistics will ask better questions than one who has been told a romantic story about an ancient fruit.
 
 ## Forms and how form changes the burn
 
@@ -203,7 +203,7 @@ A short list of questions covers most of the risk:
 5. **Whole, cut, or ground?** The form changes the dose and the storage life, and a supplier who offers only one form may be repacking rather than producing.
 6. **Can you send a sample with a lot reference?** A lot reference is the minimum traceability for a material with no grading ladder.
 
-The pattern in the answers matters more than any single reply. Specific, boring answers — a month, a drying method, a container type — signal a handler. Poetic answers about ancient trees and mountain mist signal a marketer. Neither answer proves quality, but only one of them gives a buyer something to verify.
+The pattern in the answers matters more than any single reply. Specific, boring answers (a month, a drying method, a container type) signal a handler. Poetic answers about ancient trees and mountain mist signal a marketer. Neither answer proves quality, but only one of them gives a buyer something to verify.
 
 ## The confusion set: litchi, longan, chenpi, pomelo
 
@@ -245,7 +245,7 @@ Pairing follows the same logic. The husk sits naturally with florals that need a
 | The blend smells like fruit jam | Husk overdosed relative to the base | Cut the husk, rebuild the top note |
 | One side burns faster, the stick tunnels | Uneven particle size or poor mixing | Grind uniformly, sieve, remix |
 
-The table is a diagnostic order, not a recipe. Start with the cheapest change — dose — then the form, then the material itself. A taster who changes three variables at once learns nothing, because the result cannot be attributed. Keep a control stick from the previous batch, change one thing, and record the lot and the change together. That is ordinary workshop discipline, and it is what turns a variable byproduct into a predictable ingredient.
+The table is a diagnostic order, not a recipe. Start with the cheapest change, dose, then the form, then the material itself. A taster who changes three variables at once learns nothing, because the result cannot be attributed. Keep a control stick from the previous batch, change one thing, and record the lot and the change together. That is ordinary workshop discipline, and it is what turns a variable byproduct into a predictable ingredient.
 
 One failure deserves a separate note because it is not the husk's fault. A formula with no middle and no base will lose its top note no matter how much peel is added. The symptom looks like "the litchi husk is weak", and the cause is a structure that asked a top note to do a base's work. More husk makes the opening louder and the finish emptier.
 
@@ -287,7 +287,7 @@ The supply chain starts with fruit. Litchi is harvested in summer, sold fresh or
 
 The economics follow from that. A byproduct has low unit value, which means there is little incentive to invest in careful drying, clean storage, or detailed grading. The best lots come from producers who understand that a little care at the drying stage protects the value of the whole batch, and those producers are not the cheapest. A buyer who optimises only on price is buying the variance.
 
-There is no published grading ladder for litchi husk, and this page will not invent one. What exists is a set of informal signals — freshness, cleanness, intactness, aroma on warming — that experienced buyers use. The absence of grades is not a gap in the market that a supplier can fill with a label; it is a reason to inspect the actual lot.
+There is no published grading ladder for litchi husk, and this page will not invent one. What exists is a set of informal signals (freshness, cleanness, intactness, aroma on warming) that experienced buyers use. The absence of grades is not a gap in the market that a supplier can fill with a label; it is a reason to inspect the actual lot.
 
 For a small workshop, the practical answer is to buy in quantities that can be used within a season, store them well, and re-inspect before each use. For a larger buyer, the answer is to build a relationship with a supplier who can describe the drying method and the storage history, and to treat each lot as its own specification. Neither answer requires a certificate, and neither is served by a romantic story about ancient orchards.
 
@@ -301,7 +301,7 @@ Three editorial judgments follow.
 
 **Condition is the specification that matters.** A resin keeps for years and a dense wood may improve with age. A peel cannot. Its aromatic fraction is volatile, its tissue is hygroscopic, and its colour is unstable. What separates a sound lot from a poor one is mostly how soon after harvest it was dried, and how well it has been kept since. That makes the material a test of a buyer's discipline rather than a test of a supplier's mystique.
 
-**A light material should be judged by light-material standards.** Judging litchi husk by density, resin content, or age is a category error. It has none of those things, and it is not trying to. The right questions are about lift, clarity, and freshness — the qualities the classical text praised — and a buyer who asks those questions will get a better result than one who asks whether the husk is "old" or "thick".
+**A light material should be judged by light-material standards.** Judging litchi husk by density, resin content, or age is a category error. It has none of those things, and it is not trying to. The right questions are about lift, clarity, and freshness, the qualities the classical text praised, and a buyer who asks those questions will get a better result than one who asks whether the husk is "old" or "thick".
 
 Our reading is that litchi husk exposes a corner of the trade that modern sourcing rarely describes well: incense made from fruit peel. It is cheap, seasonal, variable, and genuinely classical. Its value lies in honesty about all four.
 

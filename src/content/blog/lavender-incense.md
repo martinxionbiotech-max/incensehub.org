@@ -12,7 +12,7 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-**Direct answer:** Lavender incense carries the scent of a flowering shrub in the mint family — classically English lavender, *Lavandula angustifolia* — and it reaches the burner by routes that have nothing to do with the Chinese incense tradition. Sandalwood and agarwood are recorded materials in the old manuals; lavender is a Western garden plant that arrived through perfumery and, later, the aromatherapy aisle. That origin story explains almost everything about how it performs: it is a bright, familiar top note with little weight underneath, best used as a soft signal rather than a serious material.
+**Direct answer:** Lavender incense carries the scent of a flowering shrub in the mint family (classically English lavender, *Lavandula angustifolia*) and it reaches the burner by routes that have nothing to do with the Chinese incense tradition. Sandalwood and agarwood are recorded materials in the old manuals; lavender is a Western garden plant that arrived through perfumery and, later, the aromatherapy aisle. That origin story explains almost everything about how it performs: it is a bright, familiar top note with little weight underneath, best used as a soft signal rather than a serious material.
 
 **Key facts:** The scent rests on two molecules, **linalool** and **linalyl acetate**, which is why lavender reads as floral-sweet with a herbal edge. Most commercial lavender incense is a manufactured fragrance on a neutral base rather than the flower itself. And the honest role, stated plainly on this page, is ambiance and routine — never a treatment.
 
@@ -90,7 +90,7 @@ Where lavender fails outright is in long formats. A coil runs for hours; the flo
 
 Read down the last row and a pattern emerges: each material fails in its own direction. Lavender fails by being too generic, sandalwood by being badly sourced, agarwood by being expensive without being good. That is a more useful comparison than a ranking, because it tells you what to check before spending.
 
-The cultural point is worth stating without apology. Lavender is not in the classical Chinese material set, and no amount of marketing makes it so. It is a legitimate modern ingredient with a long European history of its own — in linen, in perfumery, in household scent — and treating it as an import rather than an impostor is both accurate and more interesting. For the contrast in full, the [sandalwood](/blog/sandalwood-incense/) and [agarwood](/blog/agarwood-incense/) guides cover the woods on their own terms, and [what Chinese incense is](/blog/what-is-chinese-incense/) sets out the canon.
+The cultural point is worth stating without apology. Lavender is not in the classical Chinese material set, and no amount of marketing makes it so. It is a legitimate modern ingredient with a long European history of its own (in linen, in perfumery, in household scent) and treating it as an import rather than an impostor is both accurate and more interesting. For the contrast in full, the [sandalwood](/blog/sandalwood-incense/) and [agarwood](/blog/agarwood-incense/) guides cover the woods on their own terms, and [what Chinese incense is](/blog/what-is-chinese-incense/) sets out the canon.
 
 ---
 
@@ -122,11 +122,11 @@ Where does that leave the honest case for lavender? Narrower than the marketing 
 
 **Colour and surface.** Dipped sticks are frequently dyed to a uniform tone, sometimes a pronounced purple that no plant produces. Botanical blends tend to be uneven — flecks, variation along the stick, a slightly rough surface where ground material sits in the paste. Neither appearance proves quality, but a stick that looks like a crayon is telling you something about how the scent got there.
 
-**The carrier question.** Ask what holds the fragrance. A seller who can name the base — sandalwood powder, charcoal, a specific binder — is usually working from a real recipe. A seller who answers "natural ingredients" to every question is answering nothing.
+**The carrier question.** Ask what holds the fragrance. A seller who can name the base (sandalwood powder, charcoal, a specific binder) is usually working from a real recipe. A seller who answers "natural ingredients" to every question is answering nothing.
 
 **A test burn.** Light one away from the room you plan to use. Watch whether the opening is pleasant or sharp, whether the note collapses into a sooty middle, and whether the smell lingers in fabric afterwards. Ten minutes of testing prevents a box of disappointment, and it costs one stick.
 
-One more check that applies to florals specifically: burn two sticks of the same product a week apart. A stable fragrance smells the same both times. A heavily oiled stick can lose its top note as the surface oil migrates into the paper sleeve, and a product that smelled wonderful in the shop may smell thin by the time you reach the bottom of the box. Proper storage — cool, dry, sealed — slows that drift.
+One more check that applies to florals specifically: burn two sticks of the same product a week apart. A stable fragrance smells the same both times. A heavily oiled stick can lose its top note as the surface oil migrates into the paper sleeve, and a product that smelled wonderful in the shop may smell thin by the time you reach the bottom of the box. Proper storage (cool, dry, sealed) slows that drift.
 
 ---
 

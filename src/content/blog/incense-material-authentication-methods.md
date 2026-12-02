@@ -33,7 +33,7 @@ A supplier says "wild Hainan agarwood, sinking grade." That sentence contains fo
 
 Write the claim as a list, then mark each line with the test that could disprove it. If a line has no test, it is not a claim you can verify — it is a story you are choosing to accept. That is a legitimate decision, as long as it is made consciously and priced accordingly.
 
-The second preparatory step is deciding what happens if the test fails. A test without a consequence — return, credit, renegotiation — is market research, not quality control. Suppliers notice which buyers never act on results.
+The second preparatory step is deciding what happens if the test fails. A test without a consequence (return, credit, renegotiation) is market research, not quality control. Suppliers notice which buyers never act on results.
 
 ## The six-rung ladder
 
@@ -136,7 +136,7 @@ Sampling also matters more than the method. A barcode from one chip describes on
 
 A defensible plan for a bagged lot has three features:
 
-1. **Increments, not grabs.** Take small portions from multiple bags — a common rule of thumb is one increment per ten bags, with a minimum of five — and combine them into a composite. For heterogeneity questions, keep the increments separate instead.
+1. **Increments, not grabs.** Take small portions from multiple bags (a common rule of thumb is one increment per ten bags, with a minimum of five) and combine them into a composite. For heterogeneity questions, keep the increments separate instead.
 2. **Top, middle, bottom.** Fraud clusters at the top and the seams. Sample where the bag was opened and where it was sealed.
 3. **Retention.** Keep a sealed reference sample of every accepted lot, labelled with date, supplier, lot, and measured values. Retain it for at least the life of the products made from that lot.
 
@@ -190,7 +190,7 @@ The fix for all five is procedural, not technical: write the claim, sample prope
 
 **Position:** I think most incense buyers should spend less on laboratory testing and more on cutting materials open in front of the supplier — because the fraud that costs them money is visible at the cut, and the tests they are paying for answer questions they never asked.
 
-**Reasoning:** First, the dominant frauds in this trade are physical — oil loading, dyeing, sapwood, bark, fillers — and a fresh cut plus a warm sample exposes them at almost no cost. Second, the expensive instruments are strongest on oils and powders, which are a minority of what most small buyers purchase and the form where a supplier's own specification matters more than a one-off test. Third, a test result without a retained sample and a batch record is a single photograph of a moving object; the procedural discipline is what actually changes supplier behaviour.
+**Reasoning:** First, the dominant frauds in this trade are physical (oil loading, dyeing, sapwood, bark, fillers) and a fresh cut plus a warm sample exposes them at almost no cost. Second, the expensive instruments are strongest on oils and powders, which are a minority of what most small buyers purchase and the form where a supplier's own specification matters more than a one-off test. Third, a test result without a retained sample and a batch record is a single photograph of a moving object; the procedural discipline is what actually changes supplier behaviour.
 
 **Disclosure:** This is an editorial judgment about resource allocation for small and mid-sized buyers, not a claim that laboratory testing is unnecessary. High-value oils, disputed lots, and regulated materials justify instrumental testing; the argument is about the order of spending, not the value of the instruments.
 

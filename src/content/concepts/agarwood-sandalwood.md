@@ -37,7 +37,7 @@ The two woods sit next to each other on incense shelves and almost nowhere else.
 
 **Direct answer:** Agarwood fraud usually adds something to the wood; sandalwood fraud usually takes something away from the oil. That asymmetry is the quickest way to interrogate a supplier.
 
-Agarwood's value is concentrated in resin that is not uniformly distributed. A trader can therefore improve a poor piece by adding resin — boiling it in oil, injecting it under pressure, soaking it in dye — and the outside may look better than the inside. Sandalwood's value is concentrated in an oil that is expensive to produce and easy to dilute. A trader can stretch a genuine oil with a cheaper woody base, or sell a different *Santalum* species under the Indian name, and the stick may still smell pleasant.
+Agarwood's value is concentrated in resin that is not uniformly distributed. A trader can therefore improve a poor piece by adding resin (boiling it in oil, injecting it under pressure, soaking it in dye) and the outside may look better than the inside. Sandalwood's value is concentrated in an oil that is expensive to produce and easy to dilute. A trader can stretch a genuine oil with a cheaper woody base, or sell a different *Santalum* species under the Indian name, and the stick may still smell pleasant.
 
 The buyer's first question therefore differs by wood:
 
@@ -56,7 +56,7 @@ The formation sequence matters because every trade claim maps onto a stage of it
 
 1. **Wound.** Wind damage, insect borers, lightning, or a deliberate cut opens the trunk.
 2. **Colonisation.** Bacteria and fungi enter the wound. The community is mixed, not a single "agarwood fungus," and the literature is still arguing about which organisms matter most.
-3. **Chemical response.** The tree deposits sesquiterpenes and chromones — two very different families of molecules — into the surrounding wood.
+3. **Chemical response.** The tree deposits sesquiterpenes and chromones, two very different families of molecules, into the surrounding wood.
 4. **Maturation.** Resin concentration rises over years. The wood darkens, gains mass, and begins to smell when warmed.
 5. **Death and burial (in wild material).** Trees that die and lie in the forest can develop the dense, soft, unusually complex material the trade calls 熟结.
 
@@ -93,7 +93,7 @@ This is why "Is 奇楠 better than 沉水?" is the wrong question. The two words
 
 **Direct answer:** Sandalwood is the aromatic heartwood of *Santalum*, a hemiparasitic genus that draws water and nutrients from neighbouring plants. The oil is laid down slowly, and the tree must be old enough for the heartwood to be worth cutting.
 
-*Santalum album* — Indian or white sandalwood — is the benchmark species. It is native to Indonesia, the Philippines, and Western Australia according to Kew's Plants of the World Online, and it has been planted across South and Southeast Asia for so long that "Indian sandalwood" has become a trade name rather than a reliable origin statement. The species is listed as Vulnerable on the IUCN Red List.
+*Santalum album*, Indian or white sandalwood, is the benchmark species. It is native to Indonesia, the Philippines, and Western Australia according to Kew's Plants of the World Online, and it has been planted across South and Southeast Asia for so long that "Indian sandalwood" has become a trade name rather than a reliable origin statement. The species is listed as Vulnerable on the IUCN Red List.
 
 Other species enter the same market:
 
@@ -125,7 +125,7 @@ That last row causes more confusion than any other. Red sandalwood is a legume, 
 
 **Direct answer:** Four product forms dominate, and each has a different relationship to the original wood: chips, powder, oil, and finished incense. The further you move from the chip, the harder authentication becomes.
 
-**Chips** are the closest thing to an inspectable asset. You can see the resin bands, smell the piece at room temperature, heat a corner, and weigh it. The limitations are real — a dark exterior can be dyed, and a heavy chip can be loaded — but chips leave more evidence than any other form.
+**Chips** are the closest thing to an inspectable asset. You can see the resin bands, smell the piece at room temperature, heat a corner, and weigh it. The limitations are real (a dark exterior can be dyed, and a heavy chip can be loaded) but chips leave more evidence than any other form.
 
 **Powder** removes the evidence. Once the wood is ground, you cannot see resin distribution, and blending is trivial. This is why agarwood powder is a favourite vehicle for substitution. The [powder vs chips comparison](/blog/agarwood-powder-vs-chips/) is worth reading before any bulk purchase.
 
@@ -267,7 +267,7 @@ It means high resin load. It does not mean the piece is 奇楠, wild, or untreat
 No. *Santalum album* is native to Indonesia, the Philippines, and Western Australia as well as being widely planted in India. "Indian sandalwood" is a trade name; the botanical species and the harvest location are separate facts.
 
 **Can I tell real agarwood by burning it?**
-Burning gives useful clues — resinous wood should smell complex and sweet, not acrid or perfumed — but it is destructive and not definitive. A cut edge and a warm-up test are usually more informative.
+Burning gives useful clues (resinous wood should smell complex and sweet, not acrid or perfumed) but it is destructive and not definitive. A cut edge and a warm-up test are usually more informative.
 
 **What is the single most useful question to ask a new supplier?**
 "Which species, which region, which year, and what was done to the wood after harvest?" A supplier who can answer all four is at least operating with a traceable story. One who cannot is asking you to buy a word.

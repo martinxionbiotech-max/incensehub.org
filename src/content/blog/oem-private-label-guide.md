@@ -16,14 +16,14 @@ author: "IncenseHub Editorial Team"
 
 ## Key facts
 
-The two labels name two separate contracts, not two grades of quality. The opening deliverable on either side is a written brief, and the questions left unasked at the start — who holds the formula, who holds the tooling, what paperwork ships with the goods — are the ones that turn expensive once production is over.
+The two labels name two separate contracts, not two grades of quality. The opening deliverable on either side is a written brief, and the questions left unasked at the start (who holds the formula, who holds the tooling, what paperwork ships with the goods) are the ones that turn expensive once production is over.
 
 ---
 
 ## Key Takeaways
 
 - **OEM means the factory builds to *your* design and stamps *your* name.** Private label means their finished goods carry your name.
-- Every project follows one order — write the brief, then sample, then iterate, then produce, package, and check — and shuffling the steps is never an option.
+- Every project follows one order (write the brief, then sample, then iterate, then produce, package, and check) and shuffling the steps is never an option.
 - You start by writing a **clear brief** covering scent, format, volume, boxing, and any specs.
 - **Sort out paperwork and formula ownership at the beginning**, before the product exists.
 - Quotes are built **case by case**; a universal price sheet does not exist.
@@ -36,7 +36,7 @@ The two terms get swapped so often that they blur into a single fuzzy idea of "h
 
 **Direct answer:** OEM is product development wearing your brand — the factory invents to your brief. Private label is branding laid over an existing product — the factory's stock wears your label.
 
-An OEM project starts when a buyer arrives with a target the factory has never produced: a particular 合香 blend, a low-smoke stick of a fixed diameter, a cone in a shape no catalogue lists. The factory then does real engineering — choosing materials, testing proportions, tuning drying and burn — before a single piece ships.
+An OEM project starts when a buyer arrives with a target the factory has never produced: a particular 合香 blend, a low-smoke stick of a fixed diameter, a cone in a shape no catalogue lists. The factory then does real engineering (choosing materials, testing proportions, tuning drying and burn) before a single piece ships.
 
 A private-label project starts when the product already sits on the shelf. The buyer picks it, hands over artwork and box specs, and the factory runs the printing. No formula gets written because none is required.
 
@@ -55,7 +55,7 @@ The route is not picked by taste. It is picked by the shape of the distance betw
 | A formula you already own, written down | A recipe that must become a producible item | OEM | The factory tunes your recipe to a format and binder |
 | A house brand for a current catalogue item | Only packaging and labelling work | Private label | The goods are finished; only the wrapper changes |
 
-Treat the table as a diagnostic, not a ranking. A buyer who cannot name their own gap — who cannot say whether the product exists yet — is not ready to brief either path, because the path follows from that answer.
+Treat the table as a diagnostic, not a ranking. A buyer who cannot name their own gap, who cannot say whether the product exists yet, is not ready to brief either path, because the path follows from that answer.
 
 A fuller criterion-by-criterion breakdown, including the ownership questions to settle, is in [OEM vs private label](/blog/oem-vs-private-label/).
 
@@ -63,7 +63,7 @@ A fuller criterion-by-criterion breakdown, including the ownership questions to 
 
 ## The Seven-Stage Project Path
 
-**Direct answer:** A custom incense project moves through seven stages in a fixed order — brief, formula direction, sampling, iteration, production, packaging, then QC and documentation — and the middle loop, iteration, is where most of the elapsed time actually accumulates.
+**Direct answer:** A custom incense project moves through seven stages in a fixed order (brief, formula direction, sampling, iteration, production, packaging, then QC and documentation) and the middle loop, iteration, is where most of the elapsed time actually accumulates.
 
 Think of the sequence as a pipeline where each stage hands off to the next:
 
@@ -91,7 +91,7 @@ For the buyer, the lesson is a mechanism chain: **trusting the bench sample → 
 
 ## Why a vague brief produces a vague quote
 
-**Direct answer:** A quotation is only ever as precise as the brief behind it, because each pricing input — material, format, quantity, packaging, and any required specification — is a variable the factory has to fill in when you leave it blank.
+**Direct answer:** A quotation is only ever as precise as the brief behind it, because each pricing input (material, format, quantity, packaging, and any required specification) is a variable the factory has to fill in when you leave it blank.
 
 This is a mechanism worth laying out in full, since it explains why "send me your price list" never succeeds in this trade. A factory that receives no brief has nothing to cost. It has to guess at the format → guess at the material grade → guess at the quantity → guess at the packaging → and it defends itself against wrong guesses by padding every margin. The output is a quote that is neither cheap nor meaningful, priced against a product no one actually described.
 
@@ -101,7 +101,7 @@ What follows: **your edge in OEM is precision, not the unit cost — describe th
 
 ## What a manufacturer needs in the brief
 
-**Direct answer:** A working brief names five items — scent direction, shape, order volume, boxing, and any specification — and a brief that omits any of them yields a guess instead of a plan.
+**Direct answer:** A working brief names five items (scent direction, shape, order volume, boxing, and any specification) and a brief that omits any of them yields a guess instead of a plan.
 
 - **Scent direction** — something to match, a woody, floral, or resinous family, or named ingredients.
 - **Shape** — a stick, a cone, a coil, a sachet, or raw material left loose.
@@ -113,7 +113,7 @@ What follows: **your edge in OEM is precision, not the unit cost — describe th
 
 ## The questions to get in writing
 
-**Direct answer:** Before committing to a custom manufacturer, obtain written answers to five questions — recipe ownership, your product's MOQ and lead time, paperwork, the sampling process, and packaging-die ownership — because every one of them is a contract term, never a default.
+**Direct answer:** Before committing to a custom manufacturer, obtain written answers to five questions (recipe ownership, your product's MOQ and lead time, paperwork, the sampling process, and packaging-die ownership) because every one of them is a contract term, never a default.
 
 1. **Who holds the recipe?** You or the maker? This is the costliest ambiguity in OEM, and it carries no universal answer — some deals license the recipe to you, others assign it outright. Put the answer on paper.
 2. **What MOQ and lead time apply to *my* item?** Not some generic figure, but this job's figure, for this shape, at this volume.
@@ -139,7 +139,7 @@ The practical discipline is to treat ownership as a line item in the brief, on e
 
 **Direct answer:** The final quote is not one number but a stack of line items, and the useful skill is knowing which line hides the real cost — development rounds, tooling, and compliance paperwork are the three that get buried.
 
-A buyer who reads only the headline unit price is reading one line of a multi-line document, and the other lines carry the risk. Development rounds can be priced as an open loop or as a fixed number of included iterations; the difference between the two is the entire cost of a formula that refuses to converge. Tooling — the dies and plates for your box — is a one-time charge that a buyer often forgets to ask about until it surfaces on the invoice. Compliance paperwork, from certificates to test reports, can be bundled or charged per document.
+A buyer who reads only the headline unit price is reading one line of a multi-line document, and the other lines carry the risk. Development rounds can be priced as an open loop or as a fixed number of included iterations; the difference between the two is the entire cost of a formula that refuses to converge. Tooling, the dies and plates for your box, is a one-time charge that a buyer often forgets to ask about until it surfaces on the invoice. Compliance paperwork, from certificates to test reports, can be bundled or charged per document.
 
 | Line item | What it looks like on a quote | What it actually signals |
 |---|---|---|
@@ -155,7 +155,7 @@ The mechanism behind a "cheap" headline runs like this: **a low unit price → d
 
 ## Common Mistakes
 
-1. **Confusing the two routes.** Expecting a custom formula from a private-label arrangement — or a relabeled catalogue item from an OEM arrangement — is the most frequent and most expensive error.
+1. **Confusing the two routes.** Expecting a custom formula from a private-label arrangement, or a relabeled catalogue item from an OEM arrangement, is the most frequent and most expensive error.
 2. **Sending a one-line inquiry and expecting a real quote.** No brief means no fixed target, which means a padded estimate.
 3. **Asking "what is your MOQ" without a product attached.** The form that gets a real answer is "what is the MOQ for *this* product at *this* volume."
 4. **Skipping the ownership questions.** Formula and tooling ownership are contract terms, not defaults; leaving them out until production is how buyers get stranded.
@@ -218,7 +218,7 @@ What this means in practice: a buyer who skips the trial order is betting the fu
 ## FAQ
 
 ### Q: What separates OEM from private label?
-With OEM, the factory engineers an item from your brief — your recipe, your shape, your box — and ships it under your name, while you call the shots throughout. With private label, you pick a finished product the factory already stocks and lay your branding on top, writing no new recipe. OEM buys you control and a longer runway; private label buys you speed but little that is unique, since the goods already exist. The deciding test is a single question: are you bringing a specific product, or only a name?
+With OEM, the factory engineers an item from your brief (your recipe, your shape, your box) and ships it under your name, while you call the shots throughout. With private label, you pick a finished product the factory already stocks and lay your branding on top, writing no new recipe. OEM buys you control and a longer runway; private label buys you speed but little that is unique, since the goods already exist. The deciding test is a single question: are you bringing a specific product, or only a name?
 
 ### Q: How much time does an OEM incense project need?
 No one number exists, since the schedule follows your project's development loop rather than a calendar. Rebadging a stock product can be quick — just manufacturing plus boxing. Building a fresh OEM formula, with its sampling rounds, drags longer, and those rounds are where the clock mostly runs. Ask the maker for the lead time of *your* item, not a generic estimate.

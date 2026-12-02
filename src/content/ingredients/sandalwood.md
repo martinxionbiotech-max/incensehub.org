@@ -35,7 +35,7 @@ related: ["agarwood", "vetiver"]
 
 > **Direct answer:** *Santalum* trees are half-parasites: they photosynthesise like any green tree, yet they also plug into the roots of neighbours for water and minerals. The scented part is the dark inner core, and it forms slowly over decades.
 
-Picture the tree first. It has leaves, it is green, and it manufactures its own sugar from sunlight. Now look underground. Its roots have found the roots of other plants and joined onto them. Water and dissolved minerals cross that join. The tree is not a freeloader — it pays its own carbon bill — but it is not independent either.
+Picture the tree first. It has leaves, it is green, and it manufactures its own sugar from sunlight. Now look underground. Its roots have found the roots of other plants and joined onto them. Water and dissolved minerals cross that join. The tree is not a freeloader, it pays its own carbon bill, but it is not independent either.
 
 Gardeners call the arrangement hemiparasitism. Growers call it a headache. You cannot plant the crop alone in a field and wait; hosts have to be planted too, managed, and replaced. Then comes the long part: a tree lays down pale wood for years before the dark, fragrant core develops. Cut it early and the yield is fibre with barely any scent. Mill the whole trunk and the good fraction is diluted by the bland one. That is the first thing to understand about this material: the aroma is not in the tree as such, it is in a particular part of a particular age.
 
@@ -81,7 +81,7 @@ The chemistry behind that softness involves a group of large alcohols, the santa
 
 The same trait explains the word people reach for when they describe this scent: meditative. It does not project. It accumulates. A room scented with it does not announce anything; it simply becomes, over time, a room that smells of sandalwood.
 
-Heat changes the reading. At gentle warmth — a heated bead, a plate over a low burner — the wood opens and the creamy core comes forward. At combustion temperatures, smoke adds its own ashy, sharp notes that sit on top of the finer facets. That is the practical argument for warming rather than burning when the goal is to judge material:
+Heat changes the reading. At gentle warmth (a heated bead, a plate over a low burner) the wood opens and the creamy core comes forward. At combustion temperatures, smoke adds its own ashy, sharp notes that sit on top of the finer facets. That is the practical argument for warming rather than burning when the goal is to judge material:
 
 gentle warmth → aromatic fraction lifts without burning → creamy, sweet, complex profile → a clean reading of the wood itself.
 
@@ -132,9 +132,9 @@ Chinese plant names lean on single characters, and 檀 is among the most treache
 
 **檀香** names the incense wood. The 香 is a signal, not decoration: this is the fragrant one.
 
-**白檀** — "white sandalwood" — usually points at *Santalum album*, separating the pale Indian tree from its relatives. It says something about botanical identity, nothing about grade. A sack marked 白檀 may hold first-rate core or floor sweepings.
+**白檀**, "white sandalwood", usually points at *Santalum album*, separating the pale Indian tree from its relatives. It says something about botanical identity, nothing about grade. A sack marked 白檀 may hold first-rate core or floor sweepings.
 
-**紫檀** — "purple sandalwood" — is *Pterocarpus santalinus*, a legume grown for deep red wood and dye. Creamy it is not. It does not smell like the incense wood, it does not burn like it, and it sits in a different family. A buyer who confuses the two has not made a small mistake; they have ordered a different commodity.
+**紫檀**, "purple sandalwood", is *Pterocarpus santalinus*, a legume grown for deep red wood and dye. Creamy it is not. It does not smell like the incense wood, it does not burn like it, and it sits in a different family. A buyer who confuses the two has not made a small mistake; they have ordered a different commodity.
 
 The textual root of the muddle sits in the Su Song line quoted above, where yellow, white, and purple "sandalwoods" are listed side by side and the purple entry is the dye wood. Readers who inherit the list inherit the error with it.
 
@@ -177,7 +177,7 @@ Does any of this reach a stick of incense? Yes, by two routes. A chain that can 
 
 > **Direct answer:** The pale outer wood is removed first; the dark core is kept. Then the route forks: mill it for sticks, distil it for liquid scent, or carve it. Each fork produces a material with its own behaviour.
 
-The first decision is made with an axe, not a machine. Core and shell look different — the inner wood is darker, denser, heavier — and a producer who cares removes the pale shell before milling. A producer who does not sells the whole trunk under one name. That single choice can decide whether a jar smells creamy or like sawdust.
+The first decision is made with an axe, not a machine. Core and shell look different (the inner wood is darker, denser, heavier) and a producer who cares removes the pale shell before milling. A producer who does not sells the whole trunk under one name. That single choice can decide whether a jar smells creamy or like sawdust.
 
 **Milling.** The dark wood is chipped, then ground to a chosen particle size. In stick work the grind is a variable, not a standard: too fine and the pack chokes the draw, too coarse and the burn goes uneven. The right answer depends on binder, forming method, and target burn.
 
@@ -187,7 +187,7 @@ wood steamed for its liquid → aromatic fraction removed → spent fibre remain
 
 This is one of the commonest ways a buyer ends up disappointed without being cheated in any obvious way. The material is real sandalwood in the sense that it came from a sandalwood tree. It has simply had most of its value boiled out.
 
-**Carving.** Dense core goes to beads, pendants, and figures. Offcuts become chips, which is why carving shops and incense suppliers sometimes share a supply chain. Carved pieces are judged by different criteria — figure, colour, freedom from cracks — and a piece that is beautiful in the hand is not automatically the most aromatic.
+**Carving.** Dense core goes to beads, pendants, and figures. Offcuts become chips, which is why carving shops and incense suppliers sometimes share a supply chain. Carved pieces are judged by different criteria (figure, colour, freedom from cracks) and a piece that is beautiful in the hand is not automatically the most aromatic.
 
 ## How it burns
 
@@ -222,15 +222,15 @@ The vocabulary is traditional craft language, not a laboratory taxonomy, and dif
 
 Two consequences follow. A sandalwood-forward stick is a legitimate product, but it is a different product from a sandalwood-supported blend: the wood has to carry the whole arc, and its quietness becomes the point rather than a limitation. And a small addition can change a formula more than its percentage suggests, because what it alters is the timing of everything else. Test a new lot in its intended role, not in isolation.
 
-There is a ritual dimension too. Buddhist and Taoist settings have burned this wood for centuries, often in the simplest form — a chip, a spoon of powder, a single stick — where the scent marks a period of practice rather than entertains. That history explains part of the material's authority, and part of why the smell feels familiar to people who cannot name it.
+There is a ritual dimension too. Buddhist and Taoist settings have burned this wood for centuries, often in the simplest form (a chip, a spoon of powder, a single stick) where the scent marks a period of practice rather than entertains. That history explains part of the material's authority, and part of why the smell feels familiar to people who cannot name it.
 
 ## The Japanese reading: byakudan and kōdō
 
-> **Direct answer:** In Japan the wood is called byakudan, and it appears in kōdō — the way of incense — where small heated pieces are judged as much for their behaviour over time as for their first impression.
+> **Direct answer:** In Japan the wood is called byakudan, and it appears in kōdō, the way of incense, where small heated pieces are judged as much for their behaviour over time as for their first impression.
 
 Kōdō treats incense as a discipline rather than a purchase. A session is quiet, attentive, and structured: a small piece of aromatic wood is placed on mica over a gentle heat source, and the participants take turns noticing what happens. The verb often translated as "smell" is closer to "listen", which says something about the intended posture. The point is not to enjoy a fragrance but to attend to one.
 
-Byakudan is one of the classic woods in that practice. It is used as a reference point — creamy, sweet, steady — against which other woods are heard. The vocabulary of the session is one of temperature, sweetness, depth, and duration, and it maps poorly onto retail adjectives. A piece that seems quiet at first may reveal most of its character in the second and third minute, and a piece that opens loudly may have nothing left to say.
+Byakudan is one of the classic woods in that practice. It is used as a reference point (creamy, sweet, steady) against which other woods are heard. The vocabulary of the session is one of temperature, sweetness, depth, and duration, and it maps poorly onto retail adjectives. A piece that seems quiet at first may reveal most of its character in the second and third minute, and a piece that opens loudly may have nothing left to say.
 
 The practice offers a transferable lesson for buyers. Judge a sample warm, in a small amount, over time, and against a reference you know. That is exactly the method a serious sandalwood buyer should use, and it costs nothing to borrow. The ceremony also explains why "byakudan" appears in Japanese craft writing as a marker of quality: the word carries the authority of a tradition, not a laboratory certificate.
 
@@ -242,7 +242,7 @@ Kumikō, the matching game played with several scent packets, adds another idea 
 
 Chandana is the Sanskrit word behind the trade's older names, and the material has a long life in Hindu practice. A paste is made by grinding a piece of wood on a stone with a little water, then applied to the skin or to an image as part of ritual. The act is both practical and symbolic: the cooling, fragrant paste marks a moment of respect, and the scent lingers after the ritual is over.
 
-The same wood supplies the oil used in personal care for centuries, and the carving traditions of the Mysore region, where sandalwood figures and boxes have been made for generations. That triple demand — ritual, cosmetic, craft — explains why the Indian trade developed the regulatory apparatus described earlier. A material that serves several markets at once is under pressure from all of them.
+The same wood supplies the oil used in personal care for centuries, and the carving traditions of the Mysore region, where sandalwood figures and boxes have been made for generations. That triple demand (ritual, cosmetic, craft) explains why the Indian trade developed the regulatory apparatus described earlier. A material that serves several markets at once is under pressure from all of them.
 
 For a reader, the Indian context clarifies something the Chinese context leaves implicit: this is not only a censer material. It is a substance that people put on their skin, carve into objects, and offer in temples. That breadth is part of its cultural weight, and part of why the aroma feels familiar even to people who have never burned it.
 
@@ -254,7 +254,7 @@ The boundary is the same as everywhere else on this page. Traditional ritual use
 
 A short decoding, offered as editorial guidance rather than as trade law.
 
-**"Premium."** A judgment, usually meaning the seller believes the parcel is above average. It carries no threshold and no audit. It is not meaningless — a seller's reputation sits behind it — but it is not a specification.
+**"Premium."** A judgment, usually meaning the seller believes the parcel is above average. It carries no threshold and no audit. It is not meaningless, a seller's reputation sits behind it, but it is not a specification.
 
 **"Selected."** Suggests hand-sorting. Hand-sorting is real work and can genuinely improve consistency, but the word does not say what was selected for: colour, weight, scent, or size.
 
@@ -568,7 +568,7 @@ A note on "old wood" claims: age is not self-authenticating, and a dark colour c
 
 The archive does not need to be elaborate. A handful of small glass jars in a dark drawer will do, provided each one is labelled and sealed. What matters is that the sample is representative of the lot, not the handful that happened to be on top.
 
-Label with four things: the date received, the supplier, the species or claimed species, and the form. Add a short note on the impression while it is fresh — creamy, dry, sharp, faint — and date that too. A year later, the note will be more useful than the memory.
+Label with four things: the date received, the supplier, the species or claimed species, and the form. Add a short note on the impression while it is fresh (creamy, dry, sharp, faint) and date that too. A year later, the note will be more useful than the memory.
 
 Revisit the archive once a year, in the same session, with the same plate. The exercise is not to rank the lots but to see how they have changed. Some will have faded. Some will have mellowed. A few will have picked up a neighbouring smell from a badly sealed jar, which is itself a useful lesson about storage.
 

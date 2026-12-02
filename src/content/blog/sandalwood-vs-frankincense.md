@@ -137,7 +137,7 @@ The practical rule is to judge a material in the form you will actually use. The
 
 **Direct answer:** A stick is an engineered delivery system, not a material in a new shape. The fragrant component is one of three parts, and the other two decide how it burns.
 
-Incense sticks combine a fragrant load, a binder, and a base that keeps the coal alive. Workshops use plant-derived binders — bark or gum powders — or a prepared charcoal base, and recipes vary widely. What matters to a buyer is that the smell of a stick is the sum of all three parts, not a window onto the raw material.
+Incense sticks combine a fragrant load, a binder, and a base that keeps the coal alive. Workshops use plant-derived binders, bark or gum powders, or a prepared charcoal base, and recipes vary widely. What matters to a buyer is that the smell of a stick is the sum of all three parts, not a window onto the raw material.
 
 Sandalwood in a stick behaves as a base load. Its powder is dense, burns slowly, and needs a binder that will not fight its creaminess. A stick carrying a high proportion of the wood tends to burn cool and long, and it can struggle to stay lit when the binder is weak or the stick is thick.
 
@@ -404,4 +404,4 @@ Chinese practice reads the wood beside 沉香: one soft and anchoring, the other
 
 ## Summary
 
-Sandalwood is a wood; frankincense is a resin. Three consequences follow: a different approach to heat, a different seat in the formula, and supply troubles that share almost nothing. The wood's hazards are swaps, oil sold as timber, and perfume sticks; the resin's are grade, species and how the trees were cut. Species and form for the solid; species and lump quality for the exudate. Those four checks cover the decisions that change what arrives in the box. The rest — which one someone prefers — is taste, and taste is not a grade.
+Sandalwood is a wood; frankincense is a resin. Three consequences follow: a different approach to heat, a different seat in the formula, and supply troubles that share almost nothing. The wood's hazards are swaps, oil sold as timber, and perfume sticks; the resin's are grade, species and how the trees were cut. Species and form for the solid; species and lump quality for the exudate. Those four checks cover the decisions that change what arrives in the box. The rest, which one someone prefers, is taste, and taste is not a grade.

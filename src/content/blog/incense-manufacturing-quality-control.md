@@ -14,7 +14,7 @@ author: "IncenseHub Editorial Team"
 <img src="/images/incense-quality-indicators-closeup-1200x675.webp" alt="Row of incense sticks being inspected for diameter, straightness, surface finish, and even coating." width="1200" height="675" loading="lazy">
 
 
-**Direct answer:** Incense quality control is the practice of measuring the handful of variables that decide whether one batch will behave like the next — incoming material identity, particle-size distribution, moisture, formed density, and the way the stick actually smolders — and writing those measurements down so a drift is caught before the carton ships. The certificate on the wall is the least informative part of that system. The batch record is the informative part.
+**Direct answer:** Incense quality control is the practice of measuring the handful of variables that decide whether one batch will behave like the next (incoming material identity, particle-size distribution, moisture, formed density, and the way the stick actually smolders) and writing those measurements down so a drift is caught before the carton ships. The certificate on the wall is the least informative part of that system. The batch record is the informative part.
 
 **Key facts:** A single excellent stick proves that one stick was excellent. Repeatability is a property of a process, and a process can only be inspected through its records, its sampling method, and a burn test run on more than one stick.
 
@@ -66,7 +66,7 @@ Read the table downward and a pattern appears: four of the five are inputs a fac
 
 ## Incoming Material: Identity Is a Three-Part Question
 
-**Direct answer:** "Is this the right material?" is really three questions — species, plant part, and grade — and a lot can pass one while failing another. Powder hides all three, which is why incoming inspection matters more for incense than for most crafts.
+**Direct answer:** "Is this the right material?" is really three questions (species, plant part, and grade) and a lot can pass one while failing another. Powder hides all three, which is why incoming inspection matters more for incense than for most crafts.
 
 The three axes, in the order they usually go wrong:
 
@@ -84,7 +84,7 @@ That is why the most diagnostic question in this section is not "is it real?" bu
 
 ## Particle Size: Read the Distribution, Not the Number
 
-**Direct answer:** Particle size is usually quoted as a single figure — "80 mesh" — but the behaviour is governed by the spread around that figure. A powder with a narrow distribution packs and burns predictably; a powder with a wide one separates, packs unevenly, and burns in fits.
+**Direct answer:** Particle size is usually quoted as a single figure, "80 mesh", but the behaviour is governed by the spread around that figure. A powder with a narrow distribution packs and burns predictably; a powder with a wide one separates, packs unevenly, and burns in fits.
 
 Milling produces a range, not a value. A sieve stack sorts the range into fractions, and the useful record is how much sits on each screen, not just what passed the finest one. Two lots can both be described as "80 mesh" while one has 60 percent fines and the other has 20 percent. They will not behave the same.
 
@@ -106,7 +106,7 @@ For readers who want the upstream view of how powder is produced and handled, th
 
 **Direct answer:** Moisture is the only variable on the list that changes after the factory gate. A stick that measured correctly at packing can be too damp or too brittle by the time a customer opens the box, which makes both the measurement point and the packaging decision part of quality control.
 
-Water does two jobs during production. It makes the powder mass workable — enough to extrude or roll without tearing — and it leaves during drying, which is when shrinkage and stress appear. Both jobs mean the target is not "as dry as possible." Over-dried sticks are brittle, generate dust in the bundle, and can snap in the hand; under-dried sticks are soft, prone to mould in warm storage, and burn sluggishly because the coal is spending heat on water.
+Water does two jobs during production. It makes the powder mass workable, enough to extrude or roll without tearing, and it leaves during drying, which is when shrinkage and stress appear. Both jobs mean the target is not "as dry as possible." Over-dried sticks are brittle, generate dust in the bundle, and can snap in the hand; under-dried sticks are soft, prone to mould in warm storage, and burn sluggishly because the coal is spending heat on water.
 
 The standard measurement is loss on drying: weigh, dry under controlled conditions, weigh again, and report the difference as a percentage. The detail that separates a real system from a gesture is **when** the sample is taken. A number from the end of the drying line describes the end of the drying line. A number from the packed carton, taken after the sticks have equilibrated with the packing room, describes what the customer receives.
 
@@ -188,7 +188,7 @@ A workable protocol, in order:
 4. **Watch the first thirty seconds.** Easy ignition, a steady flame that settles into a coal, and no spitting are the signs of a well-formed stick.
 5. **Time the smoulder, not the flame.** Record when the coal reaches the holder. Compare against the stated range, not a single figure.
 6. **Look at the ash.** Whether it holds, curls, or falls tells you about fibre and density; colour tells you about material and about what else is in the blend.
-7. **Smell at three points.** The opening, the middle, and the last third. Many defects — too much binder, a coarse fraction, a stale oil — only appear in the final third.
+7. **Smell at three points.** The opening, the middle, and the last third. Many defects (too much binder, a coarse fraction, a stale oil) only appear in the final third.
 
 The burn-time claim itself should be treated as a range to verify, which is the same discipline described in the [burn-time format matrix](/blog/incense-burn-time-format-matrix/). A stated "45 minutes" that means "38 to 52 depending on conditions" is honest. A stated "45 minutes" that means "one stick once did 45" is marketing.
 
@@ -243,7 +243,7 @@ Read the right-hand column twice. Each document is useful precisely because its 
 Three distinctions do most of the work:
 
 - **System versus product.** A quality-management certification such as [ISO 9001](https://www.iso.org/iso-9001-quality-management.html) says an audited system exists within a stated scope. It says nothing about the burn time of lot 2409. Product conformity is a separate claim, made by a separate route.
-- **Sample versus lot.** A test report describes the sample the laboratory received. It becomes evidence about a production lot only if the sampling chain — who drew it, when, from which lot — is documented.
+- **Sample versus lot.** A test report describes the sample the laboratory received. It becomes evidence about a production lot only if the sampling chain (who drew it, when, from which lot) is documented.
 - **Claim versus verification.** Every certificate has an issuer, a number, and usually a public register. Checking the number against the issuer's register takes minutes and is the whole point.
 
 The regulated-goods analogy is useful here: [current good manufacturing practice](https://www.fda.gov/drugs/pharmaceutical-quality-resources/current-good-manufacturing-practice-cgmp-regulations) is built on the idea that process control, not finished-product inspection alone, is what delivers consistency. Incense is not a pharmaceutical, and this page makes no claim that any incense maker operates under GMP. The principle transfers; the regulation does not.
@@ -286,7 +286,7 @@ The sequence is deliberately front-loaded with questions and back-loaded with te
 
 ## What a reader can measure without a laboratory
 
-**Direct answer:** Four checks need nothing more than a kitchen scale, a ruler, a lighter, and a clock: weight consistency, dimensional consistency, burn time, and ash behaviour. A fifth — a blind scent comparison — needs only a second person.
+**Direct answer:** Four checks need nothing more than a kitchen scale, a ruler, a lighter, and a clock: weight consistency, dimensional consistency, burn time, and ash behaviour. A fifth, a blind scent comparison, needs only a second person.
 
 **Weight consistency.** Weigh ten sticks together, divide by ten, and repeat for a second bundle of the same product. The average weight per stick is a proxy for density and material load; a difference between bundles that is large enough to feel in the hand is worth asking about. Then weigh sticks individually within one bundle. A wide spread inside the bundle points to forming variation; a shift between bundles points to a process change. A kitchen scale with one-gram resolution is crude, so work with groups rather than single sticks and treat the result as a screen, not a measurement.
 
@@ -465,4 +465,4 @@ Yes, within limits. A kitchen scale, a ruler, a lighter, and a clock let you com
 
 ## Summary
 
-Incense quality control is a variance discipline. It watches five variables — material identity, particle-size distribution, moisture, density, and burn behaviour — and it produces records rather than assurances. Drying stress explains most form defects; segregation explains most burn unevenness; moisture explains most "weak scent" complaints that arrive without a formula change. Certificates have a place, but their scope is narrower than most buyers assume: a system certificate covers a system, and a test report covers a sample. The reader's advantage is that the most revealing check, a structured burn of several sticks from one bundle, costs almost nothing and requires no cooperation from the factory.
+Incense quality control is a variance discipline. It watches five variables (material identity, particle-size distribution, moisture, density, and burn behaviour) and it produces records rather than assurances. Drying stress explains most form defects; segregation explains most burn unevenness; moisture explains most "weak scent" complaints that arrive without a formula change. Certificates have a place, but their scope is narrower than most buyers assume: a system certificate covers a system, and a test report covers a sample. The reader's advantage is that the most revealing check, a structured burn of several sticks from one bundle, costs almost nothing and requires no cooperation from the factory.

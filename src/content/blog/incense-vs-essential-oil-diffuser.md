@@ -17,7 +17,7 @@ author: "IncenseHub Editorial Team"
 
 ## Key facts
 
-One format makes particles and ash; the other makes droplets and vapour. One needs a flame and moving air; the other needs a socket and a clean tank. Neither word on the label — natural, pure, clean — decides what belongs in your room.
+One format makes particles and ash; the other makes droplets and vapour. One needs a flame and moving air; the other needs a socket and a clean tank. Neither word on the label (natural, pure, clean) decides what belongs in your room.
 
 ---
 
@@ -91,7 +91,7 @@ The table moves the question from "which is better" to "which failure mode can I
 
 Heat does two things to aromatic material. It liberates the compounds already present, and it creates new ones through pyrolysis and Maillard-type reactions in the plant matrix. The second effect is why a sandalwood stick does not smell like sandalwood oil: the stick carries the wood's heavier resins plus the products of charring, and the oil carries the distilled volatiles without the char.
 
-A diffuser does the opposite of transformation. It separates the volatile fraction and delivers it intact. The first minutes are bright because the lightest molecules — citrus terpenes, linalool, small esters — leave the liquid first. What follows is a flattening: the top notes are gone, and the remaining oil is richer in heavier compounds that the device struggles to lift. That is why a diffuser can smell wonderful for twenty minutes and thin by the second hour, while an incense stick tends to build toward its middle.
+A diffuser does the opposite of transformation. It separates the volatile fraction and delivers it intact. The first minutes are bright because the lightest molecules (citrus terpenes, linalool, small esters) leave the liquid first. What follows is a flattening: the top notes are gone, and the remaining oil is richer in heavier compounds that the device struggles to lift. That is why a diffuser can smell wonderful for twenty minutes and thin by the second hour, while an incense stick tends to build toward its middle.
 
 Perfumery's top-heart-base vocabulary fits both formats only loosely. A perfume is composed to evaporate in sequence from skin; incense's 头香, 本香, 尾香 describe a burning object; a diffuser has no composed arc, only a decay curve set by volatility and output.
 
@@ -158,7 +158,7 @@ Placement and dose change the ranking, but the direction holds: the device is pa
 | Solvent extraction | Solvent pulls aromatic compounds; solvent is removed | Delicate flowers | Close to the living flower; may leave trace solvent |
 | Supercritical CO2 | Pressurised CO2 dissolves the volatiles at low temperature | High-value botanicals | Broad profile; costly; thick residues possible |
 
-The route matters here because a diffuser returns the oil to the air more or less as the bottle holds it. Anything non-volatile in the bottle — waxes from a pressed peel, traces of solvent, heavy resin — can land on a surface or collect in the device. A stick moves the residue question to the burner, where the residue is ash.
+The route matters here because a diffuser returns the oil to the air more or less as the bottle holds it. Anything non-volatile in the bottle (waxes from a pressed peel, traces of solvent, heavy resin) can land on a surface or collect in the device. A stick moves the residue question to the burner, where the residue is ash.
 
 Cold-pressed citrus is the case worth knowing. The process carries furocoumarins, which are phototoxic on skin, and heavier peel compounds that can leave a film on a surface. That is an argument for reading the label and for choosing a distilled oil where the application calls for it. It is not an argument against citrus in a diffuser, and it is a good reason to read "cold-pressed" as a process description rather than a grade.
 
@@ -178,7 +178,7 @@ One boundary: "natural" is not a safety grade. Some natural resins irritate; som
 
 Fire is a chemical process that does not finish cleanly. A stick smoulders because the oxygen reaching the ember is limited, and limited oxygen means partial breakdown: carbon monoxide as well as carbon dioxide, soot as well as ash, and a spread of particle sizes rather than one. The smallest fraction, PM2.5, stays airborne long enough to cross a room and reach the airway. The [American Lung Association](https://www.lung.org/clean-air/indoor-air/indoor-air-pollutants) estimates roughly 45 mg of particulate from each gram of incense burned, and states that no indoor burning is free of added pollution. Studies that measured rooms and temple halls — [Kumar et al. (2014)](https://doi.org/10.4103/0972-6691.140770), Tran et al. (2021) — found PM2.5 climbing sharply while a stick was lit, with the highest values where air exchange was lowest. The [EPA](https://www.epa.gov/indoor-air-quality-iaq) lists indoor combustion among the sources ventilation has to clear.
 
-Diffusion makes a different mixture. An ultrasonic unit shears a water film into droplets; as those droplets travel they evaporate, leaving oil compounds and — where the tap water is hard — mineral particles. A nebuliser produces a dry aerosol of oil at a much smaller droplet size. Neither produces combustion particles or carbon monoxide. What both produce is a cloud of organic compounds: terpenes, alcohols, esters, at a concentration set by the oil load and by how often the room's air turns over.
+Diffusion makes a different mixture. An ultrasonic unit shears a water film into droplets; as those droplets travel they evaporate, leaving oil compounds and, where the tap water is hard, mineral particles. A nebuliser produces a dry aerosol of oil at a much smaller droplet size. Neither produces combustion particles or carbon monoxide. What both produce is a cloud of organic compounds: terpenes, alcohols, esters, at a concentration set by the oil load and by how often the room's air turns over.
 
 The distinction matters because "no smoke" gets used as a synonym for "no exposure." It is not. A fine oil mist is still material suspended in the air, and some of those compounds react with ozone to form secondary products. The fair comparison is not smoke versus clean air; it is combustion aerosol versus oil aerosol, each with its own composition and dose curve.
 
@@ -198,7 +198,7 @@ A nebuliser avoids the water entirely but introduces its own housekeeping: oil f
 
 **Direct answer:** A stick costs little to start and a little each time; a diffuser costs more to start and then charges for power and oil. Which is cheaper depends on how long you run it.
 
-The two formats spend money at opposite ends of the calendar. Incense asks for almost nothing at the start — a holder, a flame — and then a small amount each time you light one. A stick is consumed in a single session; a coil lasts longer and carries a higher unit cost. Nothing plugs in, nothing needs a filter, and the only waste is ash.
+The two formats spend money at opposite ends of the calendar. Incense asks for almost nothing at the start (a holder, a flame) and then a small amount each time you light one. A stick is consumed in a single session; a coil lasts longer and carries a higher unit cost. Nothing plugs in, nothing needs a filter, and the only waste is ash.
 
 A diffuser inverts that shape. The device is the entry ticket, the electricity is a trickle that never stops, and the oil is the cost that scales with how often the thing runs. An ultrasonic unit stretches a bottle across many tanks; a nebuliser can empty one in a fraction of the running time. Discs, nozzles, and cleaning cloths are small line items that rarely appear in a comparison.
 
@@ -228,7 +228,7 @@ Neither format has an intrinsic strength. Each has an emission rate; the room ha
 
 ## Residue, fabric, and the cleaning bill
 
-**Direct answer:** Both leave something behind — ash and soot from one, oil and dust from the other — and the cleanup lands in different places.
+**Direct answer:** Both leave something behind (ash and soot from one, oil and dust from the other) and the cleanup lands in different places.
 
 Incense residue is combustion residue. Ash is the visible part, easy to see and sweep. The invisible part is the fine fraction that does not settle at once: it lands on shelves, book spines, fan blades, and the wall behind the burner. Over months a regular spot develops a faint film, and the smell persists in fabric long after the stick is out — part of the appeal for some people, part of the problem for anyone renting a flat with white walls.
 
@@ -244,14 +244,14 @@ For incense, buy a few single-material sticks rather than a blended sampler. Bur
 
 For a diffuser, start with one oil you know and run it at the lowest setting for a fixed period in the target room. Note the strength at fifteen minutes, one hour, and three hours; that decay curve is what reviews never describe. Check nearby surfaces after a week. Listen to the device in the room where it will run, because a pump or a piezo whine is inaudible in a shop and obvious at midnight.
 
-The test costs a little money and a week. It answers the questions that matter — does this room tolerate smoke, does this oil hold its character, does the device annoy me — and it prevents buying a large format on the strength of a shop sample.
+The test costs a little money and a week. It answers the questions that matter (does this room tolerate smoke, does this oil hold its character, does the device annoy me) and it prevents buying a large format on the strength of a shop sample.
 
 
 ## Reading the box and the bottle
 
 **Direct answer:** The two products disclose different things, and knowing what each label can and cannot tell you prevents most bad purchases.
 
-An incense box is usually thin on information. It may name the fragrance, the count, and the burn time, and stop there. Ingredient disclosure is not standard across markets, and a poetic name — "temple," "monsoon," "sandal" — is a description of a mood rather than a formula. The useful questions are the ones the box rarely answers: is the scent built from materials or from a fragrance compound, is there a bamboo core, and how much of the stick is paste? A seller who can answer those is worth more than a box with a longer story.
+An incense box is usually thin on information. It may name the fragrance, the count, and the burn time, and stop there. Ingredient disclosure is not standard across markets, and a poetic name ("temple," "monsoon," "sandal") is a description of a mood rather than a formula. The useful questions are the ones the box rarely answers: is the scent built from materials or from a fragrance compound, is there a bamboo core, and how much of the stick is paste? A seller who can answer those is worth more than a box with a longer story.
 
 A bottle of essential oil usually discloses more, and the disclosures matter more. The botanical name (genus and species) separates true lavender from a lavender-scented isolate. The origin tells you something about the material and nothing about the quality. The extraction route tells you what the oil has been through. A batch number is the difference between a product you can trace and a product you cannot.
 
@@ -263,7 +263,7 @@ A bottle of essential oil usually discloses more, and the disclosures matter mor
 
 Incense is hygroscopic. A stick left in a damp cupboard takes up moisture, the paste softens, and the burn turns uneven; a stick left on a sunny windowsill loses its volatile top notes and smells of little but smoke. The paper box is not a barrier. A sealed jar or a zip bag, kept cool and dark, slows both processes. Coils and cones are more fragile than sticks and need support as well as sealing. A stick that has absorbed moisture can sometimes be dried slowly and recovered; one that has lost its volatiles cannot be re-scented at home.
 
-Oil degrades by oxidation and light. A bottle kept on a windowsill will oxidise faster than one in a cupboard, and citrus oils are the most fragile of the common families because their dominant terpenes react readily with oxygen. A change in smell — from bright to flat, or from flat to a sharp, solvent-like note — is the signal that the bottle has turned. Refrigeration slows the process for oils that are used slowly, provided the bottle is allowed to come to room temperature before use and is not repeatedly opened cold.
+Oil degrades by oxidation and light. A bottle kept on a windowsill will oxidise faster than one in a cupboard, and citrus oils are the most fragile of the common families because their dominant terpenes react readily with oxygen. A change in smell (from bright to flat, or from flat to a sharp, solvent-like note) is the signal that the bottle has turned. Refrigeration slows the process for oils that are used slowly, provided the bottle is allowed to come to room temperature before use and is not repeatedly opened cold.
 
 The practical rule is that both formats reward the same habit: buy in quantities you will finish, keep the container sealed, and store away from heat and light. The difference is in the failure mode. Incense fails by going soft and smoky; oil fails by going sharp and thin. Neither failure is visible on the label, and both are obvious in the first minute of use.
 
@@ -325,4 +325,4 @@ No. A burner takes solids, not liquid. Oil needs a reservoir or an atomiser, and
 
 ## Summary
 
-The comparison is decided by the mechanism, not by the mood photography. Incense burns a solid and produces smoke, ash, and a developing aroma that changes as the material heats. A diffuser disperses a liquid and produces mist or vapour, with no combustion particles, a switch, and a scent that decays from the top note down. Pick the format whose byproduct you can manage and whose scent arc matches the moment: fire for a bounded ritual and the heavy end of the aroma palette, mist for adjustable background and the light end. Ventilate both, dose both, and do not let either label — "natural" or "clean" — decide the question for you.
+The comparison is decided by the mechanism, not by the mood photography. Incense burns a solid and produces smoke, ash, and a developing aroma that changes as the material heats. A diffuser disperses a liquid and produces mist or vapour, with no combustion particles, a switch, and a scent that decays from the top note down. Pick the format whose byproduct you can manage and whose scent arc matches the moment: fire for a bounded ritual and the heavy end of the aroma palette, mist for adjustable background and the light end. Ventilate both, dose both, and do not let either label, "natural" or "clean", decide the question for you.

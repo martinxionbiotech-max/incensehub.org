@@ -245,7 +245,7 @@ The measurable attributes of an incense line are fewer than suppliers imply, and
 | Ash behaviour | Watch whether the column holds or falls, and the ash colour | A falling column is a handling complaint waiting to happen |
 | Residue | Weigh what remains after a full burn | High residue means filler, which means the aromatic is doing less work |
 
-Three practical notes on using such a table. Weigh and time a batch, not a single piece, because piece-to-piece spread is the thing you are trying to bound. Fix the conditions — same room, same draught, same humidity — or the numbers move for reasons that have nothing to do with the goods. And keep the measurement sheet with the retained piece, so a later dispute is settled by arithmetic rather than memory.
+Three practical notes on using such a table. Weigh and time a batch, not a single piece, because piece-to-piece spread is the thing you are trying to bound. Fix the conditions (same room, same draught, same humidity) or the numbers move for reasons that have nothing to do with the goods. And keep the measurement sheet with the retained piece, so a later dispute is settled by arithmetic rather than memory.
 
 This is also the fastest way to detect a substitution. When a supplier swaps part of the aromatic load for a cheaper filler, mass per piece may stay constant while burn rate rises and residue climbs. The customer smells something flatter; the sheet shows why.
 
@@ -274,7 +274,7 @@ The mechanics are unglamorous. Run the same brief against both candidates, keep 
 | Category split | One supplier for sticks, another for resins | Cleaner accountability, simpler audits |
 | Emergency only | Backup qualified but idle | Cheapest, and the weakest option under pressure |
 
-What follows from this is a discipline about disclosure. Telling a supplier they are the backup changes their behaviour; not telling them changes it differently. Either way, the qualification work — brief, retained piece, trial run, inspection gate — is the same, and it is the only thing that makes a second source real rather than a name on a list.
+What follows from this is a discipline about disclosure. Telling a supplier they are the backup changes their behaviour; not telling them changes it differently. Either way, the qualification work (brief, retained piece, trial run, inspection gate) is the same, and it is the only thing that makes a second source real rather than a name on a list.
 
 ---
 
@@ -327,7 +327,7 @@ Work down this list in sequence — each line catches a failure the previous one
 - [ ] **Outer packaging.** Confirm box structure, label copy, origin marking, and any destination-language requirement.
 - [ ] **Breakage.** Count damaged pieces and compare the rate with the allowance already agreed in writing.
 
-Two procedural details make the inspection meaningful. First, pull the sample from cartons the supplier did not choose, ideally from the middle of the pallet. Second, inspect before the balance is paid, so the payment is a lever rather than a memory. For cross-border shipments, the compliance side — labelling, restricted materials, and documentation — is covered in [cross-border export considerations](/blog/incense-export-considerations/), and the freight mechanics in [packing and freight](/blog/packaging-shipping-guide/).
+Two procedural details make the inspection meaningful. First, pull the sample from cartons the supplier did not choose, ideally from the middle of the pallet. Second, inspect before the balance is paid, so the payment is a lever rather than a memory. For cross-border shipments, the compliance side (labelling, restricted materials, and documentation) is covered in [cross-border export considerations](/blog/incense-export-considerations/), and the freight mechanics in [packing and freight](/blog/packaging-shipping-guide/).
 
 Inspection is not an insult to the supplier. A supplier who resists a pre-shipment check is telling you that the batch will not survive one.
 
@@ -370,7 +370,7 @@ A low offer from nobody in particular is not a discount. It is credit, and the r
 
 ### Q: Where do reliable wholesale incense suppliers actually come from?
 
-Not from a directory. A shortlist is only as good as the brief you send it, so write the brief first — shape, substance, scent, volume, port — and every candidate answers the same question. Then put one set of questions to all of them: who owns the business, what comes off their own bench, where their three quality gates sit, and whether a trial path exists. A maker who can name a species outranks a broker who leads with rate. The [factory vetting guide](/blog/factory-vetting-guide/) turns that into a scored sheet.
+Not from a directory. A shortlist is only as good as the brief you send it, so write the brief first (shape, substance, scent, volume, port) and every candidate answers the same question. Then put one set of questions to all of them: who owns the business, what comes off their own bench, where their three quality gates sit, and whether a trial path exists. A maker who can name a species outranks a broker who leads with rate. The [factory vetting guide](/blog/factory-vetting-guide/) turns that into a scored sheet.
 
 ### Q: What has to be verified before a bulk order is placed?
 
@@ -414,7 +414,7 @@ More than a single order. Order one tests the goods, order two tests the system,
 - [Raw material sourcing](/blog/bulk-incense-ingredient-sourcing/) — the supply side.
 - [Agarwood for production](/blog/how-to-buy-agarwood-for-incense-manufacturing/) — the costliest category.
 
-**Natural next step:** the [wholesale inquiry](/wholesale/) page lists what a maker needs from you before any figure becomes meaningful, and the [quote request](/request-a-quote/) form mirrors the five-field brief set out above. For the wider commercial picture — including the OEM and private-label routes this page deliberately leaves out — read the site's [business buying guide](/blog/incense-for-business/).
+**Natural next step:** the [wholesale inquiry](/wholesale/) page lists what a maker needs from you before any figure becomes meaningful, and the [quote request](/request-a-quote/) form mirrors the five-field brief set out above. For the wider commercial picture, including the OEM and private-label routes this page deliberately leaves out, read the site's [business buying guide](/blog/incense-for-business/).
 
 ---
 

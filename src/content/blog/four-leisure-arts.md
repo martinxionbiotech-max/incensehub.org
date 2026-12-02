@@ -12,7 +12,7 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-**Direct answer:** 四般闲事 — "the four leisure arts" — is a Song-dynasty way of arranging cultivated time around four practices: burning incense (烧香), whisking tea (点茶), hanging paintings (挂画), and arranging flowers (插花). Incense appears as one member of a set, not as a standalone hobby, and the set exists to train attention rather than to produce anything.
+**Direct answer:** 四般闲事, "the four leisure arts", is a Song-dynasty way of arranging cultivated time around four practices: burning incense (烧香), whisking tea (点茶), hanging paintings (挂画), and arranging flowers (插花). Incense appears as one member of a set, not as a standalone hobby, and the set exists to train attention rather than to produce anything.
 
 <img src="/images/four-leisure-arts-ensemble-1200x675.webp" alt="The four leisure arts ensemble on a scholar's desk" width="1200" height="675" loading="lazy">
 
@@ -69,7 +69,7 @@ This is where the modern pitch runs into trouble. Incense sold as a focus tool f
 
 ## The method that makes the argument physical
 
-**Direct answer:** 隔火焚香 — warming incense over buried heat — turns the set's argument about restraint into a procedure you can watch.
+**Direct answer:** 隔火焚香, warming incense over buried heat, turns the set's argument about restraint into a procedure you can watch.
 
 The chain runs like this: a lump of charcoal is lit → buried under fine ash → the ash bed tempers and spreads the heat → a thin mica or silver leaf is laid over the hot spot → the aromatic chip or paste rests on the leaf → radiant heat lifts the volatiles without reaching combustion → the scent rises slowly, with almost no smoke.
 

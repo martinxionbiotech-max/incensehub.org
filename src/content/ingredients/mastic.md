@@ -15,7 +15,7 @@ related: ["frankincense", "pine-resin", "myrrh"]
 
 <img src="/images/mastic-raw-material-800x533.webp" alt="Raw Mastic (Pistacia lentiscus) material, editorial still life" width="800" height="533" loading="lazy">
 
-**Technical answer:** Mastic — 玛蹄脂 (mǎtízhī) — is the resin of *Pistacia lentiscus*, a small evergreen tree of the cashew family (Anacardiaceae) that grows around the Mediterranean. The tree is scored, the resin runs to seal the wound, and it hardens into pale, translucent tears. The most famous supply comes from the Greek island of Chios, where the material is protected by a designation of origin. In incense it is a bright, piney top note; in Chinese sources it appears as an imported resin under names that overlap with frankincense, which is a different plant in a different family.
+**Technical answer:** Mastic, 玛蹄脂 (mǎtízhī), is the resin of *Pistacia lentiscus*, a small evergreen tree of the cashew family (Anacardiaceae) that grows around the Mediterranean. The tree is scored, the resin runs to seal the wound, and it hardens into pale, translucent tears. The most famous supply comes from the Greek island of Chios, where the material is protected by a designation of origin. In incense it is a bright, piney top note; in Chinese sources it appears as an imported resin under names that overlap with frankincense, which is a different plant in a different family.
 
 ## Key facts
 
@@ -98,7 +98,7 @@ There is a third material in the same conversation: pine resin. It is cheaper, s
 
 The plant is a common component of Mediterranean scrub. It tolerates poor soil, salt wind, and drought, which is why it appears along coastlines and on dry hillsides rather than in rich farmland. Its wide range means that resin can be collected in many places, and some of it enters trade without a famous name attached.
 
-Chios is a Greek island close to the Anatolian coast, and its mastic has been a commercial material for centuries. The island's production is not simply a matter of a different tree; it is a set of practices — how the ground is prepared, how the bark is scored, when the tears are collected, how they are cleaned — that have been refined around a single place. That combination is what the protected designation recognizes.
+Chios is a Greek island close to the Anatolian coast, and its mastic has been a commercial material for centuries. The island's production is not simply a matter of a different tree; it is a set of practices (how the ground is prepared, how the bark is scored, when the tears are collected, how they are cleaned) that have been refined around a single place. That combination is what the protected designation recognizes.
 
 The wider Mediterranean supply is less documented and less standardized. Resin from other regions may be the same species and still differ in colour, cleanliness, and aroma because the harvesting and cleaning practices differ. A buyer who needs consistency should ask where the lot came from and how it was sorted, not just which species it is.
 
@@ -325,7 +325,7 @@ A small workshop can do three things well: buy whole tears, store them in a seal
 
 > **Direct answer:** Mastic has a long record in Mediterranean incense and perfumery, a place in traditional medicine, and a minor presence in Chinese sources as an imported resin. The incense and perfumery record is historical; the medicinal language is traditional and carries no clinical claim here.
 
-Mediterranean cultures used mastic as an aromatic resin, a chewing material, and a component of preparations that had nothing to do with incense. Its fresh, clean smell made it useful wherever a resin needed to lighten rather than deepen. That functional identity — the bright resin — is consistent across the record.
+Mediterranean cultures used mastic as an aromatic resin, a chewing material, and a component of preparations that had nothing to do with incense. Its fresh, clean smell made it useful wherever a resin needed to lighten rather than deepen. That functional identity, the bright resin, is consistent across the record.
 
 In Chinese sources, mastic appears as a foreign aromatic under names that borrow the frankincense vocabulary. The 洋 in 洋乳香 is the tell: this is an imported material, not a native one. Its role was correspondingly modest, and it never became a classical Chinese incense staple in the way agarwood or sandalwood did.
 

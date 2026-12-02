@@ -112,7 +112,7 @@ Both devices share a limit worth stating plainly: "set and forget" describes the
 
 ## Candle Craft: Wax, Wick, Pool
 
-**Direct answer:** A candle is a balance of three parts — wax, wick, and fragrance load — and every visible fault, from soot to tunneling, is that balance failing somewhere.
+**Direct answer:** A candle is a balance of three parts (wax, wick, and fragrance load) and every visible fault, from soot to tunneling, is that balance failing somewhere.
 
 | Wax | Burn character | Fragrance behaviour | Practical consequence |
 |---|---|---|---|
@@ -189,7 +189,7 @@ The air rule applies to all three. Anything that burns releases material into th
 
 **Direct answer:** Each format has a short list of specifications that predict satisfaction better than the fragrance description does.
 
-For incense, check the core. A bamboo-core stick is the familiar format and carries a woody note from the core; a coreless extruded stick is a column of aromatic paste and burns differently. Check the binder and the finish — dipped sticks carry fragrance on the surface, compounded sticks carry it through the paste — and buy a holder with an ash catcher rather than improvising with a saucer.
+For incense, check the core. A bamboo-core stick is the familiar format and carries a woody note from the core; a coreless extruded stick is a column of aromatic paste and burns differently. Check the binder and the finish (dipped sticks carry fragrance on the surface, compounded sticks carry it through the paste) and buy a holder with an ash catcher rather than improvising with a saucer.
 
 For a candle, check the wax, the wick, and the container. The wax tells you how it will burn and how loudly it will throw. The wick should be sized to the container's diameter; a wick that is too small will tunnel, and one that is too large will overheat the glass. The container should be heat-tolerant and wide enough for a full melt pool.
 

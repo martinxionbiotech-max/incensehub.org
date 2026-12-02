@@ -229,7 +229,7 @@ The boundary: oxidation is a quality issue, not a safety verdict, and a stale oi
 
 > **Direct answer:** Lemon balm is used as a tea herb, a culinary herb, a home-fragrance note and a perfumery accent. Its documented role is aromatic and culinary; no therapeutic claim is made here.
 
-The tea tradition is the oldest continuous use. Fresh or dried leaf is infused, often with other garden herbs, and the drink is mild, green and lemony. The culinary uses recorded by Flora of China — salads, soups, liqueurs — reflect a European kitchen habit rather than a Chinese one.
+The tea tradition is the oldest continuous use. Fresh or dried leaf is infused, often with other garden herbs, and the drink is mild, green and lemony. The culinary uses recorded by Flora of China (salads, soups, liqueurs) reflect a European kitchen habit rather than a Chinese one.
 
 Home fragrance and perfumery use the oil for the soft green-lemon effect described above. It appears in candles, diffusers and colognes, usually as a modifier rather than a headline. Its quietness makes it a natural supporting note in "green" and "herbal" accords.
 
@@ -247,7 +247,7 @@ The undocumented layer is the one marketing tends to invent. There is no classic
 
 The evidence layer is narrower still. There is no clinical finding that this page can responsibly present as a health benefit, and none is claimed. Traditional belief about lemon balm as a calming herb exists in European folk practice; it is a belief with a long history, not a demonstrated effect, and it is labelled as such.
 
-For a reader, the practical significance is that the herb does not need a forged pedigree. Its real history — a Mediterranean garden plant, a tea, a distilled water, a modern fragrance note — is more interesting than an invented classical one, and it is the history a buyer can actually verify.
+For a reader, the practical significance is that the herb does not need a forged pedigree. Its real history (a Mediterranean garden plant, a tea, a distilled water, a modern fragrance note) is more interesting than an invented classical one, and it is the history a buyer can actually verify.
 
 ## Safety
 

@@ -15,7 +15,7 @@ related: ["patchouli", "mugwort"]
 
 <img src="/images/agastache-rugosa-raw-material-800x533.webp" alt="Dried agastache herb: pale green leaves and fine stems, photographed flat" width="800" height="533" loading="lazy">
 
-> **Direct answer:** 藿香 (huòxiāng) is a dried leaf herb — *Agastache rugosa*, the Chinese giant hyssop — with a mint-green opening and an anise-sweet heart. It belongs in the assistant layer of a Chinese blend, and it is routinely confused with patchouli because the two share part of a name.
+> **Direct answer:** 藿香 (huòxiāng) is a dried leaf herb (*Agastache rugosa*, the Chinese giant hyssop) with a mint-green opening and an anise-sweet heart. It belongs in the assistant layer of a Chinese blend, and it is routinely confused with patchouli because the two share part of a name.
 
 ## Key facts
 
@@ -23,7 +23,7 @@ related: ["patchouli", "mugwort"]
 
 - **Species:** *Agastache rugosa*, the only plant this page treats as 藿香.
 - **Trade name:** 藿香 or 土藿香; the near-homograph 广藿香 is patchouli and belongs to another page.
-- **Part:** the upper herb — leaf, fine stem, and flower top — dried.
+- **Part:** the upper herb (leaf, fine stem, and flower top) dried.
 - **Scent:** cool green mint at the opening, sweet anise in the middle, dry herb at the close, with no resin base.
 - **In fire:** quick and light as loose leaf; a supporting smoulder inside a bound stick.
 - **In 合香:** an assistant or guide note (佐/使) that lifts the opening rather than carrying the blend.
@@ -269,7 +269,7 @@ That difference explains a puzzle in the classical record: the same herb appears
 
 ## The classical record
 
-> **Direct answer:** The documented record covers three uses — blended incense, scenting clothing, and liturgical naming — plus a materia-medica tradition that this page treats as traditional rather than clinical.
+> **Direct answer:** The documented record covers three uses (blended incense, scenting clothing, and liturgical naming) plus a materia-medica tradition that this page treats as traditional rather than clinical.
 
 **Blended incense (合香).** 藿香 appears as a fresh-herb component in compounded incense, where its function matches what the smell does: lift the opening and cut heaviness. The classical recipes that include it tend to be built around a resin or wood base, which is consistent with the mechanism described above.
 
@@ -277,7 +277,7 @@ That difference explains a puzzle in the classical record: the same herb appears
 
 **Liturgical names.** The Song *Xiangpu* (香譜) records 藿香 under the Buddhist name 多摩羅跋香, and the *Xiangcheng* lists several sutra names, including 兜娄婆香, 钵怛罗香, and 迦筭香. Their number is the strongest evidence that the herb mattered in Buddhist offering practice — evidence about liturgy, not about botany.
 
-**Materia medica.** The herb holds a prominent place in the Chinese pharmacopoeia tradition, where it is grouped under 化湿 — "transforming dampness" — and neighbouring categories. That vocabulary belongs to a humoral system of correspondences. Read it as traditional belief expressed in traditional technical language; it is not a description of a pharmacological mechanism, and it does not convert into a modern medical claim.
+**Materia medica.** The herb holds a prominent place in the Chinese pharmacopoeia tradition, where it is grouped under 化湿, "transforming dampness", and neighbouring categories. That vocabulary belongs to a humoral system of correspondences. Read it as traditional belief expressed in traditional technical language; it is not a description of a pharmacological mechanism, and it does not convert into a modern medical claim.
 
 A short table holds the record together:
 

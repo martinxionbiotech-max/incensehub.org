@@ -15,9 +15,9 @@ related: ["clove", "cardamom"]
 
 <img src="/images/nutmeg-raw-material-800x533.webp" alt="Raw Nutmeg (Myristica fragrans) botanical material, editorial still life" width="800" height="533" loading="lazy">
 
-**Direct answer:** Nutmeg — 肉豆蔻 (ròudòukòu) in Chinese — is the dried seed of *Myristica fragrans*, an evergreen tree of the nutmeg family (Myristicaceae) native to the Moluccas of eastern Indonesia. It is a warm, sweet, slightly woody spice that most readers know from baking and braising, and it appears in Chinese blended incense (合香, hé xiāng) as a supporting warm accent rather than as a classical lead material. The lacy red covering around the seed is mace (肉豆蔻衣), a second spice from the same fruit.
+**Direct answer:** Nutmeg, 肉豆蔻 (ròudòukòu) in Chinese, is the dried seed of *Myristica fragrans*, an evergreen tree of the nutmeg family (Myristicaceae) native to the Moluccas of eastern Indonesia. It is a warm, sweet, slightly woody spice that most readers know from baking and braising, and it appears in Chinese blended incense (合香, hé xiāng) as a supporting warm accent rather than as a classical lead material. The lacy red covering around the seed is mace (肉豆蔻衣), a second spice from the same fruit.
 
-Two things make nutmeg unusual in an incense cabinet. The first is that it is a food spice before it is an aromatic, so its smell arrives with associations — custard, mulled wine, braised meat — that no resin or wood can imitate. The second is that it carries a genuine safety story: the seed's volatile oil contains myristicin, and the difference between a grating of spice and a concentrated oil is not a matter of degree. Both points shape how the material should be bought, stored and burned, and both are treated at length below.
+Two things make nutmeg unusual in an incense cabinet. The first is that it is a food spice before it is an aromatic, so its smell arrives with associations (custard, mulled wine, braised meat) that no resin or wood can imitate. The second is that it carries a genuine safety story: the seed's volatile oil contains myristicin, and the difference between a grating of spice and a concentrated oil is not a matter of degree. Both points shape how the material should be bought, stored and burned, and both are treated at length below.
 
 ## Key facts
 
@@ -72,7 +72,7 @@ The practical consequence is a specification habit. Write the botanical name on 
 
 ## Where it comes from: a narrow origin and a wide cultivation
 
-> **Direct answer:** *Myristica fragrans* is native to the Moluccas — the Banda Islands and their neighbours in eastern Indonesia — and for centuries the trade was effectively confined there. Cultivation later spread to other tropical regions, including Grenada, India and parts of Southeast Asia and Africa.
+> **Direct answer:** *Myristica fragrans* is native to the Moluccas, the Banda Islands and their neighbours in eastern Indonesia, and for centuries the trade was effectively confined there. Cultivation later spread to other tropical regions, including Grenada, India and parts of Southeast Asia and Africa.
 
 The tree is dioecious, which means a fruiting orchard needs both male and female trees and relies on pollination to set fruit. Growers cannot tell the sex of a seedling until it flowers, so an orchard is planted with more trees than the final density requires, and the surplus males are thinned once flowering begins. That is a slow, patient form of agriculture, and it is one reason the supply is less elastic than the demand for a cheap spice.
 
@@ -86,7 +86,7 @@ For an incense maker, the origin story has one practical implication. Nutmeg is 
 
 The first impression is sweetness, but not the sugar kind. It is closer to the smell of a warm kitchen: dried fruit, cream, a little woodsmoke. Behind that sits the spice proper, a peppery warmth that grows when the nutmeg is grated. The tail is woody and faintly bitter, and it is the part that survives longest in a blend.
 
-That structure comes from two fractions behaving differently. The volatile oil carries the bright, aromatic top and middle; the fixed fat — sometimes called nutmeg butter — carries a softer, heavier, slightly waxy body. Volatile oil → evaporates early and reaches the nose first → the sweet-spice opening reads quickly. Fixed fat → releases slowly and coats the palate → the woody warmth lingers after the volatile fraction is gone. A whole seed holds both fractions in a stable matrix, which is why freshly grated nutmeg smells rounder than a powder that has lost its volatiles and kept its fat.
+That structure comes from two fractions behaving differently. The volatile oil carries the bright, aromatic top and middle; the fixed fat, sometimes called nutmeg butter, carries a softer, heavier, slightly waxy body. Volatile oil → evaporates early and reaches the nose first → the sweet-spice opening reads quickly. Fixed fat → releases slowly and coats the palate → the woody warmth lingers after the volatile fraction is gone. A whole seed holds both fractions in a stable matrix, which is why freshly grated nutmeg smells rounder than a powder that has lost its volatiles and kept its fat.
 
 | Register | Material | Heat | Sweetness | Best role |
 |---|---|---|---|---|
@@ -102,7 +102,7 @@ The comparison is the useful tool. A blender who wants warmth reaches for clove 
 
 > **Direct answer:** Nutmeg is a supporting material in 合香, not a chief one. It adds a warm, food-adjacent middle to a blend and rounds the transition between spice and base, but a formula built around nutmeg quickly tastes like a dessert rather than an incense.
 
-The 君臣佐使 (jūn chén zuǒ shǐ) framework — chief, minister, assistant, guide — is the traditional vocabulary for rank in a formula, and nutmeg's natural seat is the assistant's. It does not set the character of a blend; it modifies someone else's. Put it beside clove and it softens the clove's aggression. Put it beside cardamom and it warms the cardamom's cool edge. Put it beside sandalwood and it adds a kitchen note that either completes the warmth or fights it, depending on the dose.
+The 君臣佐使 (jūn chén zuǒ shǐ) framework (chief, minister, assistant, guide) is the traditional vocabulary for rank in a formula, and nutmeg's natural seat is the assistant's. It does not set the character of a blend; it modifies someone else's. Put it beside clove and it softens the clove's aggression. Put it beside cardamom and it warms the cardamom's cool edge. Put it beside sandalwood and it adds a kitchen note that either completes the warmth or fights it, depending on the dose.
 
 The failure modes are instructive. Too much nutmeg → the blend reads sweet, heavy and edible, and the woody tail turns soapy as it accumulates. Too little → the middle thins out and the transition from top note to base becomes abrupt. The right amount is the point at which the blend smells continuous rather than layered, and that point has to be found on the bench because it depends on every other material in the formula.
 

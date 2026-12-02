@@ -36,7 +36,7 @@ The order matters. A buyer who settles the species has removed most of the risk 
 
 ## What the plant is
 
-> **Direct answer:** *Artemisia annua* is an erect annual herb, strongly aromatic, with grooved stems and leaves divided into fine, feathery segments. It flowers in small, nodding heads rather than showy blooms, and it completes its whole cycle — seed to seed — inside one season.
+> **Direct answer:** *Artemisia annua* is an erect annual herb, strongly aromatic, with grooved stems and leaves divided into fine, feathery segments. It flowers in small, nodding heads rather than showy blooms, and it completes its whole cycle, seed to seed, inside one season.
 
 The plant grows upright from a taproot, with stems that are noticeably ribbed and often tinged with purple when young. The leaves are the material of value: deeply divided, almost fern-like, dark green above and paler beneath, covered with the glandular hairs that hold the essential oil. Brush a hand across a growing plant and the oil is released at once — a sharp, green, camphoraceous smell that is the genus signature.
 
@@ -70,7 +70,7 @@ The English name adds a layer the Chinese does not have. "Sweet wormwood" is a c
 
 The table is a filter, not a taxonomy lesson. Its practical use is to show how many different purchases can arrive under the single English word "wormwood". A supplier shipping "wormwood" may be shipping any row. A supplier shipping "青蒿" is naming a specific plant, and the invoice should repeat that name in Latin.
 
-The lifecycle column is the fastest field check. An annual crop has thin, soft stems and no woody crown; a perennial has a woody base and denser fibre. That difference shows in the hand before it shows in the smell. It is a clue, not proof — a young perennial can look soft, and a drought-stressed annual can look woody — so the identification should rest on leaf shape and, at volume, on a named species rather than on habit alone.
+The lifecycle column is the fastest field check. An annual crop has thin, soft stems and no woody crown; a perennial has a woody base and denser fibre. That difference shows in the hand before it shows in the smell. It is a clue, not proof (a young perennial can look soft, and a drought-stressed annual can look woody) so the identification should rest on leaf shape and, at volume, on a named species rather than on habit alone.
 
 The 茵陈 row deserves its own caution. *A. capillaris* is harvested as young spring growth, and the material is soft, fine, and pale — visually closer to 青蒿 than mugwort is. The two are different species with different classical entries, and a lot that looks like "fine green artemisia" can be either. That is the kind of ambiguity that a Latin name on the paperwork resolves and a photograph never will.
 
@@ -88,7 +88,7 @@ For a formulator, the useful translation is "mild-bitter green herb", not "sweet
 
 > **Direct answer:** 青蒿 smells green and camphoraceous because its oil is built from small, volatile molecules — camphor, 1,8-cineole, artemisia ketone, and sesquiterpenes such as germacrene D. Those molecules evaporate quickly, which is why the herb reads as a top note.
 
-Camphor is the molecule most people recognise without knowing its name: a penetrating, cooling, slightly medicinal smell that clears the nose. 1,8-Cineole, the main component of eucalyptus oil, adds a similar cool freshness with a softer, more herbal edge. Artemisia ketone contributes the characteristic green, slightly fatty note that distinguishes *A. annua* oil from other members of the genus. The sesquiterpenes — germacrene D and caryophyllene among them — are heavier, slower molecules that give the oil a faint woody-green depth.
+Camphor is the molecule most people recognise without knowing its name: a penetrating, cooling, slightly medicinal smell that clears the nose. 1,8-Cineole, the main component of eucalyptus oil, adds a similar cool freshness with a softer, more herbal edge. Artemisia ketone contributes the characteristic green, slightly fatty note that distinguishes *A. annua* oil from other members of the genus. The sesquiterpenes, germacrene D and caryophyllene among them, are heavier, slower molecules that give the oil a faint woody-green depth.
 
 The balance of those fractions explains the sensory experience. The monoterpenes dominate the first impression and leave quickly. The sesquiterpenes linger and give the dried herb its faint persistence in a sachet. Nothing in the oil is a fixative, so the aroma has no anchor: it rises fast and falls away, and a sachet that smelled strong in June smells like hay by autumn.
 
@@ -102,7 +102,7 @@ An annual puts its energy into rapid growth, flowering, and seed. It does not bu
 
 Timing the cut is the commercial skill. Cut too early and the plant has not built enough biomass; cut too late and the stems have thickened and the heads have opened, diluting the leaf fraction that carries both the aroma and the chemistry the plant is famous for. The window is a matter of weeks, and it shifts with latitude, altitude, and weather. A lot's harvest date is therefore real information, not paperwork.
 
-The leaf-to-stem ratio is the second lever. Stems are fibre and water; they contribute bulk, a duller colour, and a slower, smokier burn. Leaf is where the oil glands sit. A lot that looks green and leafy is not automatically better — colour can be preserved badly — but a lot that is mostly pale stem will smell thin and burn harshly. The ratio is visible in the hand and should be part of any sample assessment.
+The leaf-to-stem ratio is the second lever. Stems are fibre and water; they contribute bulk, a duller colour, and a slower, smokier burn. Leaf is where the oil glands sit. A lot that looks green and leafy is not automatically better, colour can be preserved badly, but a lot that is mostly pale stem will smell thin and burn harshly. The ratio is visible in the hand and should be part of any sample assessment.
 
 Drying follows the harvest, and it decides how much of the green note survives. Slow shade drying preserves chlorophyll and the lighter volatiles; fast, hot drying drives off the top notes and fixes a duller, hay-like character. Sun drying bleaches the leaf and pushes the aroma toward the dry, dusty end. None of these methods is wrong in the abstract, but they produce different materials, and a buyer who does not ask which one was used is buying an unknown.
 
@@ -122,7 +122,7 @@ There is an editorial point buried in this. Freshness is not a marketing adjecti
 
 ## Forms and what each one is for
 
-> **Direct answer:** 青蒿 is traded as whole dried herb, cut herb, powder, and — in specialist trade — a distilled oil. The whole and cut forms suit sachets and blending; the powder suits incense and quick extraction; the oil is a concentrate with a different risk profile.
+> **Direct answer:** 青蒿 is traded as whole dried herb, cut herb, powder, and, in specialist trade, a distilled oil. The whole and cut forms suit sachets and blending; the powder suits incense and quick extraction; the oil is a concentrate with a different risk profile.
 
 | Form | What it is | Aroma behaviour | Sensible use | Caveat |
 |---|---|---|---|---|
@@ -157,7 +157,7 @@ The species check is the one that cannot be skipped. 青蒿, 艾草, and 茵陈 
 
 ## A five-minute check in the hand
 
-> **Direct answer:** Four tests — snap, rub, look, and smell — separate a fresh, correctly dried lot from a stale one without any equipment. They do not identify the species, and they are not a substitute for a Latin name on the paperwork.
+> **Direct answer:** Four tests (snap, rub, look, and smell) separate a fresh, correctly dried lot from a stale one without any equipment. They do not identify the species, and they are not a substitute for a Latin name on the paperwork.
 
 **Snap a stem.** A well-dried stem breaks with a crisp crack. A stem that bends, or that feels cool and leathery, is holding moisture, and moisture is the condition under which mould and off-notes develop.
 
@@ -173,7 +173,7 @@ The limits of the method deserve a sentence. These tests measure freshness and h
 
 > **Direct answer:** *Artemisia annua* is the plant from which artemisinin is obtained, and artemisinin is the basis of the most important modern malaria therapy. The drug is an extracted, purified, precisely dosed pharmaceutical; the dried herb is not, and burning it delivers no treatment.
 
-The chemistry is elegant. Artemisinin is a sesquiterpene lactone with an endoperoxide bridge — a peroxide group built into a ring — and that bridge is what makes the molecule active against the malaria parasite. The compound accumulates in the plant's glandular trichomes, at a low and variable fraction of the dried leaf. Growing the plant well is not the same as producing the drug; the drug is the product of extraction, purification, and formulation.
+The chemistry is elegant. Artemisinin is a sesquiterpene lactone with an endoperoxide bridge, a peroxide group built into a ring, and that bridge is what makes the molecule active against the malaria parasite. The compound accumulates in the plant's glandular trichomes, at a low and variable fraction of the dried leaf. Growing the plant well is not the same as producing the drug; the drug is the product of extraction, purification, and formulation.
 
 The history is worth recording because it explains the plant's fame. Chinese pharmacological work in the 1970s isolated the compound from 青蒿 and established its antimalarial activity, work later recognised by the 2015 Nobel Prize in Physiology or Medicine. That research turned a classical herb into a modern medicine. It did not turn the herb into the medicine.
 
@@ -185,7 +185,7 @@ Every arrow is a step that a bundle of dried herb has not been through. The herb
 
 The practical consequences are three. First, no incense or sachet claim can borrow from the drug's reputation; a smell is not a therapy. Second, the loose herb or a home-made tea is not a substitute for treatment, and public-health guidance has warned against using it that way, because the dose is uncontrolled and sub-therapeutic exposure carries risks of treatment failure and resistance [need-source]. Third, a buyer should not pay a premium for "high artemisinin" herb in an aromatic context, because the aromatic value comes from the volatile oil, not from the medicinal compound.
 
-That last point is the commercial crux. The plant's two chemistries — the volatile oil that smells, and the sesquiterpene lactone that treats — are different fractions serving different markets. An incense buyer is buying the first. Paying for the second is paying for a laboratory story that the burner cannot use.
+That last point is the commercial crux. The plant's two chemistries (the volatile oil that smells, and the sesquiterpene lactone that treats) are different fractions serving different markets. An incense buyer is buying the first. Paying for the second is paying for a laboratory story that the burner cannot use.
 
 ## Sachet versus smoulder
 

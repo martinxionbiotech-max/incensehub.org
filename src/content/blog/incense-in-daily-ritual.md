@@ -54,7 +54,7 @@ The practical consequence is that scent is a good carrier for a small, repeatabl
 
 ## Three rituals that work
 
-**Direct answer:** Most daily rituals reduce to three shapes — a quiet sit, a wind-down, and a block of focused work — and each has a scent character that suits it.
+**Direct answer:** Most daily rituals reduce to three shapes (a quiet sit, a wind-down, and a block of focused work) and each has a scent character that suits it.
 
 | Occasion | Odour family | The hour it marks | A useful form |
 |---|---|---|---|
@@ -64,7 +64,7 @@ The practical consequence is that scent is a good carrier for a small, repeatabl
 
 The table is a starting point, not a rule book. What matters is that one activity gets one scent and keeps it. A reader who dislikes sandalwood should not force it because a table says so; the cue forms around whatever scent the person actually responds to.
 
-The third column matters as much as the second. A ritual that begins at a different hour every day gives the association a moving target. Pick a moment that already exists in the schedule — the first coffee, the last email, the closing of a laptop — and attach the scent to that moment rather than inventing a new one.
+The third column matters as much as the second. A ritual that begins at a different hour every day gives the association a moving target. Pick a moment that already exists in the schedule (the first coffee, the last email, the closing of a laptop) and attach the scent to that moment rather than inventing a new one.
 
 ## One scent, one job
 
@@ -72,7 +72,7 @@ The third column matters as much as the second. A ritual that begins at a differ
 
 The logic is simple. A cue is a link between a signal and a state → a signal used for two different states becomes ambiguous → the link weakens → the scent stops opening either state cleanly. A person who burns the same sandalwood before meditation and before paying bills has given the nose two conflicting instructions.
 
-The rule has a boundary. If two rituals sit far apart in the day and feel different in context — a morning work start and a late-evening wind-down — one scent can serve both without much blur, because the surrounding hour already tells them apart. The test is whether the moment alone is unambiguous. If it is, the shared scent is harmless. If it is not, split them.
+The rule has a boundary. If two rituals sit far apart in the day and feel different in context, a morning work start and a late-evening wind-down, one scent can serve both without much blur, because the surrounding hour already tells them apart. The test is whether the moment alone is unambiguous. If it is, the shared scent is harmless. If it is not, split them.
 
 *A working judgment rather than a verified claim.*
 
@@ -179,7 +179,7 @@ Airflow is the variable to adjust first. A window, a door or an extractor change
 
 ## Evidence status
 
-The anatomy described here — receptors, bulb, amygdala, hippocampus — is standard textbook material, included to explain why a repeated scent can act as a cue, not to suggest that incense has been tested as a therapy. The burn windows are typical manufacturer ranges rather than results from a controlled trial, and they vary with format, airflow, and material. Statements about an association forming over weeks are behavioural reasoning from pairing and repetition; the page cites no clinical study and makes no claim about treating anxiety, insomnia, or any other condition. The ritual frame is a practice, not a prescription.
+The anatomy described here (receptors, bulb, amygdala, hippocampus) is standard textbook material, included to explain why a repeated scent can act as a cue, not to suggest that incense has been tested as a therapy. The burn windows are typical manufacturer ranges rather than results from a controlled trial, and they vary with format, airflow, and material. Statements about an association forming over weeks are behavioural reasoning from pairing and repetition; the page cites no clinical study and makes no claim about treating anxiety, insomnia, or any other condition. The ritual frame is a practice, not a prescription.
 
 ## FAQ
 

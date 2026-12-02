@@ -15,7 +15,7 @@ related: ["calamus", "mugwort"]
 
 <img src="/images/angelica-raw-material-800x533.webp" alt="Pale dried angelica root cut into slices, with two whole root sections beside them." width="800" height="533" loading="lazy">
 
-**Direct answer:** 白芷 (báizhǐ) is the cured root of *Angelica dahurica*, a tall umbellifer from the cool latitudes of East Asia. Incense makers value it for the floor it lays under a formula — a dry herbal warmth with a sweet-bitter tail — rather than for any bright note of its own.
+**Direct answer:** 白芷 (báizhǐ) is the cured root of *Angelica dahurica*, a tall umbellifer from the cool latitudes of East Asia. Incense makers value it for the floor it lays under a formula, a dry herbal warmth with a sweet-bitter tail, rather than for any bright note of its own.
 
 ## Key facts
 
@@ -68,7 +68,7 @@ There is a second-order trap. Even a correct species name does not tell you the 
 
 **Direct answer:** 白芷 smells dry and herbal first, sweet-bitter second, and never floral; how you warm it decides which part of that sentence you actually meet.
 
-A cold slice gives up a dusty-herbal note, the smell of a dried medicinal root rather than a spice jar. Crush it and the note sharpens toward celery seed and dried parsley. Warm it gently and the sweetness steps forward — a savoury sweetness, closer to parsnip or dried fruit than to sugar — with the bitter edge arriving alongside rather than after. Hold it over direct heat and the starch scorches; the herbal character disappears under an acrid, burnt-toast smell that says nothing about the material's quality.
+A cold slice gives up a dusty-herbal note, the smell of a dried medicinal root rather than a spice jar. Crush it and the note sharpens toward celery seed and dried parsley. Warm it gently and the sweetness steps forward (a savoury sweetness, closer to parsnip or dried fruit than to sugar) with the bitter edge arriving alongside rather than after. Hold it over direct heat and the starch scorches; the herbal character disappears under an acrid, burnt-toast smell that says nothing about the material's quality.
 
 | Stage | What reaches you | What it tells you | What it can hide |
 |---|---|---|---|
@@ -101,9 +101,9 @@ Provenance claims deserve scepticism for the same reason. A district is not a gr
 
 Chinese compound incense carries a four-rank vocabulary: 君臣佐使 (jūn chén zuǒ shǐ) — the chief, the minister, the assistant, and the guide. It sorts materials by relationship rather than by weight. A chief defines what the blend is; a minister extends or reinforces that definition; assistants smooth, fill, and modify; the guide gives the whole thing a direction. Read 白芷 as an assistant. It is never the material a formula is built on; it is the one that lets the chief come through cleanly. Classical sources do not all sort a given material the same way, so treat this placement as an editorial reading rather than a fixed rule.
 
-The need it answers is structural. Take one wood and one resin — two materials that both live in a similar register — and light them together. The opening is busy because both release early volatiles at once. A few minutes in, the blend can go hollow, because neither material is still supplying anything in the middle. A dry herbal root changes that. It adds a floor under the top note, so the smoke reads as layered instead of flat.
+The need it answers is structural. Take one wood and one resin, two materials that both live in a similar register, and light them together. The opening is busy because both release early volatiles at once. A few minutes in, the blend can go hollow, because neither material is still supplying anything in the middle. A dry herbal root changes that. It adds a floor under the top note, so the smoke reads as layered instead of flat.
 
-A useful way to see the contribution: a well-placed body material is invisible while it works. It does not announce a smell of its own; it makes everything above it sound better. The test is subtraction. Make a batch, then make the same batch without the root, and burn both. Three outcomes are possible. No difference means the root was decoration. A thinner, shorter, more brittle smell means the root was structure. A different blend — same weight, different colour — means the root was doing tonal work rather than structural work, which is also legitimate but calls for a different dose.
+A useful way to see the contribution: a well-placed body material is invisible while it works. It does not announce a smell of its own; it makes everything above it sound better. The test is subtraction. Make a batch, then make the same batch without the root, and burn both. Three outcomes are possible. No difference means the root was decoration. A thinner, shorter, more brittle smell means the root was structure. A different blend (same weight, different colour) means the root was doing tonal work rather than structural work, which is also legitimate but calls for a different dose.
 
 Dose is where most formulas go wrong, and there is no honest fixed percentage. The right amount depends on the grind, the other materials, the binder, the form, and the length of the burn. A stick built for a long, slow burn needs a slower release than a small cone that is gone in a fraction of the time. What a workshop can do is run a ladder: three batches, one at the current dose, one lower, one higher, all burned at the same time by the same person. Judge at the middle of the burn, not at light-up. The opening flatters almost any aromatic; the middle is where a body note either holds or fails.
 
@@ -148,7 +148,7 @@ The diagnostic value comes from pairing symptom with stage. A flat opening is a 
 
 ## What the eye can settle, and what it cannot
 
-**Direct answer:** Visual checks catch structural faults — rot, insects, grit, a damp core — but they cannot rank aromatic quality, and they cannot tell you how the root will behave when warmed.
+**Direct answer:** Visual checks catch structural faults (rot, insects, grit, a damp core) but they cannot rank aromatic quality, and they cannot tell you how the root will behave when warmed.
 
 The visible signals are real, just limited. A sound root is firm, evenly coloured, free of soft patches, and free of the small round holes that mean insect damage. A slice should be consistent through its thickness, without a dark or damp centre. Those checks are cheap and worth doing on every incoming lot, because the faults they catch do not improve in storage.
 
@@ -169,7 +169,7 @@ The thickness assumption needs specific correction. Thick roots come from older 
 
 ## Forms, and the trade-offs each one carries
 
-**Direct answer:** Whole root, slices, and milled powder solve three different problems — storage, inspection, and production — and each carries its own failure mode.
+**Direct answer:** Whole root, slices, and milled powder solve three different problems (storage, inspection, and production) and each carries its own failure mode.
 
 | Form | Scent retention | Inspection value | Handling | Failure mode |
 |---|---|---|---|---|
@@ -185,7 +185,7 @@ Powder is the form that hides the most. It cannot show you the cut face, the ins
 
 ## What changes from lot to lot
 
-**Direct answer:** Five variables explain most of the difference between two bags of the same species — harvest year, drying method, time since drying, grind, and storage history — and only one of them is visible from outside.
+**Direct answer:** Five variables explain most of the difference between two bags of the same species (harvest year, drying method, time since drying, grind, and storage history) and only one of them is visible from outside.
 
 | Variable | What it moves | How to detect it |
 |---|---|---|
@@ -209,7 +209,7 @@ The mechanism is familiar from any dried aromatic: cut or milled tissue → more
 
 Whole root stores best: sealed, dark, dry, away from heat. Slices come next if they are kept flat and dry. Powder is the most fragile form and should be bought in quantities that match a few months of use rather than a year. Small jars that are opened and resealed often are better than one large jar that is opened rarely but left open longer.
 
-A reference sample makes the fade measurable. Keep a sealed, labelled sample from each purchase — supplier, date, form, lot if there is one — and compare it side by side with the current stock every few months. Nose memory is unreliable across weeks; a physical comparison is not. This is the cheapest quality system available to a small workshop, and the one most often skipped.
+A reference sample makes the fade measurable. Keep a sealed, labelled sample from each purchase (supplier, date, form, lot if there is one) and compare it side by side with the current stock every few months. Nose memory is unreliable across weeks; a physical comparison is not. This is the cheapest quality system available to a small workshop, and the one most often skipped.
 
 One storage myth is worth retiring: that a strongly fragrant storeroom proves good material. A room full of aromatic roots smells strong because the material is losing volatiles into the air. The smell in the room is aroma that is no longer in the product.
 
@@ -254,7 +254,7 @@ Any burning aromatic sends smoke and fine particles into the air, and this one i
 
 ## FAQ
 
-**Is angelica the same as dong quai?** They are cousins, not synonyms. 当归 — *Angelica sinensis* — is the fuller, sweeter root sold by herbalists and used in sachets. 白芷 is *A. dahurica*, and its dry herbal character is what an incense formula wants beneath the woods. European angelica, *A. archangelica*, is a third plant altogether, tied to distilling and candied stems. A label that says only "angelica" has not told you which one you are holding.
+**Is angelica the same as dong quai?** They are cousins, not synonyms. 当归, *Angelica sinensis*, is the fuller, sweeter root sold by herbalists and used in sachets. 白芷 is *A. dahurica*, and its dry herbal character is what an incense formula wants beneath the woods. European angelica, *A. archangelica*, is a third plant altogether, tied to distilling and candied stems. A label that says only "angelica" has not told you which one you are holding.
 
 **What does 白芷 smell like when it burns?** Warm and dry at the start, with a herbal core and a sweet-bitter edge, then a short bready phase as the tissue heats. Past that the root chars and the smell turns acrid. The pleasant window is wide, but it is a window, and a blend that runs hot will find its far edge.
 
@@ -266,7 +266,7 @@ Any burning aromatic sends smoke and fine particles into the air, and this one i
 
 ## Summary
 
-白芷 earns its place in a formula by holding the middle, not by leading. The material is the cured root of *Angelica dahurica* — an umbellifer of northern and eastern Asia — and it behaves like storage tissue: quick to release, quick to scorch, and sensitive to damp. Buy on warmed aroma and physical soundness; ignore diameter and the look of the photograph. Confirm the species before any other question, because the English word covers three plants and only one is the incense root. Handled with that discipline it is reliable; used as filler, it is not.
+白芷 earns its place in a formula by holding the middle, not by leading. The material is the cured root of *Angelica dahurica*, an umbellifer of northern and eastern Asia, and it behaves like storage tissue: quick to release, quick to scorch, and sensitive to damp. Buy on warmed aroma and physical soundness; ignore diameter and the look of the photograph. Confirm the species before any other question, because the English word covers three plants and only one is the incense root. Handled with that discipline it is reliable; used as filler, it is not.
 
 ## Sources
 

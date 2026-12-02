@@ -15,7 +15,7 @@ related: ["mugwort", "angelica"]
 
 <img src="/images/atractylodes-raw-material-800x533.webp" alt="Raw Atractylodes (Atractylodes lancea) botanical material, editorial still life" width="800" height="533" loading="lazy">
 
-**Direct answer:** 苍术 (cāngzhú) is the dried underground stem of *Atractylodes lancea*, a daisy-family perennial from the hills of China and Korea. It belongs to two Chinese traditions at once — the pharmacy, where it is a drying herb, and the household, where it is lit with 艾草 to smoke a room — and in neither one is it a material for composed fragrance.
+**Direct answer:** 苍术 (cāngzhú) is the dried underground stem of *Atractylodes lancea*, a daisy-family perennial from the hills of China and Korea. It belongs to two Chinese traditions at once (the pharmacy, where it is a drying herb, and the household, where it is lit with 艾草 to smoke a room) and in neither one is it a material for composed fragrance.
 
 ## Key facts
 
@@ -37,7 +37,7 @@ Read the table in two passes. The first pass is identity: a binomial, a plant pa
 
 > **Direct answer:** *Atractylodes lancea* is a herbaceous perennial whose useful part is a rhizome — a stem that grows underground, segmented by nodes, storing carbohydrate between seasons. That anatomy places it closer to ginger in structure than to the resinous heartwoods that dominate incense.
 
-The Flora of China entry gives its stature as roughly (15–)30–100 cm and describes stems standing singly or in tufts, leaves with a papery texture and deep divisions, and an underground stem that either runs level through the soil or angles upward. The aerial parts are unremarkable — small flower heads on wiry stems — and the aromatic weight sits below ground.
+The Flora of China entry gives its stature as roughly (15–)30–100 cm and describes stems standing singly or in tufts, leaves with a papery texture and deep divisions, and an underground stem that either runs level through the soil or angles upward. The aerial parts are unremarkable, small flower heads on wiry stems, and the aromatic weight sits below ground.
 
 The distinction between a rhizome and a root is not pedantry. A rhizome carries nodes and buds, so the dried piece shows rings, knots, and short side-branches where new growth would have emerged. A taproot is smoother and tapers. When you break a rhizome open, the interior is dense and slightly fibrous rather than woody, and it snaps with a clean fracture when properly dried.
 
@@ -62,7 +62,7 @@ The split is old and stable in Chinese, where the two are never confused: 苍 me
 
 The mechanics of the failure are worth spelling out, because they are a procurement problem rather than a case of fraud. A buyer orders "atractylodes" for a fumigation product, assuming the pungent herb. The supplier ships 白术, which is a legitimate and widely traded materia-medica item. The bag arrives, the aroma is softer than expected, the smoke is thinner, and the finished product is blamed on the formula rather than on the species. Nothing illegal happened; the specification simply never named a species.
 
-Trade names add a second layer. 茅苍术 and 南苍术 describe regional types within *A. lancea* — material associated with particular growing areas and handling traditions — not separate species. A supplier who uses those names should still be able to give the binomial when asked. If the answer is only a place name, the identity is being asserted by geography rather than by botany, and that is a weaker guarantee than it sounds.
+Trade names add a second layer. 茅苍术 and 南苍术 describe regional types within *A. lancea*, material associated with particular growing areas and handling traditions, not separate species. A supplier who uses those names should still be able to give the binomial when asked. If the answer is only a place name, the identity is being asserted by geography rather than by botany, and that is a weaker guarantee than it sounds.
 
 The trap is not that 白术 is inferior. It is a respectable herb with centuries of use. The trap is that one English word lets a buyer believe they have specified something they have not.
 
@@ -70,7 +70,7 @@ The trap is not that 白术 is inferior. It is a respectable herb with centuries
 
 > **Direct answer:** English has one word, "incense", for several Chinese practices, and one word, "ingredient", for materials that play entirely different roles. Atractylodes is a casualty of that compression: it is an incense-adjacent material in one tradition and an outsider in another.
 
-The Chinese vocabulary separates what English merges. 香 (xiāng) names fragrance and fragrant material broadly. 合香 (héxiāng) names the composed, blended art. 香材 (xiāngcái) names a material of that art. 烟熏 (yānxūn) names fumigation by smoke. A single English sentence — "atractylodes is used in incense" — can translate any of these and therefore specifies none of them.
+The Chinese vocabulary separates what English merges. 香 (xiāng) names fragrance and fragrant material broadly. 合香 (héxiāng) names the composed, blended art. 香材 (xiāngcái) names a material of that art. 烟熏 (yānxūn) names fumigation by smoke. A single English sentence, "atractylodes is used in incense", can translate any of these and therefore specifies none of them.
 
 That compression has practical consequences. A search for "incense ingredients" returns a list in which a rhizome burned to smoke a room sits beside sandalwood, frankincense, and rose. The list is not wrong at the level of the word. It is wrong at the level of the craft, because the items do not do the same job and cannot be substituted for one another.
 
@@ -84,7 +84,7 @@ The physics is ordinary and worth knowing, because it explains both why the prac
 
 A smouldering pile produces a plume of hot gas carrying particles. The plume rises, cools, and spreads along the ceiling before mixing downward. In a closed room, concentration builds; in a ventilated room, outdoor air dilutes it and carries part of it away. Opening a window does two things at once: it lowers the concentration and it changes the airflow pattern that was holding smoke near the ceiling.
 
-Surfaces matter more than most people expect. Soft furnishings — curtains, upholstery, bedding, paper — adsorb odour compounds and release them slowly. That is why a room can smell of smoke the next morning after a burn that seemed brief, and why the smell survives a quick airing. Hard surfaces hold less, but they still collect a film that a wet cloth removes and a dry one spreads.
+Surfaces matter more than most people expect. Soft furnishings (curtains, upholstery, bedding, paper) adsorb odour compounds and release them slowly. That is why a room can smell of smoke the next morning after a burn that seemed brief, and why the smell survives a quick airing. Hard surfaces hold less, but they still collect a film that a wet cloth removes and a dry one spreads.
 
 Temperature and humidity shift the balance. Warm air holds more of the volatile fraction; damp air makes particles clump and settle faster. A burn on a humid day can feel heavier and leave more residue, while the same material on a dry day reads sharper and clears sooner.
 
@@ -108,11 +108,11 @@ There is a practical testing note here. The sharp note fades from your own perce
 
 The two traditions differ in purpose, method, and success criteria.
 
-**合香 (héxiāng)** builds a fragrance from several materials arranged in a structure — the 君臣佐使 (chief, minister, assistant, guide) hierarchy — and the maker cares about progression: what arrives first, what holds the middle, what remains. Heat is controlled, often indirect, and the material is chosen for how it behaves rather than for how much smoke it makes.
+**合香 (héxiāng)** builds a fragrance from several materials arranged in a structure (the 君臣佐使 (chief, minister, assistant, guide) hierarchy) and the maker cares about progression: what arrives first, what holds the middle, what remains. Heat is controlled, often indirect, and the material is chosen for how it behaves rather than for how much smoke it makes.
 
 **烟熏 (yānxūn)** is closer to housekeeping than to perfumery. One or two materials are lit in a mound or a coil, allowed to smoulder, and the room is left to fill. The criteria are coverage, density, and persistence. Nobody asks whether the smoke has a heart note. They ask whether the room smells cleared.
 
-Atractylodes is a fumigant in this second sense. It has been burned with mugwort (艾草) as a seasonal, folk practice associated with 辟秽 — warding off "impure qi" — and that framing is about the state of a space, not about a fragrance composition.
+Atractylodes is a fumigant in this second sense. It has been burned with mugwort (艾草) as a seasonal, folk practice associated with 辟秽, warding off "impure qi", and that framing is about the state of a space, not about a fragrance composition.
 
 A useful comparison is the way a manual differs from a household. The classical incense books 香乘 and 香譜 were compiled inside a blending tradition, for readers who cared about fragrance structure, rare materials, and connoisseurship. A rhizome burned in a saucer to smoke out a room in early summer had no reason to appear in them. Its absence is a category signal, not a judgement of quality — and it does not mean nobody burned it. This is the line that most summaries of the herb blur: "not in the manuals" and "not used" are different statements.
 
@@ -190,7 +190,7 @@ Wild versus cultivated is a separate question from species, and it is often used
 
 Materia-medica quality in China is described through pharmacopoeial monographs, which for aromatic rhizomes typically address identity, moisture, ash, and an extractive or volatile-oil value. Those are laboratory concepts, and a buyer does not need to run them to read them sensibly. What a buyer needs is to know which figure answers which question.
 
-**Identity** is the first line and the one most often missing. A monograph identifies the species; a commercial sheet often identifies only the genus. If the identity test is described as "organoleptic" — appearance and smell — then the specification has delegated the hardest question to the least standardized method.
+**Identity** is the first line and the one most often missing. A monograph identifies the species; a commercial sheet often identifies only the genus. If the identity test is described as "organoleptic", appearance and smell, then the specification has delegated the hardest question to the least standardized method.
 
 **Moisture** speaks to storage risk. A low figure suggests the lot was dried and sealed properly; a high one suggests it will mould, cake, or both. The number is only comparable if the sampling method is stated, because moisture varies between the surface and the core of a rhizome.
 
@@ -204,7 +204,7 @@ None of these figures proves that the material will smell right. They answer nar
 
 ## Shelf life: how the aroma leaves
 
-> **Direct answer:** Atractylodes loses its pungency through three routes — evaporation, oxidation, and moisture — and the form it is sold in decides how fast each one runs. Whole rhizomes keep for a long time; powder is the most perishable form of the same material.
+> **Direct answer:** Atractylodes loses its pungency through three routes (evaporation, oxidation, and moisture) and the form it is sold in decides how fast each one runs. Whole rhizomes keep for a long time; powder is the most perishable form of the same material.
 
 Evaporation is the obvious route: the aromatic compounds that make the rhizome pungent are volatile, and every opening of the container lets some of them go. Oxidation is slower and less visible; it changes the character of the smell before it removes it, which is why old material can smell flat rather than empty. Moisture is the destructive one, because it enables mould and because a damp rhizome loses its structure as well as its scent.
 
@@ -251,7 +251,7 @@ Smell in three short passes with a pause between them, and step away from the ta
 
 Look for the failures that smell cannot reveal: grit that does not crush, insect frass in the nodes, a sour note under the pungency, or a patch of mould where a piece was touching another. Write the notes immediately. A judgement formed at the table and written down an hour later is a memory of a judgement, not the judgement itself.
 
-The result is not a score. It is a short record — species, form, condition, aroma, defect — that lets you compare a future lot against this one. That record is the beginning of a specification, and it is worth more than any adjective a supplier puts on a bag.
+The result is not a score. It is a short record (species, form, condition, aroma, defect) that lets you compare a future lot against this one. That record is the beginning of a specification, and it is worth more than any adjective a supplier puts on a bag.
 
 ## What to ask before you buy
 
@@ -293,7 +293,7 @@ Substitution has to be judged by the right test. In fumigation, the test is smok
 
 Two readings follow. The first is that "burns well" and "blends well" are different properties, and the table separates them: sandalwood blends superbly and smokes quietly, atractylodes smokes powerfully and blends badly. The second is that family relationships predict little. Atractylodes and mugwort are both Asteraceae, yet one is a rhizome fumigant and the other a leaf used in seasonal practice; sandalwood and agarwood sit in different families and both serve as bases.
 
-That is the practical significance of the map. A buyer who sorts materials by family, or by "herbal versus woody", will group the wrong things together. Sorting by function — base, accent, fumigant — puts each material where it can actually be used.
+That is the practical significance of the map. A buyer who sorts materials by family, or by "herbal versus woody", will group the wrong things together. Sorting by function (base, accent, fumigant) puts each material where it can actually be used.
 
 One warning about reading such a table: the columns describe jobs, not ranks. Sandalwood is not better than atractylodes because it blends; it is better at a different task. A formulator who ranks materials by prestige will pay for the wrong column. Fit first, condition second, price third — that order survives contact with a real specification, and the reverse order produces a shelf of impressive bags that never enter a formula.
 
@@ -301,7 +301,7 @@ One warning about reading such a table: the columns describe jobs, not ranks. Sa
 
 > **Direct answer:** 苍术 carries a large materia-medica reputation and a smaller, separate folk record as a fumigation herb. The two are documented differently, and neither supports a modern health claim about burning it.
 
-The **materia medica** treats the rhizome as a herb of the drying, dispersing kind. The standard phrase 燥湿健脾 — loosely, drying dampness and supporting the spleen — names a therapeutic category inside a medical system. It is not a laboratory finding, and the page marks it as inherited language rather than evidence.
+The **materia medica** treats the rhizome as a herb of the drying, dispersing kind. The standard phrase 燥湿健脾 (loosely, drying dampness and supporting the spleen) names a therapeutic category inside a medical system. It is not a laboratory finding, and the page marks it as inherited language rather than evidence.
 
 The **household record** is narrower and more concrete: the rhizome was burned, generally alongside mugwort, as part of a seasonal routine for a room. The phrase attached to that routine is 辟秽, warding off impure qi. Whether or not a modern reader accepts the premise, the custom is documented, and it belongs with the same cluster of practices as hanging mugwort at a doorway.
 
@@ -309,7 +309,7 @@ The **manual record** is a silence. 香乘 and 香譜, the compendia of the blen
 
 One mistranslation does real damage. 燥湿健脾 is sometimes rendered as "removes dampness", and readers then picture a room dehumidified by smoke. The phrase describes a therapeutic category within a medical system; it says nothing about the physical humidity of a building. Smoke does not dry a room. It adds particles to the air, and that is a different phenomenon with a different set of cautions.
 
-The character 苍 deserves a moment. It names a colour somewhere between dark green, grey, and ashen — the tone of old jade or a weathered leaf — and it separates this herb from the white 白术 by appearance and character rather than by grade. That naming logic matters to a buyer because it shows the two were never variants of one product. They were named apart from the beginning.
+The character 苍 deserves a moment. It names a colour somewhere between dark green, grey, and ashen, the tone of old jade or a weathered leaf, and it separates this herb from the white 白术 by appearance and character rather than by grade. That naming logic matters to a buyer because it shows the two were never variants of one product. They were named apart from the beginning.
 
 ## What the record supports
 
@@ -366,7 +366,7 @@ Smoke is the point of the practice and the reason for the caution. That is not a
 
 **What part of the plant is used?** The underground stem: segmented, knotted, and dense, with buds where new growth would have started. It is lifted, cleaned, dried until it snaps, and then sold as whole pieces, slices, or milled material. The leaves and flowers are not the traded part.
 
-**Is atractylodes the same as mugwort?** They are cousins, not twins. Both sit in the daisy family, but mugwort is an *Artemisia* leaf and atractylodes an *Atractylodes* rhizome. One practice — burning the two together — is the whole basis of the association, and practice is not kinship.
+**Is atractylodes the same as mugwort?** They are cousins, not twins. Both sit in the daisy family, but mugwort is an *Artemisia* leaf and atractylodes an *Atractylodes* rhizome. One practice, burning the two together, is the whole basis of the association, and practice is not kinship.
 
 **Can it be used in a 合香 recipe?** Nothing stops you, but the result sits outside the tradition. The material has no recorded structural role, and its note is too monolithic to act as a heart or a base. If a recipe names it, the recipe is probably describing a fumigation mixture that has been mislabelled as a blend.
 

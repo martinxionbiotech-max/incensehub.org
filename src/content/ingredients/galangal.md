@@ -57,11 +57,11 @@ Flora of China supplies the checkable description: pseudostems 40–110 cm; narr
 
 Those measurements matter less to a blender than to a botanist, yet they do something useful for a buyer: they make the plant checkable. A claim can be held against a published description instead of a photograph. This entry's botanical claims are checked against two public records: the [Flora of China treatment](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028288) for morphology and range, and the [GBIF taxon record](https://www.gbif.org/species/5302199) for the accepted name.
 
-The genus *Alpinia* is one of several aromatic genera in the ginger family. Common ginger belongs to *Zingiber*, sand ginger to *Kaempferia*, cardamom to *Elettaria* and *Amomum* depending on the species. The family resemblance is real — warm, aromatic rhizomes and seed pods — but genus-level differences show up in the aroma, which is the point of comparing them rather than lumping them.
+The genus *Alpinia* is one of several aromatic genera in the ginger family. Common ginger belongs to *Zingiber*, sand ginger to *Kaempferia*, cardamom to *Elettaria* and *Amomum* depending on the species. The family resemblance is real (warm, aromatic rhizomes and seed pods) but genus-level differences show up in the aroma, which is the point of comparing them rather than lumping them.
 
 ## Where the material comes from, and what origin claims can carry
 
-> **Direct answer:** Galangal is a spice before it is an incense material, so it moves through spice channels — brokers, lots and grades — rather than through a specialist aromatic trade. Origin labels are useful but weak evidence, because the species matters more than the province.
+> **Direct answer:** Galangal is a spice before it is an incense material, so it moves through spice channels (brokers, lots and grades) rather than through a specialist aromatic trade. Origin labels are useful but weak evidence, because the species matters more than the province.
 
 Cultivated galangal reaches the market through the same routes as other culinary rhizomes: growers and collectors sell to local assemblers, assemblers sell lots to brokers, and brokers blend lots to fill orders. By the time material is bagged for an incense buyer, it may combine several farms and several harvests. That is normal in the spice trade and not a scandal — it is how volume and consistency are achieved.
 
@@ -121,7 +121,7 @@ Milling then sets the aroma clock running:
 
 This is why good practice separates the two decisions. Buy whole if the aroma is the point, and mill against production. Buy powder if the line needs homogeneity and the volume turns over quickly, and date the bags so that old stock is used for background warmth rather than for the accent.
 
-A third form exists in trade — the sliced rhizome — which is essentially a drying and inspection format. Slices dry faster than whole pieces because the centre is exposed, and they let a buyer see the interior of many pieces at once. The trade-off is that the cut surfaces lose aroma faster in storage.
+A third form exists in trade, the sliced rhizome, which is essentially a drying and inspection format. Slices dry faster than whole pieces because the centre is exposed, and they let a buyer see the interior of many pieces at once. The trade-off is that the cut surfaces lose aroma faster in storage.
 
 ## Forms and what each is for
 
@@ -179,7 +179,7 @@ The failure mode is over-dosing:
 
 The fix is usually not more galangal but a stronger middle: a resin with real body, dosed high enough to take over once the spice has passed. Spice accents flatter a blend that already has a centre; they cannot supply one.
 
-Pairing follows the same geometry. A dry, sharp accent sits comfortably against dry materials — woods with a dusty, sandal-like body, or resins that are themselves lean and bitter — because the accent and the base share a texture. Against a sweet, sticky balsam the same accent can read as a discord: the spice cuts the sweetness, but the cut leaves a metallic edge rather than a clean contrast. This is an editorial judgment about balance, not a rule, and the only reliable test is a burn.
+Pairing follows the same geometry. A dry, sharp accent sits comfortably against dry materials (woods with a dusty, sandal-like body, or resins that are themselves lean and bitter) because the accent and the base share a texture. Against a sweet, sticky balsam the same accent can read as a discord: the spice cuts the sweetness, but the cut leaves a metallic edge rather than a clean contrast. This is an editorial judgment about balance, not a rule, and the only reliable test is a burn.
 
 There is also a dose-shape point. Because a sharp note is perceived at low levels, it can be spread through a blend rather than concentrated at the surface. A small proportion distributed evenly gives a consistent cut from the first centimetre to the last; a larger proportion applied unevenly gives a stick that is harsh at one end and dull at the other. Even distribution matters more than the nominal percentage.
 
@@ -282,7 +282,7 @@ The practical response is to write the specification for the use. A censer-grade
 
 ## What a materia-medica entry can and cannot tell a buyer
 
-> **Direct answer:** The classical entry for 高良姜 describes the material through traditional categories — nature, taste, the channels it is attributed to — not through the physical grades a modern buyer needs. It establishes identity and standing, not a specification.
+> **Direct answer:** The classical entry for 高良姜 describes the material through traditional categories (nature, taste, the channels it is attributed to) not through the physical grades a modern buyer needs. It establishes identity and standing, not a specification.
 
 The 本草綱目 草部 entry is a record of classification, and its logic is not a buyer's logic. Traditional materia medica sorts a substance by qualities such as warming or cooling, by taste, and by the channels or functions it is associated with. Those categories answer the question "what kind of substance is this and how is it traditionally used?" They do not answer "is this lot dry through, and does it still smell of camphor?"
 
@@ -327,7 +327,7 @@ Because grinding exposes the volatile fraction to air. The powder is at its stro
 
 ## Summary
 
-Lesser galangal — 高良姜 — is the rhizome of *Alpinia officinarum*, dried; the plant itself is a Zingiberaceae herb of southern China and Hainan. Sharp, dry and camphoraceous, it earns its place as a spice accent rather than a base. Species identity comes first, then aroma, density and cleanliness; in the formula it sits near the front, lightly dosed, with a middle behind it strong enough to carry the burn.
+Lesser galangal, 高良姜, is the rhizome of *Alpinia officinarum*, dried; the plant itself is a Zingiberaceae herb of southern China and Hainan. Sharp, dry and camphoraceous, it earns its place as a spice accent rather than a base. Species identity comes first, then aroma, density and cleanliness; in the formula it sits near the front, lightly dosed, with a middle behind it strong enough to carry the burn.
 
 ## Evidence status
 
@@ -344,7 +344,7 @@ Lesser galangal — 高良姜 — is the rhizome of *Alpinia officinarum*, dried
 - [Flora of China: *Alpinia officinarum*](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028288) — morphology, phenology and distribution.
 - [GBIF: *Alpinia officinarum*](https://www.gbif.org/species/5302199) — taxonomic record and occurrence data.
 
-The traditional layer draws on the Chinese materia medica — 高良姜 appears in the 本草綱目 草部 as a warming aromatic — and on galangal's use as a spice accent in 合香. Both are historical and culinary records rather than clinical evidence, and no medical claim is made here.
+The traditional layer draws on the Chinese materia medica, 高良姜 appears in the 本草綱目 草部 as a warming aromatic, and on galangal's use as a spice accent in 合香. Both are historical and culinary records rather than clinical evidence, and no medical claim is made here.
 
 ## Related Resources
 

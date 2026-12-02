@@ -37,13 +37,13 @@ related: ["osmanthus", "chrysanthemum"]
 
 > **Direct answer:** A grass-leaved orchid with small pseudobulbs and a slender flower spike, grown in pots and shaded garden beds rather than harvested from the wild at scale.
 
-*Cymbidium ensifolium* is the species Chinese growers call 建兰 (jiànlán) — the "Jian" orchid, named for the old prefecture in Fujian where it was long cultivated — and English-speaking growers call the sword-leaf orchid, for the long, narrow, stiffly arching leaves. The plant is modest in structure: clustered egg-shaped pseudobulbs at the base, each producing a fan of leaves, and in season one or more slender spikes carrying a handful of flowers.
+*Cymbidium ensifolium* is the species Chinese growers call 建兰 (jiànlán) (the "Jian" orchid, named for the old prefecture in Fujian where it was long cultivated) and English-speaking growers call the sword-leaf orchid, for the long, narrow, stiffly arching leaves. The plant is modest in structure: clustered egg-shaped pseudobulbs at the base, each producing a fan of leaves, and in season one or more slender spikes carrying a handful of flowers.
 
-The flower itself is a classic orchid in form. Three sepals and three petals, with the lowest petal modified into a lip — the labellum — that in *Cymbidium* is often marked with darker red or purple. The colour range runs from pale green through cream to a soft yellow-green, sometimes with a reddish edge. What the flower lacks in size it makes up for in poise: the whole plant is built on a proportion that reads as elegant at a distance of a metre, which is exactly the distance the tradition asks you to stand.
+The flower itself is a classic orchid in form. Three sepals and three petals, with the lowest petal modified into a lip, the labellum, that in *Cymbidium* is often marked with darker red or purple. The colour range runs from pale green through cream to a soft yellow-green, sometimes with a reddish edge. What the flower lacks in size it makes up for in poise: the whole plant is built on a proportion that reads as elegant at a distance of a metre, which is exactly the distance the tradition asks you to stand.
 
 Flowering time is the practical marker of the species. 建兰 blooms through summer and into autumn, later than the spring-flowering 春兰 and earlier than the winter 墨兰, and it is the most heat-tolerant of the classic Chinese cymbidiums. That single fact explains its spread: it can be grown in the warm south, in pots on a balcony, without the cold winter that the northern species require to set buds.
 
-The part used is the flower, and only the flower. No wood, no resin, no root. That sounds trivial until you compare it with the rest of this encyclopedia, where the material is usually a heartwood, a resin or a bark. An orchid entry is about a flower that is mostly water and thin tissue, and everything that follows — the scent behaviour, the poor keeping quality, the absence of an oil trade — comes from that.
+The part used is the flower, and only the flower. No wood, no resin, no root. That sounds trivial until you compare it with the rest of this encyclopedia, where the material is usually a heartwood, a resin or a bark. An orchid entry is about a flower that is mostly water and thin tissue, and everything that follows (the scent behaviour, the poor keeping quality, the absence of an oil trade) comes from that.
 
 ## Aroma: why the quietest flower in the canon is the hardest to bottle
 
@@ -72,7 +72,7 @@ That behaviour is not a defect to be engineered away. It is the quality the trad
 | 佩兰 | *Eupatorium fortunei* | Asteraceae | Yes, herbal | A fragrant herb of the daisy family |
 | 君子兰 | *Clivia miniata* | Amaryllidaceae | Barely | A houseplant, not an orchid at all |
 
-The pattern is worth stating plainly. 兰 entered Chinese plant naming as a marker of refinement — a word attached to plants that smell good or look noble — and it spread across families that share nothing but that reputation. 白兰花 is a magnolia whose petals are thick and whose scent is loud. 佩兰 is a herb in the daisy family, used in bathing and in medicine, with a camphoraceous green smell. 君子兰 is a South African bulb that became a Chinese windowsill plant and borrowed the character for its name, not its biology.
+The pattern is worth stating plainly. 兰 entered Chinese plant naming as a marker of refinement, a word attached to plants that smell good or look noble, and it spread across families that share nothing but that reputation. 白兰花 is a magnolia whose petals are thick and whose scent is loud. 佩兰 is a herb in the daisy family, used in bathing and in medicine, with a camphoraceous green smell. 君子兰 is a South African bulb that became a Chinese windowsill plant and borrowed the character for its name, not its biology.
 
 This is a naming trap with commercial consequences. A buyer who orders "orchid" and receives a champaca concrete has not been cheated in a way that any laboratory would flag — both are 兰-named, both are floral, both are legitimate materials. The order was simply never specific. The binomial is the only stable identifier, and in this cluster it is not optional.
 
@@ -116,21 +116,21 @@ Three environmental variables govern what a *Cymbidium* smells like on a given d
 
 There is a perceptual variable as well, and it matters more than any of the physical ones. The nose adapts. Within a minute or two of continuous exposure, the perceived intensity of a constant scent drops sharply — the phenomenon behind the fact that you stop noticing a perfume you are wearing. A faint flower in a still room is therefore experienced as a sequence of arrivals: you enter, you notice, you lose it, you lean in again. That is a different sensory form from a heavy floral that saturates a room and stays.
 
-The aesthetic that grew around the orchid is calibrated to this behaviour. 清供 — the scholar's table display — places a few stems in a vase or a pot where they will be encountered at reading distance, not in the centre of a hall. The flower is a companion to attention, and its value scales with the time spent near it. Anyone who evaluates an orchid by asking "how strong is it?" has asked a question the tradition deliberately refuses to optimise.
+The aesthetic that grew around the orchid is calibrated to this behaviour. 清供, the scholar's table display, places a few stems in a vase or a pot where they will be encountered at reading distance, not in the centre of a hall. The flower is a companion to attention, and its value scales with the time spent near it. Anyone who evaluates an orchid by asking "how strong is it?" has asked a question the tradition deliberately refuses to optimise.
 
 For a formulator, the lesson transfers awkwardly but usefully. A scent designed to be noticed from across a room and a scent designed to be discovered at arm's length are different products with different chemistry. Orchid belongs to the second category, and any "orchid" accord that fills a room has already left the reference behind.
 
 ## In Chinese letters: 四君子, 幽香, 清供
 
-> **Direct answer:** The orchid's cultural weight comes from three overlapping ideas — the gentleman's virtue, the secluded fragrance, and the scholar's table — and each one shapes how the flower is used.
+> **Direct answer:** The orchid's cultural weight comes from three overlapping ideas (the gentleman's virtue, the secluded fragrance, and the scholar's table) and each one shapes how the flower is used.
 
-The Four Gentlemen (四君子) are plum, orchid, bamboo and chrysanthemum — 梅兰竹菊 — four plants that together model the character of the cultivated scholar. The plum blooms in cold, the bamboo bends without breaking, the chrysanthemum flowers in autumn, and the orchid scents a valley where no one is watching. Each carries a virtue, and the orchid's is the least performative of the four: it is the virtue of doing the right thing unobserved.
+The Four Gentlemen (四君子) are plum, orchid, bamboo and chrysanthemum, 梅兰竹菊, four plants that together model the character of the cultivated scholar. The plum blooms in cold, the bamboo bends without breaking, the chrysanthemum flowers in autumn, and the orchid scents a valley where no one is watching. Each carries a virtue, and the orchid's is the least performative of the four: it is the virtue of doing the right thing unobserved.
 
 The classical formulation is attributed to Confucius, in a passage of the *Kongzi Jiayu*: 芝兰生于深林，不以无人而不芳 — "the orchid grows in the deep forest, and does not cease to be fragrant because no one is there." The line is the origin of the whole aesthetic. Fragrance here is not a product for an audience; it is a quality that persists in solitude, and the flower is valued as evidence of character rather than as a delivery system for pleasure.
 
-The poetic layer runs alongside. Qu Yuan, in the *Li Sao*, writes of planting orchids across nine meadows and rearing 蕙 over a hundred acres — 余既滋兰之九畹兮，又树蕙之百亩 — an image of cultivation as moral practice. 兰 and 蕙 recur through the *Chu ci* as emblems of integrity, and the later tradition read the plants through those poems. The literary 兰 is not always the botanical 兰花, a problem this page returns to below.
+The poetic layer runs alongside. Qu Yuan, in the *Li Sao*, writes of planting orchids across nine meadows and rearing 蕙 over a hundred acres, 余既滋兰之九畹兮，又树蕙之百亩, an image of cultivation as moral practice. 兰 and 蕙 recur through the *Chu ci* as emblems of integrity, and the later tradition read the plants through those poems. The literary 兰 is not always the botanical 兰花, a problem this page returns to below.
 
-清供 is the domestic form of all this. The scholar's table carried a small arrangement — a potted orchid, a branch of plum, a stone, a bowl of fruit — and 岁朝清供, the New Year display, put 兰 and 水仙 on the same table. The orchid in that setting is not decoration in the modern sense. It is a statement about how the occupant wishes to be read: patient, understated, cultivated. That is why the flower's cultural value and its faint scent are the same fact, not two facts.
+清供 is the domestic form of all this. The scholar's table carried a small arrangement (a potted orchid, a branch of plum, a stone, a bowl of fruit) and 岁朝清供, the New Year display, put 兰 and 水仙 on the same table. The orchid in that setting is not decoration in the modern sense. It is a statement about how the occupant wishes to be read: patient, understated, cultivated. That is why the flower's cultural value and its faint scent are the same fact, not two facts.
 
 ## The Xiangcheng pairing: 兰宜四絶
 
@@ -142,7 +142,7 @@ What matters for this page is what kind of statement it is. It is not a formula.
 
 The distinction has practical force. A reader who converts 兰宜四絶 into "orchid incense" has made a category error, and the error is common in modern marketing, where any classical phrase can be repackaged as a product claim. The honest reading is more interesting: the passage shows that Chinese incense culture thought in terms of compatibility between materials and moods, and that a flower could enter that system as a reference point without ever entering the mortar.
 
-The identity of the four 絶 is a question for textual commentary, and this page does not resolve it. What can be said without strain is that the judgment places orchid on the refined, restrained end of the incense spectrum — the same end as the light, cool, non-smoky materials — and that this placement agrees with everything else the tradition says about the flower.
+The identity of the four 絶 is a question for textual commentary, and this page does not resolve it. What can be said without strain is that the judgment places orchid on the refined, restrained end of the incense spectrum (the same end as the light, cool, non-smoky materials) and that this placement agrees with everything else the tradition says about the flower.
 
 ## Why orchid is not a burned material
 
@@ -168,7 +168,7 @@ Song-dynasty commentators already noticed the mismatch and argued that the ancie
 
 The reader's takeaway is a boundary rather than a fact. Statements that "the Chinese have burned orchid incense for two thousand years" compress several different plants, several different uses and a great deal of anachronism into one sentence. What can be said is narrower and sturdier: Chinese literature has prized a plant called 兰 for its fragrance since the classical period; the cultivated *Cymbidium* tradition is later, documented and specific; and the two are related by name and by aesthetic, not by an unbroken identity.
 
-That distinction does not diminish the orchid. It makes the entry more honest, and it protects the genuine classical record — the Song monographs, the 清供 practice, the *Xiangcheng* pairing — from being used to prop up claims it never made.
+That distinction does not diminish the orchid. It makes the entry more honest, and it protects the genuine classical record (the Song monographs, the 清供 practice, the *Xiangcheng* pairing) from being used to prop up claims it never made.
 
 ## If you are buying "orchid"
 
@@ -182,7 +182,7 @@ That distinction does not diminish the orchid. It makes the entry more honest, a
 | "Orchid" in incense | Usually an accord or a 兰-named flower | Ask which material carries the note | No orchid material present at all |
 | Vanilla | *Vanilla planifolia* pod | Species and curing | Confused with a floral note |
 
-For a buyer of plants, the checks are horticultural. Confirm the species and the cultivar, ask whether the plant is a division or a seedling, and — if fragrance is the reason for the purchase — ask to smell the actual plant in flower, or buy from a grower who describes the scent of that specific line. Chinese orchid cultivars vary widely in fragrance, and a famous name is not a guarantee of a scented flower.
+For a buyer of plants, the checks are horticultural. Confirm the species and the cultivar, ask whether the plant is a division or a seedling, and, if fragrance is the reason for the purchase, ask to smell the actual plant in flower, or buy from a grower who describes the scent of that specific line. Chinese orchid cultivars vary widely in fragrance, and a famous name is not a guarantee of a scented flower.
 
 For a buyer of fragrance materials, the checks are documentary. "Orchid" has no standardised meaning in perfumery, and an accord can be built from almost anything. Ask for the formula's aromatic sources rather than its marketing name, and treat any claim of natural orchid extract with scepticism until a specification names the species, the part and the process.
 

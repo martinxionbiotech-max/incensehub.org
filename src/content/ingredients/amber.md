@@ -38,7 +38,7 @@ related: ["pine-resin", "styrax-resin"]
 
 The fossil is what Chinese 琥珀 denotes. It is a solid, workable, sometimes transparent substance that can be cut, polished and set. It is warm to the touch, light for its size, and it can be charged with static electricity by rubbing — a property that gave it a place in early natural philosophy and, through the Greek word for the material, eventually gave English the word "electricity". None of that is a scent story, which is the point: the fossil's fame is visual and physical long before it is aromatic.
 
-The accord is what a perfumer means by "amber". It is a construction, not a harvest: labdanum supplies a dark, leathery-sweet resinous body, benzoin adds a balsamic vanilla-adjacent warmth, and vanilla or vanillin rounds the whole thing into something soft and edible. Patchouli, tonka, styrax and various synthetics join depending on the house. The result smells like the *idea* of a warm resin — golden, sweet, slightly powdery — with no fossil material in it at all.
+The accord is what a perfumer means by "amber". It is a construction, not a harvest: labdanum supplies a dark, leathery-sweet resinous body, benzoin adds a balsamic vanilla-adjacent warmth, and vanilla or vanillin rounds the whole thing into something soft and edible. Patchouli, tonka, styrax and various synthetics join depending on the house. The result smells like the *idea* of a warm resin (golden, sweet, slightly powdery) with no fossil material in it at all.
 
 The two products are confused because the accord was named after the look of the stone, not its chemistry. A warm golden-brown colour and a warm sweet smell got attached to each other by association, and the association hardened into a category. Once that happened, the word stopped being a reliable guide to what is in the bottle, the tin or the bead.
 
@@ -54,7 +54,7 @@ living tree → resin exuded as a defence against injury and insects → the sti
 
 Two results of that sequence matter here. The first is that amber is not a mineral: it has no crystal lattice, no fixed formula, and its properties vary by deposit. The second is that fossilisation is a loss process. The fragrant molecules that made the fresh resin smell are precisely the small, mobile ones that escape first. What survives is the durable skeleton — which is why a lump of amber held at room temperature smells of almost nothing.
 
-The boundary between amber and younger resin is a continuum rather than a line. Material that is geologically young — copal, in the trade — has had far less time to lose its volatiles and to polymerise. It stays softer, goes tacky with solvent, melts more readily and still carries a piney resinous smell. Sellers sometimes describe it as young amber, which is not false so much as unhelpful: the difference in age is measured in orders of magnitude, and the difference in behaviour follows from it.
+The boundary between amber and younger resin is a continuum rather than a line. Material that is geologically young (copal, in the trade) has had far less time to lose its volatiles and to polymerise. It stays softer, goes tacky with solvent, melts more readily and still carries a piney resinous smell. Sellers sometimes describe it as young amber, which is not false so much as unhelpful: the difference in age is measured in orders of magnitude, and the difference in behaviour follows from it.
 
 That gives a usable expectation. A strongly fragrant "amber" bead is not a better fossil; it is either a younger resin, a treated material, or a scented one. Real fossil amber is quiet.
 
@@ -64,7 +64,7 @@ That gives a usable expectation. A strongly fragrant "amber" bead is not a bette
 
 The *Bencao Gangmu* line is famous enough to be quoted whenever amber is discussed: pine resin, given a thousand years, transforms into amber (千年松脂化為琥珀). The same passage extends the idea to sweetgum, whose resin entering the ground becomes amber in the same span. Read as chemistry, the claim is wrong in its mechanism and right in its intuition. Read as observation, it is a reasonable inference from the evidence available: amber turns up in the ground near resinous trees, it looks like hardened resin, and time is the only ingredient a pre-geological age could supply.
 
-**This is traditional belief, recorded as such.** The modern account — burial, volatile loss, polymerisation over millions of years — replaces the timescale and the mechanism while keeping the insight that one substance turns into the other. The classical authors had the relationship right and the clock wrong, which is a more interesting kind of error than a simple mistake.
+**This is traditional belief, recorded as such.** The modern account (burial, volatile loss, polymerisation over millions of years) replaces the timescale and the mechanism while keeping the insight that one substance turns into the other. The classical authors had the relationship right and the clock wrong, which is a more interesting kind of error than a simple mistake.
 
 The *Xiangcheng* (香乘) gives the other half of the picture: amber appears among aromatics and ornaments, and its static property is noted in the phrase 琥珀拾芥 — amber picks up mustard seeds. That is an observation of a real phenomenon, triboelectric charging, made without the concept of electric charge. It sits in the text as a curiosity of the material rather than as a test of identity, which is exactly how it should be read today.
 
@@ -98,7 +98,7 @@ The Baltic deposits are the best-known example of a conifer-derived fossil resin
 
 This is the quiet reason the trade leans so heavily on origin words. A place name is a shorthand for a package of properties that buyers have learned to associate with a region — and, at the same time, a claim that is easy to repeat and hard to check. Two pieces from the same country can differ more than two pieces from different countries, because geology does not respect borders.
 
-**What this means for a buyer:** treat origin as a clue, not a specification. The material's own properties — weight, warmth, surface, fluorescence under a UV source, and the documentation the seller will put in writing — carry more information than a country name. The exception is a collector buying into a known deposit's aesthetic, where provenance is part of the object. That is a legitimate specialty and a poor basis for a general standard.
+**What this means for a buyer:** treat origin as a clue, not a specification. The material's own properties (weight, warmth, surface, fluorescence under a UV source, and the documentation the seller will put in writing) carry more information than a country name. The exception is a collector buying into a known deposit's aesthetic, where provenance is part of the object. That is a legitimate specialty and a poor basis for a general standard.
 
 ## What "amber" means on a label: five products
 
@@ -118,7 +118,7 @@ The table also functions as a price sanity check. Fossil amber is priced as a ge
 
 ## Appearance vocabulary in the Chinese trade
 
-> **Direct answer:** Chinese gem trading uses a set of names — 金珀, 血珀, 蜜蜡, 蓝珀, 花珀, 根珀 — that describe how a piece looks, not what species it is or how good it is. They are useful shorthand and unreliable grading.
+> **Direct answer:** Chinese gem trading uses a set of names (金珀, 血珀, 蜜蜡, 蓝珀, 花珀, 根珀) that describe how a piece looks, not what species it is or how good it is. They are useful shorthand and unreliable grading.
 
 | Term | What it describes | Practical note |
 |---|---|---|
@@ -129,7 +129,7 @@ The table also functions as a price sanity check. Fossil amber is priced as a ge
 | 花珀 | Pieces with plant or mineral inclusions arranged like flowers | Inclusion type and clarity drive value |
 | 根珀 | Material mixed with bark or soil at the base of a resin mass | A structural category, often opaque and patterned |
 
-蜜蜡 deserves its own warning because the name collision is exact. In one sentence it means the opaque form of amber; in another it means the wax of the honeybee. Both are real products, both are traded, and neither is a synonym for the other. A listing that says 蜜蜡 without a context — jewellery, cosmetic, incense — has not yet told you what it is selling.
+蜜蜡 deserves its own warning because the name collision is exact. In one sentence it means the opaque form of amber; in another it means the wax of the honeybee. Both are real products, both are traded, and neither is a synonym for the other. A listing that says 蜜蜡 without a context (jewellery, cosmetic, incense) has not yet told you what it is selling.
 
 The rest of the vocabulary is descriptive in the way that wine language is descriptive: helpful among people who already know the material, misleading when treated as a grade. A 血珀 is not better than a 金珀 because blood outranks gold; it is a different appearance with a different supply and a different fashion cycle.
 
@@ -167,7 +167,7 @@ For a modern product the practical consequence is blunt. An "amber incense" sold
 | Shellac | 紫草茸 | Insect | Resin secreted by the lac insect (*Kerria lacca*) | Binder, coating, historical ingredient |
 | Ambergris | 龙涎香 | Animal | Biliary secretion of the sperm whale | Historical fixative and aromatic |
 
-Grouping them is useful for sourcing because each carries a different ethical and legal footprint. A fossil is mined; an insect secretion is farmed; a whale product is subject to wildlife regulation in many jurisdictions and is not something a formulator should source casually. The aromatic resemblance between the three is real and superficial — they all read warm and resinous — but the supply chains have nothing in common.
+Grouping them is useful for sourcing because each carries a different ethical and legal footprint. A fossil is mined; an insect secretion is farmed; a whale product is subject to wildlife regulation in many jurisdictions and is not something a formulator should source casually. The aromatic resemblance between the three is real and superficial, they all read warm and resinous, but the supply chains have nothing in common.
 
 This shelf is also a reminder that "botanical" is not a synonym for "natural" and "non-botanical" is not a synonym for "synthetic". Amber is non-botanical and entirely natural. The perfumery accord is botanical in its raw materials and manufactured in its construction. Neither word tells you what is in the tin.
 
@@ -179,7 +179,7 @@ Static is the oldest test and the most overrated. Rubbing amber does charge it, 
 
 Heat produces a resinous smell from amber and a plasticky one from some imitations, which sounds decisive until you notice that the test is destructive at the margin and that the nose is being asked to identify an unknown. Solvent tests follow the same logic: they can reveal softness and solubility, and they leave a mark. Neither belongs in a purchase decision for a finished piece.
 
-Documentation beats demonstration. Ask what the seller will put in writing: the material, any treatment, whether the piece is natural or reconstructed, and where it is said to originate. Origin labels — Baltic, Dominican, Burmese — are trade assertions with very different levels of support behind them, and a place name is not a certificate. A seller who answers precisely is worth more than one who performs a trick.
+Documentation beats demonstration. Ask what the seller will put in writing: the material, any treatment, whether the piece is natural or reconstructed, and where it is said to originate. Origin labels (Baltic, Dominican, Burmese) are trade assertions with very different levels of support behind them, and a place name is not a certificate. A seller who answers precisely is worth more than one who performs a trick.
 
 ## Traditional medicine: what the record supports
 
@@ -199,11 +199,11 @@ The risks are ordinary materials risks and they are worth stating plainly. Therm
 
 For incense generally, combustion produces smoke and particulate matter whatever the fragrance, so burn in a ventilated space and keep the burner clear of anything combustible. For amber specifically, the sensible position is that it is a specimen first: it is happiest in a case, on a shelf or in the hand, where its contribution is visual and tactile and the aromatic note is a faint bonus.
 
-One more caution belongs here. Amber is soft and reactive for a gem: it scratches, it can cloud with prolonged heat, and it dislikes alcohol and strong solvents. A piece used as a perfume ingredient or wiped with solvent will lose the surface that makes it worth owning. The two uses — gem and aromatic — pull against each other.
+One more caution belongs here. Amber is soft and reactive for a gem: it scratches, it can cloud with prolonged heat, and it dislikes alcohol and strong solvents. A piece used as a perfume ingredient or wiped with solvent will lose the surface that makes it worth owning. The two uses, gem and aromatic, pull against each other.
 
 ## Summary
 
-琥珀 is fossilised tree resin: organic, non-botanical, mined rather than grown, and almost scentless until warmed. The *Bencao Gangmu* explained it as pine resin transformed over a thousand years — a traditional belief about fossilisation, not chemistry — while the *Xiangcheng* lists it among aromatics and ornaments and records its static attraction. Its classical standing is real; its role as a bulk incense material is not. In modern commerce the word mostly names a labdanum-benzoin-vanilla accord with no fossil content, which is why the first question is always which amber is meant. The fossil's value is gemmological and historical; its aromatic note is a small late overtone; its smoke is not something to breathe.
+琥珀 is fossilised tree resin: organic, non-botanical, mined rather than grown, and almost scentless until warmed. The *Bencao Gangmu* explained it as pine resin transformed over a thousand years (a traditional belief about fossilisation, not chemistry) while the *Xiangcheng* lists it among aromatics and ornaments and records its static attraction. Its classical standing is real; its role as a bulk incense material is not. In modern commerce the word mostly names a labdanum-benzoin-vanilla accord with no fossil content, which is why the first question is always which amber is meant. The fossil's value is gemmological and historical; its aromatic note is a small late overtone; its smoke is not something to breathe.
 
 ## FAQ
 
@@ -213,7 +213,7 @@ One more caution belongs here. Amber is soft and reactive for a gem: it scratche
 
 **Is 蜜蜡 the same as amber?** In gem trading, 蜜蜡 is the opaque, waxy-looking form of amber. The same two characters also mean beeswax in other contexts, so the word alone does not identify the material. Ask which sense is meant.
 
-**What is the difference between amber and the perfumery accord?** The fossil is a dug material with a faint warm note when heated. The accord is a constructed blend — labdanum for leathery sweetness, benzoin for balsamic warmth, vanilla for roundness — designed to suggest golden resin. Almost all "amber" fragrance is the second.
+**What is the difference between amber and the perfumery accord?** The fossil is a dug material with a faint warm note when heated. The accord is a constructed blend (labdanum for leathery sweetness, benzoin for balsamic warmth, vanilla for roundness) designed to suggest golden resin. Almost all "amber" fragrance is the second.
 
 **How did the classical texts explain amber's origin?** As resin transformed by time. The *Bencao Gangmu* records the belief that pine resin becomes amber after a thousand years, and that sweetgum resin entering the earth does the same. That is a traditional explanation of fossilisation, offered before geology existed as a science.
 
@@ -224,7 +224,7 @@ The classical citations are given in the original characters and read as histori
 - [本草纲目 木之一 on Wikisource](https://zh.wikisource.org/wiki/本草綱目/木之一)
 - [香乘 on Wikisource](https://zh.wikisource.org/wiki/香乘)
 
-Nothing in these sources supports a dosage, a medical claim or an industrial method, and none is inferred here. The geological account — burial, volatile loss, polymerisation — is standard materials science and is stated at the level of principle rather than as a measurement of any particular deposit.
+Nothing in these sources supports a dosage, a medical claim or an industrial method, and none is inferred here. The geological account (burial, volatile loss, polymerisation) is standard materials science and is stated at the level of principle rather than as a measurement of any particular deposit.
 
 ## Related Resources
 

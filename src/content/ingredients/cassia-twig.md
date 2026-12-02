@@ -18,7 +18,7 @@ related: ["cinnamon", "clove", "ginger"]
 
 > **Direct answer:** 桂枝 (guìzhī), cassia twig, is the slender young branch of *Cinnamomum cassia* — the laurel-family tree whose mature bark is sold as 桂皮. It smells warm, sweet, and woody, with the cinnamon family's spice but a lighter, greener body than the bark. In Chinese practice it is a materia-medica part first and an aromatic accent second, and almost every question about it turns on one fact: it is a different part of the same tree, not a different grade of the same material.
 
-The confusion this page exists to settle is not botanical. Anyone can see that a twig is not a piece of bark. The confusion is commercial and linguistic: two parts of one tree travel under related names, appear in the same catalogues, and get translated into English as though "cassia" were one thing. A buyer who orders "cassia" and receives a bundle of sticks has not been cheated — they have been given a real material with a real use — but they have not received what a cinnamon-bark specification describes, and the difference will show up in the censer.
+The confusion this page exists to settle is not botanical. Anyone can see that a twig is not a piece of bark. The confusion is commercial and linguistic: two parts of one tree travel under related names, appear in the same catalogues, and get translated into English as though "cassia" were one thing. A buyer who orders "cassia" and receives a bundle of sticks has not been cheated, they have been given a real material with a real use, but they have not received what a cinnamon-bark specification describes, and the difference will show up in the censer.
 
 ## Key facts
 
@@ -59,9 +59,9 @@ This is where English-language sourcing goes wrong most often, and it goes wrong
 
 The first is the bark split. 桂皮 and 肉桂 both point at bark, and the distinction between them is a matter of grade and use rather than species: 肉桂 tends to name the thicker, more aromatic bark valued in pharmacy and cooking, while 桂皮 is the everyday spice name. A supplier may use either. Neither means the twig.
 
-The second is the osmanthus collision. 桂花 — literally "桂 flower" — is *Osmanthus fragrans*, the sweet-scented ornamental whose flowers flavour tea and pastries. It has nothing to do with cinnamon. In a garden context, a tea context, or a place name, 桂 very often means osmanthus; in a spice or pharmacy context it means the laurel. A machine translation that renders every 桂 as "cinnamon" will produce nonsense in one direction or the other.
+The second is the osmanthus collision. 桂花, literally "桂 flower", is *Osmanthus fragrans*, the sweet-scented ornamental whose flowers flavour tea and pastries. It has nothing to do with cinnamon. In a garden context, a tea context, or a place name, 桂 very often means osmanthus; in a spice or pharmacy context it means the laurel. A machine translation that renders every 桂 as "cinnamon" will produce nonsense in one direction or the other.
 
-The third is the Western spice muddle. English "cinnamon" covers both *Cinnamomum verum* — true cinnamon, the thin, brittle, delicately scented bark — and *C. cassia*, the thicker, harsher Chinese cassia that dominates cheaper spice aisles. "Cassia" in a Western catalogue therefore usually means bark, not twig, which is exactly the mismatch that sends a buyer the wrong part.
+The third is the Western spice muddle. English "cinnamon" covers both *Cinnamomum verum* (true cinnamon, the thin, brittle, delicately scented bark) and *C. cassia*, the thicker, harsher Chinese cassia that dominates cheaper spice aisles. "Cassia" in a Western catalogue therefore usually means bark, not twig, which is exactly the mismatch that sends a buyer the wrong part.
 
 | Term | Points to | Family | Common English rendering |
 |---|---|---|---|
@@ -77,7 +77,7 @@ The lesson is narrow but worth internalising: in this corner of the materia medi
 
 **Direct answer:** Warm and sweet first, with a dry woody core and a green edge that the bark does not have. It reads like cinnamon heard from another room — the same family of notes at lower volume, with more wood and less heat.
 
-The opening is sweetness rather than pungency. Where bark hits with a hot, almost peppery sweetness, the twig arrives softer, closer to the smell of a fresh-cut hedge with a cinnamon stick buried in it. Under that sits a dry woody body — the smell of the branch itself, which is most of what the material is — and at the end a faint green bitterness that reminds you this was a living shoot.
+The opening is sweetness rather than pungency. Where bark hits with a hot, almost peppery sweetness, the twig arrives softer, closer to the smell of a fresh-cut hedge with a cinnamon stick buried in it. Under that sits a dry woody body (the smell of the branch itself, which is most of what the material is) and at the end a faint green bitterness that reminds you this was a living shoot.
 
 There is no camphor in this profile, and no resin. That distinguishes it from the other warm spices it gets grouped with: clove is sharper and more medicinal, ginger is brighter and more citrus-edged, and 白豆蔻 carries a cooling vapour that cassia never has. Cassia twig's contribution is weight without heat, which is a useful and slightly unusual thing in a blend.
 
@@ -85,7 +85,7 @@ I describe impressions, not chemistry. Anyone who tells you the exact oil conten
 
 ## What the classical record says
 
-**Direct answer:** The *Bencao Gangmu* (本草纲目) treats 桂 in its wood section, separating the bark from the young twig, and quotes an older line — 桂枝之下無雜木, "no other wood grows beneath the cassia" — from the *Lüshi Chunqiu*. The record establishes identity and standing; it does not establish clinical outcomes.
+**Direct answer:** The *Bencao Gangmu* (本草纲目) treats 桂 in its wood section, separating the bark from the young twig, and quotes an older line (桂枝之下無雜木, "no other wood grows beneath the cassia") from the *Lüshi Chunqiu*. The record establishes identity and standing; it does not establish clinical outcomes.
 
 Two things are being recorded there, and they are different in kind. One is a botanical and commercial observation: this tree yields several distinct articles, and the twig is one of them. The other is a claim about the tree's dominance over the ground it grows on — that nothing else thrives in its shade. The second is the kind of statement ancient texts make about impressive plants, and it should be read as repute rather than as ecology.
 
@@ -105,7 +105,7 @@ Editorially, I would go further. The twig is the more interesting of the two for
 
 ## From branch to bundle
 
-**Direct answer:** Young branches are cut, cleaned, dried, and either kept whole or sawn into short lengths. There is no distillation and no extraction — the material ships as wood — and the two decisions that shape quality are how young the branch was and how evenly it dried.
+**Direct answer:** Young branches are cut, cleaned, dried, and either kept whole or sawn into short lengths. There is no distillation and no extraction, the material ships as wood, and the two decisions that shape quality are how young the branch was and how evenly it dried.
 
 The sequence is short enough to describe in a paragraph, and every step has a visible signature in the finished bundle:
 
@@ -122,7 +122,7 @@ Two mechanism chains explain most of what goes wrong.
 
 ## A grading frame for a material that has no grades
 
-**Direct answer:** There is no formal ladder for cassia twig. What experienced buyers do is check five things in a fixed order — part, age, bark condition, dryness, aroma — and reject on the first failure rather than averaging across the list. The table below is our editorial version of that sequence.
+**Direct answer:** There is no formal ladder for cassia twig. What experienced buyers do is check five things in a fixed order (part, age, bark condition, dryness, aroma) and reject on the first failure rather than averaging across the list. The table below is our editorial version of that sequence.
 
 I should be explicit about its status. This is a decision aid we assembled from the physical variables that predict behaviour, not a standard used by any authority. A supplier quoting "Grade A cassia twig" is using a house label.
 
@@ -167,7 +167,7 @@ Three chains describe its behaviour in a burning stick.
 
 ## Where it sits among the warm materials
 
-**Direct answer:** It is the quietest member of the cinnamon group and the least resinous of the warm spices. Placed against bark, clove, ginger, and cardamom, its role is structural warmth — body without heat — which is a narrower job than any of the others do.
+**Direct answer:** It is the quietest member of the cinnamon group and the least resinous of the warm spices. Placed against bark, clove, ginger, and cardamom, its role is structural warmth, body without heat, which is a narrower job than any of the others do.
 
 A cross-map is more useful than a ranking here, because these materials are not competing for the same slot. What follows is editorial: a working sense of each material's shape, not a measured comparison.
 
@@ -202,7 +202,7 @@ The same logic applies to the working bench. A jar of cut twigs left open during
 
 **Direct answer:** Coumarin is a documented constituent of cassia bark and a reason some markets cap cassia content in food. We have no measurement for twig material here and make no claim that the twig matches the bark on this point. If coumarin matters for your market, test the lot you are using.
 
-This is a place where honesty costs something and is still the right call. The general concern about cassia and coumarin is real and well documented for bark; extrapolating it to the twig in either direction — "it must be safer" or "it must be the same" — is speculation. The material is a different part of the plant, and the only defensible statement is that the buyer should test what they buy if a regulatory limit applies.
+This is a place where honesty costs something and is still the right call. The general concern about cassia and coumarin is real and well documented for bark; extrapolating it to the twig in either direction, "it must be safer" or "it must be the same", is speculation. The material is a different part of the plant, and the only defensible statement is that the buyer should test what they buy if a regulatory limit applies.
 
 For incense, which is burned rather than eaten, the relevant exposure route is smoke, and the safety section below covers that. For any use that involves ingestion, the answer belongs to a qualified professional and a laboratory, not to a page like this one.
 
@@ -238,7 +238,7 @@ Nothing here is medical advice, and no therapeutic claim is made for burning thi
 
 ## Summary
 
-桂枝 is the young branch of *Cinnamomum cassia*, the same laurel-family tree that gives 桂皮. Its scent is warm, sweet, and woody rather than hot and resinous, because the aromatic load sits in a thin bark layer over a woody core. The classical record places it in the materia medica and separates it from the bark; the trade places it as a supporting note rather than a lead. Its whole specification is part-level precision — twig, not bark — and its practical value is the one thing the bark cannot do: add cinnamon-family weight without adding heat.
+桂枝 is the young branch of *Cinnamomum cassia*, the same laurel-family tree that gives 桂皮. Its scent is warm, sweet, and woody rather than hot and resinous, because the aromatic load sits in a thin bark layer over a woody core. The classical record places it in the materia medica and separates it from the bark; the trade places it as a supporting note rather than a lead. Its whole specification is part-level precision (twig, not bark) and its practical value is the one thing the bark cannot do: add cinnamon-family weight without adding heat.
 
 **Key takeaways**
 

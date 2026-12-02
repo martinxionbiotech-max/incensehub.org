@@ -74,7 +74,7 @@ Three variables move that profile:
 2. **Drying method.** Slow drying in shade preserves a rounder green note. Fast, hot drying can push the leaf toward a hay-like or slightly scorched smell. Drying in damp conditions is worse than either, because it invites mould before the leaf is stable.
 3. **Storage.** The volatile fraction is not fixed. Leaf held in paper in a dry room softens over a season; leaf held in a sealed jar while still slightly damp goes musty and loses the top of its range.
 
-A useful way to think about it: mugwort's aroma is a *top-and-middle* herb note with no base of its own. It arrives quickly and leaves quickly, which is exactly why it works as an accent and poorly as a foundation. The sweet woods behave in the opposite way — slow to arrive, long to leave — and that asymmetry is the practical reason the two combine well.
+A useful way to think about it: mugwort's aroma is a *top-and-middle* herb note with no base of its own. It arrives quickly and leaves quickly, which is exactly why it works as an accent and poorly as a foundation. The sweet woods behave in the opposite way (slow to arrive, long to leave) and that asymmetry is the practical reason the two combine well.
 
 The camphoraceous edge is the part that divides people. In a small proportion it reads as cleanliness and lift. Past that proportion it reads as medicine cabinet, and in smoke it can turn sharp and acrid. This page treats "how much" as a formulation question rather than a fixed number, because the threshold depends on what the herb is sitting next to: a blend of resins will absorb far more mugwort than a blend of light florals.
 
@@ -210,7 +210,7 @@ Smoke quantity is not a measure of quality. A clean, well-dried leaf can produce
 
 The festival falls on the fifth day of the fifth lunar month, a point in the year when the weather in much of China turns hot and wet at the same time. That timing explains the custom better than any symbolic reading. Mugwort is strongly scented, it dries into a bundle that holds its shape, and it is abundant exactly when households want something at the door. The same logic puts calamus (菖蒲) beside it: two aromatic plants, hung together, at the moment when the insect season opens.
 
-The visual vocabulary that grew around the practice — bundles tied at the door, mugwort figures, sachets of dried herb — is cultural rather than pharmacological. It belongs to the same family of customs as spring cleaning and seasonal food: a marker that the year has turned, expressed through the materials at hand.
+The visual vocabulary that grew around the practice (bundles tied at the door, mugwort figures, sachets of dried herb) is cultural rather than pharmacological. It belongs to the same family of customs as spring cleaning and seasonal food: a marker that the year has turned, expressed through the materials at hand.
 
 For an incense maker, the festival has a commercial rhythm worth understanding. Demand for whole bundles spikes before the date and collapses after it, while demand for leaf and powder is steadier because blending does not care about the calendar. Material bought in the post-festival lull is often the same crop that was bundled weeks earlier, at a better price, provided it was stored properly in the interval. Buyers who treat the festival as the only season for mugwort pay a premium for timing rather than for quality.
 
@@ -224,7 +224,7 @@ A sachet is a simple object: a cloth bag, a few grams of dried leaf, sometimes a
 
 The commercial logic differs from incense in three ways. There is no combustion, so the smoke question disappears and the product suits households that avoid burning anything. The aroma is quiet and close-range, so the herb can be used at a proportion that would be invisible in a censer. And the material requirement is different: sachet leaf wants a clean, intact, well-dried cut with good colour, because the buyer sees the contents through the cloth and handles the bag directly.
 
-That last point is a useful discipline for suppliers. A lot that is too stemmy or dusty for a premium sachet is not thereby useless — it can still go into powder for sticks — but the two uses should not be fed from the same unsorted sack and described with the same word.
+That last point is a useful discipline for suppliers. A lot that is too stemmy or dusty for a premium sachet is not thereby useless, it can still go into powder for sticks, but the two uses should not be fed from the same unsorted sack and described with the same word.
 
 ## Moxibustion is a different domain
 
@@ -314,7 +314,7 @@ Mugwort also deserves a specific caution that the general incense guidance does 
 
 > **Direct answer:** These are the questions buyers and burners ask most often, answered briefly and pointed at the section that explains each one in full.
 
-**Is mugwort the same thing as moxa?** No. Moxa (艾绒) is a processed form of mugwort leaf — ground, sieved, and softened into a floss — made for moxibustion, a traditional Chinese medicine practice. Mugwort as incense is dried leaf, cut leaf, or powder, burned for its scent and its cultural associations. The starting plant is the same; the product, the purpose, and the risk profile are not. A supplier quoting moxa grades is quoting a medical material, and those grades do not describe incense quality.
+**Is mugwort the same thing as moxa?** No. Moxa (艾绒) is a processed form of mugwort leaf (ground, sieved, and softened into a floss) made for moxibustion, a traditional Chinese medicine practice. Mugwort as incense is dried leaf, cut leaf, or powder, burned for its scent and its cultural associations. The starting plant is the same; the product, the purpose, and the risk profile are not. A supplier quoting moxa grades is quoting a medical material, and those grades do not describe incense quality.
 
 **What does mugwort actually smell like when it burns?** The burned scent is drier and sharper than the cold leaf. The green, hay-like note survives, the camphor edge sharpens, and a bitter, slightly acrid tail appears if the herb is packed loose and burns hot. In a bound stick the same leaf reads rounder and slower, because the restricted air supply keeps the smouldering front cooler. The difference between those two experiences is packaging, not plant quality.
 

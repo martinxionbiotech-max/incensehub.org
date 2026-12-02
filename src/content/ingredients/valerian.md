@@ -95,7 +95,7 @@ Spikenard is the closest comparison in classical terms, because it is the one me
 
 ## Choosing between them
 
-> **Direct answer:** Pick by the job the base has to do — hold a floral, add warmth, add dryness, or add powder — not by the word "earthy."
+> **Direct answer:** Pick by the job the base has to do (hold a floral, add warmth, add dryness, or add powder) not by the word "earthy."
 
 | If the blend needs | Reach for | Why | Watch out for |
 |---|---|---|---|

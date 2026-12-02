@@ -45,7 +45,7 @@ The reasoning behind each row is a chain: format → ember behaviour → the sup
 
 ## Placement: Five Rules, One Idea
 
-**Direct answer:** All five placement rules reduce to a single idea — keep the ember and its ash from ever reaching a fuel — so the surface is fireproof, the holder is stable, and the space around it is bare.
+**Direct answer:** All five placement rules reduce to a single idea, keep the ember and its ash from ever reaching a fuel, so the surface is fireproof, the holder is stable, and the space around it is bare.
 
 1. **Something that will not burn underneath** — stone, ceramic, glass or metal, never bare wood or paper.
 2. **Inland from the edge** — a flat spot where a knock cannot tip it over.
@@ -77,7 +77,7 @@ The practical version of this is a sequence you run before the match: open the w
 
 ## Extinguishing without guessing
 
-**Direct answer:** End every burn by making the ember stop — snuff it, snap it, or wait for it to cool — and confirm it is out before you walk away.
+**Direct answer:** End every burn by making the ember stop (snuff it, snap it, or wait for it to cool) and confirm it is out before you walk away.
 
 | Format | How to end it |
 |---|---|
@@ -120,7 +120,7 @@ Most incidents start because the right object was in another room. A kit closes 
 
 ## Reading the holder before the burn
 
-**Direct answer:** The holder itself can be checked in ten seconds — material, weight, fit, and tray size — and that check catches most of the fire risk the way a shelf inspection catches a cracked coil.
+**Direct answer:** The holder itself can be checked in ten seconds (material, weight, fit, and tray size) and that check catches most of the fire risk the way a shelf inspection catches a cracked coil.
 
 | Check | What you want | What warns you off |
 |---|---|---|
@@ -129,7 +129,7 @@ Most incidents start because the right object was in another room. A kit closes 
 | Fit | A socket or dish sized to the shape | A loose socket that lets a stick lean |
 | Tray | Large enough for the full burn | A catcher too small for the ash it receives |
 
-A holder that fails any one of these is a holder that will fail during a burn, and the fix — swapping it for the right support — is the cheapest insurance on this page. The deeper walkthrough is in [the safety guide](/blog/incense-safety-guide/).
+A holder that fails any one of these is a holder that will fail during a burn, and the fix, swapping it for the right support, is the cheapest insurance on this page. The deeper walkthrough is in [the safety guide](/blog/incense-safety-guide/).
 
 ---
 
@@ -172,13 +172,13 @@ The judgment boundary worth holding: **a holder is fire-safe only when it is bot
 
 **Direct answer:** A draft does not just relocate ash — it feeds the ember, and the oxygen it adds is the single fastest way to turn a slow smoulder into a fast, ash-spitting burn.
 
-Run the chain: a still ember burns at the rate its own air supply allows → a breeze replaces that air faster → the ember gets more oxygen per second → combustion accelerates → the tip glows hotter and consumes the stick quicker → the faster burn sheds ash more aggressively → more airborne ash raises the odds a live spark lands on fuel. That is the mechanism behind "keep it out of the direct airflow." Ventilate the room, but do not aim moving air at the glowing tip, because the two jobs — clearing smoke and feeding fire — sit on opposite sides of the same moving column of air.
+Run the chain: a still ember burns at the rate its own air supply allows → a breeze replaces that air faster → the ember gets more oxygen per second → combustion accelerates → the tip glows hotter and consumes the stick quicker → the faster burn sheds ash more aggressively → more airborne ash raises the odds a live spark lands on fuel. That is the mechanism behind "keep it out of the direct airflow." Ventilate the room, but do not aim moving air at the glowing tip, because the two jobs, clearing smoke and feeding fire, sit on opposite sides of the same moving column of air.
 
 ---
 
 ## A longer stick is a different physics problem
 
-**Direct answer:** A long stick changes two things at once — more ash to catch over a longer span, and a higher centre of gravity once the rod is seated — so the support should be sized to the burn it must survive, not to the stick's length alone.
+**Direct answer:** A long stick changes two things at once (more ash to catch over a longer span, and a higher centre of gravity once the rod is seated) so the support should be sized to the burn it must survive, not to the stick's length alone.
 
 | Signal | Short stick | Long stick |
 |---|---|---|
@@ -187,7 +187,7 @@ Run the chain: a still ember burns at the rate its own air supply allows → a b
 | Socket demand | Shallow is fine | Deep socket wanted |
 | Base demand | Modest | Wide, heavy base |
 
-A long stick in a shallow socket with a light base leans as it burns and sheds ash over a wide arc, while a short stick in the same setup barely moves. The mismatch — long rod, shallow holder — is the same category of error as the wrong-holder mistake, just one step more subtle. *The author's view, not a verified fact.*
+A long stick in a shallow socket with a light base leans as it burns and sheds ash over a wide arc, while a short stick in the same setup barely moves. The mismatch (long rod, shallow holder) is the same category of error as the wrong-holder mistake, just one step more subtle. *The author's view, not a verified fact.*
 
 ---
 
@@ -212,7 +212,7 @@ Partly. The smoke problem shrinks outdoors because there is no sealed volume to 
 
 ## Evidence status
 
-This page is a handling guide, not an instrumented study. The fire reasoning — heat crossing a thin base, conduction along metal, oxygen accelerating a smoulder — follows from ordinary combustion behaviour and from regulator guidance on clearances and unattended open flame. No holder here was tested, no surface temperature is asserted, and no incident data is claimed. Passages marked as the author's view are judgment calls built on that reasoning rather than findings. The safety rules are deliberately conservative, so they hold whether or not a particular holder has ever failed in practice.
+This page is a handling guide, not an instrumented study. The fire reasoning (heat crossing a thin base, conduction along metal, oxygen accelerating a smoulder) follows from ordinary combustion behaviour and from regulator guidance on clearances and unattended open flame. No holder here was tested, no surface temperature is asserted, and no incident data is claimed. Passages marked as the author's view are judgment calls built on that reasoning rather than findings. The safety rules are deliberately conservative, so they hold whether or not a particular holder has ever failed in practice.
 
 ## Summary
 

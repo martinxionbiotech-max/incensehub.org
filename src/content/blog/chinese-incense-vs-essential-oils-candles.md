@@ -12,7 +12,7 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-**Direct answer:** Incense, an oil diffuser, and a candle all put fragrance into a room, but each gets there by a different physical path — burning plant matter, misting a distilled oil, or melting a wax fuel — so the real choice among them is a choice about smoke, flame, and how much watching the device needs.
+**Direct answer:** Incense, an oil diffuser, and a candle all put fragrance into a room, but each gets there by a different physical path (burning plant matter, misting a distilled oil, or melting a wax fuel) so the real choice among them is a choice about smoke, flame, and how much watching the device needs.
 
 ## Key facts
 
@@ -24,7 +24,7 @@ Incense works by combustion, or by warming wood and resin until they give up sce
 
 **Direct answer:** What separates the three is not their fragrance but their release mechanism — whether the smell reaches you by burning a solid, misting a liquid, or consuming a fuel.
 
-Strip the labels away and you are holding three unrelated physics problems. Incense is a solid that must reach its ignition temperature — or sit just beneath it — before it lets go of its aroma, which is exactly why it makes ash and visible smoke. A diffuser is a liquid, a distilled essential oil thinned in water and broken into airborne droplets, which is why it leaves nothing behind to wipe up. A candle is a fuel that melts, climbs a wick, and burns, which is why it also yields flame and glow.
+Strip the labels away and you are holding three unrelated physics problems. Incense is a solid that must reach its ignition temperature, or sit just beneath it, before it lets go of its aroma, which is exactly why it makes ash and visible smoke. A diffuser is a liquid, a distilled essential oil thinned in water and broken into airborne droplets, which is why it leaves nothing behind to wipe up. A candle is a fuel that melts, climbs a wick, and burns, which is why it also yields flame and glow.
 
 The marketing language follows directly. "Smoke-free" almost always points to the diffuser route. "Hours of steady scent with no relighting" points to a slow solid like a coil or stick. "Ambience" points to a candle's flame. The route predicts what you will actually live with far better than the scent notes on the box ever could.
 
@@ -34,7 +34,7 @@ The reason this matters before you spend anything: a device's *inconvenience* is
 
 ## What runs through each device
 
-**Direct answer:** Incense and candles both burn, but they consume different substances — plant matter versus wax — while a diffuser burns nothing at all.
+**Direct answer:** Incense and candles both burn, but they consume different substances, plant matter versus wax, while a diffuser burns nothing at all.
 
 - **Incense:** heat meets the wood or resin → the material pyrolyzes, coming apart under heat → volatile aromatics and fine smoke particles escape together → the room takes on a deep, resinous smell with visible smoke and an ash residue.
 - **Diffuser:** ultrasonic vibration (or low heat) shakes the oil-and-water mixture → it shatters into micro-droplets → the mist carries the oil into the air → nothing combusts, so there is no soot and no ash.
@@ -81,7 +81,7 @@ Here is the boundary of judgment, written as conditions rather than rankings:
 
 **Direct answer:** The most common mistake is collapsing "essential oil" and "incense" into one category — one is an extract, the other is whole plant material, and they behave differently in every way that matters.
 
-An essential oil is a concentrated liquid that a distiller pulls out of a plant, usually with steam. Incense, in its classical sense, is the plant matter itself — ground wood, resin, flowers — set alight or warmed. The two move on different clocks and different textures. A sandalwood stick smolders for tens of minutes and gives a slow, layered, smoky character; a drop of sandalwood oil in a diffuser flashes off in a fraction of that time and reads as a single bright note.
+An essential oil is a concentrated liquid that a distiller pulls out of a plant, usually with steam. Incense, in its classical sense, is the plant matter itself (ground wood, resin, flowers) set alight or warmed. The two move on different clocks and different textures. A sandalwood stick smolders for tens of minutes and gives a slow, layered, smoky character; a drop of sandalwood oil in a diffuser flashes off in a fraction of that time and reads as a single bright note.
 
 The trap sits on the label. Some sticks add essential or fragrance oils to a base instead of using the named wood — fine, but different. When the packaging leans on an oil-derived name for what is really an oil-scented base, you are paying for the *claim*, not the material. The [guide to oils inside incense](/blog/essential-oils-in-incense/) works through that distinction in full.
 
@@ -91,7 +91,7 @@ There is a second, quieter version of the same error that runs the other directi
 
 ## Reading the three as a decision, not a contest
 
-**Direct answer:** Name what you actually want released — depth and ritual, clean continuity, or light plus scent — then pick the route that delivers exactly that.
+**Direct answer:** Name what you actually want released (depth and ritual, clean continuity, or light plus scent) then pick the route that delivers exactly that.
 
 Three questions settle it:
 
@@ -105,7 +105,7 @@ Answer those three and "which is best" dissolves, because each answer points to 
 
 ## How the smoke and the mist actually travel
 
-**Direct answer:** A smoke plume and an oil mist behave like two different fluids in the same room — one settles, the other hangs — and that is the physical difference you experience as "heavy" versus "clean."
+**Direct answer:** A smoke plume and an oil mist behave like two different fluids in the same room (one settles, the other hangs) and that is the physical difference you experience as "heavy" versus "clean."
 
 A burning stick sheds solid particles, each carrying a little unburned resin → the particles drift, still releasing scent → they come to rest on shelves, lamps, and fabric as fine dust → the room keeps smelling of incense after the ember dies. A diffuser throws out water-thinned droplets → the water evaporates in seconds → the oil stays airborne on its own vapour pressure → nothing solid lands → the scent disappears when the switch goes off.
 
@@ -151,7 +151,7 @@ The route, and everything follows from it. Incense warms or burns plant material
 No — one is the plant, the other a fraction of it. Classical incense is the material itself: wood, resin, flowers, spice, heated or lit. An essential oil has been separated out, usually by steam, into a concentrate. That is why a chip of agarwood or sandalwood unfolds slowly in layers while a drop of oil reads as one note and disappears fast. Some sticks are scented with oils over a base, which is exactly why the label deserves a second look. See [essential oils in incense](/blog/essential-oils-in-incense/).
 
 ### Q: Which is better, incense or a candle?
-Neither, before you name the goal. Incense offers the material experience — wood or resin, deep and tied to ritual — at the cost of smoke and ash. A candle gives light and scent together, reads as cosy, and asks for a watched flame. Scent with light points to the candle; a focused session points to incense.
+Neither, before you name the goal. Incense offers the material experience (wood or resin, deep and tied to ritual) at the cost of smoke and ash. A candle gives light and scent together, reads as cosy, and asks for a watched flame. Scent with light points to the candle; a focused session points to incense.
 
 ### Q: Do all three make smoke?
 Not equally. Incense makes the most, since plant material is burning, though 隔火焚香 (indirect-fire) keeps the plume thin by warming material over buried charcoal. A diffuser makes none — nothing combusts. A candle falls between: a flame produces some soot and fine particles, well below a burning stick. Where smoke is the concern, a diffuser or an electrically heated resin setup is the lighter route.

@@ -13,7 +13,7 @@ author: "IncenseHub Editorial Team"
 
 
 
-**Direct answer:** 花蕊夫人衙香 is a rich court 合香 attributed to 花蕊夫人 (Lady Huarui), consort of the Later Shu ruler 孟昶. Its core is the classic court trio — agarwood, sandalwood and musk — with frankincense, borneol and the shellfish fixative 甲香 adding depth.
+**Direct answer:** 花蕊夫人衙香 is a rich court 合香 attributed to 花蕊夫人 (Lady Huarui), consort of the Later Shu ruler 孟昶. Its core is the classic court trio (agarwood, sandalwood and musk) with frankincense, borneol and the shellfish fixative 甲香 adding depth.
 
 ## Key facts
 
@@ -33,7 +33,7 @@ Read as a procedure, the formula has four stages: reduce the aromatics to a powd
 
 ## What each material is doing
 
-**Direct answer:** The formula is a 君臣佐使 structure — a chief, ministers, assistants and guides — and every ingredient has a job beyond smelling pleasant.
+**Direct answer:** The formula is a 君臣佐使 structure (a chief, ministers, assistants and guides) and every ingredient has a job beyond smelling pleasant.
 
 | Role | Ingredient | Function in the blend |
 |---|---|---|
@@ -46,7 +46,7 @@ The role names are not decoration. They describe a hierarchy of quantity and fun
 
 ## Reading the Proportions
 
-**Direct answer:** The recorded quantities form a 3:3:1:1 balance — six liǎng of agarwood against one liǎng each of sandalwood, frankincense and operculum — with the precious accents at a tenth of a liǎng or less.
+**Direct answer:** The recorded quantities form a 3:3:1:1 balance (six liǎng of agarwood against one liǎng each of sandalwood, frankincense and operculum) with the precious accents at a tenth of a liǎng or less.
 
 A 两 (liǎng) sat near 37 g in Song–Ming practice, yet the figure moved with the dynasty, roughly 31–41 g. Ten 钱 (qián) made a liǎng (about 3.7 g), and ten 分 (fēn) a qián (about 0.37 g) — all approximations. Convert the lines once so the proportions become visible, then work from the ratio. That is the page's first judgment boundary: a maker who follows gram arithmetic exactly can still land on a different incense, because the units were never standard and the materials vary. The gram weight is a guess dressed as precision; the ratio is the portable part.
 
@@ -78,7 +78,7 @@ The pattern generalises: a strong material measured small can change a blend's c
 
 ## The Guide Team: Fixatives and Combustion Aids
 
-**Direct answer:** The 使 role is a small team — 甲香 and musk hold the scent, while 炭皮末 and 朴硝 keep the dense cake burning — and each member solves a different physical problem.
+**Direct answer:** The 使 role is a small team (甲香 and musk hold the scent, while 炭皮末 and 朴硝 keep the dense cake burning) and each member solves a different physical problem.
 
 甲香 is the shell door of a sea snail, a hard disc that closes the opening. Classical practice treats it (法制) before it enters a blend, a step that strips the marine edge; what remains works as a fixative, slowing the loss of volatile notes so the cake unfolds over an evening rather than flashing off in a minute. Think of it as a timekeeper rather than a note. The [onycha ingredient entry](/ingredients/onycha/) goes further into the material.
 
@@ -88,7 +88,7 @@ The combustion aids address the opposite problem. A resin-heavy cake packs tight
 
 **Direct answer:** 衙香 is a class of compound incense burned in the yamen (官署, official offices) and at court, not a single recipe — the 陈氏香谱 alone lists fifteen of them.
 
-The word points at a workplace, not a province or a botanical. Officials burned scent in the yamen, where administration happened, and the practice carried a message about rank. Recipes under the label share a costly spine — 沉香, 檀香 and 麝香 — which makes them read as palace material rather than study material. Ask what a 衙香 cost and you are closer to its identity than asking what it smelled like.
+The word points at a workplace, not a province or a botanical. Officials burned scent in the yamen, where administration happened, and the practice carried a message about rank. Recipes under the label share a costly spine (沉香, 檀香 and 麝香) which makes them read as palace material rather than study material. Ask what a 衙香 cost and you are closer to its identity than asking what it smelled like.
 
 Fame and typicality are different things here. The 花蕊夫人 entry is the best known, yet its character comes from a particular choice: two cuts of agarwood, a borneol lift and a complete 君臣佐使 ladder. Treating 衙香 as one smell flattens the class; treating it as one price band flattens the variety inside the class.
 
@@ -110,7 +110,7 @@ Neither side wins. A household with money could afford woods and resins, and the
 
 **Direct answer:** Two caveats frame the recipe: the attribution is traditional, and 甲香 is an animal-derived fixative that many modern makers omit.
 
-The 花蕊夫人 attribution is a traditional label, not a signed document. Lady Huarui was a real figure — a consort and poet of the Later Shu — and her name carries genuine weight, but nothing connects her hand to this particular formula. The recipe survives in the 香乘 as a recorded formula, and the name functions as a title rather than a byline.
+The 花蕊夫人 attribution is a traditional label, not a signed document. Lady Huarui was a real figure, a consort and poet of the Later Shu, and her name carries genuine weight, but nothing connects her hand to this particular formula. The recipe survives in the 香乘 as a recorded formula, and the name functions as a title rather than a byline.
 
 The second caveat is the material itself. 甲香 comes from a sea snail, and its inclusion makes the recipe unsuitable for vegetarian or vegan makers. Musk is also animal-derived, and many contemporary makers avoid it. A modern reproduction is therefore an interpretation, not a copy.
 
@@ -184,7 +184,7 @@ Because a trace is enough to steer the blend. Half a qián of borneol cools and 
 
 ## Summary
 
-花蕊夫人衙香 is a palace-grade compound built on six liǎng of agarwood across two grades, with one-liǎng supports of sandalwood, frankincense and operculum, and trace accents of borneol and musk. Its method — grind, bind with honey, warm over water, rest seven days, press into cakes — is as much a part of the formula as the ingredient list.
+花蕊夫人衙香 is a palace-grade compound built on six liǎng of agarwood across two grades, with one-liǎng supports of sandalwood, frankincense and operculum, and trace accents of borneol and musk. Its method (grind, bind with honey, warm over water, rest seven days, press into cakes) is as much a part of the formula as the ingredient list.
 
 - The 3:3:1:1 ratio is the portable content; the gram weights are period approximations.
 - 衙香 names a class of office and court scents, not a single fragrance.

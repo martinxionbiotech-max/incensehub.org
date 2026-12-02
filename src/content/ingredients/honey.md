@@ -83,7 +83,7 @@ Start with raw honey. It carries more water than the finished craft wants, and i
 
 Now run the simmer. Gentle heat → foam rises and is skimmed away → water leaves the surface → the sugar fraction concentrates → viscosity climbs → the same weight of honey now delivers more binding with less added water. Cooled, the material is thicker, darker, and less eager to absorb moisture from the air. Pills bound with it hold their edge, dry to a harder surface, and store without weeping.
 
-Two practical notes follow from that, both editorial rather than quoted from a manual. The first is that the simmer is a low, slow operation: honey that is boiled hard darkens, takes on a bitter edge, and loses the very volatiles that make it pleasant to work with. The second is that the manuals describe the goal in words rather than numbers — skim the foam, drive off the extra water, stop when the honey runs thick — so a workshop has to learn its own endpoint by watching how the cooled material behaves in a test batch. There is no published specification for incense-grade honey, and anyone who claims one is inventing it.
+Two practical notes follow from that, both editorial rather than quoted from a manual. The first is that the simmer is a low, slow operation: honey that is boiled hard darkens, takes on a bitter edge, and loses the very volatiles that make it pleasant to work with. The second is that the manuals describe the goal in words rather than numbers (skim the foam, drive off the extra water, stop when the honey runs thick) so a workshop has to learn its own endpoint by watching how the cooled material behaves in a test batch. There is no published specification for incense-grade honey, and anyone who claims one is inventing it.
 
 A short comparison makes the difference concrete.
 
@@ -104,7 +104,7 @@ The vocabulary is worth unpacking, because the same word does two jobs. In scent
 
 The 香乘 formula for 江南李主帐中香 (the bedchamber incense attributed to the ruler of Jiangnan) shows the architecture plainly: 沉香、檀香、乳香、琥珀、蜂蜜、茉莉花 — agarwood, sandalwood, frankincense, amber, honey, jasmine. The ground aromatics are bound in honey, rolled into pills, and the outside is coated with dried jasmine. Read the list as a structure rather than a recipe and the logic appears: four aromatics form the body, one material binds the body, and one material sits on the surface.
 
-That surface coat is a small piece of engineering worth noticing. A coating burns before the core does. The jasmine therefore releases early and reads as an opening note, while the agarwood, sandalwood, frankincense, and amber — the dense, resinous core — come up behind it and carry the rest of the burn. Honey makes that two-stage construction possible, because a bound core can be rolled, handled, and coated without falling apart. The recipe is often quoted as a curiosity. It is better read as a demonstration of what a binder buys you: geometry, and with geometry, sequence.
+That surface coat is a small piece of engineering worth noticing. A coating burns before the core does. The jasmine therefore releases early and reads as an opening note, while the agarwood, sandalwood, frankincense, and amber (the dense, resinous core) come up behind it and carry the rest of the burn. Honey makes that two-stage construction possible, because a bound core can be rolled, handled, and coated without falling apart. The recipe is often quoted as a curiosity. It is better read as a demonstration of what a binder buys you: geometry, and with geometry, sequence.
 
 ## Matching the binder to the powder
 
@@ -192,11 +192,11 @@ Four boundaries are worth stating plainly.
 - **It cannot replace time.** Curing and drying are processes, not formalities. A honey-bound form that is rushed to the shelf carries its water with it, and no amount of careful packing reverses that.
 - **It cannot make a weak formula burn cleanly.** Burn quality comes from the ratio of aromatic to fuel, from particle size, and from airflow around the form. The binder contributes to all three only at the margin. A blend that smoulders badly with one binder will usually smoulder badly with another.
 
-The positive version of the same point: honey is a structural material with a narrow, well-defined job. Judge it on how well it does that job — cohesion, drying behaviour, stability in storage — and stop expecting it to solve problems that belong to the powder, the formula, or the schedule. That framing is what separates a workshop that gets repeatable results from one that keeps changing suppliers in search of a fix that was never in the binder.
+The positive version of the same point: honey is a structural material with a narrow, well-defined job. Judge it on how well it does that job (cohesion, drying behaviour, stability in storage) and stop expecting it to solve problems that belong to the powder, the formula, or the schedule. That framing is what separates a workshop that gets repeatable results from one that keeps changing suppliers in search of a fix that was never in the binder.
 
 ## Specifying honey when you are buying it
 
-**Direct answer:** A honey specification for incense is a specification of working properties — refinement state, consistency, cleanliness, and storage behaviour — not of floral variety or flavour. There is no formal grading ladder, so the buyer has to build the checks.
+**Direct answer:** A honey specification for incense is a specification of working properties (refinement state, consistency, cleanliness, and storage behaviour) not of floral variety or flavour. There is no formal grading ladder, so the buyer has to build the checks.
 
 The trap here is that honey is a food, and food language follows it into the conversation. A supplier will describe colour, floral source, and taste, all of which are legitimate ways to sell a food and nearly irrelevant ways to sell a binder. A buyer who negotiates on varietal is buying the wrong attribute.
 
@@ -211,11 +211,11 @@ The trap here is that honey is a food, and food language follows it into the con
 
 Editorially, the strongest single question a buyer can ask is the least glamorous one: "Has this been refined for binding, and can you keep the lot consistent?" A supplier who can answer that question is selling a process material. A supplier who answers with a flavour description is selling a food and hoping the buyer does not notice.
 
-An acceptance routine worth keeping, small and unglamorous: bind a sample of a familiar powder base with the new lot and with your current stock, using the same working method, dry both under the same conditions, and compare after a few days. You are not looking for which one smells better — neither will — but for which one holds its edge, releases from the mould cleanly, and feels dry at the centre. Two lots can pass every paperwork check and still diverge here, and that divergence is what surfaces later in a production run.
+An acceptance routine worth keeping, small and unglamorous: bind a sample of a familiar powder base with the new lot and with your current stock, using the same working method, dry both under the same conditions, and compare after a few days. You are not looking for which one smells better, neither will, but for which one holds its edge, releases from the mould cleanly, and feels dry at the centre. Two lots can pass every paperwork check and still diverge here, and that divergence is what surfaces later in a production run.
 
 ## Three assumptions about honey that do not survive the workshop
 
-**Direct answer:** The three most common assumptions — that honey sweetens the smoke, that darker honey binds better, and that honey preserves a blend — are wrong in ways that change what a buyer should ask for.
+**Direct answer:** The three most common assumptions (that honey sweetens the smoke, that darker honey binds better, and that honey preserves a blend) are wrong in ways that change what a buyer should ask for.
 
 - **"Honey makes the smoke sweet."** The sweetness is a combustion product, not the jar aroma, and it is faint. Push the dose and it inverts into a scorched, acrid edge. A buyer who chooses a honey for its dessert-like smell is choosing an attribute the burner will not reward.
 - **"Darker honey is a stronger binder."** Colour tracks floral source, storage age, and heat history, none of which is binding strength. A dark honey may be dark because it was overheated during handling — the opposite of what a binder wants, since heat drives off the volatiles that make the material pleasant to work and pushes the sugars toward the bitter end.
@@ -265,7 +265,7 @@ The scale below is our editorial working tool, not a trade standard. Its value i
 | Marginal | Slightly thin or foamy; needs a longer knead to distribute | Slow to skin; forms soften in a warm room | Use for tests only; refine before production |
 | Unusable | Watery, fermenting, or separating; pools on the powder | Never sets hard; mould appears in storage | Reject the lot; do not blend it away in small amounts |
 
-The middle tier is the dangerous one, because marginal stock produces a batch that looks acceptable on the rack and fails in the jar three weeks later. A workshop that keeps only two categories — good and bad — tends to file marginal material under good, and pays for it later in returns it cannot explain.
+The middle tier is the dangerous one, because marginal stock produces a batch that looks acceptable on the rack and fails in the jar three weeks later. A workshop that keeps only two categories, good and bad, tends to file marginal material under good, and pays for it later in returns it cannot explain.
 
 ## Storage and working life
 
@@ -281,7 +281,7 @@ Crystallisation is a different matter and not a defect. Honey can granulate as i
 
 In the *Bencao Gangmu* (本草纲目), the insect chapter gives 蜂蜜, 蜜蜡, and 蜜蜂 their own separate notices. That separation is useful to a modern reader: the classical compiler was not lumping hive products into one category, but keeping three materials with three different uses apart. The incense manuals follow the same logic when they call for honey as a binder and wax as a coating.
 
-What the record does not give is a chemistry of binding. The manuscripts describe actions — simmer, skim, knead, roll, coat, dry — and leave the mechanism implicit. Reading them as craft instructions works. Reading them as pharmacology does not, and this page does not go there. No claim is made here about ingesting honey or about any therapeutic effect.
+What the record does not give is a chemistry of binding. The manuscripts describe actions (simmer, skim, knead, roll, coat, dry) and leave the mechanism implicit. Reading them as craft instructions works. Reading them as pharmacology does not, and this page does not go there. No claim is made here about ingesting honey or about any therapeutic effect.
 
 ## Safety
 

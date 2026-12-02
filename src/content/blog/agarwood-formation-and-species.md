@@ -28,7 +28,7 @@ The useful distinction is between **formation** and **quality**. Formation expla
 ## Key Takeaways
 
 - A wound alone is not enough. The tree must respond, and the microbial community shapes the response.
-- The old single-fungus story — *Phaeoacremonium parasitica* and nothing else — is too simple for the current evidence.
+- The old single-fungus story, *Phaeoacremonium parasitica* and nothing else, is too simple for the current evidence.
 - Sesquiterpenes and chromones are different chemical families with different behaviour in heat and solvent.
 - 生结 and 熟结 describe where the resin formed, not how good it is.
 - Plantation induction is a real technology, not a synonym for fake. The question is method, dose, and honesty.
@@ -38,7 +38,7 @@ The useful distinction is between **formation** and **quality**. Formation expla
 
 ## The five-stage formation clock
 
-**Direct answer:** Agarwood formation runs through wound, colonisation, chemical response, maturation, and — in wild material — death and burial. Each stage leaves a different fingerprint in the wood.
+**Direct answer:** Agarwood formation runs through wound, colonisation, chemical response, maturation, and, in wild material, death and burial. Each stage leaves a different fingerprint in the wood.
 
 **1. The wound.** Wind, lightning, insects, animals, or a deliberate cut breach the bark and cambium. The tree cannot heal the breach quickly, so the site stays open to air and water.
 
@@ -48,7 +48,7 @@ The useful distinction is between **formation** and **quality**. Formation expla
 
 **4. Maturation.** Resin accumulates over years. The wood darkens, gains density, and becomes hydrophobic. This is the stage buyers are actually paying for, and it is the stage a photograph cannot verify.
 
-**5. Death and burial.** In wild forests, a resinous tree may die, fall, and lie in leaf litter for years. The result is 熟结 — "ripe" or "matured" formation — where the wood has weathered, the resin has concentrated, and the aroma has had time to change. Plantation material is usually harvested from living trees, which is 生结.
+**5. Death and burial.** In wild forests, a resinous tree may die, fall, and lie in leaf litter for years. The result is 熟结, "ripe" or "matured" formation, where the wood has weathered, the resin has concentrated, and the aroma has had time to change. Plantation material is usually harvested from living trees, which is 生结.
 
 The clock is useful because it separates claims that are often bundled. "Wild" refers to stage five, or at least to a forest origin. "Old" refers to stage four. "Sinking" refers to the resin load at the end of stage four. A piece can be old without being wild, wild without being old, and heavy without being either.
 
@@ -67,7 +67,7 @@ The chemistry also explains a common buyer experience: two pieces from the same 
 
 ## The species, and why the list keeps changing
 
-**Direct answer:** *Aquilaria* contains 21 accepted species native to South and Southeast Asia. The commercial names — Malaccan, Vietnamese, Chinese — refer to a handful of them, while the rest sit in regional trade and taxonomic revision.
+**Direct answer:** *Aquilaria* contains 21 accepted species native to South and Southeast Asia. The commercial names (Malaccan, Vietnamese, Chinese) refer to a handful of them, while the rest sit in regional trade and taxonomic revision.
 
 | Species | Common trade association | Notes |
 |---|---|---|
@@ -97,7 +97,7 @@ The categories are useful for reading a seller's story, but they are not testabl
 
 ## Induction: what plantations actually do
 
-**Direct answer:** Plantation agarwood is induced, not waited for. Growers wound trees deliberately — by drilling, nailing, cutting, or inoculating with microbial cultures — and harvest the resinous wood years later.
+**Direct answer:** Plantation agarwood is induced, not waited for. Growers wound trees deliberately (by drilling, nailing, cutting, or inoculating with microbial cultures) and harvest the resinous wood years later.
 
 The methods fall into a few families:
 

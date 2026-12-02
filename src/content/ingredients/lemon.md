@@ -80,7 +80,7 @@ The word "lemon" in fragrance writing covers several unrelated plants, and confu
 | Lemon balm | *Melissa officinalis*, Lamiaceae | Leaf | Citral, citronellal, caryophyllene | Green, herbaceous, soft |
 | Lemon-scented gum | *Corymbia citriodora*, Myrtaceae | Leaf | Citronellal-dominant | Rosy-citrus, eucalyptus edge |
 
-The chemistry overlap is real — citral appears in lemon, lemongrass and lemon balm — and that is precisely why the confusion survives. A nose detects "lemon" and stops. The trained nose goes further: lemongrass has a grassy, tea-like weight that lemon never has; lemon balm is softer and more herbaceous, with a mint-family roundness; lemon-scented gum carries a rosy, almost soapy citronellal note over a eucalyptus coolness.
+The chemistry overlap is real (citral appears in lemon, lemongrass and lemon balm) and that is precisely why the confusion survives. A nose detects "lemon" and stops. The trained nose goes further: lemongrass has a grassy, tea-like weight that lemon never has; lemon balm is softer and more herbaceous, with a mint-family roundness; lemon-scented gum carries a rosy, almost soapy citronellal note over a eucalyptus coolness.
 
 For sourcing, the distinction is not academic. Lemongrass oil is cheap and abundant, and it is a legitimate material in its own right; it is not a substitute for lemon oil in a fine fragrance, because the tail changes the composition. Citral isolated from lemongrass or from *Litsea cubeba* is a common adulterant in lemon oil, and it is detectable in a gas chromatogram as a citral level that is too high for the limonene around it.
 
@@ -120,11 +120,11 @@ All three forms share a storage rule: keep them dry, keep them cool, and keep th
 
 Citrus oil can be removed from the peel in two ways, and the choice changes both the smell and the safety profile.
 
-Expression — cold-pressing — is the traditional method. The peel is scarified or pressed, the oil glands burst, and the oil is collected with water and then separated by centrifuge. Nothing is heated beyond what the friction of the process produces, so the delicate top notes survive. Most fragrance-grade lemon oil is expressed.
+Expression, cold-pressing, is the traditional method. The peel is scarified or pressed, the oil glands burst, and the oil is collected with water and then separated by centrifuge. Nothing is heated beyond what the friction of the process produces, so the delicate top notes survive. Most fragrance-grade lemon oil is expressed.
 
 Distillation is the alternative. Steam is passed through the peel, the volatiles come over with the steam and are condensed. Heat changes the profile: some of the lighter, more fragile notes are lost, and the oil reads slightly cooked, with a flatter top. Distilled citrus oils are common in flavour work and in products where the expressed oil's chemistry is a problem.
 
-That problem has a name: furocoumarins. Expressed citrus oils contain a family of compounds — bergapten, psoralen, oxypeucedanin and relatives — that are phototoxic. They intercalate into DNA and, in the presence of ultraviolet light, can produce a severe skin reaction. Bergamot is the notorious case; lime is close behind; expressed lemon oil contains them at lower levels, which is not the same as none. Distillation largely leaves these heavy compounds behind, which is why a distilled lemon oil is preferred where the material will touch skin and see sun.
+That problem has a name: furocoumarins. Expressed citrus oils contain a family of compounds (bergapten, psoralen, oxypeucedanin and relatives) that are phototoxic. They intercalate into DNA and, in the presence of ultraviolet light, can produce a severe skin reaction. Bergamot is the notorious case; lime is close behind; expressed lemon oil contains them at lower levels, which is not the same as none. Distillation largely leaves these heavy compounds behind, which is why a distilled lemon oil is preferred where the material will touch skin and see sun.
 
 expressed peel → oil with full top-note fidelity and a furocoumarin load → phototoxic risk on skin exposed to sunlight → formulators either use it at low levels in rinse-off or fragrance-only applications, or switch to a distilled or folded grade → the smell changes slightly, and the risk drops.
 
@@ -223,7 +223,7 @@ The Chinese citrus materials that do have classical standing are used in a diffe
 
 None of these is a cold-pressed essential oil. They are whole fruits and peels used as objects, and their fragrance is released slowly by the material itself, at room temperature, over a long period. That is a fundamentally different delivery mechanism from a bottle of expressed oil.
 
-Lemon can be used the same way in principle — a cut lemon in a room does scent it — but the practice is not part of the classical Chinese repertoire, and the lemon's thin, soft rind does not hold up like a citron's. The honest comparison is not "lemon versus citron as oils" but "a modern essential-oil crop versus a classical display-fruit tradition".
+Lemon can be used the same way in principle, a cut lemon in a room does scent it, but the practice is not part of the classical Chinese repertoire, and the lemon's thin, soft rind does not hold up like a citron's. The honest comparison is not "lemon versus citron as oils" but "a modern essential-oil crop versus a classical display-fruit tradition".
 
 The adjacent material that causes the most confusion is 陈皮 (chénpí), aged tangerine peel (*Citrus reticulata*). It is a classical Chinese material with a long culinary and materia-medica record, and it is a peel, like pomelo peel. It is not lemon, not citron, and not an incense material in the classical sense; it belongs to a different species and a different use. A reader who sees "citrus peel" in a Chinese text should not assume lemon.
 
@@ -231,11 +231,11 @@ The adjacent material that causes the most confusion is 陈皮 (chénpí), aged 
 
 > **Direct answer:** A volatile citrus can be an assistant or a guide but never the chief, because it does not last long enough to carry a composition.
 
-Chinese incense composition is often described with the 君臣佐使 (jūn chén zuǒ shǐ) framework — chief, minister, assistant and guide — borrowed from the logic of formula construction in medicine and applied to scent. The mapping is editorial rather than canonical, and it is useful as a design language rather than a rule.
+Chinese incense composition is often described with the 君臣佐使 (jūn chén zuǒ shǐ) framework (chief, minister, assistant and guide) borrowed from the logic of formula construction in medicine and applied to scent. The mapping is editorial rather than canonical, and it is useful as a design language rather than a rule.
 
 In that language, a material that provides the main, sustained character of a stick is the chief. A material that supports and extends it is the minister. A material that adds a secondary note or corrects a fault is the assistant. A material that carries the composition, opens it, or directs its progression is the guide.
 
-A volatile citrus oil cannot be a chief in a burnable format, because it does not persist. It can be an assistant or a guide: it opens the composition, it brightens a heavy resin, it signals "clean" before the base arrives. That is a real function — the opening of a stick is part of its effect — but it is a supporting one, and a formula built around lemon will collapse after the first minute.
+A volatile citrus oil cannot be a chief in a burnable format, because it does not persist. It can be an assistant or a guide: it opens the composition, it brightens a heavy resin, it signals "clean" before the base arrives. That is a real function, the opening of a stick is part of its effect, but it is a supporting one, and a formula built around lemon will collapse after the first minute.
 
 This is where the framework earns its keep. It forces a formulator to ask what each material is doing over time, not just what it smells like in the bottle. Lemon's answer is: a great deal in the first thirty seconds, very little afterwards. A formula that respects that answer uses lemon sparingly at the top and gives the sustained work to materials that can carry it.
 
@@ -251,7 +251,7 @@ That history has two consequences for anyone evaluating a lemon-scented incense.
 
 There is no chemical property called cleanness. Lemon oil does not purify air, and burning it does not remove anything from a room; it adds smoke and scent. The freshness is a signal, and a signal is only as good as the material producing it. A well-made lemon accord smells like peel and blossom; a cheap one smells like the aisle of a supermarket.
 
-For a perfumer, this is a useful constraint rather than a problem. Lemon can be used to signal freshness in a composition, but it has to be paired with something that gives the signal credibility — a green herb, a soft floral, a clean wood — or the composition collapses into a cleaning-product cliché.
+For a perfumer, this is a useful constraint rather than a problem. Lemon can be used to signal freshness in a composition, but it has to be paired with something that gives the signal credibility (a green herb, a soft floral, a clean wood) or the composition collapses into a cleaning-product cliché.
 
 ## Choosing a format
 
@@ -282,7 +282,7 @@ No health claims are made here for lemon, its oil, or its scent. The relaxation 
 
 ## A sourcing checklist
 
-> **Direct answer:** Six questions — species, process, batch chromatogram, date, reference sample and added materials — separate a fragrance oil from a commodity stream.
+> **Direct answer:** Six questions (species, process, batch chromatogram, date, reference sample and added materials) separate a fragrance oil from a commodity stream.
 
 For a buyer specifying lemon oil, the questions that actually change the material are short.
 

@@ -15,7 +15,7 @@ related: ["vetiver", "calamus"]
 
 <img src="/images/cyperus-raw-material-800x533.webp" alt="Raw Cyperus (Cyperus rotundus) botanical material, editorial still life" width="800" height="533" loading="lazy">
 
-> **Direct answer:** 香附子 (xiāngfùzǐ) is a dried sedge tuber — the underground store of *Cyperus rotundus*, purple nutsedge — and one of the least glamorous materials in the Chinese incense cupboard. Its job in 合香 (hé xiāng, blended incense) is weight: a dry, spicy, faintly smoky earthiness placed under sweeter materials, plus a long-recorded role as the cheaper stand-in for 甘松 (spikenard).
+> **Direct answer:** 香附子 (xiāngfùzǐ) is a dried sedge tuber (the underground store of *Cyperus rotundus*, purple nutsedge) and one of the least glamorous materials in the Chinese incense cupboard. Its job in 合香 (hé xiāng, blended incense) is weight: a dry, spicy, faintly smoky earthiness placed under sweeter materials, plus a long-recorded role as the cheaper stand-in for 甘松 (spikenard).
 
 ## Key facts
 
@@ -33,7 +33,7 @@ related: ["vetiver", "calamus"]
 | Grading | None standard; each lot screened on its own |
 | Risk | Smoke and particulates when burned; not edible, not medicinal |
 
-The table is short because the material is simple. A reader who wants the whole page in one line can take this: an unremarkable weed produces an unremarkable-looking tuber, and the tuber carries a useful, quiet, earthy note that a formula can lean on. Everything else — the botany, the names, the substitution economics — is detail hung on that fact.
+The table is short because the material is simple. A reader who wants the whole page in one line can take this: an unremarkable weed produces an unremarkable-looking tuber, and the tuber carries a useful, quiet, earthy note that a formula can lean on. Everything else (the botany, the names, the substitution economics) is detail hung on that fact.
 
 ## A sedge tuber, described plainly
 
@@ -59,7 +59,7 @@ The second consequence is less comfortable. Materials with prestige get graded, 
 
 ## The names, and the aconite trap
 
-> **Direct answer:** The name 香附子 pairs 香 ("fragrance") with 附子, the aconite side-tuber the cyperus tuber resembles in outline. That is a shape metaphor, not a statement about content. The other names are descriptive too: 香附 shortens it, 莎草根 means "sedge root," and 雀头香 — "sparrow-head incense" — repeats the shape logic.
+> **Direct answer:** The name 香附子 pairs 香 ("fragrance") with 附子, the aconite side-tuber the cyperus tuber resembles in outline. That is a shape metaphor, not a statement about content. The other names are descriptive too: 香附 shortens it, 莎草根 means "sedge root," and 雀头香, "sparrow-head incense", repeats the shape logic.
 
 The etymology is worth unpacking because it produces one of the few genuine confusions around this material. 香 is fragrance. 附子 is the name of the daughter tuber of aconite (*Aconitum carmichaelii*), a toxic plant used in traditional medicine only after processing. The cyperus tuber is small, dark, and tapered in a way that resembles that aconite side-tuber, so the name attached itself by shape.
 
@@ -209,7 +209,7 @@ The second row is the one that matters for safety. Aconite is a plant that requi
 
 The documentary chain is short and clear. The Song *Xiangpu* (香譜) lists 香附子 under the names 雀头香 and 莎草根 in its second scroll, citing the older *Bencao*. The Ming *Xiangcheng* (香乘) includes it in a Han-dynasty palace blend, 建宁宫中香. Those two citations are enough to establish that the tuber was a recognised incense ingredient with a name, a role, and a place in high-status compounding. They do not establish anything about its effects on the body.
 
-That distinction is worth stating plainly because incense writing often blurs it. 理气 — "regulating qi" — is a technical phrase from the materia-medica tradition, and it belongs to that frame of reference. It is not a description of a measurable physiological action, and a modern reader should not translate it into one. **The medicinal uses of 香附 are traditional belief, held within a classical system, and they are not established clinical fact.**
+That distinction is worth stating plainly because incense writing often blurs it. 理气, "regulating qi", is a technical phrase from the materia-medica tradition, and it belongs to that frame of reference. It is not a description of a measurable physiological action, and a modern reader should not translate it into one. **The medicinal uses of 香附 are traditional belief, held within a classical system, and they are not established clinical fact.**
 
 There is a second boundary, specific to incense. Burning plant material releases smoke laden with fine particles, and inhalation is an exposure route, not a therapy. A page about an aromatic tuber should not imply that burning it delivers a benefit; the honest position is that the aroma is the point and the smoke is a risk to manage. That is why the safety section below is about ventilation and attention rather than about dosage.
 
@@ -239,7 +239,7 @@ On ingestion, the position is simple. This is not a food material and it is not 
 
 ## Summary
 
-A weed supplies this material, and the weed's habits explain almost everything about it. The tuber is a storage organ rather than an exudate, so there is no resin grade to read and no vintage to chase; quality is a question of whether the tissue is intact, clean, and dry. Its recorded work is unglamorous — weight under a sweeter blend, a dry floor beneath a flower — and its commercial life is shaped by the fact that it costs very little and never runs short. The classical manuals name it, the materia-medica tradition gives it a therapeutic language, and this page keeps that language at arm's length: 香附子 is an incense material here, and its medicinal reputation is **traditional belief**, not clinical proof.
+A weed supplies this material, and the weed's habits explain almost everything about it. The tuber is a storage organ rather than an exudate, so there is no resin grade to read and no vintage to chase; quality is a question of whether the tissue is intact, clean, and dry. Its recorded work is unglamorous (weight under a sweeter blend, a dry floor beneath a flower) and its commercial life is shaped by the fact that it costs very little and never runs short. The classical manuals name it, the materia-medica tradition gives it a therapeutic language, and this page keeps that language at arm's length: 香附子 is an incense material here, and its medicinal reputation is **traditional belief**, not clinical proof.
 
 ## FAQ
 
@@ -249,7 +249,7 @@ A weed supplies this material, and the weed's habits explain almost everything a
 
 **What does cyperus smell like?** Cold, almost nothing — a dusty breath of wood. Warm it and the order arrives: dry wood, then spice, then an earthy base with smoke at the edge. The absence of sweetness is the defining feature, and it is exactly why the material is useful underneath something else.
 
-**Is cyperus a wood or a resin?** Neither one. It is a tuber: a swollen store of starch and tissue sitting on an underground runner. That single fact rules out most of the quality vocabulary borrowed from agarwood or frankincense — there is no resin load to measure, no grain, no tear shape — and leaves density, cleanliness, dryness, and smell as the working criteria.
+**Is cyperus a wood or a resin?** Neither one. It is a tuber: a swollen store of starch and tissue sitting on an underground runner. That single fact rules out most of the quality vocabulary borrowed from agarwood or frankincense (there is no resin load to measure, no grain, no tear shape) and leaves density, cleanliness, dryness, and smell as the working criteria.
 
 **Why is 香附子 named after aconite?** Because the tuber's outline resembles the side-tuber of aconite, which is called 附子. The name is a visual analogy and nothing more: the plants are unrelated, and 香附子 contains no aconite. The risk runs the other way — a label reading 附子 alone describes a toxic medicinal root, not this incense material.
 

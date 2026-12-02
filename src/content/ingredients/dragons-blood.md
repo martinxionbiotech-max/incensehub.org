@@ -15,7 +15,7 @@ related: ["myrrh", "red-sandalwood"]
 
 <img src="/images/dragons-blood-raw-material-800x533.webp" alt="Dragon's blood resin shown as deep red lumps beside a dish of vivid red powder" width="800" height="533" loading="lazy">
 
-> **Direct answer:** Dragon's blood — 血竭 (xuèjié) in Chinese — is the dried red resin that forms on the fruit of *Daemonorops draco*, a climbing rattan palm of the Arecaceae family native to Southeast Asia. It burns as a sweet, woody, balsamic resin and works as a red pigment at the same time, which is why one material turns up in incense blends, lacquer and craft colour, and the materia medica. The English name is shared with unrelated red resins, so the species on the label matters more than the name on the box.
+> **Direct answer:** Dragon's blood, 血竭 (xuèjié) in Chinese, is the dried red resin that forms on the fruit of *Daemonorops draco*, a climbing rattan palm of the Arecaceae family native to Southeast Asia. It burns as a sweet, woody, balsamic resin and works as a red pigment at the same time, which is why one material turns up in incense blends, lacquer and craft colour, and the materia medica. The English name is shared with unrelated red resins, so the species on the label matters more than the name on the box.
 
 ## Key facts
 
@@ -35,7 +35,7 @@ related: ["myrrh", "red-sandalwood"]
 
 > **Direct answer:** "Dragon's blood" describes a colour and a trade category before it describes a plant. The material on this page is 血竭, the fruit resin of the rattan palm *Daemonorops draco*. The dragon-tree resins of *Dracaena* species carry the same English name and come from a different plant group entirely.
 
-This is the first thing to settle, because everything else on the page — aroma, colour, blending behaviour, price expectation — follows from which resin you actually hold. The name travelled with the colour. Any red resin that looked like dried blood could be sold under it, and several were. The result is a label that has never been a botanical statement.
+This is the first thing to settle, because everything else on the page (aroma, colour, blending behaviour, price expectation) follows from which resin you actually hold. The name travelled with the colour. Any red resin that looked like dried blood could be sold under it, and several were. The result is a label that has never been a botanical statement.
 
 Two materials sit behind the label most often:
 
@@ -111,13 +111,13 @@ The reverse mistake exists too. A material chosen purely on aroma, with no thoug
 
 > **Direct answer:** A name built from an appearance invites substitution, because anything that shares the appearance can claim the name. "Dragon's blood" is a description of redness before it is the name of a plant.
 
-Most materia-medica names fall into one of two habits. Some name the plant — 檀香 for sandalwood, 沉香 for agarwood — and the name travels with the species. Others name a quality the material displays, and those names drift. 血竭 sits in the second group: it says *dried blood*, and a dried-blood colour is something several resins can supply.
+Most materia-medica names fall into one of two habits. Some name the plant (檀香 for sandalwood, 沉香 for agarwood) and the name travels with the species. Others name a quality the material displays, and those names drift. 血竭 sits in the second group: it says *dried blood*, and a dried-blood colour is something several resins can supply.
 
 The drift is not a modern problem, and it is not a fraud story either. It is what happens when a naming system records appearance instead of botany. Traders in different ports, handling different plants, could all use the same phrase honestly and mean different sacks. The confusion enters the record long before it enters a purchase order.
 
 The consequence for a reader today is practical. When a name describes a look, the burden of identity shifts onto the specification. A buyer who writes "dragon's blood" has repeated the appearance; a buyer who writes the binomial has named the plant. The first is a request for a colour. The second is a request for a material.
 
-The same pattern shows up across the fragrance trade, and it is worth recognising as a pattern rather than memorising individual cases. Names built on appearance — colour words, shape words, "blood", "gold", "dragon" — tend to gather unrelated materials under one label. Names built on a plant tend not to. When a label resists being resolved to a species, that resistance is information.
+The same pattern shows up across the fragrance trade, and it is worth recognising as a pattern rather than memorising individual cases. Names built on appearance (colour words, shape words, "blood", "gold", "dragon") tend to gather unrelated materials under one label. Names built on a plant tend not to. When a label resists being resolved to a species, that resistance is information.
 
 ## Red is not one material
 
@@ -142,7 +142,7 @@ The misconception worth naming here is simple, and it is editorial: a red incens
 
 ## Why a photograph cannot grade this resin
 
-> **Direct answer:** Colour photographs flatten exactly the variables a buyer needs — the interior of a lump, the evenness of the pigment, the presence of debris — and they flatter exactly the variable a seller can control.
+> **Direct answer:** Colour photographs flatten exactly the variables a buyer needs (the interior of a lump, the evenness of the pigment, the presence of debris) and they flatter exactly the variable a seller can control.
 
 A screen shows one surface under one light. The judgements that matter here happen on a broken face, under a consistent light, against a known sample. None of those conditions survives a photograph.
 

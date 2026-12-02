@@ -73,7 +73,7 @@ So why does plum blossom appear at all? Two reasons, and they are worth separati
 
 The first is aromatic. A small share of dried blossom can soften a blend that has become too woody or too resiny, adding a green-floral top edge that reads clean rather than sweet. It functions the way a pinch of salt functions in a sauce: not a flavour in its own right, but a change in how the other flavours sit.
 
-The second is cultural. 梅花香 — "plum blossom incense" — is a recipe family, not a single material. The name refers to a theme, a mood, and a literary image as much as to a list of ingredients. A 梅花香 blend may contain little or no actual plum blossom. That is not fraud; it is how named recipes work in the classical tradition.
+The second is cultural. 梅花香, "plum blossom incense", is a recipe family, not a single material. The name refers to a theme, a mood, and a literary image as much as to a list of ingredients. A 梅花香 blend may contain little or no actual plum blossom. That is not fraud; it is how named recipes work in the classical tradition.
 
 The distinction matters to a buyer because it changes what you are evaluating. A flower lot is judged on cleanliness, colour, and scent. A themed blend is judged on balance, burn behaviour, and whether the name is being used honestly. Mixing the two questions produces bad purchasing decisions.
 
@@ -126,7 +126,7 @@ Second, the flower's contribution can vanish before a sitter has settled. If the
 
 Third, storage damage shows up first in the top notes. A stale lot often keeps its woody base and loses its floral lift, which means a bad batch can smell acceptable in the jar and hollow on the burner.
 
-None of this is unique to plum blossom. It is the general behaviour of light floral material in a combustion format. The reason to spell it out here is that the flower's cultural reputation — quiet, refined, understated — encourages people to expect a subtle continuous presence. Physically, the material is front-loaded. Expectation and behaviour do not match.
+None of this is unique to plum blossom. It is the general behaviour of light floral material in a combustion format. The reason to spell it out here is that the flower's cultural reputation (quiet, refined, understated) encourages people to expect a subtle continuous presence. Physically, the material is front-loaded. Expectation and behaviour do not match.
 
 ## What the ember does to a petal
 
@@ -223,7 +223,7 @@ The practical rules are unglamorous. Keep the material in an opaque, tightly clo
 
 Powder deserves a shorter cycle. Grinding opens the tissue and multiplies the surface area, so the aromatic fraction is exposed on every particle. A powder that sat in a warm room for a season may still look fine and smell of very little. Buy powder in quantities that match the production cycle rather than the discount schedule.
 
-A label carrying the drying date, the supplier, and the lot code costs almost nothing and settles most disputes later. Fading stock is not automatically waste. It can serve in trials where the question is mechanical — how a powder packs, how a binder behaves — rather than sensory. What it should not do is get blended into fresh material to stretch a batch. That hides the decline, muddies the traceability, and teaches the blender nothing about the real cost of the material.
+A label carrying the drying date, the supplier, and the lot code costs almost nothing and settles most disputes later. Fading stock is not automatically waste. It can serve in trials where the question is mechanical (how a powder packs, how a binder behaves) rather than sensory. What it should not do is get blended into fresh material to stretch a batch. That hides the decline, muddies the traceability, and teaches the blender nothing about the real cost of the material.
 
 ## Packaging, freight, and the condition on arrival
 
@@ -325,7 +325,7 @@ The practical lesson is to test in the final format. A flower that performs beau
 
 **Problem one: the opening is flat.** A woody blend smells correct in the jar but opens with nothing. The instinct is to add more flower. The better first question is whether the top of the formula has any material light enough to leave early. If everything in the blend is dense, a small flower share will not fix the opening, because there is no vehicle to carry it. Add the flower alongside a lighter aromatic, or accept that the formula is a slow starter and design the experience around that.
 
-**Problem two: the flower disappears after the first minute.** This is the commonest complaint, and it usually leads to over-dosing. More flower extends the note a little, then stops helping and starts muddying. The structural fix is a heart note that occupies the same sensory space — something floral or softly resinous that persists — so the opening hands over to a relative rather than to a void.
+**Problem two: the flower disappears after the first minute.** This is the commonest complaint, and it usually leads to over-dosing. More flower extends the note a little, then stops helping and starts muddying. The structural fix is a heart note that occupies the same sensory space, something floral or softly resinous that persists, so the opening hands over to a relative rather than to a void.
 
 **Problem three: the blend smells sweet in the jar and harsh on the burner.** Raw sweetness often comes from materials that scorch. The flower may be innocent. Test the base without the flower, then the flower without the base, before changing the flower share. If the harsh note follows the base, the flower is being blamed for a combustion problem elsewhere.
 
@@ -367,7 +367,7 @@ Four variables are worth isolating:
 3. **Moisture.** Powder that has picked up water behaves differently in the press and in the burn. Dry the sample to a consistent state before comparing it with anything.
 4. **Binder ratio.** A flower that smells right in the jar can disappear behind a binder that is too heavy. Change the binder only after the flower share is settled.
 
-Evaluation needs a protocol, or the nose will cheat. Code the samples so the tester does not know which is which. Assess at three points — the opening, the middle, and the last third — and write descriptors rather than preferences. "Cool, pale, slightly dusty" is data. "I like this one" is not.
+Evaluation needs a protocol, or the nose will cheat. Code the samples so the tester does not know which is which. Assess at three points (the opening, the middle, and the last third) and write descriptors rather than preferences. "Cool, pale, slightly dusty" is data. "I like this one" is not.
 
 | Trial variable | Hold constant | Observe | Common false conclusion |
 |---|---|---|---|
@@ -404,7 +404,7 @@ Loose dried petals are light enough to catch quickly and drift while alight, so 
 
 **Can I burn dried plum blossoms on their own?** It burns, but not well. Petals are light, catch quickly, and leave a scorched-vegetable impression rather than a perfume. Their useful role is inside a structured blend, where the surrounding ember releases the volatile fraction slowly enough to be noticed.
 
-**How do I tell plum blossom from wintersweet in a dried lot?** Reach for the nose first. Plum petal reads cool, pale, and soft in the almond direction; wintersweet reads warmer and spicier, with a clove-like push. The plants are not close relatives — *Prunus mume* sits in Rosaceae, *Chimonanthus praecox* in Calycanthaceae — so this is a difference of identity, not of grade.
+**How do I tell plum blossom from wintersweet in a dried lot?** Reach for the nose first. Plum petal reads cool, pale, and soft in the almond direction; wintersweet reads warmer and spicier, with a clove-like push. The plants are not close relatives (*Prunus mume* sits in Rosaceae, *Chimonanthus praecox* in Calycanthaceae) so this is a difference of identity, not of grade.
 
 **Is the flower the same as 乌梅?** No. One tree gives both, but the blossom is 梅花 and the smoked fruit is 乌梅. The fruit arrives dark, wrinkled, and sour; the flower arrives pale, light, and quietly sweet. Nothing links them beyond the shared character.
 

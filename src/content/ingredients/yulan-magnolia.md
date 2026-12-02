@@ -33,15 +33,15 @@ related: ["magnolia-flower", "champaca"]
 
 > **Direct answer:** 玉兰 is a flower, and that single fact shapes everything about how it is bought, dried, stored and burned.
 
-Most materials in an incense cabinet are structural: woods give body, resins give sweetness and smoke, roots and barks give weight. A flower does none of that. It contributes a surface note — the part of a blend that is noticed first and forgotten first — and it does so with a chemistry that is designed by the plant to disperse into air and disappear. That is not a defect to be corrected. It is the material's nature, and the whole craft of using 玉兰 consists of accepting it and working with it.
+Most materials in an incense cabinet are structural: woods give body, resins give sweetness and smoke, roots and barks give weight. A flower does none of that. It contributes a surface note, the part of a blend that is noticed first and forgotten first, and it does so with a chemistry that is designed by the plant to disperse into air and disappear. That is not a defect to be corrected. It is the material's nature, and the whole craft of using 玉兰 consists of accepting it and working with it.
 
 The name helps fix the picture. 玉 means jade, 兰 is the character Chinese gardeners and poets attach to many fragrant plants; together they read as "jade orchid". The plant is not an orchid, and the name never claimed it was. Chinese horticultural naming often works by resemblance and association rather than by taxonomy: a white, early, elegant flower earns the jade comparison, and 兰 supplies the fragrance connotation. Reading the name as a botanical statement is the first small mistake a new reader makes.
 
-What the name does record accurately is colour and season. The flowers are white — sometimes with a blush of pink at the base of the tepals — and they open before the leaves, on bare grey branches, in the last cold weeks of winter. A tree in full bloom in February reads as a promise that the season has turned. That image, more than any incense formula, is why the flower is famous.
+What the name does record accurately is colour and season. The flowers are white, sometimes with a blush of pink at the base of the tepals, and they open before the leaves, on bare grey branches, in the last cold weeks of winter. A tree in full bloom in February reads as a promise that the season has turned. That image, more than any incense formula, is why the flower is famous.
 
 ## Botanical identity: the tree Flora of China describes
 
-> **Direct answer:** *Magnolia denudata* is a large deciduous tree — up to 25 m tall, with a trunk to 1 m in diameter — whose fragrant white flowers open before the leaves in February and March.
+> **Direct answer:** *Magnolia denudata* is a large deciduous tree (up to 25 m tall, with a trunk to 1 m in diameter) whose fragrant white flowers open before the leaves in February and March.
 
 Flora of China gives a precise portrait, and the details are worth keeping because they explain the material's limits. The tree can reach 25 m, with a trunk up to a metre across and bark that is deep grey and coarsely fissured. Its leaf blades are obovate to broadly obovate, 10–15 cm long and occasionally to 18 cm. The flowers appear before the leaves, stand erect, measure 10–16 cm across, and carry nine white tepals that are oblong-obovate and usually pinkish at the base. Flowering runs February to March; fruit follows from August to September.
 
@@ -49,7 +49,7 @@ The wild range is a band of central and eastern China: Anhui, Chongqing, norther
 
 Taxonomy adds a layer that trips up catalogue readers. Flora of China treats the plant in the segregate genus *Yulania*, as *Yulania denudata*, while GBIF accepts *Magnolia denudata*. Both names describe the same tree. A supplier listing "Yulania denudata flower" and a reference book listing "Magnolia denudata" are not in conflict; they are using two accepted placements of one species. The practical rule is to check the specific epithet, *denudata*, rather than the genus initial.
 
-The family context explains the flower's construction. Magnolias are an ancient lineage, and their blooms are built for beetles rather than for bees: an open, cup-like flower with tough tepals, abundant pollen and a scent that carries across still air. The nine tepals are not a fixed count across the genus — it is what this species shows — and the "petals" are technically undifferentiated tepals, which is why botanists avoid the word petal for them. For a writer or buyer, the useful consequence is that the flower is robust in structure but thin in tissue: a large, fleshy-looking bloom that is, in fact, mostly water and very light dry matter.
+The family context explains the flower's construction. Magnolias are an ancient lineage, and their blooms are built for beetles rather than for bees: an open, cup-like flower with tough tepals, abundant pollen and a scent that carries across still air. The nine tepals are not a fixed count across the genus, it is what this species shows, and the "petals" are technically undifferentiated tepals, which is why botanists avoid the word petal for them. For a writer or buyer, the useful consequence is that the flower is robust in structure but thin in tissue: a large, fleshy-looking bloom that is, in fact, mostly water and very light dry matter.
 
 ## Flower versus bud: the distinction that decides everything
 
@@ -70,7 +70,7 @@ The bud is a compact, scaled structure built to survive winter. Its tissues are 
 
 The last row is the one buyers underestimate. A material's classical standing is not a marketing label; it predicts how a formula will treat it. 辛夷 has a documented place in incense and medicine, and formulators have centuries of experience with its dose. 玉兰 has a documented place in gardens and poetry. Using it in incense is a modern, perfectly legitimate choice, but it is an act of adaptation rather than inheritance.
 
-One more wrinkle is worth naming. Commercial 辛夷 is sometimes collected from the buds of related magnolias, including *M. denudata*, so the species boundary in trade is softer than the botanical boundary. That does not make the flower and the bud interchangeable — the plant part still separates them — but it does mean a label saying "magnolia bud" tells you less than a label naming the species and the part. The distinction matters most precisely where the supply chain is least specific.
+One more wrinkle is worth naming. Commercial 辛夷 is sometimes collected from the buds of related magnolias, including *M. denudata*, so the species boundary in trade is softer than the botanical boundary. That does not make the flower and the bud interchangeable, the plant part still separates them, but it does mean a label saying "magnolia bud" tells you less than a label naming the species and the part. The distinction matters most precisely where the supply chain is least specific.
 
 ## Aroma: thin, green, and built to evaporate
 
@@ -107,7 +107,7 @@ Judging the dried result is easier than judging the process. A well-dried flower
 
 Timing is the least glamorous variable in the whole chain and one of the most consequential. A magnolia bloom does not open all at once, and it does not stay in condition for long. The window between a tight, half-open flower and a tired, browning one is measured in days, and the scent changes across that window.
 
-A half-open flower is still metabolically active. Its tissues are intact, its surfaces are protected, and the volatile profile is at its most complete. A fully open flower is at peak display but beginning to senesce; the edges are the first to go. A flower past its peak has begun to break down, and the breakdown products — the brown, stewed, hay-like notes — are exactly what a buyer will later smell in a badly handled dried lot. Picking late does not just reduce quality; it starts the defect before drying begins.
+A half-open flower is still metabolically active. Its tissues are intact, its surfaces are protected, and the volatile profile is at its most complete. A fully open flower is at peak display but beginning to senesce; the edges are the first to go. A flower past its peak has begun to break down, and the breakdown products (the brown, stewed, hay-like notes) are exactly what a buyer will later smell in a badly handled dried lot. Picking late does not just reduce quality; it starts the defect before drying begins.
 
 The practical consequences are simple to state and hard to guarantee at scale. Harvest in the cool part of the day, when the tissues are turgid and the volatiles are not being driven off by heat. Handle the blooms by the base, not the tepals, because bruising starts the same browning that heat starts. Keep the harvest shallow and move it into drying quickly, because a warm sack is a small composting environment. A supplier who can describe these steps is describing a process; a supplier who cannot is describing a hope.
 
@@ -136,13 +136,13 @@ One boundary is worth stating, because it is where buyers get talked into bad pu
 
 A flower with a light, mobile scent does not behave like a wood or a resin. It sits at the front of the composition, colours the first impression, and then gives way. A formulator who expects it to hold the middle of a blend will over-dose it, and over-dosing produces a thin, soapy floral haze rather than more flower.
 
-The practical moves are these. Use it where a blend needs air — over a sweet resin base, beside a dry wood, or against a green herb — rather than where it must carry weight. Keep the supporting structure simple, because a delicate top note disappears against a busy middle. And accept a short horizon: a blend built around 玉兰 will smell most like itself when fresh.
+The practical moves are these. Use it where a blend needs air (over a sweet resin base, beside a dry wood, or against a green herb) rather than where it must carry weight. Keep the supporting structure simple, because a delicate top note disappears against a busy middle. And accept a short horizon: a blend built around 玉兰 will smell most like itself when fresh.
 
 - **Resin-heavy base → 玉兰 on top → brighter opening, same warm drydown.** The flower does not sweeten the resin; it makes the first minute feel cooler and more transparent.
 - **Wood-and-flower pairing → 玉兰 against a dry, non-resinous wood → the green note reads clearly → a clean, spring-like opening that fades into the wood.**
 - **Over-dosing → the floral fraction dominates the top → the blend smells soapy and thin → the flower's character is lost even though more was used.**
 
-There is a further point about application. This is a dried flower, not a distilled oil, and a dried petal does not burn well on its own: it chars, smoulders unevenly, and produces smoke without much scent. The material is at its best as a scenting agent — in sachets, in layered paper, in a sealed box with other materials — or as a minor component in a blend that has a proper combustible base. Anyone expecting a petal to behave like an incense stick will be disappointed, and that is a fact about the material rather than a fault in the material.
+There is a further point about application. This is a dried flower, not a distilled oil, and a dried petal does not burn well on its own: it chars, smoulders unevenly, and produces smoke without much scent. The material is at its best as a scenting agent (in sachets, in layered paper, in a sealed box with other materials) or as a minor component in a blend that has a proper combustible base. Anyone expecting a petal to behave like an incense stick will be disappointed, and that is a fact about the material rather than a fault in the material.
 
 | Partner | What 玉兰 adds | What goes wrong |
 |---|---|---|
@@ -176,7 +176,7 @@ This is also where the flower's garden identity and its perfumery identity conve
 
 ## Scenting a room with dried flowers
 
-> **Direct answer:** Dried 玉兰 is best used passively — in sachets, layered paper, or a closed box — where its volatile note can escape slowly into still air.
+> **Direct answer:** Dried 玉兰 is best used passively (in sachets, layered paper, or a closed box) where its volatile note can escape slowly into still air.
 
 There is a whole category of fragrant material that is not burned. Dried flowers belong to it, and using them well requires a different set of habits from incense. The goal is not smoke or heat but a slow, low-concentration release of volatiles into a small volume of air.
 
@@ -192,7 +192,7 @@ This is why the same material can seem impressive in a drawer and disappointing 
 
 ## Ten minutes with a sample
 
-> **Direct answer:** A sample can be assessed in four quick passes — look, crush, smell over time, and check for dust or mould — and the result is more reliable than any certificate for this material.
+> **Direct answer:** A sample can be assessed in four quick passes (look, crush, smell over time, and check for dust or mould) and the result is more reliable than any certificate for this material.
 
 Beginners tend to smell a sample once and decide. A slightly longer routine gives a much better answer, because dried flowers change as the volatiles reach the nose.
 
@@ -214,7 +214,7 @@ Most sourcing conversations fail because they ask questions that invite a yes. "
 
 **Which species, and which plant part?** The answer should name *Magnolia denudata* and the open flower. A reply that says "magnolia flower" without the part is not an answer, because the same phrase covers the bud of a different species. If the supplier offers *Yulania denudata*, that is the same plant under the Flora of China placement and is fine.
 
-**How was it dried?** Look for a description of moving air, shade, and shallow layers. A supplier who says "sun-dried" is not necessarily wrong — the material can be sun-dried in cool weather — but the answer should acknowledge the trade-off between speed and volatile loss. A supplier who has never thought about it will say "normally".
+**How was it dried?** Look for a description of moving air, shade, and shallow layers. A supplier who says "sun-dried" is not necessarily wrong, the material can be sun-dried in cool weather, but the answer should acknowledge the trade-off between speed and volatile loss. A supplier who has never thought about it will say "normally".
 
 **Which harvest?** The flower is a spring material, so the crop year is meaningful. Last year's stock is not defective by definition, but it will be flatter, and the price should reflect that. A supplier who cannot state the year is not tracking the thing the buyer most needs to know.
 
@@ -240,7 +240,7 @@ Shelf life is finite and shorter than most buyers expect. The material does not 
 
 This is a factual point about the record, and it should be stated without apology in either direction. The 香乘 (Xiang Cheng), the great Ming compendium of incense materials and formulas, does not give 玉兰 a place in the incense canon. What the culture documents instead is the tree in the garden: planted for its early bloom, read as a sign of spring, painted and written about for exactly that reason.
 
-Does that make the flower less interesting? No. It makes it a different kind of material. The incense canon is a record of what was burned, in what combinations, with what expectations. A garden tree belongs to a different record — horticulture, seasonal custom, visual and literary culture — and the two records overlap less than modern marketing implies. A supplier who describes 玉兰 as a "classical 香道 ingredient" is not describing the source record; they are borrowing prestige from a canon the flower never entered.
+Does that make the flower less interesting? No. It makes it a different kind of material. The incense canon is a record of what was burned, in what combinations, with what expectations. A garden tree belongs to a different record (horticulture, seasonal custom, visual and literary culture) and the two records overlap less than modern marketing implies. A supplier who describes 玉兰 as a "classical 香道 ingredient" is not describing the source record; they are borrowing prestige from a canon the flower never entered.
 
 The honest framing is more useful anyway. 玉兰 is a fresh floral note with a real botanical identity, a real seasonal story, and a real, if modest, place in modern scenting. That is enough. The material does not need a forged pedigree, and buyers who know the difference will trust a page that says so.
 

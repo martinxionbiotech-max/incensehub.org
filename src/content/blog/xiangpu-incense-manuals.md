@@ -65,7 +65,7 @@ For anyone rebuilding these blends, the practical consequence is concrete: the c
 
 Follow the incentives: the texts are long and written in classical Chinese → rendering them requires both language training and craft knowledge → the work is slow and specialist → a seller of incense has no commercial reason to fund it → the gap stays open → English writing on Chinese incense improvises its vocabulary instead of inheriting one.
 
-Three consequences follow. The formulas stay closed to readers without classical Chinese. The terminology has no settled English form, so 香道, 合香, 奇楠, and 沉水 get borrowed, glossed, or mistranslated depending on the writer. The depth of the tradition — that this is a formula art with a written canon — remains largely invisible, which reduces a complex practice to "a pleasant room scent."
+Three consequences follow. The formulas stay closed to readers without classical Chinese. The terminology has no settled English form, so 香道, 合香, 奇楠, and 沉水 get borrowed, glossed, or mistranslated depending on the writer. The depth of the tradition, that this is a formula art with a written canon, remains largely invisible, which reduces a complex practice to "a pleasant room scent."
 
 The consequence for readers is not abstract. A term like 奇楠 carries a grade distinction and a set of expectations; an English page that renders it as "eaglewood" without comment has dropped information the source assumed. Translation is not decoration here. It is the difference between a name and a specification.
 

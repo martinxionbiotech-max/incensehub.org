@@ -14,7 +14,7 @@ author: "IncenseHub Editorial Team"
 
 
 
-**Direct answer:** Chinese incense is a compositional craft before it is a shopping category. A 合香 (hé xiāng) formula hands each aromatic one of four jobs — 君 chief, 臣 minister, 佐 assistant, 使 guide — and those jobs were borrowed from herbal prescribing, which is why the oldest surviving incense recipes read like prescriptions instead of fragrance briefs. A compound is judged on whether the four jobs are filled, not on how lovely any single material is on its own.
+**Direct answer:** Chinese incense is a compositional craft before it is a shopping category. A 合香 (hé xiāng) formula hands each aromatic one of four jobs (君 chief, 臣 minister, 佐 assistant, 使 guide) and those jobs were borrowed from herbal prescribing, which is why the oldest surviving incense recipes read like prescriptions instead of fragrance briefs. A compound is judged on whether the four jobs are filled, not on how lovely any single material is on its own.
 
 <img src="/images/hexiang-compounding-components-1200x675.webp" alt="Flat lay of incense compounding with brass scale weighing wood powder" width="1200" height="675" loading="lazy">
 
@@ -81,7 +81,7 @@ Process steps are the third kind of guide, and the hardest to see. Steaming, coa
 
 ## Three formulas, opened up
 
-**Direct answer:** Three worked examples — one classical, one Song-attributed, one modern — show the same four jobs filled by different materials, and show that the assistant, not the chief, is the line that supplies the name.
+**Direct answer:** Three worked examples (one classical, one Song-attributed, one modern) show the same four jobs filled by different materials, and show that the assistant, not the chief, is the line that supplies the name.
 
 Read the structure, not the gram count, and treat the examples below as cultural history, never as instruction for a physical effect.
 
@@ -105,17 +105,17 @@ Read the structure, not the gram count, and treat the examples below as cultural
 
 **Direct answer:** The unit words carry more information than the digits. They tell you whether a material was weighed, counted, or never put on the scale at all.
 
-The inventory of units is short. 两 (liǎng) is the base weight, 钱 (qián) its tenth, 分 (fēn) its hundredth. 枚 (méi) counts whole objects — pears, plums, pieces of fruit — which tells you the component entered fresh rather than as powder. 份 (fèn) marks a portion, assuming the maker knows the batch size. No unit at all, or a phrase such as 久窨 ("rest a long time"), marks a process measured in hours rather than grams.
+The inventory of units is short. 两 (liǎng) is the base weight, 钱 (qián) its tenth, 分 (fēn) its hundredth. 枚 (méi) counts whole objects (pears, plums, pieces of fruit) which tells you the component entered fresh rather than as powder. 份 (fèn) marks a portion, assuming the maker knows the batch size. No unit at all, or a phrase such as 久窨 ("rest a long time"), marks a process measured in hours rather than grams.
 
 Chain that forward and the unit becomes a sorting signal: the unit word is read first → it places the line into weighed, counted, or processed → a 两 dose outranks a 钱 dose before you have parsed a digit → the skeleton appears before the ingredient list does. Jump straight to the numbers and you read the formula half-blind, because "十枚" is not a small quantity; it is ten whole pears.
 
-The gram question is where modern readers get stuck. The 两 drifted across dynasties — roughly 30–40 g in the later ones, with about 37 g usually cited for the Song–Ming period — so the figure is a convention, not a certificate. What crosses intact is the relationship: one 两 of agarwood against one 钱 of sandalwood is a 10:1 ratio, and that ratio is the recipe's meaning. The ink is not the message; the proportion is the argument.
+The gram question is where modern readers get stuck. The 两 drifted across dynasties (roughly 30–40 g in the later ones, with about 37 g usually cited for the Song–Ming period) so the figure is a convention, not a certificate. What crosses intact is the relationship: one 两 of agarwood against one 钱 of sandalwood is a 10:1 ratio, and that ratio is the recipe's meaning. The ink is not the message; the proportion is the argument.
 
 ## Reading a formula you cannot translate
 
 **Direct answer:** The language is not the barrier it looks like. Four moves get most of the way: find the largest number, find the smallest distinctive line, find anything that is a step rather than a material, and compare a second surviving version.
 
-The largest number belongs to the chief with almost no exceptions, because the highest dose lands first and lasts longest. The smallest line that still carries a vivid character — a cool resin, a fruit, a single flower — is usually the assistant, and it usually explains the piece's name. Lines that read like verbs rather than nouns (steam three times, rest long, coat the outside, bind with honey) are the guide, easy to mistake for footnotes because they carry no material to look up.
+The largest number belongs to the chief with almost no exceptions, because the highest dose lands first and lasts longest. The smallest line that still carries a vivid character (a cool resin, a fruit, a single flower) is usually the assistant, and it usually explains the piece's name. Lines that read like verbs rather than nouns (steam three times, rest long, coat the outside, bind with honey) are the guide, easy to mistake for footnotes because they carry no material to look up.
 
 The fourth move separates reading from guessing. Classical formulas survive in several editions that disagree about proportions. When two versions agree on which line is dosed highest and disagree on the figure, the agreement is the structure and the disagreement is the transmission. When they disagree about rank as well, you are looking at two formulas sharing a title, which happens more often than a modern reader expects. The [formulation library](/blog/chinese-incense-recipes/) gathers recorded versions for this reason, and the [manual tradition](/blog/xiangpu-incense-manuals/) explains why editions diverge.
 
@@ -198,7 +198,7 @@ Some working rules, offered as craft judgement rather than measurement:
 - **More staying power.** Raise the chief, or add a fixative to the guide position. Raising the minister instead usually muddies the middle without extending the tail.
 - **A brighter opening.** Nudge the assistant, and warm the material more gently at the same time. The same dose turns harsh under more heat, and harsh is not the same as sharp.
 - **A cleaner burn.** Work on the guide. Binder fraction, sieve aperture, and drying schedule decide whether a piece holds together; aromatic material cannot rescue a stick that will not stay lit.
-- **A substituted chief.** Match the physical behaviour first — heartwood density, resin load, how the chips behave on a heated plate — and the aroma second. A substitute that smells plausible but burns twice as fast changes the formula even when the role name stays the same.
+- **A substituted chief.** Match the physical behaviour first (heartwood density, resin load, how the chips behave on a heated plate) and the aroma second. A substitute that smells plausible but burns twice as fast changes the formula even when the role name stays the same.
 
 Watch what a single change does to the whole ladder. Raise the assistant by a noticeable margin → the opening sharpens → the nose attaches to that flash → the compound is now known by its new signature → the formula has been re-identified by an adjustment to one line. That is the least intuitive part of the craft: the smallest dose carries the most identity, so the smallest edit moves the name furthest.
 
@@ -247,7 +247,7 @@ Two of those mistakes come from reading a composition as a collection, which rew
 | How was it processed? | Steamed, rested, coated, with a timescale | "Handcrafted using traditional methods" |
 | What does it weigh and how long does it burn? | Numbers | Adjectives |
 
-The pattern in the middle column is disclosure. A seller who has built a compound knows what carries it, because the carrying material is the expensive decision; a seller who has bought a scented base and packaged it does not, and the language slides toward atmosphere. The three questions that matter most — carrier, signature, binder — are also the three the four roles already asked, which is the practical payoff of learning the scheme: it turns into a shopping script without anyone having to mention 君臣佐使 at the counter.
+The pattern in the middle column is disclosure. A seller who has built a compound knows what carries it, because the carrying material is the expensive decision; a seller who has bought a scented base and packaged it does not, and the language slides toward atmosphere. The three questions that matter most (carrier, signature, binder) are also the three the four roles already asked, which is the practical payoff of learning the scheme: it turns into a shopping script without anyone having to mention 君臣佐使 at the counter.
 
 ## Why two readers disagree about the same recipe
 

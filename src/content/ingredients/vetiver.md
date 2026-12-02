@@ -41,13 +41,13 @@ The root mass is deep and fibrous. Individual roots are tough, pale when fresh, 
 
 Botanically the species has moved. *Vetiveria zizanioides* was the long-standing name and still appears in Indian, French and older English sources; current taxonomy places the plant in *Chrysopogon*. A buyer comparing two supplier documents may see both names and wonder whether two materials are involved. They are not. The synonym is a naming event, not a product difference.
 
-Roots are a minority category among fragrance materials. Most of the perfumer's palette comes from wood, resin, flower, peel, seed or leaf; roots and rhizomes — vetiver, orris, spikenard, costus, angelica — form a small group with a shared tendency toward mineral, earthy, sometimes musty smells. If you want a comparison, [spikenard](/ingredients/spikenard-nardostachys/) and [costus](/ingredients/costus/) show the same underground logic with different results.
+Roots are a minority category among fragrance materials. Most of the perfumer's palette comes from wood, resin, flower, peel, seed or leaf; roots and rhizomes (vetiver, orris, spikenard, costus, angelica) form a small group with a shared tendency toward mineral, earthy, sometimes musty smells. If you want a comparison, [spikenard](/ingredients/spikenard-nardostachys/) and [costus](/ingredients/costus/) show the same underground logic with different results.
 
 ## A field guide to the root
 
 Fresh vetiver root is not what most buyers ever see. Lifted from the ground, the root mass is pale, damp and heavy, and it smells stronger than the dried material on a shelf: green, earthy, with a sharp mineral edge that fades as the root dries. Bruise a piece between thumb and nail and the smell jumps — that is the aromatic tissue in the outer layer, not the woody core.
 
-Drying changes the material in two directions. The root loses water, shrinks, darkens to a brown-grey, and becomes stiff and brittle. The smell concentrates in some ways and dulls in others: the green top recedes, the earthy middle becomes more prominent, and the root acquires the dry, dusty quality that carries into distillation. A root that has dried badly — slowly, in damp air — smells of cellar rather than soil, and no still can correct that.
+Drying changes the material in two directions. The root loses water, shrinks, darkens to a brown-grey, and becomes stiff and brittle. The smell concentrates in some ways and dulls in others: the green top recedes, the earthy middle becomes more prominent, and the root acquires the dry, dusty quality that carries into distillation. A root that has dried badly (slowly, in damp air) smells of cellar rather than soil, and no still can correct that.
 
 Chopped root shows the difference between the outer skin, where much of the aromatic material sits, and the pale inner core, which is mostly fibre. That anatomy explains a practical point: a distillate from thin, rootlet-heavy material differs from one made from thick root pieces, because the ratio of aromatic skin to inert core is different. It also explains why milling matters — powder from whole root carries both fractions, while a coarse chop leaves pieces that give up their oil slowly.
 
@@ -239,7 +239,7 @@ Vetiver is planted, not gathered from the wild, and the planting usually has a s
 
 The questions that matter are ordinary ones. Was the land converted from forest or from food crops? What fuel fires the still? How efficient is the distillation, and what happens to the spent root? Who lifts the roots, and how are they paid for the most laborious step in the chain? A supplier who can answer those questions is more informative than one who uses the word "sustainable" as an adjective.
 
-For a buyer, the fair summary is this: vetiver is a renewable, planted crop with a credible soil benefit, and a sustainability label still needs a specific claim behind it. Ask what the word means in that supplier's case — replanting, water, fuel, or wages — and treat a general answer as a general answer.
+For a buyer, the fair summary is this: vetiver is a renewable, planted crop with a credible soil benefit, and a sustainability label still needs a specific claim behind it. Ask what the word means in that supplier's case (replanting, water, fuel, or wages) and treat a general answer as a general answer.
 
 ## A buyer's checklist
 
@@ -261,7 +261,7 @@ The oil is a concentrated essential oil. Handle it with ventilation, keep undilu
 
 ## FAQ
 
-**Is vetiver a wood?** No. It is a grass and the aromatic part is the root. The wood-like impression comes from dry, heavy molecules, not from woody tissue. The confusion matters because it leads people to expect wood behaviour — a clean burn, a firm structure — from a root that is fibrous and slow.
+**Is vetiver a wood?** No. It is a grass and the aromatic part is the root. The wood-like impression comes from dry, heavy molecules, not from woody tissue. The confusion matters because it leads people to expect wood behaviour (a clean burn, a firm structure) from a root that is fibrous and slow.
 
 **Why does it smell of wet earth?** Because the oil is built from the kind of heavy compounds that the nose reads as soil and root, and because it evaporates slowly enough to sit close. A muddy or mouldy edge is different: that is a storage or cleaning fault, not the character of the material.
 

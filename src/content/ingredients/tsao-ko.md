@@ -32,7 +32,7 @@ related: ["cardamom", "amomum-villosum", "galangal"]
 | Incense role | Minority accent — darkens, warms, adds a resinous tail |
 | Main naming risk | Confused with 草豆蔻, 白豆蔻, 砂仁 and Indian black cardamom |
 
-The table looks tidy, and that tidiness is misleading. Almost every practical question about 草果 comes down to one of two things: which fruit is actually in the bag, and whether the drying was good enough to preserve what the fruit had. Everything else — grade, origin, price tier — is downstream of those two.
+The table looks tidy, and that tidiness is misleading. Almost every practical question about 草果 comes down to one of two things: which fruit is actually in the bag, and whether the drying was good enough to preserve what the fruit had. Everything else (grade, origin, price tier) is downstream of those two.
 
 ## What the fruit is, and why the pod matters
 
@@ -60,7 +60,7 @@ Heat reverses the order in which you meet these layers. Volatile molecules with 
 
 cold material → the three layers are read together → the blend smells balanced → the censer is lit → the camphor lift volatilises first → the middle thins → the resinous base is what remains → the final third of the burn is darker than the first.
 
-This is the single most useful thing to know before blending with 草果. A formula that is judged only by the cold smell will usually be overdosed, because the part the nose approved — the bright camphor — is the part that disappears first. The part that lingers is the part that was hardest to notice.
+This is the single most useful thing to know before blending with 草果. A formula that is judged only by the cold smell will usually be overdosed, because the part the nose approved, the bright camphor, is the part that disappears first. The part that lingers is the part that was hardest to notice.
 
 There is also a distinction worth keeping clean: the smoke of 草果 is not the same as the smoke of combustion. One is a note in the material; the other is what happens when any plant matter burns. A lot that smells only of campfire, with no camphor and no warmth beneath, has lost the fruit and kept the surface. That is a defect, not a style.
 
@@ -68,7 +68,7 @@ There is also a distinction worth keeping clean: the smoke of 草果 is not the 
 
 **Direct answer:** "Black cardamom" is a category, not a species. It covers 草果 and Indian black cardamom, and the word "cardamom" also pulls in 白豆蔻 and 草豆蔻, so a label alone cannot tell you which fruit you have.
 
-The confusion is not a small etymological curiosity. It changes what a buyer receives, what a formulator smells, and what a finished blend does. The four materials are all ginger-family fruits with aromatic seeds, and at a glance — brown, wrinkled, seed-filled — they can pass for one another.
+The confusion is not a small etymological curiosity. It changes what a buyer receives, what a formulator smells, and what a finished blend does. The four materials are all ginger-family fruits with aromatic seeds, and at a glance (brown, wrinkled, seed-filled) they can pass for one another.
 
 | Material | Chinese | Botanical name | Useful visual signal | Aroma signal | Typical role |
 |---|---|---|---|---|---|
@@ -86,7 +86,7 @@ Mislabeling also runs the other way. Because "black cardamom" sells, the phrase 
 
 ## Why a cooking spice belongs in a censer
 
-**Direct answer:** 草果 entered incense as a 香药 — an aromatic-medicine spice — not as a classical 香材. Its incense use borrows the same dark warmth that anchors a Yunnan braise, and it is honest to present it that way.
+**Direct answer:** 草果 entered incense as a 香药, an aromatic-medicine spice, not as a classical 香材. Its incense use borrows the same dark warmth that anchors a Yunnan braise, and it is honest to present it that way.
 
 The 香药 category is old and broad. It covers aromatics that were traded as much for household and apothecary use as for the censer, and it explains why so many kitchen spices appear in Chinese incense writing without ever becoming canonical incense materials. 草果 sits in that group. Its fame is culinary and, in the traditional materia-medica sense, medicinal; its appearance in a censer is a later, practical extension.
 
@@ -106,7 +106,7 @@ The sequence matters more than any single step.
 
 **Inspection.** Break a few fruits open before you commit a batch. The inside should be filled with dark, glossy seeds, not hollow shell, not dusty remnants, not webbing. A musty smell at this stage is not a style note; it is a reason to stop.
 
-**Cracking.** A whole pod is a sealed container. Cracking it — a press with the flat of a knife, a mortar, a rolling pin — exposes the seed chambers and releases the oil. This is also the moment of truth: the aroma should arrive immediately and should be complex. If cracking produces only a dry woody smell, the lot is old.
+**Cracking.** A whole pod is a sealed container. Cracking it (a press with the flat of a knife, a mortar, a rolling pin) exposes the seed chambers and releases the oil. This is also the moment of truth: the aroma should arrive immediately and should be complex. If cracking produces only a dry woody smell, the lot is old.
 
 **Pod in or out.** The pod wall adds body and a certain tannic grip, and it also adds dust and a rougher edge. For a smooth blend, seed only. For a rustic, smoky, "burning wood" effect, a portion of the pod is defensible. Keep the choice written down, because reproducing a blend without it is guesswork.
 
@@ -157,7 +157,7 @@ Three checks carry most of the weight.
 
 *The break.* A clean snap with a full interior is a good sign. A crush that produces dust and empty chambers is not. Look at the seed colour: dark and glossy suggests oil still present; pale and dry suggests it has gone.
 
-*The smell after cracking.* This is the only test that matters in the end. The aroma should be layered — smoke, then warm spice, then camphor — and it should last on the air for a while. A single flat note, or a smell that vanishes in seconds, means the lot is tired.
+*The smell after cracking.* This is the only test that matters in the end. The aroma should be layered (smoke, then warm spice, then camphor) and it should last on the air for a while. A single flat note, or a smell that vanishes in seconds, means the lot is tired.
 
 What to reject outright: any musty or mouldy smell (a storage failure and a health concern, not a flavour), any chemical or petrol edge (contamination), any lot that smells of nothing until it is burned. Burning covers a multitude of faults, which is exactly why the cold check is the honest one.
 
@@ -179,13 +179,13 @@ The common failure is a purchase order that says "black cardamom, dried, whole" 
 
 None of these fields requires a laboratory. They require a supplier who knows the material and a buyer who writes down what was agreed. The specification is also a useful discipline on the buyer's side: writing "species: *Amomum tsao-ko*" forces a decision that a phrase like "black cardamom" quietly avoids.
 
-For the wider paperwork question — what a spec sheet and certificate of analysis should contain, and which claims are worth demanding — the site's guide to [incense spec sheets and COAs](/blog/incense-spec-sheet-coa/) covers the structure. 草果 is a small ingredient, and small ingredients are exactly where unspecified language does the most damage, because nobody notices until the blend is finished.
+For the wider paperwork question (what a spec sheet and certificate of analysis should contain, and which claims are worth demanding) the site's guide to [incense spec sheets and COAs](/blog/incense-spec-sheet-coa/) covers the structure. 草果 is a small ingredient, and small ingredients are exactly where unspecified language does the most damage, because nobody notices until the blend is finished.
 
 ## Origin claims, and what they can't carry
 
 **Direct answer:** 草果 comes from the mountains of Yunnan and Guangxi and from adjacent northern Southeast Asia. Origin is a real fact about the material; it is a weak proxy for quality, and treating it as a grade is a buying mistake.
 
-The plant is native to the southern Chinese highlands — Yunnan and Guangxi are the names that matter in trade — with a range that crosses into northern Vietnam and Laos. The fruit is harvested, dried whole, and sold on. Beyond that, the specific mountain, the drying method and the storage history are usually invisible by the time a buyer sees a sample.
+The plant is native to the southern Chinese highlands, Yunnan and Guangxi are the names that matter in trade, with a range that crosses into northern Vietnam and Laos. The fruit is harvested, dried whole, and sold on. Beyond that, the specific mountain, the drying method and the storage history are usually invisible by the time a buyer sees a sample.
 
 This is why origin labels do badly as quality signals. A famous growing area can produce a badly dried lot; a lesser-known area can produce an excellent one. The label describes geography, not care. The buyer who pays a premium for a place name without cracking a fruit is buying a story.
 
@@ -255,7 +255,7 @@ The absence from 香乘 is often read as a verdict. It is not. The compendium re
 | Coarse powder | Easy to weigh and disperse | Stales; dust | Test batches, short-run production |
 | Fine powder | Strong immediate release | Fades fastest; can clog a burn | Incense cones, fixed formulas |
 
-A note on the powder trade: pre-ground 草果 is the form most likely to hide a problem, because the visual signals — pod shape, seed colour, fill — are gone. If you buy powder, buy from a supplier who will tell you the species and the grinding date, and smell the jar before you accept the shipment.
+A note on the powder trade: pre-ground 草果 is the form most likely to hide a problem, because the visual signals (pod shape, seed colour, fill) are gone. If you buy powder, buy from a supplier who will tell you the species and the grinding date, and smell the jar before you accept the shipment.
 
 ## FAQ
 
@@ -291,4 +291,4 @@ A note on the powder trade: pre-ground 草果 is the form most likely to hide a 
 
 ## Summary
 
-草果 (*Amomum tsao-ko*, *Lanxangia tsao-ko* in some databases) is the dried, ridged fruit of a ginger-family plant from the Yunnan–Guangxi highlands. Its aroma runs from a camphoraceous lift through warm spice to a resinous, smoky base, and that order of departure — top first, base last — explains why it is so easy to overdose. In incense it is an assistant material: a darkener, a bridge, a floor. It is not a classical 香乘 ingredient, it is not Indian black cardamom, and it is not 草豆蔻. Buy it by botanical name, judge it by the smell released when the fruit is cracked, and use it in small amounts under something else.
+草果 (*Amomum tsao-ko*, *Lanxangia tsao-ko* in some databases) is the dried, ridged fruit of a ginger-family plant from the Yunnan–Guangxi highlands. Its aroma runs from a camphoraceous lift through warm spice to a resinous, smoky base, and that order of departure (top first, base last) explains why it is so easy to overdose. In incense it is an assistant material: a darkener, a bridge, a floor. It is not a classical 香乘 ingredient, it is not Indian black cardamom, and it is not 草豆蔻. Buy it by botanical name, judge it by the smell released when the fruit is cracked, and use it in small amounts under something else.

@@ -11,7 +11,7 @@ brand: "IncenseHub"
 author: "IncenseHub Editorial Team"
 ---
 
-**Direct answer:** Seven classic materials — agarwood, sandalwood, frankincense, borneol, benzoin, myrrh, clove — separate along five lines a buyer uses: smell, plant source, relative cost, job in the formula, and how far the name can be trusted.
+**Direct answer:** Seven classic materials (agarwood, sandalwood, frankincense, borneol, benzoin, myrrh, clove) separate along five lines a buyer uses: smell, plant source, relative cost, job in the formula, and how far the name can be trusted.
 
 **Key facts:** Treat "relative price" as a direction, never a quote. The column worth reading first is substitution risk: how likely the label names one material while the tin holds another.
 
@@ -47,7 +47,7 @@ The substitution column is the one to read before the price. It tells you where 
 
 ## Three price tiers, and why they exist
 
-> **Direct answer:** The seven sort into three economic tiers — slow-formed woods, tapped resins, and agricultural buds — and the tier explains most of the price gap before quality enters.
+> **Direct answer:** The seven sort into three economic tiers (slow-formed woods, tapped resins, and agricultural buds) and the tier explains most of the price gap before quality enters.
 
 | Tier | Materials | Why the tier sits where it does |
 |---|---|---|
@@ -76,7 +76,7 @@ The route shapes price and fraud together. Wound-based material is slow and unpr
 
 > **Direct answer:** Agarwood and sandalwood carry the highest substitution risk, and the two risks take different forms: agarwood is usually adulterated, while sandalwood is usually replaced.
 
-Agarwood fraud is additive. A seller takes a cheaper wood and adds something — dye, oil, resin, a denser foreign species — to make it look and weigh like agarwood. The tells are visual and physical: dye sitting in cracks, oil weeping from the surface, density that is too uniform, a scent that is strong at the start and flat at the end. The [authentication database](/blog/incense-authentication-database/) sets out the screening logic in detail.
+Agarwood fraud is additive. A seller takes a cheaper wood and adds something (dye, oil, resin, a denser foreign species) to make it look and weigh like agarwood. The tells are visual and physical: dye sitting in cracks, oil weeping from the surface, density that is too uniform, a scent that is strong at the start and flat at the end. The [authentication database](/blog/incense-authentication-database/) sets out the screening logic in detail.
 
 Sandalwood fraud is substitutive. A seller offers a different *Santalum* species, or a scented unrelated wood, under the name of *Santalum album*. The tells are botanical and sensory: grain, oil content, the specific creaminess of true *album*, and the documentation that names the species. The [sandalwood guide](/blog/sandalwood-incense/) covers the comparison, and the [substitution cross-reference](/blog/incense-substitution-cross-reference/) maps the common swaps.
 
@@ -118,7 +118,7 @@ The practical mistake is to add too much fixative. A blend with a heavy benzoin 
 
 > **Direct answer:** The seven behave differently in storage: woods and resins are durable, distillates and buds are not, and the difference follows from chemistry rather than price.
 
-A dense wood chip can sit sealed for years with little change; some pieces improve as the surface oxidizes. A gum resin such as frankincense or myrrh is softer and can dry, clump, or absorb neighboring odors, so it wants a cool, dark container. Benzoin is sticky and can fuse into one mass in warmth. Borneol is volatile and wants a tight lid, away from heat. Clove loses its bite as the essential oil evaporates, so an old jar smells flatter than a fresh one. The rule is the same for all seven — cool, dark, dry, sealed — but the rate of change is not.
+A dense wood chip can sit sealed for years with little change; some pieces improve as the surface oxidizes. A gum resin such as frankincense or myrrh is softer and can dry, clump, or absorb neighboring odors, so it wants a cool, dark container. Benzoin is sticky and can fuse into one mass in warmth. Borneol is volatile and wants a tight lid, away from heat. Clove loses its bite as the essential oil evaporates, so an old jar smells flatter than a fresh one. The rule is the same for all seven (cool, dark, dry, sealed) but the rate of change is not.
 
 ## A buyer's reading order
 
@@ -175,7 +175,7 @@ Two species, two grades. *Styrax tonkinensis* yields Siam benzoin, the finer sor
 
 ## Summary
 
-> **Direct answer:** The seven materials are best understood as a matrix of role, risk, price, and scent — not as a ranking — and the highest-risk names are the ones that reward the most verification.
+> **Direct answer:** The seven materials are best understood as a matrix of role, risk, price, and scent, not as a ranking, and the highest-risk names are the ones that reward the most verification.
 
 Agarwood and sandalwood are the slow-formed woods, agarwood at the top of the market and the highest fraud risk. Frankincense, myrrh, and benzoin are tapped resins, cheaper and generally more straightforward. Borneol is a distillate with a natural-versus-synthetic label problem; clove is an agricultural bud with modest substitution risk. The tiers follow biology, not a quality score.
 

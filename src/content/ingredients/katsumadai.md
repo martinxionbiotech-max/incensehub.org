@@ -110,7 +110,7 @@ There is a second distinction inside the seed group, and it separates the sweet 
 | Seed or pod | cardamom, 草豆蔻, amomum | Hard, cell-bound, front-loaded | Accent, opening contrast |
 | Leaf | 艾叶, perilla | Green, light, fleeting | Top note, seasonal character |
 
-The chain from plant to nose runs the same way in every case: aromatic oils sit inside cells → drying preserves them by removing the water they would otherwise escape with → grinding ruptures the cell walls → the oils are exposed to air → the aroma peaks at the moment of grinding and declines from there. Everything a buyer does to slow that last step — whole seed, sealed storage, small batches — buys back some of the material's life.
+The chain from plant to nose runs the same way in every case: aromatic oils sit inside cells → drying preserves them by removing the water they would otherwise escape with → grinding ruptures the cell walls → the oils are exposed to air → the aroma peaks at the moment of grinding and declines from there. Everything a buyer does to slow that last step (whole seed, sealed storage, small batches) buys back some of the material's life.
 
 ## What "warm and camphoraceous" means in a burn
 
@@ -192,7 +192,7 @@ The limits matter. A bench check confirms that a lot is what it claims to be at 
 
 **Direct answer:** Whole 草豆蔻 keeps best cool, dark, dry, and sealed; ground material loses its character far faster and should be treated as a short-lived stock. Moisture is the main enemy, and the first sign of trouble is a musty note that no amount of drying removes.
 
-Aromatic seed stores well because the seed coat is a barrier. Every step that breaches the barrier — cracking, grinding, rough handling — shortens the life of the material. The chain from a good lot to a dead one is unglamorous: humid air → moisture uptake through the coat or the powder → enzymatic and microbial activity → a musty, flat note → a material that smells of the sack rather than of itself.
+Aromatic seed stores well because the seed coat is a barrier. Every step that breaches the barrier (cracking, grinding, rough handling) shortens the life of the material. The chain from a good lot to a dead one is unglamorous: humid air → moisture uptake through the coat or the powder → enzymatic and microbial activity → a musty, flat note → a material that smells of the sack rather than of itself.
 
 Three habits keep a stock usable. Store whole seed in sealed containers away from light and heat. Grind small quantities and use them, rather than grinding a season's supply at once. Keep a reference sample sealed and untouched, so that the working stock can be judged against something that has not changed.
 

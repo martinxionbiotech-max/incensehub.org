@@ -53,7 +53,7 @@ A product page can say plainly that juniper is not part of the classical Chinese
 
 ## Aroma: three parts, one family
 
-**Direct answer:** The scent is a dry northern conifer — pine and resin over a cool, clean base — with wood supplying warmth, needles an edge of green, and cones a sharper, almost culinary twist.
+**Direct answer:** The scent is a dry northern conifer (pine and resin over a cool, clean base) with wood supplying warmth, needles an edge of green, and cones a sharper, almost culinary twist.
 
 The overall character is a northern conifer: dry rather than sweet, bright rather than smoky, with a faint camphoraceous quality that reads as cool. Compared with cedarwood it is brighter and drier. Compared with cypress it is less smoky. Those comparisons are the useful ones because they place the material on the shelf a formulator actually uses.
 
@@ -110,13 +110,13 @@ Species clarity is a separate check, and it is the one that fails most often in 
 
 ## A bench protocol for a juniper lot
 
-**Direct answer:** A juniper lot is assessed in three passes — appearance, crush, and burn — and each pass answers a different question about the part in front of you.
+**Direct answer:** A juniper lot is assessed in three passes (appearance, crush, and burn) and each pass answers a different question about the part in front of you.
 
 **Appearance.** Colour and structure come first because they are cheap to check. Wood should be dense and clean, with no pale sawdust fraction. Needles should hold a green to grey-green tone, not a uniform brown. Berries should be plump and intact rather than shrivelled. Dust in the bottom of a bag is a handling signal, not a species signal.
 
 **Crush.** Crush a small quantity and smell it at once, then again after the first impression fades. Fresh juniper gives a clean, bracing, resinous lift; stale material gives a flat woody smell with a dusty edge. The berry is sharper and more culinary than the wood, and the difference should be obvious when the two are smelled side by side.
 
-**Burn.** Burn a pinch of each part separately — wood, needle, berry — on a heat-safe surface in a ventilated space. The wood should hold a steady ember and release a resinous note; the needles should catch quickly and give a brief green flash; the berry should smell sharper and sweeter than either. A lot that smokes heavily, smells of scorched paper, or leaves a black residue is telling you about moisture and contamination rather than about species.
+**Burn.** Burn a pinch of each part separately (wood, needle, berry) on a heat-safe surface in a ventilated space. The wood should hold a steady ember and release a resinous note; the needles should catch quickly and give a brief green flash; the berry should smell sharper and sweeter than either. A lot that smokes heavily, smells of scorched paper, or leaves a black residue is telling you about moisture and contamination rather than about species.
 
 | Pass | Question answered | Limit |
 |---|---|---|
@@ -168,7 +168,7 @@ This is also why ventilation is not a polite suggestion. Particles and carbon mo
 
 ## A sample record worth keeping
 
-**Direct answer:** A sample is only evidence if it is recorded — binomial, part, locality, date, supplier, condition, and a photograph — and most disputes about a material are really disputes about memory.
+**Direct answer:** A sample is only evidence if it is recorded (binomial, part, locality, date, supplier, condition, and a photograph) and most disputes about a material are really disputes about memory.
 
 A sample becomes evidence only when someone writes down what it is. The record needs the binomial and who determined it, the part, the locality as the supplier stated it, the receipt date, the condition on arrival, a photograph in consistent light, and the place the sample is stored. None of those fields is difficult, and together they turn a jar into something a batch record can point at.
 
@@ -262,13 +262,13 @@ There is a practical use for the gin reference, and it is narrow. Smell the berr
 
 **Direct answer:** A usable juniper specification names the binomial, the part, the form, the drying method, and the lot, and it asks for a retained sample; anything less leaves the most consequential choices to the seller.
 
-A usable specification is short, and every line on it closes a door that would otherwise stay open. Name the binomial in full, not the genus, because a juniper traded as cedarwood can otherwise pass for the material you meant. Name the part — wood, needle, cone, or oil — since the four behave differently and their prices are not comparable. Name the form, because whole, chipped, cut, and milled material release aroma at different rates. Ask how the lot was dried rather than whether it was; "dried" describes a state, and the method explains the colour and the volatiles that survived. Add a condition standard, an aroma reference both sides can smell, a lot code, and a retained sample. The lot code matters more than it looks: without one, a later comparison has no anchor, and a disagreement becomes a memory contest.
+A usable specification is short, and every line on it closes a door that would otherwise stay open. Name the binomial in full, not the genus, because a juniper traded as cedarwood can otherwise pass for the material you meant. Name the part (wood, needle, cone, or oil) since the four behave differently and their prices are not comparable. Name the form, because whole, chipped, cut, and milled material release aroma at different rates. Ask how the lot was dried rather than whether it was; "dried" describes a state, and the method explains the colour and the volatiles that survived. Add a condition standard, an aroma reference both sides can smell, a lot code, and a retained sample. The lot code matters more than it looks: without one, a later comparison has no anchor, and a disagreement becomes a memory contest.
 
 The list is unglamorous on purpose. Its value is that it removes the places where a vague order can drift. A supplier who cannot answer the species and part questions has not necessarily done anything wrong; the buyer simply has no specification to enforce.
 
 ## Reading a Chinese spec sheet
 
-**Direct answer:** A Chinese spec sheet answers five questions — which species, which part, which form, how dry, and which lot — and the other fields are either decoration or a test of the supplier's record-keeping.
+**Direct answer:** A Chinese spec sheet answers five questions (which species, which part, which form, how dry, and which lot) and the other fields are either decoration or a test of the supplier's record-keeping.
 
 | Field | Characters | What it should tell you | The usual gap |
 |---|---|---|---|
@@ -298,7 +298,7 @@ A useful habit is to read the sheet backwards. Start with 批号 and 含水率, 
 
 A label can carry all four and still be vague, because a 部位 field reading "juniper" is not an answer. The test is whether a stranger with the sample could check each field: 学名 against a flora, 部位 against the material in the bag, 形态 against a sieve, 批号 against the supplier's own records.
 
-The remaining fields — 产地, 含水率, 目数, 杂质 — measure condition rather than identity. That order is what a buyer needs: identity first, condition second, price last. A cheap lot of the wrong part is not a bargain, and an expensive lot without a 批号 cannot be traced when it disappoints.
+The remaining fields (产地, 含水率, 目数, 杂质) measure condition rather than identity. That order is what a buyer needs: identity first, condition second, price last. A cheap lot of the wrong part is not a bargain, and an expensive lot without a 批号 cannot be traced when it disappoints.
 
 ## The economics of an abundant material
 
@@ -322,7 +322,7 @@ The editorial view is that abundance is an asset, not an embarrassment. A materi
 
 **Direct answer:** No classical Chinese incense record exists for common juniper, and this page says so rather than supplying one; what can be documented is the botanical identity, the family placement, and the modern Western use.
 
-The layers separate cleanly if you ask what kind of statement each one makes. In the Chinese incense sense there is no traditional belief to report: no classical passage is being read and no lineage is being claimed. Historical record does exist, but it is Western — gin, bath and room aromatics, wood-based incense — and it documents a modern practice. Established botany covers the species: a Cupressaceae conifer with a circumboreal range, fleshy female cones, and aromatic wood, needles, and cone tissue. Health claims are not established, and none is made here.
+The layers separate cleanly if you ask what kind of statement each one makes. In the Chinese incense sense there is no traditional belief to report: no classical passage is being read and no lineage is being claimed. Historical record does exist, but it is Western (gin, bath and room aromatics, wood-based incense) and it documents a modern practice. Established botany covers the species: a Cupressaceae conifer with a circumboreal range, fleshy female cones, and aromatic wood, needles, and cone tissue. Health claims are not established, and none is made here.
 
 The distinction between "no Chinese classical record" and "no history at all" is the one that matters. Juniper has plenty of history. It is simply not Chinese incense history, and a knowledge page should be precise about which history it is telling.
 
@@ -356,7 +356,7 @@ The "berry" is a cone whose scales have become fleshy and fused around the seeds
 
 In a blend, juniper can occupy a similar conifer register, but it is brighter and drier and will not provide the same depth. Treat it as a modifier rather than a one-for-one substitute, and rebalance the base if you make the swap.
 
-**How should I buy juniper for incense?** Specify *Juniperus communis* and the part — wood, needles, or berries — then check that the material is dry, clean, and strongly aromatic. Price it by its real abundance, and do not pay a premium for a classical lineage it does not have.
+**How should I buy juniper for incense?** Specify *Juniperus communis* and the part (wood, needles, or berries) then check that the material is dry, clean, and strongly aromatic. Price it by its real abundance, and do not pay a premium for a classical lineage it does not have.
 
 Needles and chips are not interchangeable at the same weight: needles are thin and volatile-rich, so they give a sharp green note early and fade quickly, while chips hold heat and release resin slowly. A blend built on needles will read brighter and shorter than one built on wood.
 

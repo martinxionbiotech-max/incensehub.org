@@ -10,7 +10,7 @@ last_reviewed: "2026-11-09"
 
 
 
-**Direct answer:** Light a stick in a Chinese study and you join a craft that has been written about, graded, and argued over for at least twenty centuries. The material is plant matter — heartwood, gum, leaf, flower — and the methods run from a simple smouldering stick to a buried coal that warms a sliver of wood without ever setting it alight.
+**Direct answer:** Light a stick in a Chinese study and you join a craft that has been written about, graded, and argued over for at least twenty centuries. The material is plant matter (heartwood, gum, leaf, flower) and the methods run from a simple smouldering stick to a buried coal that warms a sliver of wood without ever setting it alight.
 
 ## Key facts
 
@@ -136,7 +136,7 @@ Japanese incense, at its most formal, prizes precision, low smoke, and a narrow 
 
 ## What this page claims, and what it does not
 
-**Direct answer:** The tradition holds a deep layer of cultural knowledge — 香道, 合香, materia medica — which is not the same thing as clinical evidence.
+**Direct answer:** The tradition holds a deep layer of cultural knowledge (香道, 合香, materia medica) which is not the same thing as clinical evidence.
 
 Classical texts record traditional uses in traditional language, and that is where those uses belong. This page does not present aromatic practice as treatment, nor dress a traditional claim in clinical vocabulary. The site's [safety guidance](/safety/) discloses the combustion side plainly: any burning produces smoke and fine particulate, and indoor use needs ventilation and sensible limits.
 
@@ -174,7 +174,7 @@ A first session does not need a ritual. Light one stick, put it where the smoke 
 
 ## A session, step by step
 
-**Direct answer:** A session is a sequence of small decisions — how much material, how much heat, how far away, how long — and each one changes the experience more than the price of the incense does.
+**Direct answer:** A session is a sequence of small decisions (how much material, how much heat, how far away, how long) and each one changes the experience more than the price of the incense does.
 
 Start with the room. A small room concentrates scent and smoke; a large room dilutes both. If the space is sealed, open something before lighting. If there is a draught, move the holder out of the direct airflow, because a gust will push smoke into the room and make the burn uneven.
 
@@ -244,7 +244,7 @@ A modern buyer can hold the standard lightly. Someone who wants a room-filling s
 
 The fiscal trail begins in 971, when the court set up a maritime trade office at Guangzhou. The [Song History's trade chapter](https://zh.wikisource.org/wiki/宋史/卷186) lists aromatics at the head of the official import basket, beside ivory, pearls and coral, and records that frankincense was reserved as a state monopoly in the early Song. By the Huangyou era the annual intake of aromatics and other luxury goods was counted at 530,000 and more; by Zhiping it had risen by another 100,000. Those figures cover a mixed basket in mixed units, so they cannot be turned into a clean "incense revenue" number. They do show that scent was large enough to be governed.
 
-Governance produced vocabulary. When material arrives by the boatload, a buyer needs grades, and the manuals supply them: 香乘's agarwood section divides the wood into 沉, 棧 and 黃熟 by resin density, a distinction that still shapes the modern trade. The same compilation names four families of Song-era recipe books — Hong, Yan, Shen and Ye — and preserves fragments of a literature that was already partly lost when it was assembled in the seventeenth century. The [full account of Song incense culture](/blog/song-dynasty-incense-culture/) follows the market, the manuals and the technique together.
+Governance produced vocabulary. When material arrives by the boatload, a buyer needs grades, and the manuals supply them: 香乘's agarwood section divides the wood into 沉, 棧 and 黃熟 by resin density, a distinction that still shapes the modern trade. The same compilation names four families of Song-era recipe books (Hong, Yan, Shen and Ye) and preserves fragments of a literature that was already partly lost when it was assembled in the seventeenth century. The [full account of Song incense culture](/blog/song-dynasty-incense-culture/) follows the market, the manuals and the technique together.
 
 The practical consequence for a reader today is a correction. The refined Song method was not a bigger burn; it was a smaller, more controlled one. A coal buried in ash, a plate above it, and a chip warmed below its ignition point — the [隔火焚香 setup](/blog/gehuo-fenxiang-setup/) is the technique that made restraint reproducible. That is the part of the Song worth learning, and it survives better than any claim about which dynasty smelled best.
 
@@ -252,7 +252,7 @@ The practical consequence for a reader today is a correction. The refined Song m
 
 **Position:** In my view, the right entry point to Chinese incense is a technique, not a dynasty — learn indirect heating first, because it teaches you what the tradition actually values and makes every later comparison more honest.
 
-**Reasoning:** First, the technique is the one piece of the tradition a reader can test at home: a coal, some ash, a plate and a chip will show within twenty minutes whether the material is worth its price. Second, it corrects the most common modern mistake — treating more smoke as more authenticity — when the historical prestige method was explicitly designed to avoid combustion. Third, it makes the literature readable: once you have watched a chip release its notes in stages, the manual's warnings about gentle heat stop sounding like poetry and start sounding like procedure.
+**Reasoning:** First, the technique is the one piece of the tradition a reader can test at home: a coal, some ash, a plate and a chip will show within twenty minutes whether the material is worth its price. Second, it corrects the most common modern mistake, treating more smoke as more authenticity, when the historical prestige method was explicitly designed to avoid combustion. Third, it makes the literature readable: once you have watched a chip release its notes in stages, the manual's warnings about gentle heat stop sounding like poetry and start sounding like procedure.
 
 **Disclosure:** This is an editorial judgment about how to learn the craft, not a claim that every historical practitioner used one method. Court, temple and household practice differed, and the sources that survive over-represent the literate and the wealthy.
 

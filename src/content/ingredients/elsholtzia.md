@@ -157,7 +157,7 @@ Classical practice uses the dried herb, not a distilled oil or a resin. That dis
 
 ## Following the note through a burn
 
-**Direct answer:** Elsholtzia behaves as a classic top note — a quick green opening that is mostly gone by the time the middle arrives — and the format changes only the timing.
+**Direct answer:** Elsholtzia behaves as a classic top note, a quick green opening that is mostly gone by the time the middle arrives, and the format changes only the timing.
 
 The burn is a volatility sort. The lightest molecules leave first → the green, minty, spicy impression dominates the opening → the middle-weight materials come forward as the top spends → the heavy woods and resins remain at the end. A material's place in that sequence is set by chemistry, not by the blender's intent. Elsholtzia sits at the front because its oils are light.
 
@@ -211,7 +211,7 @@ The practical rule is to buy small, buy recent, and buy by aroma. A cheap lot th
 
 ## The Three-Minute Test
 
-**Direct answer:** The whole judgment takes about three minutes — look, rub, warm, smell — and the storage rule is cool, dark, dry, and sealed.
+**Direct answer:** The whole judgment takes about three minutes (look, rub, warm, smell) and the storage rule is cool, dark, dry, and sealed.
 
 Start with the eyes. Whole leaves, a green-to-grey-green colour, and a low stem fraction suggest careful drying and recent packing. Brittle, shattered leaves and a dusty bag suggest handling loss. Brown, uniform colour suggests age or heat. None of these is decisive, but each narrows the field before the nose works.
 
@@ -239,7 +239,7 @@ Region is not a guarantee of quality here, but it is a clue about the kind of va
 
 The problem is overlap. Elsholtzia, agastache, perilla, and mint all occupy the fresh-herbal register. Stacking them does not add four distinct notes; it adds four similar ones that blur. The nose cannot separate them when they arrive together at the same intensity.
 
-The fix is structural. Give one green the lead and assign the others a different job — a lift at the very top, a touch in the middle, a contrast against a sweet material — so they are separated by time or function rather than piled into the same opening. If two greens must sit close, make one clearly subordinate, a small fraction that rounds the lead rather than competing with it.
+The fix is structural. Give one green the lead and assign the others a different job (a lift at the very top, a touch in the middle, a contrast against a sweet material) so they are separated by time or function rather than piled into the same opening. If two greens must sit close, make one clearly subordinate, a small fraction that rounds the lead rather than competing with it.
 
 A simple test is to smell the blend and name the green. If the answer is "green" rather than "minty-spicy 香薷 with a hint of anise," the layers have merged and the design has lost information. The target is not maximum green; it is a green with a shape.
 
@@ -277,7 +277,7 @@ The comparison also clarifies what the herb is not. It is not a moss, not a resi
 
 **Direct answer:** The Latin binomial is an identification tool, not an aroma description: *Elsholtzia* names the genus, and *ciliata* points to a physical feature of the leaf.
 
-The genus commemorates Johann Sigismund Elsholtz, a seventeenth-century Prussian physician and botanist whose name was Latinized in the botanical convention of the period. The species epithet *ciliata* refers to the fine marginal hairs — cilia — on the leaves. Neither part of the name says anything about scent, grade, or origin. The name answers "which plant," and the nose answers "which lot."
+The genus commemorates Johann Sigismund Elsholtz, a seventeenth-century Prussian physician and botanist whose name was Latinized in the botanical convention of the period. The species epithet *ciliata* refers to the fine marginal hairs, cilia, on the leaves. Neither part of the name says anything about scent, grade, or origin. The name answers "which plant," and the nose answers "which lot."
 
 That division of labour is worth keeping straight in a purchase. A correct binomial on a bag is a starting point, not a quality claim. It tells you the seller is naming a species rather than a category. It does not tell you when the herb was dried, how it was stored, or whether the volatile note survived. Those questions belong to the sample, not the label.
 

@@ -37,7 +37,7 @@ related: ["jasmine", "neroli", "tuberose"]
 
 > **Direct answer:** 依兰 is a phonetic rendering, not a description. It tells a Chinese reader how the name sounds in the source language and nothing about the plant, which is the clearest possible signal that the material arrived from outside the Chinese tradition.
 
-Chinese plant names usually carry information. 薰衣草 for lavender is descriptive — "the herb that scents clothes" — and a reader can guess the use from the characters alone. 洋甘菊 for chamomile is prefixed: 洋 marks the plant as foreign, and 甘菊 names the chrysanthemum it resembles. Both names classify the plant before anyone smells it.
+Chinese plant names usually carry information. 薰衣草 for lavender is descriptive, "the herb that scents clothes", and a reader can guess the use from the characters alone. 洋甘菊 for chamomile is prefixed: 洋 marks the plant as foreign, and 甘菊 names the chrysanthemum it resembles. Both names classify the plant before anyone smells it.
 
 依兰 does neither. The two characters were chosen for their sound, not their meaning, and together they describe nothing in particular. That is what a phonetic loan looks like, and it is a reliable provenance signal: a plant the culture met late, through trade, and named by ear rather than by observation.
 
@@ -176,7 +176,7 @@ At home, the practical rules are boring and effective. Keep the bottle closed, k
 
 The mechanism is the same fractionation that produced the grade ladder, now happening at the burner. Ylang oil meets a burning coal → the light esters flash off in the first seconds → the creamy, heavier material dominates the smoke → the stick reads sweeter and heavier than the oil did on the strip → a blend that smelled balanced in the bottle can turn syrupy at the burner.
 
-That is not a defect in the oil; it is what heat does to a mixture. The practical response is to build the accord for the format. If the top is going to leave anyway, there is little point in paying for an extra-grade opening; a complete or later fraction gives more of what actually reaches the nose. If the sweetness is going to concentrate, the formula needs a dry or woody counterweight — sandalwood, a resin, a touch of something green — so the result reads floral rather than candied.
+That is not a defect in the oil; it is what heat does to a mixture. The practical response is to build the accord for the format. If the top is going to leave anyway, there is little point in paying for an extra-grade opening; a complete or later fraction gives more of what actually reaches the nose. If the sweetness is going to concentrate, the formula needs a dry or woody counterweight (sandalwood, a resin, a touch of something green) so the result reads floral rather than candied.
 
 Ylang works as a modifier rather than a lead. A small amount lifts a rose or jasmine accord and gives it a tropical warmth that neither flower has on its own; a large amount flattens everything around it into sweetness. The material is powerful in the way a strong spice is powerful: useful in small doses, self-defeating in large ones.
 

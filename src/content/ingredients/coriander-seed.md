@@ -15,7 +15,7 @@ related: ["fennel", "orange-peel"]
 
 <img src="/images/coriander-seed-raw-material-800x533.webp" alt="Raw Coriander Seed (Coriandrum sativum) material, editorial still life" width="800" height="533" loading="lazy">
 
-> **Direct answer:** Coriander seed (芫荽籽, yánsuī zǐ) is the dried fruit of *Coriandrum sativum*, an annual umbellifer native to the Mediterranean and western Asia and now grown across China. It smells warm, citrusy, and faintly woody, and it works in incense as a bright spice accent rather than a base. The leaf of the same plant — cilantro, 芫荽 or 香菜 — is a different aromatic altogether, and the two should never be treated as one material.
+> **Direct answer:** Coriander seed (芫荽籽, yánsuī zǐ) is the dried fruit of *Coriandrum sativum*, an annual umbellifer native to the Mediterranean and western Asia and now grown across China. It smells warm, citrusy, and faintly woody, and it works in incense as a bright spice accent rather than a base. The leaf of the same plant (cilantro, 芫荽 or 香菜) is a different aromatic altogether, and the two should never be treated as one material.
 
 ## Key facts
 
@@ -77,7 +77,7 @@ There is also a perceptual point worth stating plainly: the soapy reaction to ci
 
 Chinese plant names often do taxonomic work that English leaves undone. Here the suffix 籽 does the work of the English phrase "seed" — and unlike "coriander," it cannot be mistaken for the leaf. A supplier who writes 芫荽籽 has named the part; a supplier who writes only 芫荽 has named the plant and left the part open.
 
-The 胡 element is a historical layer. It appears in names for plants that entered China from the west — 胡椒 for pepper, 葫芦巴 for fenugreek — and it functions as a provenance tag rather than a description. Coriander's route into Chinese kitchens came from the same direction, and the old name preserves that memory. Modern usage prefers 芫荽, with 香菜 ("fragrant vegetable") as the everyday word for the leaf.
+The 胡 element is a historical layer. It appears in names for plants that entered China from the west (胡椒 for pepper, 葫芦巴 for fenugreek) and it functions as a provenance tag rather than a description. Coriander's route into Chinese kitchens came from the same direction, and the old name preserves that memory. Modern usage prefers 芫荽, with 香菜 ("fragrant vegetable") as the everyday word for the leaf.
 
 | Name | Characters | What it names | Note |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Think of a blend as having a front, a middle, and a floor. The floor is resins, 
 
 That placement is why the material is dosed cautiously. A bright accent that overwhelms the opening leaves the blend smelling of coriander rather than of the composition. A small proportion does the work; a large one turns a formula into a single note. The exact proportion depends on the other materials and on the format, and no page can give a number that survives contact with a real recipe.
 
-In the 君臣佐使 (chief–minister–assistant–guide) vocabulary, coriander seed reads as an assistant — 佐 — at most. It supports the chief material, adds a facet the chief lacks, and does not compete for attention. That reading is editorial judgment rather than a classical ruling; the old formulas were built around very different material sets, and importing the vocabulary into a modern blend is an analogy, not a citation.
+In the 君臣佐使 (chief–minister–assistant–guide) vocabulary, coriander seed reads as an assistant, 佐, at most. It supports the chief material, adds a facet the chief lacks, and does not compete for attention. That reading is editorial judgment rather than a classical ruling; the old formulas were built around very different material sets, and importing the vocabulary into a modern blend is an analogy, not a citation.
 
 What coriander seed does not do is carry a blend. It has no resinous weight, no deep wood base, and no long tail. A formula that relies on it for structure will smell thin once the top note lifts, which happens quickly.
 
@@ -110,7 +110,7 @@ Grinding is the first step in that chain, and it happens before the incense is e
 
 Heat accelerates the rest. In a smouldering blend, the front of the coal reaches temperatures far above anything the fruit experienced in storage, and the aromatic molecules at the surface are decomposed rather than gently evaporated. Some of that decomposition produces pleasant toasted notes; much of it produces the acrid, ashy character that makes badly built incense smell like burning paper.
 
-The practical conclusion is not that coriander seed is unsuitable for incense — it appears in traditional blends — but that its contribution is brief. A formulator who wants the citrus note to survive has to protect it: keep the fruit whole until blending, add the ground spice late in the process, and accept that the opening will be the only place it shows.
+The practical conclusion is not that coriander seed is unsuitable for incense, it appears in traditional blends, but that its contribution is brief. A formulator who wants the citrus note to survive has to protect it: keep the fruit whole until blending, add the ground spice late in the process, and accept that the opening will be the only place it shows.
 
 ## Grading at the bench
 
@@ -133,7 +133,7 @@ Mustiness is the one defect that should end the evaluation. A cellar-like note m
 
 ## Forms, and how each one ages
 
-**Direct answer:** Coriander moves as whole fruit, as ground powder, and — separately — as fresh leaf. Whole fruit is the reference form and keeps longest; powder is convenient and short-lived; the leaf is a different product with a different shelf life and no incense use.
+**Direct answer:** Coriander moves as whole fruit, as ground powder, and, separately, as fresh leaf. Whole fruit is the reference form and keeps longest; powder is convenient and short-lived; the leaf is a different product with a different shelf life and no incense use.
 
 | Form | Aroma at its best | Keeps for | Best use | Main risk |
 |---|---|---|---|---|
@@ -150,7 +150,7 @@ The fresh leaf deserves its own line only to be excluded. It is a culinary herb,
 
 ## Storage and the slow decline
 
-**Direct answer:** Store coriander seed whole, sealed, cool, dark, and dry. The enemies are the usual four — heat, light, air, and moisture — and grinding is the event that converts a stable material into a fragile one. A well-stored jar of whole fruit holds its citrus note far longer than any powder.
+**Direct answer:** Store coriander seed whole, sealed, cool, dark, and dry. The enemies are the usual four (heat, light, air, and moisture) and grinding is the event that converts a stable material into a fragile one. A well-stored jar of whole fruit holds its citrus note far longer than any powder.
 
 The decline chain: whole fruit → sealed jar → low oxygen and stable humidity → oil stays in the ducts → aroma survives; open the jar repeatedly and the cycle reverses: fresh air in → oxygen attacks the surface oil → volatiles migrate out → the headspace fills with the aroma the spice has lost.
 
@@ -193,7 +193,7 @@ There is a limit to what a buyer can check without a laboratory, and it is worth
 
 The matrix is a decision aid, not a licence to swap freely. Each stand-in changes the balance of the blend, and a substitution that solves one problem usually creates another. Fennel, for instance, will cover for coriander's sweetness but not for its dryness, and a blend built on fennel reads sweeter and heavier than the same blend built on coriander.
 
-There is a practical rule underneath the table: substitute by function, not by name. Ask what the coriander was doing — opening the blend, bridging the spices, adding a dry citrus edge — and then choose the material that does that job. A name-for-name swap is how blends end up unbalanced.
+There is a practical rule underneath the table: substitute by function, not by name. Ask what the coriander was doing (opening the blend, bridging the spices, adding a dry citrus edge) and then choose the material that does that job. A name-for-name swap is how blends end up unbalanced.
 
 For buyers, the matrix also explains why substitution is a decision about function rather than about price. Each stand-in has its own supply chain and its own cost, and none of those costs tells you whether the material belongs in the blend. Fennel, cumin, and anise can each cost more or less than coriander depending on the season and the origin; the question that matters is which job the formula needs done. Treating the cheapest option as the safe option is how a blend loses the note it was built around.
 
@@ -216,7 +216,7 @@ Caraway is the most instructive comparison, because it is the one most often mis
 
 Fennel is the other near neighbour, and the difference is one of weight. Fennel's anethole is sweeter and slower; coriander's linalool is drier and faster. In a blend, fennel sits lower and lasts longer. Substituting one for the other changes not just the smell but the timing of the blend.
 
-Cumin is easy to separate by smell — earthy and oily rather than citrus — but its dark colour also makes it the one that visibly contaminates a pale lot. Dill and anise are less common in incense work but appear in spice blends, and both have distinctive shapes that survive a visual check.
+Cumin is easy to separate by smell, earthy and oily rather than citrus, but its dark colour also makes it the one that visibly contaminates a pale lot. Dill and anise are less common in incense work but appear in spice blends, and both have distinctive shapes that survive a visual check.
 
 ## The traditional record
 

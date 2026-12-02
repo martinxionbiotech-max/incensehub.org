@@ -22,7 +22,7 @@ The resinous family carries four canonical entries in `aroma.json`: agarwood, fr
 
 ## Key Takeaways
 
-- The resinous register is what hardened sap smells like — dense, tacky, and aromatic — and it melts under heat rather than smouldering.
+- The resinous register is what hardened sap smells like (dense, tacky, and aromatic) and it melts under heat rather than smouldering.
 - The four canonical members are agarwood, frankincense, pine-resin, and sweetgum, with frankincense as the reference point.
 - "Resinous" and "balsamic" name the same substance seen two ways: a dry, clean register versus a warm, vanilla-toned one.
 - Where a resin belongs in a blend comes from its depth and its sweetness, not from which family label someone pasted on it.
@@ -74,7 +74,7 @@ The message of the table is that a resin rewards a gentle, controlled heat sourc
 
 ## Reading a Resin's Melt: What Heat Reveals
 
-**Direct answer:** The way a resin behaves on a warm surface — whether it pools cleanly or sputters and blackens — is a live readout of how well it was cured, and it confirms or corrects the shelf judgment you made before lighting it.
+**Direct answer:** The way a resin behaves on a warm surface, whether it pools cleanly or sputters and blackens, is a live readout of how well it was cured, and it confirms or corrects the shelf judgment you made before lighting it.
 
 Put a small piece on a low flame and watch. A clean, well-cured resin softens into a glossy puddle that spreads evenly and gives off thin, pale vapor; a damp or dusty piece sputters, darkens at the edges, and throws a thicker, acrid plume. The chain runs: gentle heat → the outer surface liquifies first → the pool spreads and the volatiles lift off in order → the leftover residue stays dry and pale if the resin was clean, dark and tacky if it was not. What the melt shows is the same information the colour check promised, only confirmed in real time.
 
@@ -107,7 +107,7 @@ Its role follows from its form: as a resin it turns fluid under gentle heat and 
 
 ### Pine Resin (松香) — conifer-sharp
 
-**Direct answer:** Pine resin is the oleoresin that leaks when pine bark is cut, piney and woody and balsamic, and it exists in two stages — raw gum and refined rosin — that behave nothing like each other.
+**Direct answer:** Pine resin is the oleoresin that leaks when pine bark is cut, piney and woody and balsamic, and it exists in two stages, raw gum and refined rosin, that behave nothing like each other.
 
 The split that matters is raw gum versus the refined solid: the gum melts and smokes like any resin, while rosin is a hard, high-melting solid made for adhesion. See the [pine resin entity page](/ingredients/pine-resin/).
 
@@ -119,7 +119,7 @@ Its sugary, warm character sits right on the border with the balsamic family. Se
 
 ### Agarwood (沉香) — resin inside wood
 
-**Direct answer:** Agarwood is *Aquilaria* heartwood steeped in resin — resinous, woody, and sweet all at once — and that trapped sap is what makes it the deepest voice in the family, even though it never drips out as a tear.
+**Direct answer:** Agarwood is *Aquilaria* heartwood steeped in resin (resinous, woody, and sweet all at once) and that trapped sap is what makes it the deepest voice in the family, even though it never drips out as a tear.
 
 Agarwood is the case where resin and wood cannot be separated: the sap saturates the heartwood after injury. See the [agarwood entity page](/ingredients/agarwood/).
 
@@ -127,7 +127,7 @@ Agarwood is the case where resin and wood cannot be separated: the sap saturates
 
 ## The balsamic neighbors
 
-**Direct answer:** The family's nearest relatives are the balsamic resins — myrrh (没药) and benzoin (安息香) — which are the same physical class of material but tilt toward sweetness instead of the clean sap register.
+**Direct answer:** The family's nearest relatives are the balsamic resins, myrrh (没药) and benzoin (安息香), which are the same physical class of material but tilt toward sweetness instead of the clean sap register.
 
 - **Myrrh** — bitter, earthy, balsamic resin, the traditional partner to frankincense. See [myrrh](/ingredients/myrrh/).
 - **Benzoin** — a sweet, vanilla-toned balsamic resin that works as a fixative. See [benzoin](/ingredients/benzoin/).
@@ -138,7 +138,7 @@ Both live in the balsamic family because their character foregrounds sweetness a
 
 ## Two registers, one substance
 
-**Direct answer:** "Resinous" and "balsamic" look at the same gum-resin from two sides — the first names a dry, clean, aromatic register, the second a warm, vanilla-toned one — and plenty of materials show both.
+**Direct answer:** "Resinous" and "balsamic" look at the same gum-resin from two sides (the first names a dry, clean, aromatic register, the second a warm, vanilla-toned one) and plenty of materials show both.
 
 The split is purely a matter of what you emphasize:
 
@@ -154,7 +154,7 @@ Frankincense is resinous but not balsamic; benzoin is balsamic but also woody. T
 
 ## Placing a Resin in a Blend: A Cross-Map
 
-**Direct answer:** Resins do not occupy one register, so a blender plots each one on two axes — how deep it reads and how sweet it reads — and that map is the practical tool the family name is gesturing at.
+**Direct answer:** Resins do not occupy one register, so a blender plots each one on two axes, how deep it reads and how sweet it reads, and that map is the practical tool the family name is gesturing at.
 
 | Resin | Depth | Sweetness | Where it sits |
 |---|---|---|---|
@@ -164,7 +164,7 @@ Frankincense is resinous but not balsamic; benzoin is balsamic but also woody. T
 | Agarwood | Very high | Medium (sweet-woody) | Base, the deep anchor |
 | Benzoin | High | Very high (vanilla) | Base, the fixative |
 
-The map makes plain that the family is not one flavor: a bright frankincense and a deep benzoin are both "resins" in the physical sense yet sit at opposite corners of the register. That spread is exactly what the resinous-versus-balsamic distinction is reaching for. Plot a resin on those two axes — depth and sweetness — and you know its job in a blend before you light anything.
+The map makes plain that the family is not one flavor: a bright frankincense and a deep benzoin are both "resins" in the physical sense yet sit at opposite corners of the register. That spread is exactly what the resinous-versus-balsamic distinction is reaching for. Plot a resin on those two axes, depth and sweetness, and you know its job in a blend before you light anything.
 
 ---
 
@@ -180,7 +180,7 @@ The map makes plain that the family is not one flavor: a bright frankincense and
 | A deep, resonant floor | Agarwood | Sweet-woody depth that anchors everything |
 | A sweet fixative for the tail | Benzoin | A vanilla register that hangs on longest |
 
-Read together, the two tables hand a blender the same information twice — once by register, once by function — which beats a single aroma wheel, because it turns the family name into a working selection procedure. The practical payoff is that you never choose "a resin"; you choose a depth and a sweetness, and the table hands you the member that matches.
+Read together, the two tables hand a blender the same information twice (once by register, once by function) which beats a single aroma wheel, because it turns the family name into a working selection procedure. The practical payoff is that you never choose "a resin"; you choose a depth and a sweetness, and the table hands you the member that matches.
 
 ---
 
@@ -199,7 +199,7 @@ The distinction matters because a shopper who sees "pine resin" and "rosin" on t
 
 ## Resins across traditions
 
-**Direct answer:** The resinous family keeps turning up in the same ritual roles across unrelated cultures — as a smoke offering, a room purifier, and a fixative — because the material's melting behaviour suits those jobs better than wood does.
+**Direct answer:** The resinous family keeps turning up in the same ritual roles across unrelated cultures (as a smoke offering, a room purifier, and a fixative) because the material's melting behaviour suits those jobs better than wood does.
 
 The pattern is striking in its consistency. Frankincense and myrrh anchor temple and church fumigation across the Mediterranean and the Middle East; agarwood grounds the incense ceremonies of East Asia; pine resin and sweetgum show up in folk and traditional use where a sticky, aromatic sap was the readiest material at hand. The common thread is not one culture borrowing from another, but one physical property being discovered independently: a resin gives off its scent through melting, so it produces a clean, low-wood-smoke aroma that suits enclosed sacred spaces. What differs is only which tree happened to grow nearby.
 
@@ -209,7 +209,7 @@ That cross-cultural echo is worth naming because it guards against a common misc
 
 ## Tenacity: Why Resins Linger
 
-**Direct answer:** Resins hold their scent far longer than a flower or a citrus top note, and that staying power — their tenacity — is why they anchor a composition instead of merely decorating it.
+**Direct answer:** Resins hold their scent far longer than a flower or a citrus top note, and that staying power, their tenacity, is why they anchor a composition instead of merely decorating it.
 
 The reason is volatility. A bright, low-molecular aromatic evaporates within minutes and is gone; a resin's heavier compounds diffuse more slowly → they stay on the air and on nearby surfaces → the room keeps the scent for hours. That persistence is what makes a resin the working backbone of a long burn: it is the part that is still speaking after the top notes have fallen silent.
 
@@ -227,7 +227,7 @@ Grinding a resin into fine powder and kneading it with a binder does two things.
 
 **Direct answer:** Resins keep longest cool, dark, and dry in a sealed jar — heat, light, and open air are what slowly dull a tear and leave it sticky or crumbly over time.
 
-The mechanism is the same oxidation chain that formed the resin, now running toward decay: exposure to warm air → the surface volatiles drift off → the remaining sap oxidizes → the piece darkens and its bright top note fades. A sealed glass jar in a cool cupboard slows that chain by cutting off the air and light that drive it; a paper bag on a sunny shelf speeds it up. The result is that an older piece still melts and still smells, but the bright, clean register — the very thing the family is named for — is the first casualty of careless storage.
+The mechanism is the same oxidation chain that formed the resin, now running toward decay: exposure to warm air → the surface volatiles drift off → the remaining sap oxidizes → the piece darkens and its bright top note fades. A sealed glass jar in a cool cupboard slows that chain by cutting off the air and light that drive it; a paper bag on a sunny shelf speeds it up. The result is that an older piece still melts and still smells, but the bright, clean register, the very thing the family is named for, is the first casualty of careless storage.
 
 ---
 
@@ -243,7 +243,7 @@ For a collector buying by the gram rather than the jar, this eye test is the che
 
 ## The data layer
 
-**Direct answer:** The resinous family is a `DefinedTerm` in [aroma.json](https://data.incensehub.org/datasets/aroma.json), carrying four `memberIngredients` — agarwood, frankincense, pine-resin, and sweetgum — and each member's `aroma` field carries the resinous tag.
+**Direct answer:** The resinous family is a `DefinedTerm` in [aroma.json](https://data.incensehub.org/datasets/aroma.json), carrying four `memberIngredients` (agarwood, frankincense, pine-resin, and sweetgum) and each member's `aroma` field carries the resinous tag.
 
 The canonical list and the per-entity tags agree: the resinous tag shows up on those four members in `aroma.json`, and each entity page's `aroma` field echoes the same character. The full ten-family map lives on the [aroma families hub](/blog/incense-aroma-families/).
 
@@ -255,7 +255,7 @@ The canonical list and the per-entity tags agree: the resinous tag shows up on t
 
 **Reasoning:**
 - A pine resin does not *know* it is resinous in one blend and balsamic in another; the writer assigns the label according to which register they want in front.
-- The split earns its keep because it predicts behaviour — "resinous" tells you to reach for gentle heat, "balsamic" tells you to expect sweetness — and that predictive use is the only one worth defending.
+- The split earns its keep because it predicts behaviour ("resinous" tells you to reach for gentle heat, "balsamic" tells you to expect sweetness) and that predictive use is the only one worth defending.
 
 **A sharper view:** the real trap in this family is not mixing up resinous with balsamic, but treating "resin" as a guarantee of quality. A resin is a physical class, not a grade — a dark, damp, badly cured frankincense is still a resin, just a poor one. My rule: read the family label for what it says about heat and register, and read the tear itself for what it says about quality. Those are two different questions, and the moment a buyer merges them, they end up paying premium prices for low-grade sap.
 
@@ -265,8 +265,8 @@ The canonical list and the per-entity tags agree: the resinous tag shows up on t
 
 ## Summary
 
-- The resinous register is what hardened sap smells like — dense, tacky, aromatic — and it melts rather than burns.
-- Four canonical members — agarwood, frankincense, pine-resin, sweetgum — with frankincense as the reference point.
+- The resinous register is what hardened sap smells like (dense, tacky, aromatic) and it melts rather than burns.
+- Four canonical members (agarwood, frankincense, pine-resin, sweetgum) with frankincense as the reference point.
 - A resin is born as a tree's wound response, which is why it is warmed toward liquid rather than flamed.
 - Resinous and balsamic are one substance seen through two registers, dry-clean versus vanilla-warm.
 - A resin's role in a blend comes from its depth and sweetness, and the family label is a heat-and-register cue, not a grade.

@@ -67,7 +67,7 @@ One thing is worth saying outright: **neither path carries a quality guarantee.*
 
 ## Control, Cost and Speed: The Trade-off in One Table
 
-**Direct answer:** Three things move together — say, spend, and speed — and picking a path means deciding which of the three you are willing to give up.
+**Direct answer:** Three things move together (say, spend, and speed) and picking a path means deciding which of the three you are willing to give up.
 
 | If this describes you | Take this path | What you are buying | What you surrender |
 |---|---|---|---|
@@ -83,7 +83,7 @@ The table is an editorial reading, not a claim about any named factory. Actual j
 
 ## Reading a Quote as a Five-Line Document
 
-**Direct answer:** A quote is a short document, not a figure. Five lines — unit price, order quantity, lead time, payment terms and Incoterms — each limit what the others can mean, and reading only the headline leaves four risks unchecked.
+**Direct answer:** A quote is a short document, not a figure. Five lines (unit price, order quantity, lead time, payment terms and Incoterms) each limit what the others can mean, and reading only the headline leaves four risks unchecked.
 
 The five lines interlock. **Unit price → the quantity it assumes → the lead time that quantity implies → the payment terms attached to that lead → the Incoterms that fix who pays freight and who carries risk.** Shift one and the others shift with it. A figure at a thousand units will not sit beside a figure at ten thousand, and a date quoted ex-works will not sit beside one quoted delivered.
 
@@ -107,7 +107,7 @@ That distinction sorts suppliers faster than any price list. That is also why qu
 
 ## Landed Cost: The Layers Above the Unit Price
 
-**Direct answer:** The unit price is one layer of the real cost. Freight, duty, packaging and — on an OEM project — development sit above it, so comparing unit prices compares a fraction of what will actually be paid.
+**Direct answer:** The unit price is one layer of the real cost. Freight, duty, packaging and, on an OEM project, development sit above it, so comparing unit prices compares a fraction of what will actually be paid.
 
 Write the stack out and it stops being abstract. **Unit price + freight + duty + packaging + development = landed cost.** Carriage climbs with kilograms and kilometres, and sticks are light but bulky, so it rarely disappears into the total. Duty comes from the classification the destination assigns. Packing follows the format and the labelling rules of that market. Development is a one-off on a commissioned build, spent before anything can be sold.
 
@@ -149,7 +149,7 @@ None of those answers can come from a sample, because a sample is never pushed t
 
 ## Where the three routes blur in practice
 
-**Direct answer:** The three-way split describes clean cases. Actual orders drift between them — stock lines with bespoke cartons, a re-badged formula with one note altered — which is normal, not a defect in the framework.
+**Direct answer:** The three-way split describes clean cases. Actual orders drift between them (stock lines with bespoke cartons, a re-badged formula with one note altered) which is normal, not a defect in the framework.
 
 Nothing stops abruptly at a boundary; the work slides across. **Order stock with a printed carton → still a stock purchase, with printing attached. Take a factory recipe and alter one note → private label shading into OEM. Write a formula and cut fresh tooling → OEM in the full sense.** Most jobs sit between those points, so the question is not which label applies but how far the factory is being asked to depart from what it already runs.
 
@@ -163,7 +163,7 @@ Distance has a price. Each move away from the catalogue brings development weeks
 
 The pattern behind them is the same. **Commitment first, information later → the risk quietly changes owner.** A figure quoted before quantity and market exists will be revised once both appear. A refusal to state a legal identity removes the one fact a buyer can check independently. A push past sampling removes the only test that exposes delivery failure.
 
-None of these is proof of bad faith by itself. An under-resourced supplier can produce all three without intending harm. Each of them points the same way — at an arrangement that discourages checking — and the least costly place to see it is before funds move.
+None of these is proof of bad faith by itself. An under-resourced supplier can produce all three without intending harm. Each of them points the same way, at an arrangement that discourages checking, and the least costly place to see it is before funds move.
 
 ---
 
@@ -200,10 +200,10 @@ The [supplier vetting](/blog/factory-vetting-guide/) treats certifications as on
 ## FAQ
 
 ### Q: What separates OEM from private label?
-One route hands the factory a brief you wrote — recipe, dimensions, pack — and returns it under your name. The other leaves the recipe untouched and changes only what a customer sees: the carton, the label, the tin. Calendar and control follow: authorship costs development time, while launch speed comes off a formula that already runs. What decides between them is whether a scent or format brief exists yet. The [build-to-brief route](/blog/oem-private-label-guide/) takes it further.
+One route hands the factory a brief you wrote (recipe, dimensions, pack) and returns it under your name. The other leaves the recipe untouched and changes only what a customer sees: the carton, the label, the tin. Calendar and control follow: authorship costs development time, while launch speed comes off a formula that already runs. What decides between them is whether a scent or format brief exists yet. The [build-to-brief route](/blog/oem-private-label-guide/) takes it further.
 
 ### Q: How do I buy incense wholesale from China?
-Three inputs come before anything else: what the item is (form, materials, scent family), how many, and which market it lands in. A quotation is assembled from those. After them comes identity — legal name, plant capability, references worth calling — and only then a sample. Order minimums, production calendar, packing and freight terms are confirmed per inquiry. [Bulk buying](/blog/wholesale-guide/) and [supplier vetting](/blog/factory-vetting-guide/) take each stage in turn.
+Three inputs come before anything else: what the item is (form, materials, scent family), how many, and which market it lands in. A quotation is assembled from those. After them comes identity (legal name, plant capability, references worth calling) and only then a sample. Order minimums, production calendar, packing and freight terms are confirmed per inquiry. [Bulk buying](/blog/wholesale-guide/) and [supplier vetting](/blog/factory-vetting-guide/) take each stage in turn.
 
 ### Q: What is a typical minimum order quantity for incense?
 No single figure exists, and there is no published list to look one up on. The smallest run follows the form, whether the goods come off a shelf or off a drawing board, and how much setup the line needs before it can start, so it is settled per inquiry instead. The useful question is narrower than the general one: what is the smallest run for this item, at this specification, bound for this market. [Quoting and minimums](/blog/moq-pricing-guide/) sets out what moves the number.

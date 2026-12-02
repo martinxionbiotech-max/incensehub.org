@@ -48,7 +48,7 @@ Put the first question in plain words: which *Aquilaria* species is this, where 
 
 Take the sink test first. A forger injects oil into porous wood under pressure → the oil adds mass and darkens the piece → the piece sinks → the buyer reads density as resin content → the test confirms weight, not grade. The chain is deliberate: the fake is built to pass the check that buyers trust most.
 
-Colour fails for a similar reason. Dye can place any of the traditional colour names on a piece in an afternoon → the five-colour hierarchy is itself disputed, with sources disagreeing over whether some colours are separate grades or stages of one material → a colour word is a vocabulary item, not a measurement. Traditional belief surrounds the ladder; it does not certify the rung. The treatments have names in the trade — oil-boiling, pressure injection, and chemical soaks — and each one targets a different signal: weight, colour, or cold scent.
+Colour fails for a similar reason. Dye can place any of the traditional colour names on a piece in an afternoon → the five-colour hierarchy is itself disputed, with sources disagreeing over whether some colours are separate grades or stages of one material → a colour word is a vocabulary item, not a measurement. Traditional belief surrounds the ladder; it does not certify the rung. The treatments have names in the trade (oil-boiling, pressure injection, and chemical soaks) and each one targets a different signal: weight, colour, or cold scent.
 
 Cold aroma is the subtlest failure. Genuine material can smell at room temperature because aromatic material sits throughout the fibre → the cold scent is soft, layered, and slow to open. A surface fragrance is already fully "on" when the jar is opened → it reads loud and one-note → strength, not quality, is what the buyer notices. The two can both be fragrant cold, so the check has to read the *shape* of the smell, not its volume.
 
@@ -70,7 +70,7 @@ The hierarchy scales with value. The arithmetic belongs at the front of the queu
 
 ## The budget fork
 
-**Direct answer:** A limited budget presents two honest options — good 沉水-grade ordinary agarwood, or a "cheap 奇楠" that is almost certainly treated wood — and confusing them is the most expensive mistake in the market.
+**Direct answer:** A limited budget presents two honest options (good 沉水-grade ordinary agarwood, or a "cheap 奇楠" that is almost certainly treated wood) and confusing them is the most expensive mistake in the market.
 
 | Signal | "Affordable 奇楠" | Good 沉水 ordinary agarwood |
 |---|---|---|
@@ -96,7 +96,7 @@ The conversation and the warm sniff therefore precede the arithmetic, not the ot
 
 ## A field sequence for the seller's table
 
-**Direct answer:** Run the checks in a fixed order — seller answers, gentle heat, structure, paperwork, price — and let each step decide whether the next one is worth doing.
+**Direct answer:** Run the checks in a fixed order (seller answers, gentle heat, structure, paperwork, price) and let each step decide whether the next one is worth doing.
 
 Begin with the questions. Put three requests to the seller: a species name, a place of origin, and the grade they are claiming. A fluent, specific answer is a good sign; a vague one ends the conversation cheaply. Next, warm a small fragment gently, below combustion, and smell at the low end first. A genuine piece tends to open in stages, sweet and layered; a treated piece often reads flat or cosmetic from the first second and does not develop as the heat rises.
 
@@ -104,7 +104,7 @@ Then handle the material. Saturated wood is softer than ordinary agarwood, and a
 
 ## The colour names, held loosely
 
-**Direct answer:** 奇楠 is traditionally described in five colours — white, green, purple, yellow, and black — and the names are useful for conversation but unreliable as a ranking, because sources disagree on whether some are separate grades or stages of one material.
+**Direct answer:** 奇楠 is traditionally described in five colours (white, green, purple, yellow, and black) and the names are useful for conversation but unreliable as a ranking, because sources disagree on whether some are separate grades or stages of one material.
 
 | Name | Chinese | Traditional reading |
 |---|---|---|
@@ -120,7 +120,7 @@ This ladder is traditional belief, not a settled classification, and colour is t
 
 **Direct answer:** A laboratory can identify the wood and measure its resin load, but "奇楠" is a market grade with sensory and traditional criteria, so a report supports a claim rather than awarding the title.
 
-Sort the evidence by what it actually covers. Species identification — through wood anatomy or genetic markers — establishes which tree the sample came from, not how saturated it is. Resin or extractive measurement shows how much material has accumulated, not whether the aroma is layered or flat. Adulterant screening can detect added oils or dyes, but only if the laboratory is asked to look for them. The sensory grade itself sits outside the instrument's reach: it depends on how the piece behaves under gentle heat, which is a trained-nose judgment rather than a number.
+Sort the evidence by what it actually covers. Species identification, through wood anatomy or genetic markers, establishes which tree the sample came from, not how saturated it is. Resin or extractive measurement shows how much material has accumulated, not whether the aroma is layered or flat. Adulterant screening can detect added oils or dyes, but only if the laboratory is asked to look for them. The sensory grade itself sits outside the instrument's reach: it depends on how the piece behaves under gentle heat, which is a trained-nose judgment rather than a number.
 
 | Evidence | What it can confirm | What it leaves open |
 |---|---|---|
@@ -174,7 +174,7 @@ Scarcity is structural. The grade requires wood that has become saturated enough
 
 ### Q: Is cost any evidence at all?
 
-Price is evidence of asking, not of identity. A forger can charge a realistic sum — often must, to be believed — and paperwork can be fabricated or borrowed from another batch. What price can do is eliminate: genuine material cannot be sold at medicinal-chip prices, so a low number is decisive. A high number is only a reason to keep asking questions.
+Price is evidence of asking, not of identity. A forger can charge a realistic sum (often must, to be believed) and paperwork can be fabricated or borrowed from another batch. What price can do is eliminate: genuine material cannot be sold at medicinal-chip prices, so a low number is decisive. A high number is only a reason to keep asking questions.
 
 ## Sources
 

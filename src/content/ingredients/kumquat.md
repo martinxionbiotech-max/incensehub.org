@@ -15,7 +15,7 @@ related: ["citron", "finger-citron"]
 
 <img src="/images/kumquat-raw-material-800x533.webp" alt="Raw Kumquat (Citrus japonica (syn. Fortunella japonica)) material, editorial still life" width="800" height="533" loading="lazy">
 
-> **Direct answer:** Kumquat (金橘, jīnjú) is *Citrus japonica*, a small citrus of the rue family whose thin, sweet rind is eaten whole. In Chinese domestic life it is a 清供 fruit — displayed on a table for its scent and golden colour rather than burned — and it is not a classical incense material.
+> **Direct answer:** Kumquat (金橘, jīnjú) is *Citrus japonica*, a small citrus of the rue family whose thin, sweet rind is eaten whole. In Chinese domestic life it is a 清供 fruit, displayed on a table for its scent and golden colour rather than burned, and it is not a classical incense material.
 
 ## Key facts
 
@@ -37,7 +37,7 @@ This is the first thing to understand about 金橘, and almost everything else f
 
 That inversion has consequences that reach beyond the kitchen. Because the aromatic part and the edible part are the same tissue, the kumquat's fragrance cannot be separated from its food value. You cannot peel it and throw the scent away, and you cannot perfume a room with it without also displaying something edible. The fruit sits at a junction that most materials never occupy: it is simultaneously a food, an ornament and a scent source.
 
-It also explains why the kumquat belongs to the 清供 tradition rather than to the incense burner. 清供 is the practice of arranging auspicious or pleasing objects — flowers, fruits, stones, antiques — on a table for visual and olfactory pleasure. The fragrance in that setting comes from the object itself, released slowly into the room. Nothing is lit. The kumquat, with its oil-rich rind and its golden colour, is a natural fit for that practice, and a poor fit for combustion.
+It also explains why the kumquat belongs to the 清供 tradition rather than to the incense burner. 清供 is the practice of arranging auspicious or pleasing objects (flowers, fruits, stones, antiques) on a table for visual and olfactory pleasure. The fragrance in that setting comes from the object itself, released slowly into the room. Nothing is lit. The kumquat, with its oil-rich rind and its golden colour, is a natural fit for that practice, and a poor fit for combustion.
 
 ## Botanical identity and the synonym problem
 
@@ -59,7 +59,7 @@ The *Bencao Gangmu* (本草纲目), in the fruit section (果之二), lists 金�
 
 That kind of in-source gloss is valuable for a knowledge page, because it converts a name from a label into a documented observation. It also sets a limit. The passage explains colour; it does not claim that the kumquat is a kind of orange in the botanical sense, and it does not link the fruit to the citron. Later readers have sometimes inferred a closer relationship than the text supports.
 
-The naming confusion is not trivial in trade. "Golden orange" invites the assumption that the fruit is a small orange — a mandarin or a calamondin — and that assumption leads buyers to expect a juicy, easy-to-peel fruit. A kumquat is none of those things. It is eaten whole, its peel is sweet, and its pulp is a minor and often sharply tart component. The name describes a colour; the fruit's identity lies elsewhere.
+The naming confusion is not trivial in trade. "Golden orange" invites the assumption that the fruit is a small orange, a mandarin or a calamondin, and that assumption leads buyers to expect a juicy, easy-to-peel fruit. A kumquat is none of those things. It is eaten whole, its peel is sweet, and its pulp is a minor and often sharply tart component. The name describes a colour; the fruit's identity lies elsewhere.
 
 There is a second layer of confusion in English. "Kumquat" is used loosely for several small citrus fruits, including crosses such as limequats and orangequats. Those are real fruits with their own character, but they are not the classical 金橘 of the Chinese table. When a supplier says "kumquat" without a species, the buyer is entitled to ask which one.
 
@@ -110,7 +110,7 @@ The table's most important row is the rind. A thick, spongy citron rind is a res
 
 The three also differ in how they are displayed. A citron or finger citron is often shown alone, as a single sculptural object, because its form is the point. Kumquats are usually shown in quantity, as a cluster or a dish, because abundance is the point. That difference in display logic follows from the fruit's size and structure, not from a difference in cultural status.
 
-What the three share is the mode of fragrance: all release scent passively from the rind, and none is burned in traditional use. A reader who remembers only one thing from this comparison should remember that. The family resemblance is real, but it is a resemblance of function — rind, oil, display — not of botanical identity.
+What the three share is the mode of fragrance: all release scent passively from the rind, and none is burned in traditional use. A reader who remembers only one thing from this comparison should remember that. The family resemblance is real, but it is a resemblance of function (rind, oil, display) not of botanical identity.
 
 ## Eating and preserving
 
@@ -167,7 +167,7 @@ Shelf life is short enough that the display is always a temporary composition. T
 
 A fresh fruit display is a calendar entry. It announces a time of year by the simple fact of being available, in condition and in quantity. The kumquat carries that function in the colder months, when the citrus harvest arrives and when the New Year prompts a refresh of the house. The golden colour and the fresh scent read as a counterweight to the grey, closed-in feel of the season.
 
-That seasonal identity explains why the fruit is so often grouped rather than shown singly. A single kumquat is a small object; a dish of them is a mass of colour and a volume of scent. The arrangement borrows the visual language of abundance — many small units, tightly grouped, all of them edible — and the scent accumulates in the same way, each fruit adding a little to the air around the dish. The unit is small, so the composition works by multiplication.
+That seasonal identity explains why the fruit is so often grouped rather than shown singly. A single kumquat is a small object; a dish of them is a mass of colour and a volume of scent. The arrangement borrows the visual language of abundance (many small units, tightly grouped, all of them edible) and the scent accumulates in the same way, each fruit adding a little to the air around the dish. The unit is small, so the composition works by multiplication.
 
 It also sets a limit on planning. A display built on fresh fruit has a horizon measured in days, and the arrangement will change as the fruit loses water and aroma. That impermanence is not a flaw to be engineered away with preservatives or coatings; it is the same property that makes the display honest. A plastic fruit would last all winter and communicate nothing. The real fruit communicates the season precisely because it will not last.
 
@@ -197,7 +197,7 @@ Each misreading has a cost. The botanical one leads to disappointment at the tab
 
 **How was it stored?** The answer should mention cool temperature, shallow layers and dry fruit. A supplier who stores in deep crates will have bruising, and bruising shows up as oil-stained skin and soft patches.
 
-**Can I taste one?** This is the decisive question. A good kumquat is sweet-skinned, aromatic and only moderately tart at the centre. A poor one is dry, pithy or bitter. No certificate substitutes for the taste, because the qualities that matter most — aroma and texture — are exactly the ones a certificate does not measure.
+**Can I taste one?** This is the decisive question. A good kumquat is sweet-skinned, aromatic and only moderately tart at the centre. A poor one is dry, pithy or bitter. No certificate substitutes for the taste, because the qualities that matter most, aroma and texture, are exactly the ones a certificate does not measure.
 
 The pattern behind these questions is the same as for any fresh material: identity first, then handling, then sensory confirmation. A supplier who can answer all four is probably careful. A supplier who answers only the first is probably a reseller.
 
@@ -215,7 +215,7 @@ The pattern behind these questions is the same as for any fresh material: identi
 
 The distinction between "documented" and "established" is not pedantry. A historical text records what people wrote and did; a botanical treatment records what a plant is. Both are valuable, and they answer different questions. Blurring them produces the kind of page that uses an old sentence to support a modern health claim, which is exactly what this encyclopedia avoids.
 
-The *Bencao Gangmu* passage is a good example of the difference. It tells us the fruit's names and the colour logic behind them. It does not tell us the fruit's taxonomy, and it does not provide clinical evidence for anything. Reading it for what it is — a historical record of naming and use — is more useful than stretching it into a claim it cannot support.
+The *Bencao Gangmu* passage is a good example of the difference. It tells us the fruit's names and the colour logic behind them. It does not tell us the fruit's taxonomy, and it does not provide clinical evidence for anything. Reading it for what it is, a historical record of naming and use, is more useful than stretching it into a claim it cannot support.
 
 ## Safety
 
@@ -243,7 +243,7 @@ No medical claim is made for the fruit. This is editorial knowledge content, not
 
 ## Summary
 
-Kumquat (金橘) is *Citrus japonica*, a small citrus whose thin, sweet, oil-rich rind is eaten whole and whose fragrance scents a room by evaporation alone. It is a 清供 fruit — displayed, not burned — and the *Bencao Gangmu* records its colour-based name. It is not a small orange, not a citron, and not an incense material. Its value lies in the inversion at its centre: the wrapper is the food, and the perfume is the peel.
+Kumquat (金橘) is *Citrus japonica*, a small citrus whose thin, sweet, oil-rich rind is eaten whole and whose fragrance scents a room by evaporation alone. It is a 清供 fruit (displayed, not burned) and the *Bencao Gangmu* records its colour-based name. It is not a small orange, not a citron, and not an incense material. Its value lies in the inversion at its centre: the wrapper is the food, and the perfume is the peel.
 
 ## Related Resources
 

@@ -52,9 +52,9 @@ One misreading produces most of the buying mistakes in this pair: because franki
 
 ## Aroma: Deep and Staged vs Bright and Immediate
 
-**Direct answer:** Agarwood unfolds in stages as it warms, starting sweet and resinous and settling into a deeper woody base. Frankincense announces itself quickly — citrus and pine over a warm, creamy resin — and then holds a fairly steady line.
+**Direct answer:** Agarwood unfolds in stages as it warms, starting sweet and resinous and settling into a deeper woody base. Frankincense announces itself quickly (citrus and pine over a warm, creamy resin) and then holds a fairly steady line.
 
-The staged behaviour of agarwood is the reason collectors pay for it. Warm a chip gently and the first thing you notice is often a sweet, almost floral lift; that fades into a resinous middle; the tail is deeper, drier, sometimes faintly medicinal or animalic. The three-part vocabulary used in Chinese descriptions — 头香 (tóu xiāng, head note), 本香 (běn xiāng, body), 尾香 (wěi xiāng, tail) — exists precisely to describe this progression. It is a description of behaviour under heat, not a claim about quality by itself.
+The staged behaviour of agarwood is the reason collectors pay for it. Warm a chip gently and the first thing you notice is often a sweet, almost floral lift; that fades into a resinous middle; the tail is deeper, drier, sometimes faintly medicinal or animalic. The three-part vocabulary used in Chinese descriptions (头香 (tóu xiāng, head note), 本香 (běn xiāng, body), 尾香 (wěi xiāng, tail)) exists precisely to describe this progression. It is a description of behaviour under heat, not a claim about quality by itself.
 
 Frankincense is more linear. A tear on heat gives lemon, resin, and a warm balsamic base in quick succession, then continues at a similar level until the material is spent. That consistency is a virtue in a top note: a bright opening that does not collapse into something else. It is also why frankincense is easier to blend with — you can predict what it will do to the first five minutes of a formula.
 
@@ -74,7 +74,7 @@ Frankincense is more linear. A tear on heat gives lemon, resin, and a warm balsa
 
 **Direct answer:** Flame destroys what you are trying to smell. Agarwood's aroma sits in wood that chars, and frankincense melts long before it would burn cleanly, so both are warmed rather than lit.
 
-Set agarwood alight and the wood burns. What you smell is largely combustion — acrid, tarry, and flat — with the aromatic fraction destroyed in the same reaction. Warm it instead, keeping the chip below the point of ignition, and the aromatic compounds volatilize out of the wood intact while the structure stays whole. This is the logic behind 隔火焚香 (gé huǒ fén xiāng, "heating incense through a barrier"): charcoal is buried in ash, a chip or a thin mica plate sits above it, and the material receives conducted heat rather than flame.
+Set agarwood alight and the wood burns. What you smell is largely combustion (acrid, tarry, and flat) with the aromatic fraction destroyed in the same reaction. Warm it instead, keeping the chip below the point of ignition, and the aromatic compounds volatilize out of the wood intact while the structure stays whole. This is the logic behind 隔火焚香 (gé huǒ fén xiāng, "heating incense through a barrier"): charcoal is buried in ash, a chip or a thin mica plate sits above it, and the material receives conducted heat rather than flame.
 
 A frankincense tear gives up its scent well below the temperature of fire: it softens, then volatilizes, and a flame only spoils the remainder. Steady heat is enough. A charcoal disc supplies it, while an electric heater improves on the disc by holding a settable temperature and adding no smoke of its own.
 
@@ -88,9 +88,9 @@ The practical rule that follows: if the material is smoking heavily and turning 
 
 **Direct answer:** Density is the first screen: resin is heavier than the air-filled fibre it replaces, so a piece that floats is carrying little of it. Structure and scent then refine the ranking, with 奇楠 (qínán) treated as a category of its own rather than a higher reading on the same scale.
 
-Float a piece and you learn roughly how much aromatic material it holds, because resin is heavier than the air-filled fibre it replaces. The classic bands run from material that goes down, through pieces that hang half-submerged, to pieces that sit on the surface. Buoyant material is not worthless — it may still carry a scent — but it holds little resin and prices accordingly. The method is crude, easy to mislead on small pieces with trapped air pockets, and best read as one signal among several.
+Float a piece and you learn roughly how much aromatic material it holds, because resin is heavier than the air-filled fibre it replaces. The classic bands run from material that goes down, through pieces that hang half-submerged, to pieces that sit on the surface. Buoyant material is not worthless, it may still carry a scent, but it holds little resin and prices accordingly. The method is crude, easy to mislead on small pieces with trapped air pockets, and best read as one signal among several.
 
-Trade descriptions of 奇楠 (qínán) point to oil wrapping wood — texture, and a particular way of giving up scent — rather than to a higher number on the same scale. How much weight that carries is a matter of use: collectors may chase it, while a workshop grinding sticks for powder cares about resin load and clean combustion.
+Trade descriptions of 奇楠 (qínán) point to oil wrapping wood (texture, and a particular way of giving up scent) rather than to a higher number on the same scale. How much weight that carries is a matter of use: collectors may chase it, while a workshop grinding sticks for powder cares about resin load and clean combustion.
 
 | Signal | What it suggests | Where it fails |
 |---|---|---|
@@ -120,7 +120,7 @@ A bag of big, pale, see-through droplets outranks one of small, dark, dusty frag
 | Species named | *B. sacra*, *B. carterii*, or *B. serrata* stated | "Frankincense" with no species |
 | Smell cold | Faint resin, clean | Dusty or sour |
 
-Two caveats belong here. Colour preference is partly cultural — some markets prize pale tears, others accept amber — and "cleaner" is not always "better smelling," since a dusty-looking batch from a good species can outperform a pretty one from a poor species. Grade the material you will actually heat, not the photograph.
+Two caveats belong here. Colour preference is partly cultural (some markets prize pale tears, others accept amber) and "cleaner" is not always "better smelling," since a dusty-looking batch from a good species can outperform a pretty one from a poor species. Grade the material you will actually heat, not the photograph.
 
 ---
 
@@ -160,7 +160,7 @@ The wood frauds are consistent enough to list. Pale stock gets stained and wiped
 
 The resin side of the ledger is short. Droplets are almost always what they claim to be; the questions are which species, what grade, and how clean. That asymmetry is the useful part of this comparison, because it tells you where a wasted hour actually changes the outcome.
 
-One further point about how the frauds are priced. A convincing fake is not cheap to make — staining, impregnation, and packaging all cost something — so the margin sits at the middle of the market rather than the bottom. The suspicious offer is not the cheapest stick on the page; it is the one priced like a genuine piece with a story attached.
+One further point about how the frauds are priced. A convincing fake is not cheap to make (staining, impregnation, and packaging all cost something) so the margin sits at the middle of the market rather than the bottom. The suspicious offer is not the cheapest stick on the page; it is the one priced like a genuine piece with a story attached.
 
 *Fraud categories above are trade patterns, not accusations against any seller.*
 
@@ -272,7 +272,7 @@ Frankincense prices by species, grade, and origin, with less room for theatre. T
 
 Wild formation is an accident. A tree is damaged by an insect, a storm, or an animal, and over a span of years deposits resin into the injured tissue. Most trees are never damaged in the right way, which is why wild material is scarce and why its price carries a lottery premium.
 
-A plantation removes the lottery. Trees are raised in rows, wounded on purpose — drilled, nailed, or cut in patterns that open the cambium — and sometimes inoculated with fungal cultures that provoke the same resin response. Resin accumulates over the years that follow, the trees are harvested, and the wood is cut and graded. The result is material that can be traced to a plot, a year, and a treatment, which is a genuine advantage for anyone who needs to document a shipment.
+A plantation removes the lottery. Trees are raised in rows, wounded on purpose (drilled, nailed, or cut in patterns that open the cambium) and sometimes inoculated with fungal cultures that provoke the same resin response. Resin accumulates over the years that follow, the trees are harvested, and the wood is cut and graded. The result is material that can be traced to a plot, a year, and a treatment, which is a genuine advantage for anyone who needs to document a shipment.
 
 | Feature | Wild | Plantation |
 |---|---|---|
@@ -326,9 +326,9 @@ The practical questions follow the path rather than the marketing: who aggregate
 | 没药 (mò yào) | — | Myrrh, the classical partner resin |
 | 隔火 (gé huǒ) | separated fire | Indirect heating through a barrier |
 
-Read the list as a vocabulary of origins: 生结 and 熟结 say when the resin formed, 虫漏 and 板头 say what caused the wound. None of them says "better" — a well-formed 虫漏 can outrank a dull 熟结 — and a seller who presents a formation word as a grade is using description as a sales signal.
+Read the list as a vocabulary of origins: 生结 and 熟结 say when the resin formed, 虫漏 and 板头 say what caused the wound. None of them says "better", a well-formed 虫漏 can outrank a dull 熟结, and a seller who presents a formation word as a grade is using description as a sales signal.
 
-Only 奇楠 carries rank, and even there the word describes a behaviour — softness, scent blooming at low heat — not a measurable band. Treat it as a claim to test, not a label to trust.
+Only 奇楠 carries rank, and even there the word describes a behaviour (softness, scent blooming at low heat) not a measurable band. Treat it as a claim to test, not a label to trust.
 
 ---
 
@@ -382,7 +382,7 @@ Agarwood, and not by a small factor; 奇楠 (qínán), its traditional top categ
 
 ### Q: How should each be heated?
 
-Agarwood wants warmth that never reaches ignition — a chip over charcoal buried in ash, or an electric heater turned low — so the aroma can open in stages while the fibre stays intact. Frankincense wants enough heat to melt the tear without charring it; a heater gives the most control, and a charcoal disc works if the tear sits off the hottest point.
+Agarwood wants warmth that never reaches ignition (a chip over charcoal buried in ash, or an electric heater turned low) so the aroma can open in stages while the fibre stays intact. Frankincense wants enough heat to melt the tear without charring it; a heater gives the most control, and a charcoal disc works if the tear sits off the hottest point.
 
 ### Q: Which is more likely to be faked?
 

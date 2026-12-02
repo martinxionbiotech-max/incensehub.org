@@ -19,7 +19,7 @@ The two builds are **bamboo-core** (heavier, the Indian and Chinese style, aroun
 
 ## The core decides almost everything
 
-**Direct answer:** Almost every trait of a stick traces back to one question — is a wooden splint running through it — because the core fixes the burn time, the smoke load, and the handling strength in a single stroke.
+**Direct answer:** Almost every trait of a stick traces back to one question, is a wooden splint running through it, because the core fixes the burn time, the smoke load, and the handling strength in a single stroke.
 
 Break a stick open and you find either a bamboo sliver inside a jacket of paste, or a bare cylinder with nothing at its centre. The splint is not decorative. Bamboo is fuel: when the ember reaches it, the wood starts to smoulder → it adds a thin stream of wood smoke to the plant smoke the paste was already giving off → the rod lasts longer because there is more total material to consume. A coreless rod carries no such reserve → the paste is the whole burn → it finishes sooner and runs cleaner.
 
@@ -32,7 +32,7 @@ Neither build is "the good one" in the abstract. The bamboo-core rod shrugs off 
 
 ## What the scent is actually made of
 
-**Direct answer:** A stick's smell comes from one of two very different sources — real ground plant matter, or a manufactured fragrance oil — and mixing up the two is how a buyer ends up paying for "sandalwood" that was never a tree.
+**Direct answer:** A stick's smell comes from one of two very different sources (real ground plant matter, or a manufactured fragrance oil) and mixing up the two is how a buyer ends up paying for "sandalwood" that was never a tree.
 
 This split outweighs any burn-time figure, because it is the difference between holding the plant and holding an imitation of the plant.
 
@@ -45,7 +45,7 @@ A label tells the truth when the maker wants it told: an honest shop states whic
 
 **Direct answer:** Every stick begins as a workable damp paste that is either squeezed through a die into a bare rod or smeared over a splint — and that one forming choice is where the two builds part ways for good.
 
-The sequence explains why a coreless rod can stay thin without collapsing. Coreless production runs stiff paste through a die → the emerging rod is cut to length → it dries into a self-supporting cylinder that needs no spine. Bamboo-core production works the other way: a splint is coated in softer paste → the jacket is rolled smooth → the assembly dries around the wood as its backbone. The splint lets a maker run a wetter mix because the wood carries the load; the coreless route demands a mix dry and rigid enough to stand alone. That fork in the line — not the fragrance recipe — sets gauge, smoke, and duration.
+The sequence explains why a coreless rod can stay thin without collapsing. Coreless production runs stiff paste through a die → the emerging rod is cut to length → it dries into a self-supporting cylinder that needs no spine. Bamboo-core production works the other way: a splint is coated in softer paste → the jacket is rolled smooth → the assembly dries around the wood as its backbone. The splint lets a maker run a wetter mix because the wood carries the load; the coreless route demands a mix dry and rigid enough to stand alone. That fork in the line, not the fragrance recipe, sets gauge, smoke, and duration.
 
 ## Burn Time: A Range, Not a Spec
 
@@ -77,7 +77,7 @@ Each step has a reason. The flame is only the starter — you want a glowing tip
 
 ## A Confusion Table: Reading a Stick Before You Light It
 
-**Direct answer:** Three checks — is there a core, how thick is it, what does the label claim — say more about how a rod will behave than the brand name ever will.
+**Direct answer:** Three checks (is there a core, how thick is it, what does the label claim) say more about how a rod will behave than the brand name ever will.
 
 | What to check | What you see | What it signals |
 |---|---|---|
@@ -92,7 +92,7 @@ The rule behind the rows: build and label are the two things true about a rod *b
 
 ## Storage is a slow input
 
-**Direct answer:** A stick is hygroscopic — it drinks or sheds moisture with the room — so how it spent the past month quietly reshapes the burn you get tonight.
+**Direct answer:** A stick is hygroscopic, it drinks or sheds moisture with the room, so how it spent the past month quietly reshapes the burn you get tonight.
 
 Incense paste is porous, so it trades water with the surrounding air. Stored humid → the paste soaks up moisture → the ember spends heat boiling that water off → the rod burns cooler, slower, and less evenly, and the scent comes through muted. Stored dry → the paste stays lean → it catches eagerly and burns hot and even, occasionally a touch fast. Seal the sticks, keep them dark and dry, and the burn will match what the maker intended. The full routine is in [incense storage & longevity](/blog/incense-storage-longevity/).
 
@@ -153,7 +153,7 @@ The point of the matrix is that "stick" is a habit, not a verdict — each row i
 
 ## The sniff test, and the three stages of a burn
 
-**Direct answer:** A buyer can often identify the build without lighting anything, and once lit, every stick moves through three stages — opening, hold, close — that explain why it smells different at minute five and minute forty.
+**Direct answer:** A buyer can often identify the build without lighting anything, and once lit, every stick moves through three stages (opening, hold, close) that explain why it smells different at minute five and minute forty.
 
 Start cold. A bamboo-core rod shows a pale wood dot at the cut end; a coreless rod shows a uniform cross-section with no inner dot. The cold sniff follows: the splint adds a faint woody, almost green note before burning, while the coreless rod smells closer to its aromatic material alone. Neither is better, and for a mixed jar the dot plus the sniff is faster than reading labels.
 
@@ -175,10 +175,10 @@ Then light it. The opening lasts the first few minutes → the tip catches and t
 Count on roughly 20 to 60, with the build doing most of the work: a slim coreless rod lands near 25 to 30 minutes, a heavier bamboo-core rod runs 45 to 60. Gauge, packing, airflow, and humidity move the figure, so treat it as a range.
 
 ### Q: What actually separates a coreless stick from a bamboo-core one?
-The splint. A bamboo-core rod is paste wrapped over a thin wooden spine, which makes it tougher and longer-burning — roughly 45 to 60 minutes — but the spine itself smolders and adds wood smoke. A coreless rod is solid paste, so it is slimmer, burns out in about 25 to 30 minutes, and smokes less. The divide is time and smoke, not quality. The [format overview](/blog/which-incense-format/) lays out the rest.
+The splint. A bamboo-core rod is paste wrapped over a thin wooden spine, which makes it tougher and longer-burning, roughly 45 to 60 minutes, but the spine itself smolders and adds wood smoke. A coreless rod is solid paste, so it is slimmer, burns out in about 25 to 30 minutes, and smokes less. The divide is time and smoke, not quality. The [format overview](/blog/which-incense-format/) lays out the rest.
 
 ### Q: Are incense sticks natural?
-Not by default. The scent can be real ground botanicals — woods, resins, herbs, spices — or a manufactured fragrance oil on a neutral base. A "sandalwood stick" can be genuine powder or a synthetic that merely smells like it. Honest makers say which; price and scent character are clues, never proof. The full distinction is in [natural vs synthetic incense](/blog/natural-vs-synthetic-incense/).
+Not by default. The scent can be real ground botanicals (woods, resins, herbs, spices) or a manufactured fragrance oil on a neutral base. A "sandalwood stick" can be genuine powder or a synthetic that merely smells like it. Honest makers say which; price and scent character are clues, never proof. The full distinction is in [natural vs synthetic incense](/blog/natural-vs-synthetic-incense/).
 
 ### Q: Why does the same brand burn differently in summer?
 Humidity is usually the answer. Incense paste is porous and pulls moisture from the air, so a humid summer leaves rods damper → the ember spends heat boiling off water → it burns cooler, slower, and less evenly than the same rod in dry winter air. Sealing sticks somewhere cool, dry, and dark flattens that seasonal swing. The storage routine is in [incense storage & longevity](/blog/incense-storage-longevity/).

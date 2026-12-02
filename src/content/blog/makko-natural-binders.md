@@ -28,7 +28,7 @@ author: "IncenseHub Editorial Team"
 
 **Direct answer:** Makko is not a generic wood dust but the bark of one named species, and the powder's usefulness follows from three properties that species happens to supply: fineness, pale colour, and a nearly silent scent.
 
-*Machilus thunbergii* is an evergreen laurel of East Asian forests, and its inner bark — the living layer just under the cork — is what gets harvested, dried, and milled. The outer bark is not the product. Once ground and sieved, the material is a light, soft powder that disperses readily through a dough and leaves almost no aromatic signature of its own.
+*Machilus thunbergii* is an evergreen laurel of East Asian forests, and its inner bark, the living layer just under the cork, is what gets harvested, dried, and milled. The outer bark is not the product. Once ground and sieved, the material is a light, soft powder that disperses readily through a dough and leaves almost no aromatic signature of its own.
 
 Those qualities are selection criteria, not accidents. A binder has to disappear into the blend physically while staying present enough to hold it; it must not tint the stick or shout over the fragrance. Japanese practice made makko the named standard, and Chinese incense uses comparable wood-powder binders under various local names. The category is broader than the Japanese word, but makko is the member with the clearest identity.
 
@@ -114,7 +114,7 @@ The last column is the one that matters. A binder chosen for silence keeps the f
 
 ## The filler misconception
 
-**Direct answer:** The filler charge is misapplied. Makko is structural — it is what lets a powder hold a shape — while a filler is bulk that stretches a scented coating, usually charcoal or sawdust in a low-cost stick.
+**Direct answer:** The filler charge is misapplied. Makko is structural, it is what lets a powder hold a shape, while a filler is bulk that stretches a scented coating, usually charcoal or sawdust in a low-cost stick.
 
 The misconception points attention at the wrong culprit. A wood-powder binder is low-odor, combustible, and functional: it is the reason loose powder can hold a shape and burn as one form. A filler is a neutral, often non-aromatic bulk material used to stretch a scented coating. One is the skeleton that lets material burn; the other is padding behind a synthetic scent. Treating them as the same thing makes a buyer suspicious of exactly the sticks that are built honestly.
 
@@ -130,7 +130,7 @@ So the useful question about any binder is not "is it natural?" but "what does i
 
 ## Troubleshooting, binder first
 
-**Direct answer:** Each common failure — cracking, bowing, tunneling, acrid smoke — points to a different binder or hydration fault, and the fragrance is usually the last thing to blame.
+**Direct answer:** Each common failure (cracking, bowing, tunneling, acrid smoke) points to a different binder or hydration fault, and the fragrance is usually the last thing to blame.
 
 | Symptom | Likely cause | What it says |
 |---|---|---|
@@ -144,7 +144,7 @@ The habit that follows: when a batch misbehaves, inspect the binder and the doug
 
 ## Buying makko as a material
 
-**Direct answer:** A buyer of raw makko is buying three things at once — species, grind, and freshness — and the label should be able to answer all three.
+**Direct answer:** A buyer of raw makko is buying three things at once (species, grind, and freshness) and the label should be able to answer all three.
 
 Species first: *Machilus thunbergii* is a commitment; "natural binder powder" is not. Grind second: a fine, uniform powder disperses evenly and burns steadily, while a coarse one leaves the stutter described above. Freshness third: bark powder holds its water-loving components better when recently milled and kept dry, so a stale or clumpy bag binds weakly even if it still burns. Storage follows the same logic — sealed, cool, dark, and bought in quantities a maker will actually use.
 

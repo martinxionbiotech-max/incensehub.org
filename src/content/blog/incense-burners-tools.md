@@ -56,7 +56,7 @@ The pages below cover one piece of the picture each, from the two celebrated his
 
 Start with safety. A burning stick, a live coal, or a smouldering cone needs a surface that will not tip, melt, or char. That is the baseline, and it is non-negotiable.
 
-Then smoke. Most incense smoke comes from combustion itself. A vessel that removes combustion — the 隔火焚香 arrangement — removes most of the smoke with it. The chain is short: material burns → smoke and particulate form → material warmed below its ignition point does not burn → far less smoke is produced. The vessel is the device that makes the middle step possible.
+Then smoke. Most incense smoke comes from combustion itself. A vessel that removes combustion, the 隔火焚香 arrangement, removes most of the smoke with it. The chain is short: material burns → smoke and particulate form → material warmed below its ignition point does not burn → far less smoke is produced. The vessel is the device that makes the middle step possible.
 
 Then the feel. A 博山炉 with smoke drifting through a carved mountain lid gives a different session from a flat ceramic dish, even when both hold the same stick. The scent may be identical; the frame is not. That difference is aesthetic rather than chemical, and it is real.
 
@@ -114,7 +114,7 @@ Tool names differ between workshops, and some kits include pieces a beginner wil
 
 ## Three physical relationships that decide the burn
 
-**Direct answer:** Most of what looks like craft in censer work is ordinary physics — air supply, thermal mass, and insulation — and knowing the three makes the technique easier to learn.
+**Direct answer:** Most of what looks like craft in censer work is ordinary physics (air supply, thermal mass, and insulation) and knowing the three makes the technique easier to learn.
 
 ### The lid is an air valve
 
@@ -147,7 +147,7 @@ In 隔火焚香, the practitioner adjusts temperature by shaping ash rather than
 | Ceramic or porcelain | Sticks, cones, gentle warming | Thin walls can crack under direct coal |
 | Wood or bamboo | Cool stick holders, ash trays | Scorches if used near flame |
 
-The rule is simple: match the material's heat tolerance to the temperature the format produces. A charcoal-heated resin wants stone or thick bronze. A stick that burns cool is safe on wood. Putting a live coal on a lacquered tray is the classic failure, and the tray — not the incense — is what gives way.
+The rule is simple: match the material's heat tolerance to the temperature the format produces. A charcoal-heated resin wants stone or thick bronze. A stick that burns cool is safe on wood. Putting a live coal on a lacquered tray is the classic failure, and the tray, not the incense, is what gives way.
 
 ---
 
@@ -169,7 +169,7 @@ The third is the belief that heavy means good. Weight helps stability and therma
 
 ### Q: What is the difference between a censer and a burner?
 
-A censer is a vessel — usually bowl- or box-shaped, often lidded — that holds incense inside or on a plate. A burner is the wider term for any object that supports burning incense, including flat dishes and coil stands. A holder is the simplest support of all. In a shop the words are used loosely; in practice, ask whether the incense sits inside a container or on an open support, because that is the difference that changes what you can burn.
+A censer is a vessel (usually bowl- or box-shaped, often lidded) that holds incense inside or on a plate. A burner is the wider term for any object that supports burning incense, including flat dishes and coil stands. A holder is the simplest support of all. In a shop the words are used loosely; in practice, ask whether the incense sits inside a container or on an open support, because that is the difference that changes what you can burn.
 
 ### Q: Does burning incense require a tool kit?
 
@@ -191,7 +191,7 @@ Because the vessel changes heat transfer, not the recipe. A heavy bronze or ston
 
 ## Evidence status
 
-The period attributions and vessel names here follow standard cultural-history references for the 博山炉 and the 宣德炉; no object in this cluster was examined for the page. The physical explanations — lid as air valve, mass as heat sink, ash as insulation — are reasoning from ordinary combustion and heat transfer rather than bench measurements of any specific burner. Statements about which vessel suits which format are editorial guidance on matching heat tolerance to temperature, not product testing.
+The period attributions and vessel names here follow standard cultural-history references for the 博山炉 and the 宣德炉; no object in this cluster was examined for the page. The physical explanations (lid as air valve, mass as heat sink, ash as insulation) are reasoning from ordinary combustion and heat transfer rather than bench measurements of any specific burner. Statements about which vessel suits which format are editorial guidance on matching heat tolerance to temperature, not product testing.
 
 ## Sources
 

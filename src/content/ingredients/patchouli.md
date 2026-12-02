@@ -15,9 +15,9 @@ related: ["vetiver", "cedar"]
 
 <img src="/images/patchouli-raw-material-800x533.webp" alt="Whole dried patchouli leaves with a few crushed pieces." width="800" height="533" loading="lazy">
 
-Patchouli reaches most workshops as a dark, syrupy oil in a small bottle, and that is already a clue to what it is: a leaf material concentrated until it behaves like a resin. The dried herb behind the oil is unremarkable to look at — broad, dull, slightly furry leaves — and the fresh plant smells greener and far less sweet than the bottle suggests. What separates the two is water loss, time, and steam.
+Patchouli reaches most workshops as a dark, syrupy oil in a small bottle, and that is already a clue to what it is: a leaf material concentrated until it behaves like a resin. The dried herb behind the oil is unremarkable to look at (broad, dull, slightly furry leaves) and the fresh plant smells greener and far less sweet than the bottle suggests. What separates the two is water loss, time, and steam.
 
-That gap between plant and product is the useful thing to understand. Most bad decisions about patchouli — buying, blending, storing — come from treating the oil as if it were the leaf, or the leaf as if it were a wood.
+That gap between plant and product is the useful thing to understand. Most bad decisions about patchouli (buying, blending, storing) come from treating the oil as if it were the leaf, or the leaf as if it were a wood.
 
 ## Key facts
 
@@ -35,7 +35,7 @@ That gap between plant and product is the useful thing to understand. Most bad d
 
 ## The leaf that behaves like a wood
 
-> **Direct answer:** The plant part is foliage. Woodiness here is a behaviour — low pitch, slow evaporation, dry finish — not anatomy.
+> **Direct answer:** The plant part is foliage. Woodiness here is a behaviour (low pitch, slow evaporation, dry finish) not anatomy.
 
 Scent vocabulary is imprecise by design. We call a material "woody" when it feels dry, low-pitched, and slow to leave, even if it came from a leaf; we call another "green" when it feels sharp and sappy, even if it came from a seed. Patchouli is the clearest case of this mismatch in the incense cabinet. The plant is a soft-stemmed herb in the same family as mint and basil. The oil is heavy enough that a single drop on paper will still be detectable the next day.
 
@@ -142,7 +142,7 @@ fresh leaf with uneven moisture → steam finds the wettest pockets first → th
 
 A distiller who dries the leaf evenly gets a more uniform charge, a steadier steam front, and a more consistent oil. A distiller who rushes the drying gets channeling, uneven extraction, and a lot that smells sharp at the top and thin at the base. None of this is visible in a certificate of analysis; it is visible in the nose and in batch-to-batch consistency.
 
-The oil itself is dark — amber to brown, sometimes almost opaque in older stock — and viscous. That colour is normal. It is not a purity grade, and a pale patchouli oil is not automatically cleaner or better; it may simply be younger or differently distilled.
+The oil itself is dark (amber to brown, sometimes almost opaque in older stock) and viscous. That colour is normal. It is not a purity grade, and a pale patchouli oil is not automatically cleaner or better; it may simply be younger or differently distilled.
 
 ## What quality looks like when there is no grade
 
@@ -165,7 +165,7 @@ The opposite mistake is trusting age as a grade. "Aged patchouli" is a real trad
 
 > **Direct answer:** It is a floor, not a facade: small doses lengthen a dry-down, large ones swallow the notes above.
 
-Traditional Chinese blending talks about 君臣佐使 (jun-chen-zuo-shi) — chief, minister, assistant, guide — as a way of describing the job each material does. The framework comes from formula thinking in materia medica, and incense makers borrow it because it captures something true: a blend is a set of roles, not a list of ingredients. Patchouli is almost never the chief. It is the minister that gives the formula a floor, or the assistant that keeps a lighter material from evaporating into nothing.
+Traditional Chinese blending talks about 君臣佐使 (jun-chen-zuo-shi) (chief, minister, assistant, guide) as a way of describing the job each material does. The framework comes from formula thinking in materia medica, and incense makers borrow it because it captures something true: a blend is a set of roles, not a list of ingredients. Patchouli is almost never the chief. It is the minister that gives the formula a floor, or the assistant that keeps a lighter material from evaporating into nothing.
 
 Three roles cover most uses:
 
@@ -181,11 +181,11 @@ excess patchouli → the heavy balsamic fraction dominates the headspace → lig
 
 That loop is common in small-batch incense. The fix is not a new ingredient; it is a lower dose and a longer rest, so the base settles under the top instead of over it.
 
-There is no universal percentage. The right amount depends on the base material, the other notes, the intended burn time, and the form of patchouli used. A number copied from another recipe is a starting point at best. What transfers between formulas is the direction — less than you think — not the figure.
+There is no universal percentage. The right amount depends on the base material, the other notes, the intended burn time, and the form of patchouli used. A number copied from another recipe is a starting point at best. What transfers between formulas is the direction, less than you think, not the figure.
 
 ## Forms, and the substitution question
 
-> **Direct answer:** Three commercial shapes — oil, cured leaf, ground leaf — with different bulk, burn behaviour, and scent load. A recipe written for one will not work with another.
+> **Direct answer:** Three commercial shapes (oil, cured leaf, ground leaf) with different bulk, burn behaviour, and scent load. A recipe written for one will not work with another.
 
 | Form | What it is | Best use | Handling note |
 |---|---|---|---|
@@ -251,7 +251,7 @@ That boundary is not a formality. Incense is a combustion product, and smoke exp
 
 > **Direct answer:** A planted crop with no endangered status and no wild-harvest premium; the risks are storage and consistency, not scarcity.
 
-The crop is grown, cut, and replanted. That makes it structurally different from agarwood, sandalwood, or wild-collected resins, where age and scarcity drive both price and ethics. Patchouli's supply risk is agronomic and logistical — weather, labour, distillation capacity, storage — not a question of depleting a slow-growing wild resource.
+The crop is grown, cut, and replanted. That makes it structurally different from agarwood, sandalwood, or wild-collected resins, where age and scarcity drive both price and ethics. Patchouli's supply risk is agronomic and logistical (weather, labour, distillation capacity, storage) not a question of depleting a slow-growing wild resource.
 
 For a buyer, the practical checklist is short:
 
@@ -283,7 +283,7 @@ The crushed-leaf test is the one most buyers skip. It costs nothing and catches 
 
 The blind comparison is a discipline, not a test. Put the same dose on two coded blotters, walk away for an hour, then compare. Most people can rank two oils consistently when they cannot see the label. Very few can do it when they can.
 
-Three popular tests are worth retiring. The water test — dropping oil into water to see whether it floats — tells you almost nothing, because patchouli oil floats and so do most adulterants. The freezer test, which chills the oil to see whether it clouds, depends on minor waxes and the exact temperature; a clear result is not a clean bill of health. The "thickness" test, judging quality by how slowly the oil pours, confuses viscosity with concentration, and a cold room changes the result. None of these is fraudulent by itself. They are simply not evidence, and treating them as evidence is how a bad lot gets accepted.
+Three popular tests are worth retiring. The water test, dropping oil into water to see whether it floats, tells you almost nothing, because patchouli oil floats and so do most adulterants. The freezer test, which chills the oil to see whether it clouds, depends on minor waxes and the exact temperature; a clear result is not a clean bill of health. The "thickness" test, judging quality by how slowly the oil pours, confuses viscosity with concentration, and a cold room changes the result. None of these is fraudulent by itself. They are simply not evidence, and treating them as evidence is how a bad lot gets accepted.
 
 A certificate of analysis has its own boundary. A GC-MS report describes the composition of the sample that was submitted; it does not describe the sensory quality of the drum you will receive, and it does not verify the growing origin unless the chain of custody is documented. Read it as a fingerprint, not a grade. The useful questions are whether the fingerprint is consistent with patchouli at all, whether it matches the previous lot, and whether the supplier will repeat the analysis on the delivery rather than the sample.
 
@@ -315,7 +315,7 @@ loose powder burns cooler and more intermittently → the aromatic charge is hea
 
 That chain explains a common disappointment. Someone smells a beautiful patchouli in a loose blend, puts the same amount into a dense cone, and finds the result heavy and flat. The material did not change; the heat and oxygen did. A formula has to be tuned to its format, not just to its ingredients.
 
-Charcoal is the harshest case. A glowing disc reaches a temperature well above a stick's ember, so the aromatic material flashes off fast and the charcoal itself contributes an acrid note. Patchouli on charcoal can read sharp and smoky rather than sweet. Indirect heat — a plate over a flame, or an electric heater — sits at the other end: gentle, controllable, and much closer to how the oil behaves on a blotter, though the heavy fraction may need more warmth before it shows.
+Charcoal is the harshest case. A glowing disc reaches a temperature well above a stick's ember, so the aromatic material flashes off fast and the charcoal itself contributes an acrid note. Patchouli on charcoal can read sharp and smoky rather than sweet. Indirect heat (a plate over a flame, or an electric heater) sits at the other end: gentle, controllable, and much closer to how the oil behaves on a blotter, though the heavy fraction may need more warmth before it shows.
 
 | Format | Heat and airflow | What patchouli does | Main risk |
 |---|---|---|---|
@@ -343,7 +343,7 @@ A useful test is to smell the blend at three points — immediately, after an ho
 
 > **Direct answer:** Patchouli oil is a mixture of sesquiterpenes and sesquiterpene alcohols. Patchoulol and norpatchoulenol are the two names most often tied to its scent, with alpha-guaiene, alpha-bulnesene, and seychellene among the other commonly reported constituents.
 
-A compound list is useful the way a map is useful: it tells you the terrain, not the weather. Patchoulol — also written patchouli alcohol — is the best-known constituent and the one most often used as a marker of the oil's identity. Norpatchoulenol is present in much smaller quantity and is associated with the characteristic odour impression. The hydrocarbons alpha-guaiene, alpha-bulnesene, and seychellene fill out the profile.
+A compound list is useful the way a map is useful: it tells you the terrain, not the weather. Patchoulol, also written patchouli alcohol, is the best-known constituent and the one most often used as a marker of the oil's identity. Norpatchoulenol is present in much smaller quantity and is associated with the characteristic odour impression. The hydrocarbons alpha-guaiene, alpha-bulnesene, and seychellene fill out the profile.
 
 Two cautions follow. A high patchoulol figure is not automatically a better oil, because the smell depends on the balance of the whole mixture rather than on one number. And a constituent list does not prove origin, distillation quality, or storage history; it describes a sample, not a supply chain. Read a GC-MS report as a fingerprint that should match the previous lot, not as a score out of ten.
 
@@ -381,7 +381,7 @@ Balsamic means sweet, resinous, and slightly vanilla-like — never acidic, desp
 
 ## Summary
 
-Patchouli is a lesson in how processing creates character. The shrub itself is unremarkable; curing, heaping, and a long steam run turn ordinary foliage into something that pours like tar and smells of cellars and old furniture. Three forks in the road matter more than any label: the name pair 广藿香 and 藿香, which are different plants; oil versus cured leaf, which are different materials; and dose, which decides whether the result is a floor or a fog. What a buyer can actually control is the arc, the tail, and whether one delivery resembles the next. Everything else — the era, the reputation, the folklore — is context, useful for understanding the material but not for judging a drum.
+Patchouli is a lesson in how processing creates character. The shrub itself is unremarkable; curing, heaping, and a long steam run turn ordinary foliage into something that pours like tar and smells of cellars and old furniture. Three forks in the road matter more than any label: the name pair 广藿香 and 藿香, which are different plants; oil versus cured leaf, which are different materials; and dose, which decides whether the result is a floor or a fog. What a buyer can actually control is the arc, the tail, and whether one delivery resembles the next. Everything else (the era, the reputation, the folklore) is context, useful for understanding the material but not for judging a drum.
 
 ## Sources
 

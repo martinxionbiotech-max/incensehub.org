@@ -49,7 +49,7 @@ The two variables do not move together. A coil is long and moderate-smoke. A cha
 
 ## What actually moves the clock
 
-**Direct answer:** Five variables set a burn time, and the one a ruler measures — length — is the weakest of them.
+**Direct answer:** Five variables set a burn time, and the one a ruler measures, length, is the weakest of them.
 
 Start with the cross-section. More paste per millimetre of travel → the ember front has more fuel to consume at each step → the front advances more slowly → the stick lasts longer. A fatter stick therefore tends to outlast a slimmer one cut to the same length.
 
@@ -70,7 +70,7 @@ Airflow is the fifth. A glowing ember needs oxygen, and moving air keeps replaci
 | Room airflow | A draft shortens the burn | Moderate | The same box behaves differently by a window |
 | Length | More distance, same speed | Weak | A long thin stick losing to a short fat one |
 
-The ranking matters for buyers. Two of the strong knobs are invisible in a product photo, and one of them — binder ratio — is rarely printed on a label. That is the honest reason a burn time is sold as a range.
+The ranking matters for buyers. Two of the strong knobs are invisible in a product photo, and one of them, binder ratio, is rarely printed on a label. That is the honest reason a burn time is sold as a range.
 
 Length, the visible number, says how much material sits on the stick, not how long the stick will take to spend.
 
@@ -169,7 +169,7 @@ The coil deserves its own warning because its length invites misuse. A four-hour
 
 Run the test in the space where the incense will actually burn. Set the holder on a stable, heatproof surface away from a window, a fan and an air-conditioning vent. Light the tip, let the flame settle into a steady ember, and start the timer at that moment rather than at the match. Stop it when the ember reaches the holder. Write down the date, the room and whether the air felt dry or damp.
 
-Repeat with two more sticks from the same bundle. The three readings tell you two different things. A tight cluster — say, all three within a few minutes of one another — suggests a consistent batch and a stable room. A wide spread suggests that moisture, packing or airflow is varying between burns, and the average is less trustworthy than the range.
+Repeat with two more sticks from the same bundle. The three readings tell you two different things. A tight cluster (say, all three within a few minutes of one another) suggests a consistent batch and a stable room. A wide spread suggests that moisture, packing or airflow is varying between burns, and the average is less trustworthy than the range.
 
 One rule matters: do not time the flame. A stick can hold a visible flame for several seconds while the ember is still forming, and that time is not part of the burn. Start the clock when the flame has gone and the tip is glowing on its own.
 
@@ -215,7 +215,7 @@ No two pieces in a bundle are quite the same object. The paste is pressed with s
 
 ### Q: Can I leave a coil burning overnight?
 
-No. The very trait that makes a coil useful — hours of slow smouldering — is what makes it unsafe without a person nearby. Stand it on a heatproof base, on a surface that cannot tip, well clear of cloth, paper and draughts, and put it out before you sleep or leave. For overnight scent, a heater on a timer is the more sensible route; it still belongs on a heatproof surface.
+No. The very trait that makes a coil useful, hours of slow smouldering, is what makes it unsafe without a person nearby. Stand it on a heatproof base, on a surface that cannot tip, well clear of cloth, paper and draughts, and put it out before you sleep or leave. For overnight scent, a heater on a timer is the more sensible route; it still belongs on a heatproof surface.
 
 ## Sources
 

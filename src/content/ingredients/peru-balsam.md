@@ -32,7 +32,7 @@ related: ["benzoin", "styrax-resin", "vanilla"]
 ## Key takeaways
 
 - The tree grows in Central America; the label remembers a harbour, not a habitat.
-- The material is a balsam in the technical sense — an oleoresin dominated by benzoic and cinnamic esters — which is why it reads sweet rather than dry.
+- The material is a balsam in the technical sense, an oleoresin dominated by benzoic and cinnamic esters, which is why it reads sweet rather than dry.
 - Its classical Chinese status is nil. The sweet-anchoring job in the historical palette belonged to benzoin (安息香) and storax (苏合香).
 - Sensitisation, not scent, sets the commercial terms: declaration, purity and dosage limits decide how the material is sold and used.
 
@@ -44,7 +44,7 @@ A tree exudate can be several different things, and the words for them are not i
 
 A **balsam** is a narrower category: an oleoresin whose aromatic character comes largely from benzoic or cinnamic acid esters. That chemistry explains the smell of Peru balsam better than any poetic description does. The sweetness is not sugar and not vanilla pods; it is a family of heavy aromatic esters, with benzyl benzoate and benzyl cinnamate the ones most often named in the literature. They are large, slow-moving molecules. They sit on the skin or on a paper strip and keep releasing scent long after the brighter top notes have gone.
 
-That single structural fact — heavy esters, low volatility — produces most of the material's commercial behaviour. It is thick. It is sticky. It darkens with age and exposure. It does not flash off in a burner the way a distilled oil does. A formulator who expects oil-like behaviour will mis-handle it on the first attempt.
+That single structural fact (heavy esters, low volatility) produces most of the material's commercial behaviour. It is thick. It is sticky. It darkens with age and exposure. It does not flash off in a burner the way a distilled oil does. A formulator who expects oil-like behaviour will mis-handle it on the first attempt.
 
 ## The name is a shipping label, not a habitat
 
@@ -52,7 +52,7 @@ That single structural fact — heavy esters, low volatility — produces most o
 
 Trade names in the resin business are frequently logistical artefacts. Coffee from Java, pepper from Malabar, balsam from Peru: the label records a warehouse or a harbour, and the plant's actual range may sit a thousand kilometres away. Peru balsam follows this pattern exactly. European buyers of the nineteenth century met the resin after it had travelled out through Pacific harbours, so the harbour went on the label, and the label outlived the route by more than a century. Nobody renamed the material when the shipping pattern changed, which is why a Central American tree still answers to a South American country.
 
-There is a second naming layer, and it is Chinese. 秘鲁香脂 is a modern, literal coinage: 秘鲁 for Peru, 香脂 for a fragrant balsam or resinous unguent. It belongs to the vocabulary of imported perfumery materials, not to the vocabulary of the classical incense bench. A reader who encounters 香脂 in a modern product list should not infer a lineage. The classical terms for balsamic aromatics are specific and different — 安息香 for benzoin, 苏合香 for storax, 乳香 for frankincense — and each points at a named material with a documentary history.
+There is a second naming layer, and it is Chinese. 秘鲁香脂 is a modern, literal coinage: 秘鲁 for Peru, 香脂 for a fragrant balsam or resinous unguent. It belongs to the vocabulary of imported perfumery materials, not to the vocabulary of the classical incense bench. A reader who encounters 香脂 in a modern product list should not infer a lineage. The classical terms for balsamic aromatics are specific and different (安息香 for benzoin, 苏合香 for storax, 乳香 for frankincense) and each points at a named material with a documentary history.
 
 What follows from this is a discipline rather than a quibble. A geographic epithet in a material name is a question to ask, never an answer to accept. Ask which species, which plant part, which stage of processing. The label will not tell you.
 
@@ -110,13 +110,13 @@ Peru balsam does not open. It arrives already at the bottom of the composition. 
 
 Set it beside the classical Chinese resin shelf and the difference is immediate. Frankincense (乳香) reads bright, citrus-resinous, almost terpenic at the top. Benzoin (安息香) reads sweet but dry, with a powdery vanilla facet and a balsamic backbone. Storax (苏合香) reads smoky-sweet, closer to a sweetened leather. Peru balsam goes further into the edible register than any of them. It is the smell of a dessert component, not the smell of a temple.
 
-That character is a Western perfumery value. The gourmand accord — vanilla, tonka, caramel, milky sweetness — belongs to a twentieth-century European and American fragrance language. A material that supplies that register has an obvious use in modern perfumery and no obvious use in a reconstruction of a Song or Ming incense blend. The mismatch is not a defect in either tradition. It is a difference in what each tradition wanted sweetness to do.
+That character is a Western perfumery value. The gourmand accord (vanilla, tonka, caramel, milky sweetness) belongs to a twentieth-century European and American fragrance language. A material that supplies that register has an obvious use in modern perfumery and no obvious use in a reconstruction of a Song or Ming incense blend. The mismatch is not a defect in either tradition. It is a difference in what each tradition wanted sweetness to do.
 
 ## What a fixative does — and what it does not do
 
 > **Direct answer:** A fixative slows the loss of more volatile materials and blends them into a rounder whole. Much of that effect is physical, and part of it is perceptual; the word is used more loosely in the trade than the chemistry justifies.
 
-The physical story is straightforward. A fragrance is a mixture of molecules with different vapor pressures. The light ones leave first. If those molecules are held in a heavy, low-volatility matrix — a resin, a balsam, a viscous base — their escape is slowed, because they must diffuse through the matrix before they can reach the air. The matrix also deposits a film on the surface it is applied to, and that film keeps releasing material for a long time.
+The physical story is straightforward. A fragrance is a mixture of molecules with different vapor pressures. The light ones leave first. If those molecules are held in a heavy, low-volatility matrix (a resin, a balsam, a viscous base) their escape is slowed, because they must diffuse through the matrix before they can reach the air. The matrix also deposits a film on the surface it is applied to, and that film keeps releasing material for a long time.
 
 Follow the mechanism in order:
 
@@ -161,7 +161,7 @@ The comparison also sharpens the point about naming. Both materials are New Worl
 
 ## Grading without a grade standard
 
-> **Direct answer:** There is no universal grading scale for Peru balsam. What exists is a set of commercial checks — identity, purity, viscosity, aroma, documentation — that separate a usable drum from a doubtful one.
+> **Direct answer:** There is no universal grading scale for Peru balsam. What exists is a set of commercial checks (identity, purity, viscosity, aroma, documentation) that separate a usable drum from a doubtful one.
 
 | Test | Question it answers | Warning sign |
 |---|---|---|
@@ -225,7 +225,7 @@ There is a boundary worth stating. A balsam that has darkened is not automatical
 
 > **Direct answer:** Peru balsam is a recognised contact sensitizer and a declarable fragrance allergen. Its handling is governed by labelling, purity and use limits, and it is not a material to burn as incense.
 
-Sensitisation is a specific hazard, not a vague warning. A sensitised person reacts to a substance that most people tolerate, and once sensitised, the response can generalise. Peru balsam sits squarely in that category: regulators require it to be named on fragrance labels, and dermatologists have used it for decades as a marker substance in patch testing. That double appearance — on a label and in a clinic — is what makes the trade treat it as a controlled aromatic rather than a free one.
+Sensitisation is a specific hazard, not a vague warning. A sensitised person reacts to a substance that most people tolerate, and once sensitised, the response can generalise. Peru balsam sits squarely in that category: regulators require it to be named on fragrance labels, and dermatologists have used it for decades as a marker substance in patch testing. That double appearance, on a label and in a clinic, is what makes the trade treat it as a controlled aromatic rather than a free one.
 
 For a formulator, three consequences follow:
 
@@ -241,7 +241,7 @@ Read this as editorial material knowledge rather than medical guidance. Anyone w
 
 > **Direct answer:** Neither 香乘 (Xiang Cheng) nor the *Bencao Gangmu* (本草纲目) lists this resin, and the classical 香材 canon has no slot for it. That silence records trade history; it is not a hole in the record waiting for a modern writer to fill.
 
-Classical Chinese incense compounding worked with a defined material set and a defined hierarchy. The 君臣佐使 framework — chief, minister, assistant, guide — assigned each ingredient a role in a blend, and the roles were not interchangeable. A chief material carried the composition. A minister supported it. An assistant moderated or corrected it. A guide carried the aroma outward or fixed the direction of the blend. The system assumed materials with known behaviour and documented standing.
+Classical Chinese incense compounding worked with a defined material set and a defined hierarchy. The 君臣佐使 framework (chief, minister, assistant, guide) assigned each ingredient a role in a blend, and the roles were not interchangeable. A chief material carried the composition. A minister supported it. An assistant moderated or corrected it. A guide carried the aroma outward or fixed the direction of the blend. The system assumed materials with known behaviour and documented standing.
 
 Peru balsam enters that framework from outside. It has no classical role because it was not present to have one. The sweet-anchoring function in the historical palette was served by benzoin and storax, both of which are documented 香材 with established positions. A modern blender who wants a vanilla-cinnamon base has to make a choice: use the classical materials and accept a drier sweetness, or use the modern import and accept that the result is a modern composition.
 
@@ -306,7 +306,7 @@ That list is editorial judgement, drawn from how the material behaves rather tha
 
 ## Summary
 
-Peru balsam (秘鲁香脂) is the oleoresin of *Myroxylon balsamum*, a Central American legume, traded under a name that remembers Peruvian ports rather than the tree's range. Its chemistry — heavy benzoic and cinnamic esters — gives it the vanilla-cinnamon sweetness that Western perfumery uses as a base note and fixative, and gives it the viscosity that makes it awkward on the bench. No classical Chinese text records it; the old palette anchored its sweets with benzoin and storax. The commercial terms are set less by aroma than by sensitisation, labelling and documentation, which is why a specification sheet matters more here than a smell test.
+Peru balsam (秘鲁香脂) is the oleoresin of *Myroxylon balsamum*, a Central American legume, traded under a name that remembers Peruvian ports rather than the tree's range. Its chemistry, heavy benzoic and cinnamic esters, gives it the vanilla-cinnamon sweetness that Western perfumery uses as a base note and fixative, and gives it the viscosity that makes it awkward on the bench. No classical Chinese text records it; the old palette anchored its sweets with benzoin and storax. The commercial terms are set less by aroma than by sensitisation, labelling and documentation, which is why a specification sheet matters more here than a smell test.
 
 ## FAQ
 

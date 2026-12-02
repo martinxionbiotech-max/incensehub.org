@@ -14,7 +14,7 @@ author: "IncenseHub Editorial Team"
 
 **Direct answer:** A sample settles one question and leaves the harder one untouched. It tells you what a product is — its smell under heat, its dimensions, whether the material is wood and resin or a fragrance compound, how it burns, how it was built. It tells you nothing about whether the same factory can repeat that product across a full run, on schedule, at the grade you were shown. Buyers who confuse the two end up with a beautiful sample and a disappointing shipment.
 
-**Key facts:** Sampling is a checkpoint in a longer chain — brief, sample, trial order, bulk — and its value depends on being written down. An approved sample that is unlabelled and undocumented is a memory, not a standard. Sample terms (what is sent, whether there is a charge, how it ships) are settled case by case, so nothing in this guide quotes a figure or a policy.
+**Key facts:** Sampling is a checkpoint in a longer chain (brief, sample, trial order, bulk) and its value depends on being written down. An approved sample that is unlabelled and undocumented is a memory, not a standard. Sample terms (what is sent, whether there is a charge, how it ships) are settled case by case, so nothing in this guide quotes a figure or a policy.
 
 ## Key facts
 
@@ -88,7 +88,7 @@ The order matters: aroma first, because it is the reason anyone buys; material s
 
 The fourth outcome is where buyers most often make a mistake. A sample that exceeds the brief sounds like a win, and it is treated as one — right up to the moment the bulk order arrives at the brief's level and the buyer feels cheated. Often nothing dishonest happened: the sample was made by a more senior hand, or from a better lot, or with more time. An upgrade you cannot explain is a variance, not a capability, and the question to ask is what made this one different.
 
-The third outcome is the one buyers delay. When the material is wrong in kind — a fragrance compound standing in for a resin — no amount of iteration turns it into the right product, because the difference is in what the thing is made of rather than in how well it was made.
+The third outcome is the one buyers delay. When the material is wrong in kind, a fragrance compound standing in for a resin, no amount of iteration turns it into the right product, because the difference is in what the thing is made of rather than in how well it was made.
 
 ---
 
@@ -133,7 +133,7 @@ Four specific gaps follow:
 
 **Direct answer:** The trial order exists to test the four things the sample could not, so it should be built to expose them rather than to be convenient.
 
-Three design choices do most of the work. Ask for the trial to be produced from the same lot that will supply the bulk run if it is approved, because a trial drawn from a different lot tests nothing. Keep a portion of the trial unopened in storage, because it will be your second reference point when the bulk arrives. And specify in writing what "same as sample" means — colour tolerance, weight tolerance, burn range — so that the comparison later is against a definition rather than against two people's recollections.
+Three design choices do most of the work. Ask for the trial to be produced from the same lot that will supply the bulk run if it is approved, because a trial drawn from a different lot tests nothing. Keep a portion of the trial unopened in storage, because it will be your second reference point when the bulk arrives. And specify in writing what "same as sample" means (colour tolerance, weight tolerance, burn range) so that the comparison later is against a definition rather than against two people's recollections.
 
 What the trial should be judged on is narrower than most buyers expect. Not "does it smell good", which was settled at sampling, but "is it the same", which is a different question with a different answer. A trial that smells slightly different but matches every measurable parameter is a better sign than one that smells identical while the weight has dropped.
 
@@ -170,7 +170,7 @@ What the trial should be judged on is narrower than most buyers expect. Not "doe
 ## FAQ
 
 ### Q: How do I request an incense sample?
-Describe the product precisely — format, dimensions, material or aroma profile, and the quantity you are considering — and ask what the sample will consist of and how it will be sent. A request that names a specification gets a more useful reply than one that asks for "a sample of your best incense", because the supplier can then tell you whether they can meet it. The [wholesale guide](/blog/wholesale-guide/) covers how to frame the inquiry; the [quote request](/request-a-quote/) page lists the fields worth providing.
+Describe the product precisely (format, dimensions, material or aroma profile, and the quantity you are considering) and ask what the sample will consist of and how it will be sent. A request that names a specification gets a more useful reply than one that asks for "a sample of your best incense", because the supplier can then tell you whether they can meet it. The [wholesale guide](/blog/wholesale-guide/) covers how to frame the inquiry; the [quote request](/request-a-quote/) page lists the fields worth providing.
 
 ### Q: Do samples cost anything?
 Sometimes. Whether a charge applies depends on what is being sent and who is sending it: standard catalogue items usually travel free, while a custom profile or a scarce material is normally billed, and freight may be added on top. Plan for uncertainty rather than for a rule. Ask for the terms in writing before dispatch, and settle in advance who carries the cost and the risk while the parcel is moving — the [ICC Incoterms rules](https://iccwbo.org/business-solutions/incoterms-rules/) are the standard vocabulary for that conversation.
@@ -179,7 +179,7 @@ Sometimes. Whether a charge applies depends on what is being sent and who is sen
 Not necessarily, and the gap is usually structural rather than malicious. A sample is made in small quantity, often with more attention and sometimes by a different method than the production line uses. Consistency, capacity and scheduling are supplier properties, and they are tested by a trial order followed by batch comparisons against your retained reference. A good sample is a reason to proceed to that test, not a reason to skip it.
 
 ### Q: What is the single most useful thing to check on arrival?
-Whether the material is what it claims to be. Aroma can be adjusted and appearance can be imitated, but the physical nature of the material — wood and resin versus a compounded fragrance on a neutral core — determines what the product is and what it should cost. Burn a piece and compare the smell hot against the smell cold; a genuine aromatic material changes with heat, while a compound tends to deliver the same note at both temperatures. [Natural vs synthetic](/blog/natural-vs-synthetic-incense/) covers the tells.
+Whether the material is what it claims to be. Aroma can be adjusted and appearance can be imitated, but the physical nature of the material, wood and resin versus a compounded fragrance on a neutral core, determines what the product is and what it should cost. Burn a piece and compare the smell hot against the smell cold; a genuine aromatic material changes with heat, while a compound tends to deliver the same note at both temperatures. [Natural vs synthetic](/blog/natural-vs-synthetic-incense/) covers the tells.
 
 ### Q: How many samples should a buyer request?
 Enough to compare like with like, which usually means the same specification from two or three suppliers rather than several specifications from one. A single sample evaluated thoroughly against a written brief is worth more than a dozen judged by feel, because the thorough one produces a decision and the dozen produce an impression. Where the brief itself is still being formed, a small set of variations is more useful than a large set of finished products — it isolates which variable is doing the work.

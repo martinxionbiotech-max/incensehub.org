@@ -14,12 +14,12 @@ author: "IncenseHub Editorial Team"
 
 **Direct answer:** Frankincense is the gum-resin a *Boswellia* tree bleeds into a cut in its bark, hardened in air into brittle droplets and sold by the fraction it was sorted into. Warmed, it opens with lemon peel and settles onto a dry balsamic floor, which is why tasters call the effect clearing rather than sleepy.
 
-**Key facts:** The name descends from Old French *franc encens*, "noble incense"; Chinese has 乳香 (*rǔxiāng*, milk fragrance), Arabic *luban*. Steam-distilled oil is a monoterpene material — alpha-pinene, limonene, thujene — and the boswellic acids that papers discuss never leave the still.
+**Key facts:** The name descends from Old French *franc encens*, "noble incense"; Chinese has 乳香 (*rǔxiāng*, milk fragrance), Arabic *luban*. Steam-distilled oil is a monoterpene material (alpha-pinene, limonene, thujene) and the boswellic acids that papers discuss never leave the still.
 
 ## Key facts
 
 - The material is **sap**, secreted to close wounds, not timber and not blossom.
-- What you buy is a **sorted fraction** — tear, lump, sifting — and each behaves differently on identical heat.
+- What you buy is a **sorted fraction** (tear, lump, sifting) and each behaves differently on identical heat.
 - The aroma runs **citrus and pepper above a balsamic floor**, with a stony dryness in older stock.
 - Five species carry the trade: *B. sacra*, *B. carteri*, *B. frereana*, *B. serrata*, *B. papyrifera*. They differ in behaviour, not just in name.
 - Healing claims belong to **traditional belief or early laboratory work**, never settled clinical fact; nothing here is medical advice.
@@ -70,7 +70,7 @@ Editorial read: on charcoal, second-pick often earns more usable sessions than f
 | Balsamic | Warm varnish, dry incense smoke | Middle to tail | Resin load; the part that stays in cloth |
 | Woody, mineral | Pencil shavings, wet slate | Underneath | Age and species |
 
-"Bright" is a contrast word. Beside myrrh, frankincense is the lighter material; beside lemon oil it is earthy and smoked. So "clearing" says more about what it is not — heavy, sweet, sleep-inducing — than about what it is.
+"Bright" is a contrast word. Beside myrrh, frankincense is the lighter material; beside lemon oil it is earthy and smoked. So "clearing" says more about what it is not (heavy, sweet, sleep-inducing) than about what it is.
 
 The stony note tasters mention is shorthand for a dry, cool hollowness at the base, most visible in aged tears and in some *B. frereana* lots. It is tasting vocabulary rather than a chemical class, and it should not be sold as a marker of quality on its own.
 
@@ -107,7 +107,7 @@ Editorial: species predicts the range, fraction predicts the session. Fixating o
 | Siftings | The small fraction that passes the sieve | Waste — it has real uses |
 | Boswellia spp. | The genus, unspecified | Any usable promise about behaviour |
 
-Read a label in layers. The genus tells you the plant; the species narrows the range; the region predicts the drying and the sorting; the trade name tells you which channel the sack travelled. A label carrying a trade name and nothing else — "Hojari" alone, say — has given you a reputation rather than a specification.
+Read a label in layers. The genus tells you the plant; the species narrows the range; the region predicts the drying and the sorting; the trade name tells you which channel the sack travelled. A label carrying a trade name and nothing else ("Hojari" alone, say) has given you a reputation rather than a specification.
 
 There is a commercial reason for the fog. Trade names carry prestige and travel well, while species names require the seller to commit to something a buyer could check. The names that survive longest are the ones that flatter: Maydi sounds like a place, Coptic sounds like a lineage, and both are easier to sell than "B. frereana, second pick, Somalia".
 
@@ -156,13 +156,13 @@ A powder is all surface. That single sentence explains why ground resin flares a
 
 Oil is not a drop-in replacement in a censer. Placed on a hot plate it carbonises into a lacquer that smells of burnt sugar and takes an evening to remove; a diffuser or a purpose-made oil warmer handles it properly, and the aroma that arrives is the top of the material without the dry floor beneath it. That is a real difference in character, not a matter of strength.
 
-The hierarchy people assume — oil strongest, resin truest, powder cheapest — confuses concentration with completeness. Choose the format that matches how you intend to use the material, and judge it inside that use.
+The hierarchy people assume (oil strongest, resin truest, powder cheapest) confuses concentration with completeness. Choose the format that matches how you intend to use the material, and judge it inside that use.
 
 ## Buying the distilled oil: what a spec sheet can and cannot show
 
 **Direct answer:** An oil is only as good as the resin that went into the still and the time it has spent since, and both facts live in batch records rather than in a botanical name.
 
-The first question is not which species but which charge. A distiller runs what the sorting room could not sell as tears — siftings, chips, dusty sweepings, sometimes mixed species from one region — because that is where the volume sits. The choice is rational and not dishonest. It does shape the result: a charge of clean first-pick tears gives an opening with more lemon and a leaner tail, while a dusty charge gives something heavier, sometimes muddier, with a faint cooked edge that resting will not remove.
+The first question is not which species but which charge. A distiller runs what the sorting room could not sell as tears (siftings, chips, dusty sweepings, sometimes mixed species from one region) because that is where the volume sits. The choice is rational and not dishonest. It does shape the result: a charge of clean first-pick tears gives an opening with more lemon and a leaner tail, while a dusty charge gives something heavier, sometimes muddier, with a faint cooked edge that resting will not remove.
 
 The second question is the clock. Monoterpenes are reactive; they begin combining with oxygen as the condenser cools, and the process accelerates with headspace, warmth and light. An oil's age is therefore part of its smell, not a footnote about it.
 
@@ -265,7 +265,7 @@ Keep a batch card: lot code, date, fraction, and one line on what happened. A wr
 | Iodine | Tincture of iodine | Stays brown | Turns blue-black |
 | Alcohol | High-proof spirit | Dissolves, light grit | Rubbery residue |
 
-None of these prove species or origin. They catch the crude swaps — sand, starch, pressed dust, resin cut with gum — and that is their whole job. Provenance lives in paperwork and in a seller's willingness to answer, not in kitchen chemistry.
+None of these prove species or origin. They catch the crude swaps (sand, starch, pressed dust, resin cut with gum) and that is their whole job. Provenance lives in paperwork and in a seller's willingness to answer, not in kitchen chemistry.
 
 ## What "frankincense" means on a stick
 
@@ -285,7 +285,7 @@ Editorial boundary: a blended stick is not a swindle. Trouble starts when the bo
 
 ## The ritual supply chain
 
-**Direct answer:** Institutional buyers purchase continuity — predictable behaviour in a censer, visible smoke in a large volume of air, little ash — and those needs select different fractions than a home burner's do.
+**Direct answer:** Institutional buyers purchase continuity (predictable behaviour in a censer, visible smoke in a large volume of air, little ash) and those needs select different fractions than a home burner's do.
 
 Picture the setting. A nave or a temple hall holds a great volume of air and keeps it moving; a censer swings on a chain; resin must catch quickly, throw smoke that carries, and not spit embers onto stone or carpet. `Large air volume plus draught → scent must ride on particulate smoke → more material and more heat per service → a fraction with high resin load and low dust → even piece size becomes the buying criterion.`
 
@@ -329,7 +329,7 @@ Editorial: change one variable at a time. Heat, grade and dose moved together te
 
 Smoke here is fine particles plus volatiles. Visible haze is a measure of concentration, and it does not vanish when the burner goes out: it settles as a film on shelves, glass and painted walls, and it accumulates faster in a closed room with soft furnishings. A cracked window, an open door, or a fan set low and pointed away from the burner changes the arithmetic more than any choice of grade.
 
-Some people should be more careful than others. Anyone with a breathing condition, households with infants, and pet birds in particular — avian lungs are highly sensitive to airborne smoke and fumes — are reasons to keep the burner in a well-ventilated room, or to skip it. This is not a medical claim about the resin; it is a statement about smoke as a category.
+Some people should be more careful than others. Anyone with a breathing condition, households with infants, and pet birds in particular, avian lungs are highly sensitive to airborne smoke and fumes, are reasons to keep the burner in a well-ventilated room, or to skip it. This is not a medical claim about the resin; it is a statement about smoke as a category.
 
 The practical rules are unglamorous. Never leave a lit charcoal disc unattended; set the dish on stone, metal or sand rather than on wood; keep curtains, paper and sleeves clear; drown spent charcoal in water before binning it. Resin and oil are for burning or diffusing, not for eating, and undiluted oil has no business on skin.
 
@@ -369,13 +369,13 @@ The processing tradition is called 炮制 (*páozhì*). Tears are cleaned of bar
 
 The physical result is easier to describe than the theory. `Stir-frying → surface volatiles are driven off → the citrus opening thins → the balsamic body dominates → a rounder, less bright material.` Vinegar adds its own edge: the surface dulls, the smell turns slightly acidic, and the tear becomes harder and less willing to melt.
 
-For incense work that gives a usable rule. If the bright opening is the point, buy unprocessed tears and treat them gently. If you are following a historical recipe that specifies processed resin, expect a different material — closer to an aged tear than to a fresh one — and adjust the heat downward, since the surface has already been altered.
+For incense work that gives a usable rule. If the bright opening is the point, buy unprocessed tears and treat them gently. If you are following a historical recipe that specifies processed resin, expect a different material, closer to an aged tear than to a fresh one, and adjust the heat downward, since the surface has already been altered.
 
 ## The author's take
 
 **Position:** Frankincense is the resin I hand to people who insist they dislike incense.
 
-**Reasoning:** The citrus opening gives them something to like before smoke enters the picture, and a warmer keeps the plume low enough that a room does not close in. The version most people have met — hot disc, heavy smoke, no air — is the least flattering introduction the material gets.
+**Reasoning:** The citrus opening gives them something to like before smoke enters the picture, and a warmer keeps the plume low enough that a room does not close in. The version most people have met (hot disc, heavy smoke, no air) is the least flattering introduction the material gets.
 
 **A second view:** the word on a stick does less work than shoppers assume. Unless the box names *Boswellia* resin or an extract, read it as a scent description and judge it on that basis.
 
@@ -394,7 +394,7 @@ For incense work that gives a usable rule. If the bright opening is the point, b
 
 ### Q: What does frankincense smell like?
 
-Lemon peel and a resinous warmth arriving together, then pepper, then a dry balsamic floor that outlasts the rest. Aged tears add a cool, stony hollowness underneath. The impression people describe as clearing comes from that arrangement — something bright on top of something dry — rather than from any single note.
+Lemon peel and a resinous warmth arriving together, then pepper, then a dry balsamic floor that outlasts the rest. Aged tears add a cool, stony hollowness underneath. The impression people describe as clearing comes from that arrangement, something bright on top of something dry, rather than from any single note.
 
 ### Q: Is frankincense the same as oud?
 

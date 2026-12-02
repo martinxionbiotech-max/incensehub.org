@@ -13,7 +13,7 @@ author: "IncenseHub Editorial Team"
 
 
 
-**Direct answer:** The world's incense practice sorts into five working schools — Chinese 香, Japanese kōdō, Indian agarbatti, Tibetan 藏香, and Middle Eastern bakhoor — and the border on a map explains less than the object in your hand. Shape, heat source, and ritual job separate them more cleanly than nationality does.
+**Direct answer:** The world's incense practice sorts into five working schools (Chinese 香, Japanese kōdō, Indian agarbatti, Tibetan 藏香, and Middle Eastern bakhoor) and the border on a map explains less than the object in your hand. Shape, heat source, and ritual job separate them more cleanly than nationality does.
 
 <img src="/images/regional-incense-map-asia-1200x675.webp" alt="Flat-lay arrangement of sticks, coils, chips, and resin representing several Asian incense traditions on warm rice paper" width="1200" height="675" loading="lazy">
 
@@ -61,7 +61,7 @@ A correction worth making: English guides often equate 聞香 with 隔火焚香.
 
 ## India: a stick built around a core
 
-**Direct answer:** Agarbatti is a delivery system — bamboo core, paste, finish — and the masala-versus-dipped split decides more about what you smell than the fragrance name does.
+**Direct answer:** Agarbatti is a delivery system (bamboo core, paste, finish) and the masala-versus-dipped split decides more about what you smell than the fragrance name does.
 
 Masala sticks are made by rolling a paste of ground aromatic material onto bamboo; the scent comes from what is in the paste. Dipped sticks begin as a blank, often charcoal-based, and are soaked in a fragrance oil or compound; the scent comes from the bath. The two look similar on a shelf and behave differently in a room.
 
@@ -73,7 +73,7 @@ Masala sticks are made by rolling a paste of ground aromatic material onto bambo
 | Cost driver | Material cost | Fragrance cost |
 | What to check on the box | Ingredient list, paste weight | Fragrance disclosure, solvent smell |
 
-The split matters because a "sandalwood" dipped stick may contain little or no sandalwood; the name describes the fragrance, not the material. Masala does not guarantee quality either — a thin paste with filler smells flat — but the label at least points at materials rather than at a bottle. Dhoop is the coreless cousin of agarbatti: a thicker moulded stick without bamboo, closer in build to the Tibetan rod than to its own shelf neighbors.
+The split matters because a "sandalwood" dipped stick may contain little or no sandalwood; the name describes the fragrance, not the material. Masala does not guarantee quality either, a thin paste with filler smells flat, but the label at least points at materials rather than at a bottle. Dhoop is the coreless cousin of agarbatti: a thicker moulded stick without bamboo, closer in build to the Tibetan rod than to its own shelf neighbors.
 
 ## Tibet: the recipe is the unit
 
@@ -87,7 +87,7 @@ In practice, Tibetan incense is the smokiest of the five. It suits a ventilated 
 
 ## The Middle East: heat, resin, and the guest
 
-**Direct answer:** The Middle Eastern school is built on material dropped onto heat rather than shaped into a stick, and its social setting — the majlis — is part of the design.
+**Direct answer:** The Middle Eastern school is built on material dropped onto heat rather than shaped into a stick, and its social setting, the majlis, is part of the design.
 
 Bakhoor is prepared wood, often agarwood, soaked or coated with fragrance oils and resins and then dried. A piece goes onto charcoal or an electric burner and smoulders. Oud is the wood itself, graded and traded as a material; bakhoor is the prepared, scented form. Frankincense and myrrh belong to the same family of practice but come from a different source: they are exudates, not wood.
 
@@ -117,7 +117,7 @@ Frankincense was gathered in southern Arabia and the Horn of Africa and moved by
 | Agarwood | Southeast Asia, southern China | Japanese kōdō, Chinese blends, Gulf bakhoor |
 | Herbal mixtures | Tibetan plateau and Himalayas | 藏香 |
 
-The table is diagnostic. A "sandalwood" product from a tradition with no sandalwood in its history is not automatically wrong — trade is old — but the claim deserves a second question about what the wood is doing in that formula.
+The table is diagnostic. A "sandalwood" product from a tradition with no sandalwood in its history is not automatically wrong, trade is old, but the claim deserves a second question about what the wood is doing in that formula.
 
 ## Equipment follows the object
 
@@ -137,7 +137,7 @@ The rule that follows: match the fuel to the fire before matching the scent to t
 
 **Direct answer:** Most of what you need to know is visible before a flame touches the incense: weight, surface, core, and the smell of the cold stick.
 
-A bamboo-core stick shows its spine at the cut end and feels light for its length. A coreless rod is uniform across the cross-section and usually heavier, because the mass is all aromatic material. A masala stick has a slightly rough, matte surface from the paste; a dipped stick is smoother and often more strongly perfumed when cold. Bakhoor is irregular by design — chips, not a manufactured line — and should smell of resin and oil rather than of solvent.
+A bamboo-core stick shows its spine at the cut end and feels light for its length. A coreless rod is uniform across the cross-section and usually heavier, because the mass is all aromatic material. A masala stick has a slightly rough, matte surface from the paste; a dipped stick is smoother and often more strongly perfumed when cold. Bakhoor is irregular by design (chips, not a manufactured line) and should smell of resin and oil rather than of solvent.
 
 The cold smell is a rough filter, not a verdict. A strong unlit scent can mean a heavy fragrance load in a dipped stick, or a fresh masala that will settle. What it reliably catches is the product that smells of nothing at all, or of a sharp chemical note that belongs to no named material. That is the one to put back.
 
@@ -184,4 +184,4 @@ Keep sticks and rods dry, upright, and away from strong kitchen smells; a paper 
 
 ## Summary
 
-The five schools are five answers to one question — how do you get aromatic smoke into a room — and each answer is shaped by the room it was designed for. China composed. Japan isolated a single material and built a discipline of attention around it. India industrialized the stick and split it into material-built and fragrance-dipped lines. Tibet pressed a medical-lineage recipe into a thick rod. The Middle East skipped shaping altogether and burned the tree's own exudate in company. Learn the object, the heat, and the job, and "incense" stops being a blur.
+The five schools are five answers to one question, how do you get aromatic smoke into a room, and each answer is shaped by the room it was designed for. China composed. Japan isolated a single material and built a discipline of attention around it. India industrialized the stick and split it into material-built and fragrance-dipped lines. Tibet pressed a medical-lineage recipe into a thick rod. The Middle East skipped shaping altogether and burned the tree's own exudate in company. Learn the object, the heat, and the job, and "incense" stops being a blur.

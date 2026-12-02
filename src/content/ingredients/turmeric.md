@@ -36,7 +36,7 @@ related: ["galangal", "sand-ginger", "ginger"]
 
 ## Rhizome, not wood: what the material is
 
-> **Direct answer:** Turmeric is a rhizome — an underground stem — not a wood, bark, or resin. That single fact explains its behaviour: it holds starch and pigment in fleshy tissue, it dries into a dense and slightly shrunken finger, and it grinds into a powder that colours everything it touches.
+> **Direct answer:** Turmeric is a rhizome, an underground stem, not a wood, bark, or resin. That single fact explains its behaviour: it holds starch and pigment in fleshy tissue, it dries into a dense and slightly shrunken finger, and it grinds into a powder that colours everything it touches.
 
 Look at the leaves first and the habit follows. This is a herbaceous perennial that dies back to its underground stems each season, throwing up leafy shoots of roughly a metre; the blades are oblong to elliptic, mostly 30–45 cm long and occasionally reaching 90 cm, which is a large leaf for a plant of that height. The Flora of China entry gives those dimensions and notes that the rhizome itself is aromatic.
 
@@ -85,7 +85,7 @@ The Flora of China wording is worth reading closely: "native origin unknown; cul
 
 Two practical consequences follow from that geography. Supply is continuous and spread across many producing regions, which is what allows turmeric to sit at the inexpensive end of a formula. Variation is the flip side: a rhizome grown in one district and cured by one workshop's method will not match one from another district, and two lots can differ in colour depth and moisture without either being faulty.
 
-That also means the usual single-origin marketing language has little to grip here. There is no celebrated terroir story for turmeric, and a buyer should be wary of one being invented. The properties that survive the journey from field to powder — species, cure, dryness, colour — are the ones worth specifying.
+That also means the usual single-origin marketing language has little to grip here. There is no celebrated terroir story for turmeric, and a buyer should be wary of one being invented. The properties that survive the journey from field to powder (species, cure, dryness, colour) are the ones worth specifying.
 
 ## Curing: the boil that fixes the colour
 
@@ -181,7 +181,7 @@ Turmeric's pigment is not a neutral additive. Curcumin absorbs in the blue-green
 
 That behaviour has a practical edge for anyone colouring incense. In an oil- or resin-bearing mix, the colour disperses readily and stains deeply. In a dry powder blend, it sits on the particles and dusts. In a finished stick, the colour is locked into the dried matrix, which is convenient — until the stick is handled with damp fingers.
 
-A known limitation of turmeric as a dye is lightfastness. Curcumin-based yellows are not regarded as durable colourants, and dyed surfaces tend to fade with prolonged light exposure. For incense, that matters mostly for display: a stick left in a sunlit window will lose some of its warmth over time, and a powder stored in a clear jar will drift paler at the surface. The fix is mundane — opaque containers, a dark shelf — but it is a real specification point for anyone who cares about the look of a finished product.
+A known limitation of turmeric as a dye is lightfastness. Curcumin-based yellows are not regarded as durable colourants, and dyed surfaces tend to fade with prolonged light exposure. For incense, that matters mostly for display: a stick left in a sunlit window will lose some of its warmth over time, and a powder stored in a clear jar will drift paler at the surface. The fix is mundane (opaque containers, a dark shelf) but it is a real specification point for anyone who cares about the look of a finished product.
 
 ## The Chinese record
 
@@ -239,7 +239,7 @@ The table explains a pattern that otherwise looks arbitrary. Turmeric dominates 
 
 Cost explains the rest. Turmeric is a bulk agricultural crop, so a formula can afford enough of it to colour a whole batch. Saffron cannot carry that job, whatever its tone. The practical rule is to match the colourant to the medium first, then to the budget, and only then to the exact shade wanted.
 
-> **Editorial note:** This table is not a claim that the four materials are interchangeable. They share a colour family, not a chemistry. Swapping one for another changes how the paste behaves, how the finished stick ages, and — in the case of saffron and gardenia — how the material smells.
+> **Editorial note:** This table is not a claim that the four materials are interchangeable. They share a colour family, not a chemistry. Swapping one for another changes how the paste behaves, how the finished stick ages, and, in the case of saffron and gardenia, how the material smells.
 
 ## A workable bench routine
 

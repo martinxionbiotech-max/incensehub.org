@@ -113,7 +113,7 @@ A green note is a promise of freshness. It says the material was alive recently,
 
 Tarragon is a particularly clear case because its green and its anise are the same fraction. Estragole carries both the sweetness and the lift, and when it goes, both go. What remains is the bitter Artemisia base — a dry, herbal, slightly medicinal note that is useful in its own right but is not what the buyer paid for.
 
-The formulator's response is to treat tarragon as a top note and to build the rest of the blend without it. A fixative — a resin, a wood, a heavier root — can slow the loss, but it cannot restore what has already gone. The practical rule is to dose for the first ten minutes and accept that the last hour will be different.
+The formulator's response is to treat tarragon as a top note and to build the rest of the blend without it. A fixative (a resin, a wood, a heavier root) can slow the loss, but it cannot restore what has already gone. The practical rule is to dose for the first ten minutes and accept that the last hour will be different.
 
 ## Forms: fresh, dried, oil, accord
 
@@ -172,7 +172,7 @@ Storage is straightforward. Dried leaf goes in a sealed container away from ligh
 
 ## The French kitchen's herb
 
-**Direct answer:** Tarragon became a signature herb of French cooking because it brightens fat without overwhelming it. Its two classic homes — fines herbes and béarnaise — show what the leaf does best.
+**Direct answer:** Tarragon became a signature herb of French cooking because it brightens fat without overwhelming it. Its two classic homes, fines herbes and béarnaise, show what the leaf does best.
 
 Fines herbes is a mixture, not a single herb. The classic quartet is parsley, chives, tarragon, and chervil, chopped fine and added at the end of cooking so that the green notes survive. Tarragon supplies the anise edge in that quartet; without it, the mixture is fresh but flat.
 
@@ -186,7 +186,7 @@ For a formulator, the lesson is structural. Tarragon is a brightener, not a base
 
 **Direct answer:** Incense is a hostile medium for green notes. Heat drives off the volatile fraction first, and what remains is the bitter, herbal base. Tarragon has to be dosed and placed with that loss in mind.
 
-There are three workable strategies. The first is to accept the loss and dose for the opening: the blend is bright for the first minutes and settles into a drier herbal base. The second is to pair the herb with a fixative — a resin, a wood, a root — that slows the whole composition and gives the green note something to cling to. The third is to use an accord, which is built to behave consistently even if it cannot reproduce the fresh leaf exactly.
+There are three workable strategies. The first is to accept the loss and dose for the opening: the blend is bright for the first minutes and settles into a drier herbal base. The second is to pair the herb with a fixative (a resin, a wood, a root) that slows the whole composition and gives the green note something to cling to. The third is to use an accord, which is built to behave consistently even if it cannot reproduce the fresh leaf exactly.
 
 None of these strategies restores what heat has taken. A fixative slows the fade; it does not reverse it. An accord can be more stable, but it is a construction rather than a plant. The honest formulator plans for a top-note material and builds the rest of the blend to work without it.
 
@@ -334,7 +334,7 @@ A second reason is chemical. Estragole is volatile, so the top of the curve is s
 The practical sequence is to build the blend without tarragon, then add it in small steps, smelling at each step. Stop when the blend lifts. If the next step makes the anise obvious, back up. The boundary is not a fixed percentage; it is the point where the herb stops being a seasoning and starts being a flavour.
 
 
-A practical way to find the dose is to make three small sticks at three levels — one clearly too low, one near the guess, one clearly too high — and burn them side by side. The comparison teaches more than a single trial, because the nose is better at ranking than at absolute judgment.
+A practical way to find the dose is to make three small sticks at three levels (one clearly too low, one near the guess, one clearly too high) and burn them side by side. The comparison teaches more than a single trial, because the nose is better at ranking than at absolute judgment.
 ## The leaf in the hand
 
 **Direct answer:** Fresh tarragon is soft, narrow, and dark green, with a smell that arrives before the leaf is crushed. Dried tarragon is brittle, duller, and quieter. The hand can tell the difference before the nose confirms it.

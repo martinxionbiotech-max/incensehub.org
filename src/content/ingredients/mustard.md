@@ -36,7 +36,7 @@ Two rows in that table carry most of the page. The first is the trigger: water, 
 
 ## What the name 芥子 actually covers
 
-**Direct answer:** 芥子 names a seed type rather than one species. Three mustards matter historically — white (*Sinapis alba*), brown or leaf (*Brassica juncea*) and black (*Brassica nigra*) — and Chinese usage separates the white seed as 白芥子 while calling the leafy vegetable 芥菜 and the prepared condiment 芥末.
+**Direct answer:** 芥子 names a seed type rather than one species. Three mustards matter historically (white (*Sinapis alba*), brown or leaf (*Brassica juncea*) and black (*Brassica nigra*)) and Chinese usage separates the white seed as 白芥子 while calling the leafy vegetable 芥菜 and the prepared condiment 芥末.
 
 The genus boundaries have moved over time, which is why the botanical names look inconsistent across older texts. White mustard has been placed in *Sinapis* and, in some treatments, inside *Brassica*; brown mustard sits in *Brassica*. The practical consequence for a reader is small but worth stating: a label that gives only "mustard" is not telling you which plant you have, and the difference is not cosmetic.
 
@@ -126,11 +126,11 @@ Pressed oil is a different material again. Mustard oil is mostly a fixed oil pre
 
 ## Mustard in the kitchen: three traditions
 
-**Direct answer:** Mustard appears in three broad culinary shapes — a tempered whole seed, a ground paste, and a pickled leaf — and each exploits a different part of its chemistry. The seed, the powder and the vegetable are not interchangeable, even when a recipe uses the same word for all three.
+**Direct answer:** Mustard appears in three broad culinary shapes (a tempered whole seed, a ground paste, and a pickled leaf) and each exploits a different part of its chemistry. The seed, the powder and the vegetable are not interchangeable, even when a recipe uses the same word for all three.
 
 In South Asian cooking the whole seed is tempered in hot oil at the start of a dish. The seeds pop, darken and release a nutty, sharp aroma into the fat, which then carries it through the other ingredients. This is a use of whole seed, and its effect is closer to a spice base than to a condiment: the heat is distributed rather than concentrated, and the oil becomes the carrier.
 
-In Europe the seed is ground and mixed with liquid to make a table condiment. The variables described earlier — water temperature, acid, fat — are the whole craft here. A mustard maker chooses a liquid, an acid and a grind, and the same seed can become a sharp, pale sauce or a dark, slow-burning paste. Colour comes from the seed and from what is added; heat comes from the reaction, not from the colour.
+In Europe the seed is ground and mixed with liquid to make a table condiment. The variables described earlier (water temperature, acid, fat) are the whole craft here. A mustard maker chooses a liquid, an acid and a grind, and the same seed can become a sharp, pale sauce or a dark, slow-burning paste. Colour comes from the seed and from what is added; heat comes from the reaction, not from the colour.
 
 In China the leaf is as important as the seed. 芥菜 is salted, pickled and dried, and it appears in soups and stir-fries as a vegetable with a bitter, mustardy edge. The ground seed appears as 芥末, a paste served with cold dishes and dumplings, sharp and short-lived once mixed. The two products come from the same species and behave nothing alike.
 
@@ -140,11 +140,11 @@ What the three traditions share is a preference for small quantities. Mustard is
 
 **Direct answer:** The *Bencao Gangmu* (本草纲目) places 芥 in its vegetable section (菜之一), among cultivated food plants, and singles out the white seed as 白芥子, "甚辛美". That placement is the most important fact about the material's status: it belongs to the food-and-medicine layer of the record, not to the incense canon.
 
-The encyclopedia's vegetable section is a catalogue of things grown to eat, with notes on varieties, cultivation and uses. 芥 appears there with several kinds described, and the white seed is picked out for the quality of its pungency. The phrase "甚辛美" is a culinary judgement — very pungent, and fine — not a pharmacological one.
+The encyclopedia's vegetable section is a catalogue of things grown to eat, with notes on varieties, cultivation and uses. 芥 appears there with several kinds described, and the white seed is picked out for the quality of its pungency. The phrase "甚辛美" is a culinary judgement (very pungent, and fine) not a pharmacological one.
 
 This matters because Chinese aromatic vocabulary is wide. 香药, "fragrant medicine", covers a large class of aromatic substances used in food, preservation, medicine and personal scent; it is not a synonym for incense material. 香材, by contrast, names the materials of the blending tradition, and 合香 is the practice of composing them. 芥子 sits firmly on the 香药 side. A reader who sees the character 香 attached to mustard should not conclude that it was burned.
 
-The same distinction explains why the 香乘 (Xiang Cheng), the great Ming compilation of blended-incense formulas, has no role for mustard seed. Its absence is not an omission by a careless editor. The book is organised around resins, woods, balsams and animal secretions — materials that carry a scent into smoke — and a seed whose signature compound is a water-triggered irritant does not belong to that grammar.
+The same distinction explains why the 香乘 (Xiang Cheng), the great Ming compilation of blended-incense formulas, has no role for mustard seed. Its absence is not an omission by a careless editor. The book is organised around resins, woods, balsams and animal secretions, materials that carry a scent into smoke, and a seed whose signature compound is a water-triggered irritant does not belong to that grammar.
 
 Traditional medicinal uses of 芥子 are recorded in the materia medica. They are treated here as historical claims, not as clinical findings. Nothing in this entry is medical advice, and no therapeutic effect is asserted.
 
@@ -166,7 +166,7 @@ There is a temptation, when writing a material encyclopedia, to fill gaps by inf
 
 **Direct answer:** Appearance sorts seed into grades; only the fresh-grind-and-wet test measures pungency. A buyer who sniffs dry seed is testing the wrong thing, because the compound that matters does not exist yet.
 
-The physical checks come first, because they are cheap and fast. Sound seed is dry, uniform in size, free of dust and broken fragments, and free of the musty smell that signals mould. Colour varies by species — pale yellow for white mustard, reddish-brown to dark brown for the brown types — and a batch with wide colour variation is likely a blend or a poorly sorted lot.
+The physical checks come first, because they are cheap and fast. Sound seed is dry, uniform in size, free of dust and broken fragments, and free of the musty smell that signals mould. Colour varies by species (pale yellow for white mustard, reddish-brown to dark brown for the brown types) and a batch with wide colour variation is likely a blend or a poorly sorted lot.
 
 The functional check comes second and cannot be skipped. Grind a small quantity, add a little water, wait a minute, and smell. A strong, clean, sharp heat that catches in the nose indicates live enzyme and intact precursors. A weak, flat or dusty result indicates seed that has lost its potential, whatever it looks like.
 

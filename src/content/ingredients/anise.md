@@ -36,11 +36,11 @@ related: ["fennel", "star-anise"]
 
 The anise plant is a slender annual, typically knee-high or less, with thread-fine leaves and small white flowers held in compound umbels. It flowers in summer and sets a fruit that ripens unevenly across the umbel, which is one reason growers harvest on a judgment call rather than a fixed date: cut too early and the fruit is thin and pale, wait too long and the earliest umbels shed before the last ones fill.
 
-The fruit itself is small, ovoid to pear-shaped, longitudinally ridged, grey-green when fresh and drifting toward brown with age. At the top sits a tiny stylopodium — the remnant of the flower's styles — that gives the fruit a slightly crowned look under a hand lens. Each fruit is a pair of mericarps joined along a flat face; in a sack you will find both whole pairs and separated halves, and that ratio is itself a handling clue.
+The fruit itself is small, ovoid to pear-shaped, longitudinally ridged, grey-green when fresh and drifting toward brown with age. At the top sits a tiny stylopodium, the remnant of the flower's styles, that gives the fruit a slightly crowned look under a hand lens. Each fruit is a pair of mericarps joined along a flat face; in a sack you will find both whole pairs and separated halves, and that ratio is itself a handling clue.
 
 A true seed would be a single kernel inside a fruit wall. Anise keeps its aroma in oil ducts (vittae) running through that wall, so the volatile load sits in the outer layer rather than deep in a kernel. Crush a fruit between thumbnails and the oil is released at once from the surface structures. That anatomy drives almost everything practical about the material: how it dries, how it stores, how it grinds, and how fast it goes flat.
 
-Botanically the species sits in *Pimpinella*, a large umbellifer genus, and it shares a family with fennel, coriander, cumin, dill, and carrot. Family membership explains the shared building blocks — umbels, ribbed fruits, aromatic ducts — but not the shared smell. The liquorice note is a chemical coincidence, and it is the subject of the next two sections.
+Botanically the species sits in *Pimpinella*, a large umbellifer genus, and it shares a family with fennel, coriander, cumin, dill, and carrot. Family membership explains the shared building blocks (umbels, ribbed fruits, aromatic ducts) but not the shared smell. The liquorice note is a chemical coincidence, and it is the subject of the next two sections.
 
 ## One sound, three plants
 
@@ -67,7 +67,7 @@ There is a second layer to the trap. In English, "anise" and "aniseed" are used 
 
 Anethole is a phenylpropene: a benzene ring with a propenyl tail and a methoxy group, and that shape is what the olfactory system reads as sweet liquorice. The same molecule appears in fennel, star anise, and (in the related form estragole) in basil and tarragon. Chemistry does not care which plant made it.
 
-What differs is the ratio. Anise carries a high anethole share with relatively little of the green, camphoraceous, or resinous company that fennel and star anise bring. Fennel's bitter chemotypes hold fenchone, which reads camphor-like and slightly bitter; star anise brings resinous woodiness from its fruit wall. Anise's minor constituents — estragole, anisaldehyde, some monoterpenes — sit further back, so the liquorice arrives with less furniture around it.
+What differs is the ratio. Anise carries a high anethole share with relatively little of the green, camphoraceous, or resinous company that fennel and star anise bring. Fennel's bitter chemotypes hold fenchone, which reads camphor-like and slightly bitter; star anise brings resinous woodiness from its fruit wall. Anise's minor constituents (estragole, anisaldehyde, some monoterpenes) sit further back, so the liquorice arrives with less furniture around it.
 
 | Compound | Where it turns up | What it contributes |
 |---|---|---|
@@ -109,7 +109,7 @@ The sensory order matters too. Smell a strong anise sample first and the next sa
 
 The plant's native range runs through the eastern Mediterranean into western Asia, and cultivation spread with kitchen use: Spain, Turkey, Egypt, Syria, India, and later the Americas all grow it. Flora of China records the species as a cultivated introduction, described as a strongly aromatic annual of modest height — the profile of a crop plant, not a wild Chinese herb.
 
-Trade follows the kitchen. Anise is bought by flavour houses, distillers, bakers, and spice packers, and the incense trade is a small side channel that draws from the same supply. That has two effects on a buyer. The first is availability: anise is a commodity spice, so it is rarely scarce and never precious. The second is grading: the quality language you will hear is a flavour-industry language — volatile oil content, cleanliness, colour, foreign matter — not an incense-industry language about burn behaviour.
+Trade follows the kitchen. Anise is bought by flavour houses, distillers, bakers, and spice packers, and the incense trade is a small side channel that draws from the same supply. That has two effects on a buyer. The first is availability: anise is a commodity spice, so it is rarely scarce and never precious. The second is grading: the quality language you will hear is a flavour-industry language (volatile oil content, cleanliness, colour, foreign matter) not an incense-industry language about burn behaviour.
 
 | Channel | What it buys | What it grades on |
 |---|---|---|
@@ -169,7 +169,7 @@ The crush test deserves its own caution. It answers a single question — is the
 | Ground powder | Direct blending, dosing small batches | Fast volatile loss, caking with humidity |
 | Steam-distilled oil | Fragrance work, flavour, tincture | Concentrated, oxidation-sensitive, needs airtight dark storage |
 
-The whole fruit is the reference form because its own anatomy protects it. The oil ducts sit within a wall that limits diffusion, so a whole fruit loses aroma far more slowly than a crushed one. This is why the standard advice — buy whole, grind small — is not romanticism about freshness but a direct consequence of where the volatile lives.
+The whole fruit is the reference form because its own anatomy protects it. The oil ducts sit within a wall that limits diffusion, so a whole fruit loses aroma far more slowly than a crushed one. This is why the standard advice (buy whole, grind small) is not romanticism about freshness but a direct consequence of where the volatile lives.
 
 Grinding is a one-way door. Once the wall is broken, surface area multiplies and every aromatic molecule is closer to the air. A ground anise smells more intense for a few days and then falls away faster than the whole fruit ever would. For a workshop that uses anise as an accent, the sensible pattern is to keep whole fruit and grind a working quantity, not to buy powder by the kilo because it is convenient.
 
@@ -181,11 +181,11 @@ The distilled oil is a different material with a different risk profile. It is a
 
 > **Direct answer:** The same fruit can enter a blend as powder, as a distilled oil, or as an alcohol tincture, and each carrier changes when the sweetness arrives and how long it lasts. Powder is the incense default; oil is the dose-efficient option; tincture is the most controllable and the least traditional.
 
-**Powder** is the form the incense workshop actually uses. Ground fruit goes into the mix by weight, releases its volatile as the stick heats, and leaves a small residue of fruit wall that burns with the rest of the botanical charge. Its advantage is that the whole aromatic profile travels together — anethole plus the minor constituents that give the note its edges — and its disadvantage is the fast fade once ground.
+**Powder** is the form the incense workshop actually uses. Ground fruit goes into the mix by weight, releases its volatile as the stick heats, and leaves a small residue of fruit wall that burns with the rest of the botanical charge. Its advantage is that the whole aromatic profile travels together, anethole plus the minor constituents that give the note its edges, and its disadvantage is the fast fade once ground.
 
 **Distilled oil** strips the profile down to the volatile fraction. The anethole arrives concentrated and clean, the waxy, papery, fruity edges are reduced, and a small weight does the work of a much larger weight of powder. That efficiency is also the risk: an over-dosed oil reads sharp and slightly chemical, and it can slick the surface of a stick so that the binder no longer grips. Oil is best treated as a modifier applied at the end of mixing, not as a bulk aromatic.
 
-**Tincture** — fruit steeped in high-proof alcohol, then filtered — is the form a perfumer reaches for and an incense maker rarely does. It carries both volatile and semi-volatile material, so the note has more body than the oil and more clarity than the powder, and it can be dosed by drops into a blend. The cost is time and the need to let the alcohol flash off before the material goes near a binder.
+**Tincture** (fruit steeped in high-proof alcohol, then filtered) is the form a perfumer reaches for and an incense maker rarely does. It carries both volatile and semi-volatile material, so the note has more body than the oil and more clarity than the powder, and it can be dosed by drops into a blend. The cost is time and the need to let the alcohol flash off before the material goes near a binder.
 
 | Carrier | Arrival in the burn | Dose efficiency | Best use |
 |---|---|---|---|
@@ -199,7 +199,7 @@ The choice is not about which is stronger. A blend built on powder has a differe
 
 > **Direct answer:** Anise pairs upward with citrus and floral notes, sideways with other sweet spices, and downward with resins and woods only in small doses. Its usefulness is as a brightener at the top of a blend, and its failure mode is a sweet film that flattens everything under it.
 
-The reason is structural. Anise occupies the same olfactory territory as citrus peel and light florals — high, bright, sweet — and it reinforces them without competing. With woods and resins, it sits above a much heavier material and can either lift it or coat it, depending on dose. A trace of anise over sandalwood reads as a warm sweetness in the smoke; too much reads as a sweet fog with no wood left.
+The reason is structural. Anise occupies the same olfactory territory as citrus peel and light florals (high, bright, sweet) and it reinforces them without competing. With woods and resins, it sits above a much heavier material and can either lift it or coat it, depending on dose. A trace of anise over sandalwood reads as a warm sweetness in the smoke; too much reads as a sweet fog with no wood left.
 
 | Partner family | Effect at low dose | Effect at high dose |
 |---|---|---|
@@ -217,7 +217,7 @@ There is a cultural dimension to pairing that a formulator should not ignore. In
 
 > **Direct answer:** Format changes anise more than dose does. A stick meters the volatile through a binder and a moving ember; a cone burns hotter at the core and loses the top note faster; a coil stretches the same charge over a long, low smoulder; loose powder over a coal releases everything at once.
 
-The mechanism is the same in every case — heat drives the volatile out of the fruit wall and into the smoke — but the rate differs. Anything that raises the temperature at the aromatic layer, or shortens the path from powder to air, pushes anise forward and shortens its life.
+The mechanism is the same in every case, heat drives the volatile out of the fruit wall and into the smoke, but the rate differs. Anything that raises the temperature at the aromatic layer, or shortens the path from powder to air, pushes anise forward and shortens its life.
 
 | Format | How the anise note reads | What to adjust |
 |---|---|---|
@@ -227,7 +227,7 @@ The mechanism is the same in every case — heat drives the volatile out of the 
 | Coil | Long, even, low-intensity sweetness | Accept a quieter note; do not over-dose to compensate |
 | Loose powder on a coal | Immediate, dramatic, very short | Treat as a ritual gesture, not a room scent |
 
-A stick is a metering device. The binder regulates how fast heat reaches the aromatic particles, and the draw regulates how much air passes through the coal. A loosely rolled stick with a coarse grind delivers anise in pulses — sweet, then thin, then sweet again — while a dense extruded stick delivers a steadier but slower release. Neither is better; they suit different rooms.
+A stick is a metering device. The binder regulates how fast heat reaches the aromatic particles, and the draw regulates how much air passes through the coal. A loosely rolled stick with a coarse grind delivers anise in pulses (sweet, then thin, then sweet again) while a dense extruded stick delivers a steadier but slower release. Neither is better; they suit different rooms.
 
 A cone concentrates heat. The burning surface is small relative to the mass, so the core stays hot and the aromatic layer ahead of it is heated harder than in a stick. Anise in a cone reads bright and brief, and the same charge that works in a stick can feel thin by the end of a cone.
 
@@ -274,7 +274,7 @@ For blends where the liquorice note is a supporting player rather than the point
 
 The mechanism is simple and worth remembering: distillation removes the oil → the oil ducts collapse → the fruit wall loses its aromatic payload but keeps its shape → the visual check passes while the sensory check fails. This is why appearance-led buying is risky with anise in a way it is not with, say, a resin.
 
-**Shared-mill contamination.** Fennel and anise are often processed on the same equipment, and a mill that runs both will carry fennel dust into an anise lot. The tell is a green, hay-like edge under the sweetness — the fennel signature — and it shows up most clearly in the first seconds after crushing, before the anethole dominates. For a blend where anise is meant to be the clean note, that edge is a defect even at low levels.
+**Shared-mill contamination.** Fennel and anise are often processed on the same equipment, and a mill that runs both will carry fennel dust into an anise lot. The tell is a green, hay-like edge under the sweetness, the fennel signature, and it shows up most clearly in the first seconds after crushing, before the anethole dominates. For a blend where anise is meant to be the clean note, that edge is a defect even at low levels.
 
 **Moisture damage.** Fruit that has taken on water develops a musty, cellar-like note, sometimes with a visible grey bloom. The scent does not sit on top of the sweetness; it wraps it, and it survives blending because mould metabolites are not volatile in the same way as anethole. No amount of additional anise fixes a musty lot; the only remedy is rejection.
 
@@ -286,7 +286,7 @@ The mechanism is simple and worth remembering: distillation removes the oil → 
 
 ## Claims, evidence, and what the record supports
 
-> **Direct answer:** The documented facts are narrow and solid: botanical identity, family placement, the anethole chemistry, and a long Western culinary and flavouring use. Everything beyond that — medical benefit, classical Chinese status, ritual pedigree — is either unsupported here or belongs to a different plant.
+> **Direct answer:** The documented facts are narrow and solid: botanical identity, family placement, the anethole chemistry, and a long Western culinary and flavouring use. Everything beyond that (medical benefit, classical Chinese status, ritual pedigree) is either unsupported here or belongs to a different plant.
 
 The layers separate cleanly.
 
@@ -336,7 +336,7 @@ Anise (茴芹) is the dried fruit of *Pimpinella anisum*, an annual umbellifer f
 **What the record shows:** [Pimpinella anisum in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200015767) describes the species as a cultivated introduction with an aromatic annual habit; [Pimpinella anisum on GBIF](https://www.gbif.org/species/8080300) confirms the accepted name and places it in Apiaceae. **Status:** checkable in two independent taxonomic databases.
 
 ### Traditional and culinary use
-**What the record shows:** a long Western kitchen and beverage history — liqueurs, baked goods, confectionery — alongside a modern Chinese botanical label (茴芹) that is distinct from the classical 茴香 (fennel). **Status:** documented for Western culinary use; the Chinese incense record does not contain this plant.
+**What the record shows:** a long Western kitchen and beverage history (liqueurs, baked goods, confectionery) alongside a modern Chinese botanical label (茴芹) that is distinct from the classical 茴香 (fennel). **Status:** documented for Western culinary use; the Chinese incense record does not contain this plant.
 
 ### Authenticity and disambiguation
 **What the record shows:** fruit morphology and volatile chemistry separate 茴芹 (*Pimpinella anisum*) from 小茴香 (*Foeniculum vulgare*) and 八角 (*Illicium verum*). **Status:** practical screening supported by established botany.

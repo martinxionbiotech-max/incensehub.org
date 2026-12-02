@@ -15,7 +15,7 @@ related: ["pine-resin", "cedar"]
 
 <img src="/images/cypress-seed-raw-material-800x533.webp" alt="Raw Cypress Seed (Platycladus orientalis) botanical material, editorial still life" width="800" height="533" loading="lazy">
 
-**Technical answer:** Cypress seed — 柏子 (bǎizǐ) in Chinese — is the seed of the oriental arborvitae, *Platycladus orientalis* (侧柏), a cone-bearing tree of the cypress family native to China and Korea. It is the aromatic material at the centre of 柏子香 (bǎizǐ xiāng), the classical scholar's incense: green, unopened seeds are scalded in boiling water, soaked in wine, sealed under honey for about a week, and dried in the shade. The material's standing comes from availability rather than rarity. A tree seed that a household could gather and cure is the deliberate opposite of a court blend built on agarwood and musk.
+**Technical answer:** Cypress seed, 柏子 (bǎizǐ) in Chinese, is the seed of the oriental arborvitae, *Platycladus orientalis* (侧柏), a cone-bearing tree of the cypress family native to China and Korea. It is the aromatic material at the centre of 柏子香 (bǎizǐ xiāng), the classical scholar's incense: green, unopened seeds are scalded in boiling water, soaked in wine, sealed under honey for about a week, and dried in the shade. The material's standing comes from availability rather than rarity. A tree seed that a household could gather and cure is the deliberate opposite of a court blend built on agarwood and musk.
 
 ## Key facts
 
@@ -81,7 +81,7 @@ The loose character 柏 is the trap. It appears in the names of several unrelate
 
 ## The classical preparation, step by step
 
-> **Direct answer:** The *Xiang Cheng* (香乘) records a four-step method: scald green, unopened seeds in boiling water; soak them in wine; seal them under honey for about seven days; then dry them in the shade. It gives no fixed quantity — the phrase amounts to "as many as you happen to have" — which makes the recipe a method rather than a formula.
+> **Direct answer:** The *Xiang Cheng* (香乘) records a four-step method: scald green, unopened seeds in boiling water; soak them in wine; seal them under honey for about seven days; then dry them in the shade. It gives no fixed quantity, the phrase amounts to "as many as you happen to have", which makes the recipe a method rather than a formula.
 
 | Step | What is done | What it changes | What to watch |
 |---|---|---|---|
@@ -96,7 +96,7 @@ What the recipe also leaves open is everything a modern maker needs: which wine,
 
 ## The working logic of the four steps
 
-> **Direct answer:** Each step has a plausible physical job — soften and clean, infuse, coat and slow oxidation, then dry gently — and reading the recipe as a sequence of those jobs explains why the order cannot be shuffled. This is a maker's reading of the method, not a laboratory finding.
+> **Direct answer:** Each step has a plausible physical job (soften and clean, infuse, coat and slow oxidation, then dry gently) and reading the recipe as a sequence of those jobs explains why the order cannot be shuffled. This is a maker's reading of the method, not a laboratory finding.
 
 **Chain one — the scald.** Boiling water hits the seed coat → surface waxes and dust lift away → the coat softens and becomes permeable → the wine and honey that follow can actually enter the seed instead of sitting on its surface → the finished material reads rounder and less raw when heated. Skip the scald and the later steps coat the outside of an impermeable seed, which is why an unscalded batch can smell sweet in the jar and thin on the burner.
 
@@ -128,7 +128,7 @@ Relative to its nearest neighbours on this site, 柏子 sits between two poles. 
 
 ## Where it sits in a blend
 
-> **Direct answer:** In 柏子香 the seed is the whole formula, so it acts as 君 (jun, the chief material). In a compound blend it can only be a supporting note — 佐 (zuo, assistant) or 使 (shi, guide) — because it lacks the projection and the burn structure to carry a formula. Treating it as a base material is a category mistake.
+> **Direct answer:** In 柏子香 the seed is the whole formula, so it acts as 君 (jun, the chief material). In a compound blend it can only be a supporting note (佐 (zuo, assistant) or 使 (shi, guide)) because it lacks the projection and the burn structure to carry a formula. Treating it as a base material is a category mistake.
 
 The 君臣佐使 (jun-chen-zuo-shi, chief-minister-assistant-guide) frame is useful here precisely because it forces the question of role. A chief material defines the blend and must be able to fill a room. 柏子 cannot. An assistant material modifies the chief and adds a facet. 柏子 can, particularly a toasted-nut facet under a woody or resinous centre. A guide material adjusts the way the whole reads. 柏子 can, in small amounts, by lending warmth to a blend that has gone thin and dry.
 
@@ -144,7 +144,7 @@ The practical rule that follows: pair 柏子 with something that can hold the ro
 
 ## Forms, and what each one does to the material
 
-> **Direct answer:** Cypress seed is sold as loose cured seed, as coarse powder, and — misleadingly — inside pressed cones and sticks. The classical form is loose seed on charcoal or an electric heater; a stick or cone labelled "cypress seed" is a blended product in which the seed is a flavouring, not the structure.
+> **Direct answer:** Cypress seed is sold as loose cured seed, as coarse powder, and, misleadingly, inside pressed cones and sticks. The classical form is loose seed on charcoal or an electric heater; a stick or cone labelled "cypress seed" is a blended product in which the seed is a flavouring, not the structure.
 
 | Form | What it is | Burn behaviour | Honest limit |
 |---|---|---|---|
@@ -219,7 +219,7 @@ Two practical notes close this section. First, harvest year matters more than mo
 
 ## In Chinese tradition
 
-> **Direct answer:** 柏子香 belongs to the scholar's side of Chinese incense culture rather than the court's. Su Shi (1037–1101), the Song-dynasty poet and official, is recorded pairing it with a plain meal in the line "铜炉烧柏子，石鼎煮山药" — a bronze burner of cypress seed, a stone pot of yam — and the recipe itself survives in the Ming-dynasty compilation *Xiang Cheng* (香乘).
+> **Direct answer:** 柏子香 belongs to the scholar's side of Chinese incense culture rather than the court's. Su Shi (1037–1101), the Song-dynasty poet and official, is recorded pairing it with a plain meal in the line "铜炉烧柏子，石鼎煮山药" (a bronze burner of cypress seed, a stone pot of yam) and the recipe itself survives in the Ming-dynasty compilation *Xiang Cheng* (香乘).
 
 The couplet is doing more work than a decorative quotation. A bronze burner and a stone pot set side by side put incense and food at the same level of domestic ordinariness. Nothing in the line is precious. The seed is not being praised for rarity, and the yam is not being dressed up. What the poem records is a practice: something a person did while eating, reading, or sitting.
 
@@ -277,7 +277,7 @@ This is editorial knowledge content, not medical advice. Readers with respirator
 
 ## Summary
 
-Cypress seed (柏子, *bǎizǐ*) is the seed of *Platycladus orientalis* (侧柏), a cypress-family tree native to China and Korea and planted so widely that its wild range is hard to disentangle from centuries of cultivation. The seed is small — 5–7 mm — reddish-brown to purplish, and ripe in October. Cured by scalding, wine soaking, honey sealing, and shade drying, it becomes 柏子香, the scholar's incense: a quiet, roasted, nutty material burned loose over heat. Its value is availability and humility rather than rarity, its recipe is recorded without fixed quantities, and its medicinal associations remain traditional rather than clinical.
+Cypress seed (柏子, *bǎizǐ*) is the seed of *Platycladus orientalis* (侧柏), a cypress-family tree native to China and Korea and planted so widely that its wild range is hard to disentangle from centuries of cultivation. The seed is small, 5–7 mm, reddish-brown to purplish, and ripe in October. Cured by scalding, wine soaking, honey sealing, and shade drying, it becomes 柏子香, the scholar's incense: a quiet, roasted, nutty material burned loose over heat. Its value is availability and humility rather than rarity, its recipe is recorded without fixed quantities, and its medicinal associations remain traditional rather than clinical.
 
 ## Sources
 

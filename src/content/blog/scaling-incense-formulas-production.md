@@ -82,7 +82,7 @@ You may also be limited by a material you have 200 grams of at 2 parts:
 
 The two constraints coincide here because the example was built that way. In practice they rarely do. Compute the ceiling for every material and take the lowest. That is the batch size the cupboard allows, before losses.
 
-The common mistake is to pick a round batch weight first — 1 kg, 5 kg, 10 kg — and then discover that one material is short. The round number is a wish. The limiting material is a fact.
+The common mistake is to pick a round batch weight first (1 kg, 5 kg, 10 kg) and then discover that one material is short. The round number is a wish. The limiting material is a fact.
 
 There is a second constraint that does not appear on the formula sheet: equipment. A mixer has a working volume; a drying rack has a surface area; a press has a die and a stroke. The true ceiling is the lowest of material, equipment, and drying capacity.
 
@@ -159,7 +159,7 @@ The sheet does not prove the incense is good. It proves the batch can be repeate
 
 **Direct answer:** Mixing, drying, and heat are the three places where a linear scale-up stops being linear.
 
-**Mixing.** A small batch can be turned by hand until the colour is uniform. A large batch can look uniform while the centre is not. The fix is a mixing protocol with a defined order — dry powders first, then binder, then water — and a sampling check at more than one point.
+**Mixing.** A small batch can be turned by hand until the colour is uniform. A large batch can look uniform while the centre is not. The fix is a mixing protocol with a defined order (dry powders first, then binder, then water) and a sampling check at more than one point.
 
 **Drying.** Drying rate depends on surface area and air movement, not on mass. Double the mass in the same tray and the depth doubles; the bottom dries more slowly. Large runs need thinner layers, more trays, or longer time. Speeding up the air is not automatically better: a hard surface crust can trap moisture inside.
 

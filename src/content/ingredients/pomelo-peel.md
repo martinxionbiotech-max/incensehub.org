@@ -15,7 +15,7 @@ related: ["orange-peel", "litchi-husk", "cinnamon"]
 
 <img src="/images/pomelo-peel-raw-material-800x533.webp" alt="Raw pomelo peel (Citrus maxima) material, editorial still life" width="800" height="533" loading="lazy">
 
-> **Direct answer:** 柚皮 (yòupí) is what you get when a pomelo — *Citrus maxima*, the big Rutaceae fruit grown across southern China and native to Southeast Asia — is peeled and the skin dried. In the censer it reads as citrus with a bitter, floral-woody undertone, and the thick white inner layer is the reason it reads that way. It is a different material from 陈皮, the aged mandarin peel.
+> **Direct answer:** 柚皮 (yòupí) is what you get when a pomelo (*Citrus maxima*, the big Rutaceae fruit grown across southern China and native to Southeast Asia) is peeled and the skin dried. In the censer it reads as citrus with a bitter, floral-woody undertone, and the thick white inner layer is the reason it reads that way. It is a different material from 陈皮, the aged mandarin peel.
 
 ## Key facts
 
@@ -41,7 +41,7 @@ The distinction has a practical edge. Two lots can carry the same species name a
 
 ## The pith decision: three specifications
 
-> **Direct answer:** Pomelo peel is sold at three broad pith specifications — full pith, half-trimmed and rind-only — and the choice changes the aroma more than the species does. A buyer who has not specified the pith has not specified the material.
+> **Direct answer:** Pomelo peel is sold at three broad pith specifications (full pith, half-trimmed and rind-only) and the choice changes the aroma more than the species does. A buyer who has not specified the pith has not specified the material.
 
 | Specification | What the sample looks like | Aroma effect | Best for | Main risk |
 |---|---|---|---|---|
@@ -74,7 +74,7 @@ For the full botanical account, see [Citrus maxima in Flora of China](http://www
 
 ## Naming: 柚皮, 柚子皮 and the shaddock problem
 
-> **Direct answer:** 柚皮 means "pomelo peel" — 柚 for the fruit, 皮 for the peel — and 柚子皮 is the same thing in looser everyday form. English adds a second layer, because "pomelo" and "shaddock" name the same fruit.
+> **Direct answer:** 柚皮 means "pomelo peel" (柚 for the fruit, 皮 for the peel) and 柚子皮 is the same thing in looser everyday form. English adds a second layer, because "pomelo" and "shaddock" name the same fruit.
 
 The Chinese construction is transparent, which is a rarity in this material vocabulary. 柚 (yòu) is the pomelo; 皮 (pí) is peel or skin; put them together and you have named both the species and the part. The longer 柚子皮 adds 子, a noun suffix, and means exactly the same thing. Neither form tells you the pith proportion or the drying method, which is where the real differences live.
 
@@ -100,7 +100,7 @@ The table is not trivia. Each row implies a different substitution decision:
 - **化橘红 for 柚皮** fails on intensity. 化橘红 is a young-fruit peel with a much harder bitter profile; it will dominate where 柚皮 would support.
 - **荔枝壳 for 柚皮** fails on family. It sits outside the citrus group entirely, with a sweet floral note and none of the peel-oil brightness.
 
-The wider point is that "citrus peel" is a category, not a specification. A formula that names the category has left the most important variable — which peel, how much pith, how old — unspecified.
+The wider point is that "citrus peel" is a category, not a specification. A formula that names the category has left the most important variable (which peel, how much pith, how old) unspecified.
 
 ## From by-product to material
 
@@ -114,7 +114,7 @@ Three consequences follow for anyone buying the material:
 - **Variety is loose.** The pomelo group includes many cultivars with different rind thickness and oil character. Trade often does not name the cultivar, and a lot may blend several.
 - **Care is uneven.** Because the peel is a residue, it receives the drying attention the fruit business can spare, not the attention a perfume material would command. This is the main reason two lots of the same species can differ so much.
 
-The commercial logic is worth stating plainly: the material is inexpensive, and the value is added in handling. A well-dried, well-stored, correctly specified peel is worth more than a cheap lot that has to be discarded, but the difference is invisible on an invoice that lists only "pomelo peel". That is why the specification — species, pith treatment, drying method, lot age — matters more here than the price per kilo.
+The commercial logic is worth stating plainly: the material is inexpensive, and the value is added in handling. A well-dried, well-stored, correctly specified peel is worth more than a cheap lot that has to be discarded, but the difference is invisible on an invoice that lists only "pomelo peel". That is why the specification (species, pith treatment, drying method, lot age) matters more here than the price per kilo.
 
 ## The scent: bitter brightness over a soft base
 
@@ -220,7 +220,7 @@ As with any accent, the dose depends on the base, the binder, the format and the
 The signals, in the order I would check them:
 
 1. **Smell, cold and warmed.** A clean peel should release citrus when scratched or warmed in the hand. A flat, dusty or musty smell is a drying or storage failure.
-2. **Colour.** Close to the fresh rind — yellow-green to amber — with even drying. Uniform dark brown suggests heat damage; grey or black patches suggest mould.
+2. **Colour.** Close to the fresh rind, yellow-green to amber, with even drying. Uniform dark brown suggests heat damage; grey or black patches suggest mould.
 3. **Pith condition.** Thick, pale and intact if the specification calls for it; no soft or discoloured patches.
 4. **Moisture.** Leathery-flexible for whole peel, crisp for thin strips. A bendy strip that feels cool and damp is under-dried.
 5. **Cleanliness.** No soil, no fruit flesh, no foreign matter. Peel is the outer surface of the fruit, so dirt and residue questions attach to it more than to the flesh.
@@ -354,7 +354,7 @@ One safety note belongs here. Candied or sugar-coated peel should not be burned.
 
 ## In Chinese tradition
 
-> **Direct answer:** 柚皮 has a documented culinary and household life in southern China — braised, candied, made into tea — and a traditional materia-medica entry. Its incense use is an extension of that aromatic household familiarity, not a classical canon role.
+> **Direct answer:** 柚皮 has a documented culinary and household life in southern China (braised, candied, made into tea) and a traditional materia-medica entry. Its incense use is an extension of that aromatic household familiarity, not a classical canon role.
 
 Three strands, kept separate:
 
@@ -388,7 +388,7 @@ This is editorial knowledge content, not medical advice, and it makes no claim t
 
 ## Summary
 
-柚皮 is the dried skin of *Citrus maxima*, a Rutaceae fruit from Southeast Asia that southern China has grown for centuries. Its fruit is large — usually more than 10 cm across — with pale-yellow to greenish skin, visible oil glands and a heavy white layer under the rind. That layer is the material's identity: it supplies the soft bitterness balancing the bright oil above, and it sets 柚皮 apart from thinner citrus peels.
+柚皮 is the dried skin of *Citrus maxima*, a Rutaceae fruit from Southeast Asia that southern China has grown for centuries. Its fruit is large, usually more than 10 cm across, with pale-yellow to greenish skin, visible oil glands and a heavy white layer under the rind. That layer is the material's identity: it supplies the soft bitterness balancing the bright oil above, and it sets 柚皮 apart from thinner citrus peels.
 
 In incense the role is supporting. The peel reads as citrus, bittersweet, floral and faintly woody, arrives early and hands over quickly, and works best beside warm spices and light woods. Quality depends on freshness, even drying, intact pith and clean storage, and no grading ladder exists to lean on. The confusions to avoid are 陈皮, where age rather than pith is the defining variable, and 化橘红, a harder-bitter peel from the same broad citrus group. Identified correctly and dried cleanly, 柚皮 is a modest material with a precise job.
 

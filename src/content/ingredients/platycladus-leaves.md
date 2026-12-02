@@ -46,9 +46,9 @@ related: ["cypress-seed", "cedar", "thuja"]
 
 The plant is an evergreen conifer in the cypress family, widely planted in China and Korea for ornament, windbreaks, and timber. Its foliage grows in flattened vertical planes rather than in the radial sprays of many other conifers, which gives the branch a distinctly two-sided look. That growth habit is the origin of the name, and it is also the easiest way to recognize the material in a market: the dried branchlets keep a flattened, pressed appearance even after packing.
 
-The part distinction matters because the tree is more famous for its seed. 柏子 — the seed, sometimes called 柏子仁 — is the material of 柏子香, a classical scholar's incense built on roasted seed. The leaf and the seed are sold separately, prepared differently, and smell different. A buyer who orders "arborvitae" without naming the part can receive either.
+The part distinction matters because the tree is more famous for its seed. 柏子 (the seed, sometimes called 柏子仁) is the material of 柏子香, a classical scholar's incense built on roasted seed. The leaf and the seed are sold separately, prepared differently, and smell different. A buyer who orders "arborvitae" without naming the part can receive either.
 
-**An editorial point:** the leaf is not a lesser version of the seed. It is a different material with its own uses, and judging it by the seed's standards — roasted warmth, nutty depth — guarantees disappointment. Judge it as foliage: fresh, green, quiet, and best used where a conifer note should sit behind something else.
+**An editorial point:** the leaf is not a lesser version of the seed. It is a different material with its own uses, and judging it by the seed's standards (roasted warmth, nutty depth) guarantees disappointment. Judge it as foliage: fresh, green, quiet, and best used where a conifer note should sit behind something else.
 
 ---
 
@@ -180,13 +180,13 @@ The check takes a minute: spread a handful on white paper and look at the silhou
 
 **Direct answer:** The classical fame of *Platycladus orientalis* belongs to its seed. 柏子香 is built on roasted 柏子, and the leaf appears in the record chiefly as a materia-medica part rather than as the aromatic heart of a formula.
 
-This is a case where the historical record is unusually clear. The tree is named in the materia medica, the leaf is identified as the medicinal part, and the seed is treated as a separate substance with its own preparation. The incense tradition that grew around the tree — the scholar's 柏子香 — used the seed.
+This is a case where the historical record is unusually clear. The tree is named in the materia medica, the leaf is identified as the medicinal part, and the seed is treated as a separate substance with its own preparation. The incense tradition that grew around the tree, the scholar's 柏子香, used the seed.
 
 The reason is probably sensory. A roasted seed has depth, sweetness, and persistence; a dried leaf has a bright green top note and almost no base. A formula built on the leaf alone would burn thin and fade quickly. The leaf works as a modifier, not as a foundation.
 
 **A boundary worth stating:** "not a classical lead" does not mean "not used." The leaf appears in sachets, in blended incenses as a green accent, and in craft and ritual use where the foliage itself is the point. The distinction is between a material that carries a tradition and a material that participates in one. The leaf participates.
 
-That distinction also protects against a common marketing move: selling the leaf at a premium by association with the seed. The association is real — same tree — but the materials are not equivalent, and the price should reflect the part.
+That distinction also protects against a common marketing move: selling the leaf at a premium by association with the seed. The association is real, same tree, but the materials are not equivalent, and the price should reflect the part.
 
 ---
 
@@ -198,7 +198,7 @@ That distinction also protects against a common marketing move: selling the leaf
 
 **As an accent.** A small proportion of leaf can add a fresh conifer edge to a blend that would otherwise be sweet and heavy. The dose is small by necessity: too much and the burn turns sharp and grassy.
 
-**In seasonal and symbolic use.** The tree's associations — endurance, mourning, temple grounds — give the foliage a role in seasonal arrangements and ritual settings that has little to do with aroma chemistry. That use is cultural, and it is worth naming as such rather than dressing it as pharmacology.
+**In seasonal and symbolic use.** The tree's associations (endurance, mourning, temple grounds) give the foliage a role in seasonal arrangements and ritual settings that has little to do with aroma chemistry. That use is cultural, and it is worth naming as such rather than dressing it as pharmacology.
 
 **As a study material.** For a reader learning to distinguish parts of one plant, the leaf-and-seed pair is an unusually clean example. The same tree, two materials, two preparations, two sensory profiles. Once you have handled both, the abstraction "same plant, different part" becomes concrete.
 
@@ -336,7 +336,7 @@ The site's [safety guide](/safety/) covers the general case for incense combusti
 
 **How is 侧柏叶 different from pine needles?** Both are green conifer foliage, but pine needles are sharper, more resinous, and more citrus-like, while arborvitae leaf is softer, woodier, and quieter. Pine reads as a top note; 侧柏叶 reads as a background modifier. They are different genera, and they are not interchangeable in a formula even though both belong to the same broad aromatic register.
 
-**How do I buy the right part?** Name the part and the species: 侧柏叶 of *Platycladus orientalis* for the foliage, or 柏子 for the seed. Then check freshness — a bright green, resinous smell for the leaf — and inspect the bag for stem, dust, and mould. If the binomial is not stated, ask for it.
+**How do I buy the right part?** Name the part and the species: 侧柏叶 of *Platycladus orientalis* for the foliage, or 柏子 for the seed. Then check freshness (a bright green, resinous smell for the leaf) and inspect the bag for stem, dust, and mould. If the binomial is not stated, ask for it.
 
 ---
 

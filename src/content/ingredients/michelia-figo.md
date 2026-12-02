@@ -105,7 +105,7 @@ For a fragrance reader, the garden origin sets expectations. A shrub in full flo
 
 > **Direct answer:** The Ming-dynasty compendium 香乘 (Xiangcheng) lists 含笑 among the fragrant blossoms grouped as 八芳草 and preserves an observation credited to 韩熙载 that "含笑 is suited to musk" (含笑宜麝). The line is a pairing judgment about flowers and incense, not a recipe for burning the flower.
 
-香乘 is the great Ming collection of incense lore: recipes, materials, apparatus, and observations copied from earlier sources. Its value to a modern reader is precisely that it preserves judgments that would otherwise be lost. The 含笑 entries are small — a listing among fragrant plants and a single aphorism — but they place the flower inside the southern aromatic canon rather than leaving it as a purely ornamental shrub.
+香乘 is the great Ming collection of incense lore: recipes, materials, apparatus, and observations copied from earlier sources. Its value to a modern reader is precisely that it preserves judgments that would otherwise be lost. The 含笑 entries are small, a listing among fragrant plants and a single aphorism, but they place the flower inside the southern aromatic canon rather than leaving it as a purely ornamental shrub.
 
 含笑宜麝 needs unpacking. 宜 means "suited to" or "fitting for"; 麝 is musk, the animal secretion that dominated high-status Chinese perfumery for centuries. The phrase is not an instruction to mix flower petals with musk. It is an aesthetic judgment: this flower's sweet, fruity character sits well in the company of a warm animalic note, the way a particular wine suits a particular dish.
 
@@ -117,7 +117,7 @@ The 八芳草 grouping is similarly modest. It is a list of fragrant plants, not
 
 > **Direct answer:** 含笑花 belongs in the reference category: a flower whose scent informs a blend or a garden, but which is not itself committed to the burner. The distinction is practical, and it can be tested with four questions.
 
-Incense writing tends to divide materials into those you burn and those you consult. The division is not a hierarchy. A reference material can be more influential than a filler wood, because it supplies an idea — a fruit-floral direction, a seasonal cue, a classical precedent — that a formulator then realises with other materials.
+Incense writing tends to divide materials into those you burn and those you consult. The division is not a hierarchy. A reference material can be more influential than a filler wood, because it supplies an idea (a fruit-floral direction, a seasonal cue, a classical precedent) that a formulator then realises with other materials.
 
 The four tests below are the ones I would apply to any floral before treating it as a burner material. They are editorial criteria, drawn from how incense materials behave, not from a published standard.
 
@@ -130,7 +130,7 @@ The four tests below are the ones I would apply to any floral before treating it
 
 A material can fail one test and still be interesting. A material that fails three is telling you something about its proper use. 含笑花 fails the heat and record tests decisively, which is why the honest description is "garden and reference aromatic" rather than "rare incense flower."
 
-This is where a common misconception needs correcting: "not a burner material" is not a verdict on quality. It is a statement about behaviour under heat. Some of the most refined aromatics in the Chinese canon — fresh blossoms, delicate citruses, certain leaves — were valued precisely for their evanescence, and a culture that celebrated the fleeting had a place for materials that could not survive a flame.
+This is where a common misconception needs correcting: "not a burner material" is not a verdict on quality. It is a statement about behaviour under heat. Some of the most refined aromatics in the Chinese canon (fresh blossoms, delicate citruses, certain leaves) were valued precisely for their evanescence, and a culture that celebrated the fleeting had a place for materials that could not survive a flame.
 
 ## What happens when a thin petal meets heat
 
@@ -142,7 +142,7 @@ The failure is easy to describe as a chain:
 
 Drying changes the starting point but not the ending. Air-drying removes water slowly, and some volatiles leave with it; the dried petal that remains has less aroma and the same thin structure. When that dried petal finally meets heat, it has neither the water nor the volatiles to buffer the rise in temperature, so it chars faster. The result is a harsher smell than the fresh flower, not a more concentrated one.
 
-This is the opposite of how a resin behaves. A resin has little water, a high proportion of heavy aromatic compounds, and a structure that softens rather than flashes. Heat releases its aroma gradually because the material itself resists the rise in temperature. That contrast — water-rich and light versus water-poor and heavy — is the single most useful distinction in predicting whether a plant material will work on a burner.
+This is the opposite of how a resin behaves. A resin has little water, a high proportion of heavy aromatic compounds, and a structure that softens rather than flashes. Heat releases its aroma gradually because the material itself resists the rise in temperature. That contrast, water-rich and light versus water-poor and heavy, is the single most useful distinction in predicting whether a plant material will work on a burner.
 
 A cut flower follows a parallel path. Once the stem is severed, the petals lose their water supply, turgor falls, and the cupped shape relaxes. The flower that held a pocket of scented air against its centre opens further and the perfume spreads thin. What filled a courtyard at dawn is faint by the second evening. Refrigeration slows the process; nothing reverses it.
 
@@ -154,7 +154,7 @@ For a plant, the checks are horticultural. Ask for the full binomial, confirm wh
 
 For cut stems, freshness is visible. Petals should be firm and the cup still closed; a flower that has opened flat has already spent its perfume. Bruised edges and brown water in the sleeve are signs of a long journey.
 
-For any processed form — dried flowers, a tincture, an extract offered under the name — the questions are different:
+For any processed form (dried flowers, a tincture, an extract offered under the name) the questions are different:
 
 - **Species.** Which binomial, and is the supplier willing to write it on the invoice?
 - **Plant part.** Flowers only, or flowers with leaves and stems?

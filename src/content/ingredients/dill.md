@@ -41,7 +41,7 @@ That last point is worth stating before anything else, because the internet is u
 
 The leaf is the part most cooks know. It is divided so finely that it looks like green thread, and it bruises easily, which is why it is added late to a dish. The stem is hollow and ribbed, and the plant bolts quickly in heat — a trait that makes it a poor companion for a long growing season and a good one for a short cool one.
 
-The flower head is an umbel: a spoke-like arrangement of small flowers on a common centre, characteristic of the carrot family. The seeds that follow are technically fruits — schizocarps, each splitting into two halves — and they are what the spice trade calls dill seed. They are brown, oval, longitudinally ribbed, and light for their size.
+The flower head is an umbel: a spoke-like arrangement of small flowers on a common centre, characteristic of the carrot family. The seeds that follow are technically fruits (schizocarps, each splitting into two halves) and they are what the spice trade calls dill seed. They are brown, oval, longitudinally ribbed, and light for their size.
 
 Botanically the plant is an annual, reproduced from seed each year. It self-seeds readily where it is happy, which is why dill turns up in gardens and field margins far from where it was planted. Flora of China records the species as cultivated and adventive in several Chinese provinces rather than as a native.
 
@@ -160,7 +160,7 @@ None of these traditions treats dill as a fragrance material. That is the patter
 
 ## Is dill an incense material?
 
-> **Direct answer:** Not in the classical Chinese tradition, and not in any documented incense tradition this page can point to. Dill is a culinary aromatic — a 香药 — and the honest answer is that it has no established place in blended incense.
+> **Direct answer:** Not in the classical Chinese tradition, and not in any documented incense tradition this page can point to. Dill is a culinary aromatic, a 香药, and the honest answer is that it has no established place in blended incense.
 
 The question deserves a direct answer because search results blur it. Dill is aromatic, it is used in scenting, and it appears in perfumery as a top note in some modern compositions. None of those facts makes it a traditional incense ingredient.
 
@@ -234,7 +234,7 @@ For an incense formulator, the only honest substitution advice is: do not substi
 
 ## Growing it, and why the garden dictates the flavour
 
-> **Direct answer:** Dill grows fast, bolts in heat, and loses aroma quickly once cut. The garden conditions that produce tender leaf — cool weather, steady moisture, quick growth — are not the conditions that produce the best seed, which wants a full season to ripen.
+> **Direct answer:** Dill grows fast, bolts in heat, and loses aroma quickly once cut. The garden conditions that produce tender leaf (cool weather, steady moisture, quick growth) are not the conditions that produce the best seed, which wants a full season to ripen.
 
 Dill is direct-sown because it resents transplanting; the taproot does not recover from disturbance. Seed germinates over a range of temperatures, and successive sowings give a longer leaf harvest than one large sowing. Once the plant begins to flower, leaf production stops and the energy goes into the umbel.
 
@@ -338,7 +338,7 @@ For the naming problem, the table is also a reminder that "anise-like" covers at
 
 **Is dill the same as fennel?** No. They are different species in the same family. Dill is *Anethum graveolens*; fennel is *Foeniculum vulgare*. The confusion arises because the *Bencao Gangmu* applies the name 小茴香 to dill, and the same name is used for fennel.
 
-**Is dill a classical incense ingredient?** No. It is a 香药 — an aromatic food seasoning — rather than a 香材, a material of blended incense. There is no documented classical incense use, and this page does not invent one.
+**Is dill a classical incense ingredient?** No. It is a 香药, an aromatic food seasoning, rather than a 香材, a material of blended incense. There is no documented classical incense use, and this page does not invent one.
 
 **Why does dried dill taste like hay?** Because the volatile oil that gives the leaf its green note oxidises and evaporates during drying and storage. What remains is the heavier, duller fraction. Fast drying and airtight, dark storage slow the change but do not stop it.
 
@@ -348,7 +348,7 @@ For the naming problem, the table is also a reminder that "anise-like" covers at
 
 ## Summary
 
-Dill (莳萝) is *Anethum graveolens*, a Mediterranean and Southwest Asian annual that became a kitchen herb across Europe and Asia. Its seed is warm and anise-like, its leaf green and fleeting, and both belong to the spice shelf rather than the censer. The Chinese record names it 莳萝, 慈谋勒, and — confusingly — 小茴香, the last of which is also the ordinary name for fennel; that overlap is the page's central lesson. Dill is catalogued here as a documented 香药 with a genuine naming problem, not as an incense material. The reliable key to the plant is the scientific name, and the reliable test of the spice is a crushed seed between the fingers.
+Dill (莳萝) is *Anethum graveolens*, a Mediterranean and Southwest Asian annual that became a kitchen herb across Europe and Asia. Its seed is warm and anise-like, its leaf green and fleeting, and both belong to the spice shelf rather than the censer. The Chinese record names it 莳萝, 慈谋勒, and, confusingly, 小茴香, the last of which is also the ordinary name for fennel; that overlap is the page's central lesson. Dill is catalogued here as a documented 香药 with a genuine naming problem, not as an incense material. The reliable key to the plant is the scientific name, and the reliable test of the spice is a crushed seed between the fingers.
 
 ## Sources
 

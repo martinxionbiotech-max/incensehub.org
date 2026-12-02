@@ -65,7 +65,7 @@ Use the bowl as a **sorting tool**, not a verdict. Record the result, then keep 
 
 ## 奇楠: a material state, not a grade
 
-**Direct answer:** 奇楠 is agarwood in which the resin has permeated and softened the fibre — 油包木, oil wrapping wood — rather than filling veins inside hard wood. It is a different material condition, and that is why it behaves differently.
+**Direct answer:** 奇楠 is agarwood in which the resin has permeated and softened the fibre (油包木, oil wrapping wood) rather than filling veins inside hard wood. It is a different material condition, and that is why it behaves differently.
 
 Ordinary agarwood is often described as 木包油: hard fibre with resin in bands and pockets. 奇楠 is described as 油包木: the fibre itself has been transformed, so the piece can be soft, pliable, and aromatic at room temperature. Traditional descriptions say it can be shaved into curls or kneaded into pellets. Those are handling claims, not poetry, and they are testable.
 
@@ -123,7 +123,7 @@ Only the first and third are likely to be good value. The label alone does not s
 
 **3. Species substitution.** A different resinous wood, sometimes from another family, is sold as agarwood. The tell is botanical: grain, pore structure, and the way the piece behaves when cut. A nose trained only on one region may miss it, which is why reference material matters.
 
-A fourth category — **compression and lamination** — is less about chemistry and more about construction. Pieces can be pressed from dust and resin, or built from smaller fragments. A cut edge usually settles it. The [incense authentication database](/blog/incense-authentication-database/) collects the material-level checks in one place.
+A fourth category, **compression and lamination**, is less about chemistry and more about construction. Pieces can be pressed from dust and resin, or built from smaller fragments. A cut edge usually settles it. The [incense authentication database](/blog/incense-authentication-database/) collects the material-level checks in one place.
 
 ## A six-step inspection sequence
 
@@ -196,7 +196,7 @@ The red flags are consistent:
 - A dramatic wild-forest story with no harvest year or region.
 - A refusal to provide a cut face or a sample.
 - A price that is far below the market for the claimed grade.
-- A claim that a single test — usually the water test — settles everything.
+- A claim that a single test, usually the water test, settles everything.
 - A certificate offered as a substitute for species identification.
 
 None of these proves fraud. Together they describe a transaction where the buyer is carrying all the information risk.

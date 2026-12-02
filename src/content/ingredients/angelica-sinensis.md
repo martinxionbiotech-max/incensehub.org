@@ -30,7 +30,7 @@ related: ["angelica", "atractylodes", "calamus"]
 | Most common mix-up | 白芷 (*Angelica dahurica*) — same genus, different species and different job |
 | Evidence status | Botanical identity established; medicinal reputation traditional, not clinical |
 
-A packet labelled "angelica root" can hold one of at least three different things, and only one of them is this plant. That ambiguity is the practical heart of the page. Everything else — the proverb of a name, the materia-medica fame, the quiet sweet scent — follows from getting the species right first.
+A packet labelled "angelica root" can hold one of at least three different things, and only one of them is this plant. That ambiguity is the practical heart of the page. Everything else (the proverb of a name, the materia-medica fame, the quiet sweet scent) follows from getting the species right first.
 
 ## The plant behind the root
 
@@ -65,7 +65,7 @@ There is a second, subtler confusion inside the Chinese name system. 当归 is w
 
 **Direct answer:** 当归 reads as "ought to return," and the *Bencao Gangmu* preserves a story of a wife waiting for her husband's return as the explanation. The same text lists the older names 乾归, 山蕲, and 文无 — three aliases for one root, which is a sign of how long the material has been in the literature.
 
-Most plant names describe something: a leaf shape, a habitat, a smell. 当归 does not. It reads as a small proverb, and the classical anecdote attached to it — a wife who waits, a husband who ought to come back — is the kind of story that gets told about a plant people already care about. Whether the story generated the name or the name attracted the story is not something a reader can settle from the text, and it does not matter for using the material. What matters is that the name is mnemonic, not botanical.
+Most plant names describe something: a leaf shape, a habitat, a smell. 当归 does not. It reads as a small proverb, and the classical anecdote attached to it (a wife who waits, a husband who ought to come back) is the kind of story that gets told about a plant people already care about. Whether the story generated the name or the name attracted the story is not something a reader can settle from the text, and it does not matter for using the material. What matters is that the name is mnemonic, not botanical.
 
 The alias cluster is more informative. 乾归, 山蕲, and 文无 are recorded alongside 当归 in the *Bencao Gangmu*'s 草之三 section, and a plant with several classical names is usually a plant that moved between regions and was renamed at each stop. Aliases accumulate around materials that are traded widely and used heavily. That is a historical signal, not a quality grade, but it explains why a modern buyer may meet the same root under three or four names in a single market.
 
@@ -75,7 +75,7 @@ Transliteration adds another layer. "Dong quai," "dang gui," "danggui," and the 
 
 **Direct answer:** 当归 belongs here because it is a sachet herb with a real, if modest, aromatic role — not because it is burned. Its scent works by proximity in a cloth pouch, and its fame is medicinal rather than olfactory. Keeping those two facts separate is the honest way to describe the material.
 
-An encyclopedia of incense has to draw a boundary somewhere, and this is one of the useful ones. 当归 is not a classical 香乘 material. It does not appear as a burned ingredient in the canonical formulas, and it is not a lead 香材 in any blending tradition. What it does have is a place in the 香囊 — the small cloth sachet of fragrant herbs worn on the body or hung in a room — where the root's warm sweetness is carried by air moving through cloth rather than by fire.
+An encyclopedia of incense has to draw a boundary somewhere, and this is one of the useful ones. 当归 is not a classical 香乘 material. It does not appear as a burned ingredient in the canonical formulas, and it is not a lead 香材 in any blending tradition. What it does have is a place in the 香囊, the small cloth sachet of fragrant herbs worn on the body or hung in a room, where the root's warm sweetness is carried by air moving through cloth rather than by fire.
 
 That role is real, and it is also limited. A sachet is a low-energy delivery system: no heat, no draught, just slow diffusion at room temperature. Materials that work in that setting are the ones with a persistent, heavy, easily released scent — roots, woods, resins, and a few dried flowers. 当归 fits because its aroma is dense and sweet rather than bright and fleeting.
 
@@ -85,7 +85,7 @@ The boundary matters for a second reason. Medicinal fame is a powerful marketing
 
 **Direct answer:** A dried root is a dense, low-porosity solid, so its aromatic compounds escape slowly and unevenly. Freshly cut or crushed surfaces release the most scent; intact surfaces release very little. That physical fact explains why a sachet needs agitation and why a whole root smells weaker than a sliced one.
 
-The mechanism is straightforward once you picture the material. Aromatic molecules are stored in the root's tissue — in oil-bearing cells and ducts — and for the scent to reach your nose, those molecules have to travel out of the tissue, into the air, and to the receptor. In a dry root, that journey is slow.
+The mechanism is straightforward once you picture the material. Aromatic molecules are stored in the root's tissue, in oil-bearing cells and ducts, and for the scent to reach your nose, those molecules have to travel out of the tissue, into the air, and to the receptor. In a dry root, that journey is slow.
 
 Dried root → low moisture and compact tissue → volatiles diffuse slowly through the solid → only the outer layer contributes at rest → crushing or slicing exposes fresh tissue → a burst of aroma, then a faster decline.
 
@@ -99,7 +99,7 @@ It also explains why root materials are usually described as base or middle note
 
 Start with the material. Whole root releases scent slowly and needs to be broken or scored to wake up. Sliced root is the practical middle: enough cut surface to smell immediately, enough mass to last. Powder is the most intense at the start and the least durable, and it also sifts through loose cloth, which makes it a poor choice for a sachet unless the pouch is lined.
 
-Then the cloth. A tight weave — silk, fine cotton, closely woven linen — slows the exchange of air between the pouch and the room. That sounds like a disadvantage, and in the first week it is: the scent arrives more slowly. Over months it becomes an advantage, because the aromatic reservoir drains more slowly. A loose, open weave gives a strong initial impression and a short life.
+Then the cloth. A tight weave (silk, fine cotton, closely woven linen) slows the exchange of air between the pouch and the room. That sounds like a disadvantage, and in the first week it is: the scent arrives more slowly. Over months it becomes an advantage, because the aromatic reservoir drains more slowly. A loose, open weave gives a strong initial impression and a short life.
 
 Then the fill. A sachet packed tight has little internal air movement, so the scent stays near the surface. A sachet filled loosely has more headspace and more exchange, so it perfumes a space faster and exhausts itself sooner. The practical compromise is a pouch that holds its shape without being compressed.
 
@@ -169,7 +169,7 @@ Step six is the one buyers skip, and it is where money is lost. 当归 has a lar
 
 Step one is the one buyers cannot fully verify from a packet, which is why the paper matters. A specification sheet that names the binomial and the plant part is doing real work. A supplier who answers "angelica root, from Gansu" has told you a province and an English genus word, and neither settles the species question.
 
-In practice, the most useful thing a buyer can do is build a small reference set: one lot of confirmed 当归, one of confirmed 白芷, kept separately and smelled side by side until the difference is instant. The two are not subtle once you know them — 当归 is rounder and sweeter, 白芷 is sharper and more piercing — but the difference is hard to learn from descriptions alone.
+In practice, the most useful thing a buyer can do is build a small reference set: one lot of confirmed 当归, one of confirmed 白芷, kept separately and smelled side by side until the difference is instant. The two are not subtle once you know them (当归 is rounder and sweeter, 白芷 is sharper and more piercing) but the difference is hard to learn from descriptions alone.
 
 ## The traditional record, held at arm's length
 
@@ -183,7 +183,7 @@ Three layers are worth separating, because they are routinely blended into one a
 | Traditional belief | The root's reputation as a women's herb and its use in compound preparations | Labelled traditional belief; no efficacy claim |
 | Botanical fact | *Angelica sinensis*, Apiaceae, perennial, cultivated in Gansu, Sichuan, Yunnan | Stated as established |
 
-The epithet 女人要药 is the phrase that travels furthest, and it is also the phrase most often detached from its source. In the classical literature it is an evaluative statement within a medical framework — a claim about where the root sits in a system of correspondences — not a finding from a trial. A page that repeats it without that framing turns a historical judgement into a modern promise, which is exactly the sort of drift this archive exists to prevent.
+The epithet 女人要药 is the phrase that travels furthest, and it is also the phrase most often detached from its source. In the classical literature it is an evaluative statement within a medical framework, a claim about where the root sits in a system of correspondences, not a finding from a trial. A page that repeats it without that framing turns a historical judgement into a modern promise, which is exactly the sort of drift this archive exists to prevent.
 
 There is a fair question underneath the caution: if the medicinal record is traditional, why mention it at all? Because the record is the reason the material is traded, named, and confused. A buyer who does not know that 当归 is famous as a medicine will not understand why it is expensive, why it is substituted, or why the aromatic description keeps getting inflated. The tradition is context. It is not evidence of efficacy, and it is not a selling point for a sachet.
 
@@ -282,7 +282,7 @@ See the site's [safety guide](/safety/) for the general rules on smoke, ventilat
 
 ## FAQ
 
-**What is dong quai (当归)?** A Chinese umbellifer grown for its thick, aromatic root, which is dried and used whole, sliced, or milled. The plant is *Angelica sinensis*, a perennial of the family Apiaceae cultivated mainly in Gansu, Sichuan, and Yunnan. The *Bencao Gangmu* files it in 草之三 under three older names — 乾归, 山蕲, 文无 — and the materia-medica tradition calls it 女人要药.
+**What is dong quai (当归)?** A Chinese umbellifer grown for its thick, aromatic root, which is dried and used whole, sliced, or milled. The plant is *Angelica sinensis*, a perennial of the family Apiaceae cultivated mainly in Gansu, Sichuan, and Yunnan. The *Bencao Gangmu* files it in 草之三 under three older names (乾归, 山蕲, 文无) and the materia-medica tradition calls it 女人要药.
 
 **Is dong quai the same as angelica root (白芷)?** Not the same plant. The two sit in one genus but not in one species: 当归 is *Angelica sinensis*, while 白芷 is *Angelica dahurica*. The first is a sweet, fleshy root used in sachets and materia medica; the second is sharper and more pungent, and it is the one that appears in blended incense. English collapses both under a single label, and that label is where the confusion starts.
 
@@ -301,7 +301,7 @@ See the site's [safety guide](/safety/) for the general rules on smoke, ventilat
 ## Key takeaways
 
 - 当归 is *Angelica sinensis*, a perennial umbellifer cultivated in Gansu, Sichuan, and Yunnan; the dried root is the material.
-- Its classical identity is documented — *Bencao Gangmu* 草之三, names 乾归/山蕲/文无, the 女人要药 epithet — and that record is tradition, not clinical evidence.
+- Its classical identity is documented (*Bencao Gangmu* 草之三, names 乾归/山蕲/文无, the 女人要药 epithet) and that record is tradition, not clinical evidence.
 - Its aromatic life is spent in a cloth pouch rather than on a coal, and the classical 香乘 formulas do not count it among their burned materials.
 - 白芷 (*Angelica dahurica*) supplies the *Angelica* note in 合香; sharing a genus has not made the two roots interchangeable.
 - A dried root releases scent slowly, so sachet performance depends on division, cloth weave, and air movement as much as on the root itself.

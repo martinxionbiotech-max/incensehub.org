@@ -252,4 +252,4 @@ Smell the dry-down. A reconstruction tends to stay linear and clean; a true dist
 
 ## Summary
 
-A label is a claim with a price attached. Separate the word's job — category, rank, origin, form, process — then ask what would prove it, what it would cost to check, and whether the premium survives the answer. Buy specifications, not adjectives. When a claim cannot be tested at any price, stop paying for it.
+A label is a claim with a price attached. Separate the word's job (category, rank, origin, form, process) then ask what would prove it, what it would cost to check, and whether the premium survives the answer. Buy specifications, not adjectives. When a claim cannot be tested at any price, stop paying for it.

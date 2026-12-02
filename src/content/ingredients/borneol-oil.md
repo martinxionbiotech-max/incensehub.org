@@ -15,7 +15,7 @@ related: ["borneol", "pine-resin"]
 
 <img loading="lazy" width="800" height="533" src="/images/borneol-oil-raw-material-800x533.webp" alt="A vial of golden aromatic liquid standing among chips of resin, lit against a plain grey ground">
 
-> **Direct answer:** 龙脑油 (*lóngnǎo yóu*) — 婆律膏 in older texts — is the runny aromatic fraction that comes out of *Dryobalanops aromatica* wood, from the same tree that yields the 冰片 crystal. It is a resin liquid, not something a still produced: a mixture, with a softer smell and a far looser specification than the solid.
+> **Direct answer:** 龙脑油 (*lóngnǎo yóu*), 婆律膏 in older texts, is the runny aromatic fraction that comes out of *Dryobalanops aromatica* wood, from the same tree that yields the 冰片 crystal. It is a resin liquid, not something a still produced: a mixture, with a softer smell and a far looser specification than the solid.
 
 Six materials answer to the word "borneol", and only one of them is this. What follows is a working account of that one: its origin, its written history, its behaviour at the bench, and the questions that separate a credible sample from a relabelled crystal or a synthetic. For a material this scarce, the documentation is unusually good, which makes it easier to describe and harder to buy.
 
@@ -33,7 +33,7 @@ Six materials answer to the word "borneol", and only one of them is this. What f
 
 ## Six labels, one shelf
 
-> **Direct answer:** "Borneol" names a family, not a material. Five distinct products plus camphor circulate under it, and the differences that decide a purchase — isomer, purity, parent plant — are invisible on a label that stops at the family name.
+> **Direct answer:** "Borneol" names a family, not a material. Five distinct products plus camphor circulate under it, and the differences that decide a purchase (isomer, purity, parent plant) are invisible on a label that stops at the family name.
 
 The first useful act is not to read a definition but to sort the shelf. Set the bottles side by side and the word "borneol" stops being a category and becomes a question: which of these is in front of me?
 
@@ -74,11 +74,11 @@ Camphor and borneol are routinely spoken of as though they were the same thing. 
 
 > **Direct answer:** 龙脑油 is a compound name, the aromatic plus "oil". 婆律膏 is a place-name with a texture word attached. 冰片 describes appearance and 艾片 names a plant. Each name points at a different fact, which is why they cannot stand in for one another.
 
-龙脑 — "dragon brain" — is usually explained as a description of the crystal's lumpy, brain-like look. The name travelled with the solid rather than with the tree, which is why 龙脑 in a text often means the crystal and not the aromatic in general.
+龙脑, "dragon brain", is usually explained as a description of the crystal's lumpy, brain-like look. The name travelled with the solid rather than with the tree, which is why 龙脑 in a text often means the crystal and not the aromatic in general.
 
 婆律膏 works the other way. 婆律 is geographical, from 婆律国, the region Chinese sources associated with Borneo; 膏 is a paste or unguent, a word for consistency rather than for a plant. The family therefore carries a descriptive name for its solid form and a geographical name for its liquid form, and the two names preserve a distinction that modern trade tends to blur.
 
-The remaining names describe other things. 冰片 — "ice flakes" — describes the look of the refined crystal. 艾片 takes its name from 艾纳香, *Blumea balsamifera*, the plant that yields the l-form. 机制冰片 says how it was made: by machine, or industrially. None of these is a synonym for the oil, and a label that uses one of them has told you about form, plant or process, but not about all three.
+The remaining names describe other things. 冰片, "ice flakes", describes the look of the refined crystal. 艾片 takes its name from 艾纳香, *Blumea balsamifera*, the plant that yields the l-form. 机制冰片 says how it was made: by machine, or industrially. None of these is a synonym for the oil, and a label that uses one of them has told you about form, plant or process, but not about all three.
 
 That gives a simple reading rule, and it is editorial rather than textual. A label saying only 龙脑 has not identified a form. 冰片 claims a crystal but says nothing about where it came from. 龙脑油 or 婆律膏 claims the oil. An English "borneol oil" claims the oil too, but may still mean a distillate from the camphor tree. The more specific the name, the more of it can be checked.
 
@@ -90,7 +90,7 @@ The passage begins with the crystal: 龙脑香 is "the fat of the 婆律 tree of
 
 Treat it as a rule of thumb from the field, not as botany. It does not describe two kinds of tree, one for crystal and one for oil. What it more likely catches is a difference in resin load and in where the aromatic sits inside the wood — and, just as tellingly, the fact that gatherers saw the difference and gave it a name. Careful observation, then; not a controlled trial.
 
-The commercial trail is equally concrete. 大食国 — the Abbasid caliphate, in Chinese usage — sent 龙脑油 as tribute, and the oil's own notice reads 龙脑油本出佛誓国从树取之: it came from 佛誓国 and was taken from the tree. Modern scholars usually map 佛誓 onto Srivijaya, the sea power astride the straits between the Indian Ocean and the South China Sea; the text itself makes no such claim. The geography still tells you what kind of object this was: cargo that crossed water, changed hands at entrepôts and reached court as a prestige item rather than a bulk good.
+The commercial trail is equally concrete. 大食国 (the Abbasid caliphate, in Chinese usage) sent 龙脑油 as tribute, and the oil's own notice reads 龙脑油本出佛誓国从树取之: it came from 佛誓国 and was taken from the tree. Modern scholars usually map 佛誓 onto Srivijaya, the sea power astride the straits between the Indian Ocean and the South China Sea; the text itself makes no such claim. The geography still tells you what kind of object this was: cargo that crossed water, changed hands at entrepôts and reached court as a prestige item rather than a bulk good.
 
 A substance that arrives as tribute is not a substance you burn casually. It is dosed in small amounts, kept for special compositions and named in the same breath as the rarest aromatics. The oil's scarcity in modern trade is not a break with that history. It is the same history continuing.
 
@@ -152,7 +152,7 @@ The two routes can be described with the same marketing words and cannot be desc
 
 The protocol we would follow, in order:
 
-1. Ask the four questions in writing — species, route, isomer, analysis — and keep the answers with the sample.
+1. Ask the four questions in writing (species, route, isomer, analysis) and keep the answers with the sample.
 2. Ask what the chromatogram measures and who ran it. A peak list without a method is not evidence.
 3. Test the price against the story. Wild-collected material from large dipterocarps cannot be priced like a synthetic commodity.
 4. Buy a small sample and smell it on a blotter at two dilutions. Judge the dry-down, not the opening.
@@ -260,7 +260,7 @@ If a formula calls for camphor and you have borneol oil, do not substitute one f
 
 ## Summary
 
-Begin with the shelf, not the word. At least six products answer to "borneol", and just one of them — 龙脑油, the old 婆律膏 — is the resin liquid this page describes. A dipterocarp yields it next to its crystal; a Ming compiler set down the difference, the rule about lean and fat trunks, and the voyage that turned the material into a court gift. Smelled on paper it is camphor with its corners rounded: balsam, dry wood, a slow exit. Most of what is sold today is crystal, a *Blumea* distillate, something from a reactor, or camphor itself. The old material is not the imaginary part; the paperwork is the scarce part. Species, route, isomer, analysis: four questions, and a blotter for everything they cannot answer.
+Begin with the shelf, not the word. At least six products answer to "borneol", and just one of them (龙脑油, the old 婆律膏) is the resin liquid this page describes. A dipterocarp yields it next to its crystal; a Ming compiler set down the difference, the rule about lean and fat trunks, and the voyage that turned the material into a court gift. Smelled on paper it is camphor with its corners rounded: balsam, dry wood, a slow exit. Most of what is sold today is crystal, a *Blumea* distillate, something from a reactor, or camphor itself. The old material is not the imaginary part; the paperwork is the scarce part. Species, route, isomer, analysis: four questions, and a blotter for everything they cannot answer.
 
 ## Sources
 

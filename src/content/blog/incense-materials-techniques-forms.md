@@ -46,7 +46,7 @@ The separation earns its keep in conversation. Two people comparing "incense" ma
 
 **Direct answer:** The ingredient list holds what actually burns or warms — plant binders, a bamboo core, aromatic woods and gums, and the fillers and oils that mark a manufactured stick.
 
-The list has four functional groups rather than four shelves. Two entries make a paste workable: makko (抹香), which holds it together and keeps it burning, and honey (蜂蜜), which binds and fixes. Guar gum, gum arabic, and gum tragacanth act as minor plant glues, with the synthetic binder as their industrial substitute. Bamboo core, charcoal, and sawdust supply structure or cheap bulk. The aromatic group — wood powder or chips, frankincense and myrrh (乳香, 没药), cypress seed (柏子), white plum (白梅), clove powder (丁香) — exists to smell, with the timber warmed rather than burned. Fragrance oil stands alone as a scent made in a factory. Makko is the only entry belonging to two groups, since it both holds the paste and feeds the flame.
+The list has four functional groups rather than four shelves. Two entries make a paste workable: makko (抹香), which holds it together and keeps it burning, and honey (蜂蜜), which binds and fixes. Guar gum, gum arabic, and gum tragacanth act as minor plant glues, with the synthetic binder as their industrial substitute. Bamboo core, charcoal, and sawdust supply structure or cheap bulk. The aromatic group (wood powder or chips, frankincense and myrrh (乳香, 没药), cypress seed (柏子), white plum (白梅), clove powder (丁香)) exists to smell, with the timber warmed rather than burned. Fragrance oil stands alone as a scent made in a factory. Makko is the only entry belonging to two groups, since it both holds the paste and feeds the flame.
 
 The factory route is easier to spot by what it lacks: no named botanical at the base, no plant binder, and a scent compounded somewhere else. The distinction is functional, not moral — one route carries the plant's own volatiles, the other carries a formula. Two sticks can share a silhouette and behave nothing alike on a burner.
 
@@ -54,13 +54,13 @@ The fifteen entries index roles, not volumes: a material central to one traditio
 
 ## How It Is Worked: The 12 Techniques
 
-**Direct answer:** The twelve techniques split into preparation — heating, forming, blending, scenting — and appreciation, which is how a finished material is studied rather than made.
+**Direct answer:** The twelve techniques split into preparation (heating, forming, blending, scenting) and appreciation, which is how a finished material is studied rather than made.
 
 The twelve split by intent. Eight change the material: warming it above coal (隔火焚香), stamping powder into a seal track (篆香), composing by role (合香), rolling pills (香丸), filling sachets (香囊), burning openly (熏香), scenting with flowers (花熏香), and heating without flame (空熏). Four change the observer: study of one wood (品香), the formal ceremony (香道), single-material judgment (单方), and the full compound formula (复方).
 
 Each method is easiest to grasp through what it refuses. 隔火焚香 refuses flame: coal sits under ash, a plate goes over it, and the material warms without combusting, so the smoke thins and the wood's top notes survive. The [gehuo fenxiang setup](/blog/gehuo-fenxiang-setup/) walks through the arrangement. 篆香 refuses the free heap: powder is packed into a carved channel and lit at one end, so the burn follows a fixed path and the pattern doubles as a rough clock. 空熏 refuses combustion entirely and hands the heat to an element.
 
-The blending side is a role system, not a recipe list. 合香 assigns each material a job as chief, minister, assistant, or guide — 君臣佐使 — so the first question is what a material does, not how much of it goes in. Two formulas with identical ingredient lists can differ in effect because the roles were assigned differently. The [hexiang blending system](/blog/hexiang-blending-system/) takes the roles apart in detail.
+The blending side is a role system, not a recipe list. 合香 assigns each material a job as chief, minister, assistant, or guide, 君臣佐使, so the first question is what a material does, not how much of it goes in. Two formulas with identical ingredient lists can differ in effect because the roles were assigned differently. The [hexiang blending system](/blog/hexiang-blending-system/) takes the roles apart in detail.
 
 A lineage runs through the list. Indirect-fire heating is the direct ancestor of Japanese kōdō, and the seal method is the ancestor of the timed powder pattern. Trace the arrow and the geography lines up: **buried-charcoal heating → no-flame appreciation → the formal ceremony**. The list is a family tree as much as a how-to index, and [how incense is made](/blog/how-incense-is-made/) follows the making side from raw material to finished bundle.
 
@@ -99,7 +99,7 @@ The classical case follows the same three slots: cypress seed for 柏子香 is t
 | Coil | No | No | Yes | A shape, independent of what it is made from |
 | Makko | Yes | No | No | A material that also enables other materials to take form |
 
-The lesson is directional. "Sandalwood powder" is not a contradiction — it is a material inside a form — but the two words answer different questions, and treating them as synonyms is the root of much label confusion. A seller who lists "powder" has told you the shape and nothing about the contents; a seller who lists "sandalwood" has told you the contents and nothing about the shape. Two words, two slots, one product.
+The lesson is directional. "Sandalwood powder" is not a contradiction, it is a material inside a form, but the two words answer different questions, and treating them as synonyms is the root of much label confusion. A seller who lists "powder" has told you the shape and nothing about the contents; a seller who lists "sandalwood" has told you the contents and nothing about the shape. Two words, two slots, one product.
 
 The table also catches a common category error: reading a process word as if it were a product. 隔火焚香 is not a kind of incense you can buy in a box; it is a way of warming something you already have. Likewise 合香 is not an ingredient but an arrangement. Once the slot is clear, the shopping question changes from "which one is this" to "which layer am I still missing".
 
@@ -147,11 +147,11 @@ My view: use the three layers as a grammar for sharper questions, not as a set o
 
 Form words share 香: 线香 (stick), 盘香 (coil), 塔香 (cone). Material words carry the substance itself: 檀 (sandalwood), 沉 (agarwood), 乳 (frankincense), 没 (myrrh). Technique words name an action: 焚 (burn), 熏 (fumigate), 合 (blend), 品 (appreciate). A string such as 檀香线香 fills the material and form slots at once, and the missing technique is exactly the question to put to the seller.
 
-This is a reading aid, not a translation key. Characters combine and shift between contexts, and a term you cannot parse is a term to check rather than guess at. The value of the layer markers is that they let you place an unfamiliar word in the system — is this a thing, a method, or a shape — even when the dictionary is silent. *Editorial note, not a linguistic authority.*
+This is a reading aid, not a translation key. Characters combine and shift between contexts, and a term you cannot parse is a term to check rather than guess at. The value of the layer markers is that they let you place an unfamiliar word in the system (is this a thing, a method, or a shape) even when the dictionary is silent. *Editorial note, not a linguistic authority.*
 
 ## The open data behind the lists
 
-**Direct answer:** All three taxonomies ship as machine-readable JSON — materials, techniques, forms — served from `data.incensehub.org`, with a static mirror under the main site.
+**Direct answer:** All three taxonomies ship as machine-readable JSON (materials, techniques, forms) served from `data.incensehub.org`, with a static mirror under the main site.
 
 Counts live in three files: fifteen materials, twelve techniques, twelve forms. Each is typed as a Schema.org Dataset and DefinedTerm record, hosted at `data.incensehub.org/datasets/` and mirrored on the main site, so a raw entry can be pulled and checked rather than taken on trust. The knowledge map indexes the full eight-dataset set. Filenames and addresses sit under Sources. A record is built from a stable `termCode`, a `name`, a Chinese `alternateName`, a definition, and typed `additionalProperty` entries for Type, Source, Processing, and Burning behaviour. All three files carry CC BY-SA 4.0. The [knowledge map](/blog/incensehub-knowledge-map/) indexes the other five datasets in the set.
 
@@ -181,7 +181,7 @@ The practical value of settling the word is small but real: it stops a reader fr
 
 A glossary entry for makko tells you it is a binder. The taxonomy adds what follows from that: a binder sits at the join between material and technique, which is exactly where the natural-versus-synthetic question gets decided. The definition is a fact; the placement is a tool.
 
-A glossary also cannot show sequence. Entries sit alphabetically, side by side, with no arrow between them. The taxonomy's arrow carries the content — material worked by technique into form — and removing it leaves a word list rather than a model. That is the difference between looking up a term and understanding where it sits.
+A glossary also cannot show sequence. Entries sit alphabetically, side by side, with no arrow between them. The taxonomy's arrow carries the content, material worked by technique into form, and removing it leaves a word list rather than a model. That is the difference between looking up a term and understanding where it sits.
 
 ## FAQ
 

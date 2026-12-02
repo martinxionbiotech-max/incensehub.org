@@ -15,7 +15,7 @@ related: ["plum-blossom", "osmanthus"]
 
 <img src="/images/lotus-flower-raw-material-800x533.webp" alt="Raw Lotus Flower (Nelumbo nucifera) material, editorial still life" width="800" height="533" loading="lazy">
 
-**Technical answer:** Lotus flower — 莲花 (liánhuā), also 荷花 (héhuā) — is the blossom of *Nelumbo nucifera*, an aquatic perennial in the family Nelumbonaceae. In Chinese incense it is a symbol before it is a material: the fresh flower's scent is too faint and too fragile to survive burning, so classical formulators built the *idea* of lotus from other aromatics, and only later manuals used real petals. True lotus is not a water lily, and "blue lotus" is a water lily.
+**Technical answer:** Lotus flower (莲花 (liánhuā), also 荷花 (héhuā)) is the blossom of *Nelumbo nucifera*, an aquatic perennial in the family Nelumbonaceae. In Chinese incense it is a symbol before it is a material: the fresh flower's scent is too faint and too fragile to survive burning, so classical formulators built the *idea* of lotus from other aromatics, and only later manuals used real petals. True lotus is not a water lily, and "blue lotus" is a water lily.
 
 ## Key facts
 
@@ -122,7 +122,7 @@ That is why a lotus flower smells wonderful at a pond and almost nothing in a ja
 | Dried slowly | Oxidation and loss | Dull, dusty, sometimes musty |
 | Heated | Volatiles flash off | Almost nothing left |
 
-This is the physical basis for the whole "accord versus flower" story. You cannot get a strong lotus note from a material that contains very little aromatic oil and loses it readily. You can get the *impression* of lotus by combining materials that carry the same qualities — freshness, softness, a watery-floral lift — in a form that survives heat.
+This is the physical basis for the whole "accord versus flower" story. You cannot get a strong lotus note from a material that contains very little aromatic oil and loses it readily. You can get the *impression* of lotus by combining materials that carry the same qualities (freshness, softness, a watery-floral lift) in a form that survives heat.
 
 ## The classical accord: 芙药衣香
 
@@ -141,7 +141,7 @@ This is the most instructive formula in the lotus literature because it is expli
 
 The reading is editorial, but it is grounded in the materials. Clove supplies the sharpness that a fresh flower has in the air; sandalwood supplies the creaminess that keeps the blend from feeling thin; spikenard and tonka add the weight and sweetness that make the impression last. None of them smells like lotus alone. Together they create a space in which the nose is willing to find lotus.
 
-What the formula teaches is that an accord is a *structure*, not a single note. A formulator who tries to build lotus by adding more and more floral materials will end up with a sweet, soapy blend. A formulator who builds the structure — sharp top, creamy middle, earthy base — gets something that reads floral without being floral.
+What the formula teaches is that an accord is a *structure*, not a single note. A formulator who tries to build lotus by adding more and more floral materials will end up with a sweet, soapy blend. A formulator who builds the structure (sharp top, creamy middle, earthy base) gets something that reads floral without being floral.
 
 ## The real-flower tradition: 燕居香语
 
@@ -162,7 +162,7 @@ This formula is a useful counterweight to the idea that all classical lotus ince
 
 ## The symbol: purity, mud, and the lotus throne
 
-> **Direct answer:** Lotus symbolism runs deeper than its use as a material. The phrase 出淤泥而不染 — "emerges from the mud unstained" — and the Buddhist lotus throne make the flower a figure of purity and awakening. That symbolism is why "lotus" sells as an idea, and why the material is often secondary.
+> **Direct answer:** Lotus symbolism runs deeper than its use as a material. The phrase 出淤泥而不染, "emerges from the mud unstained", and the Buddhist lotus throne make the flower a figure of purity and awakening. That symbolism is why "lotus" sells as an idea, and why the material is often secondary.
 
 The image is botanically apt. The rhizome sits in anaerobic mud, the stalk rises through murky water, and the flower opens clean and dry above the surface. The contrast is visible to anyone who has stood at a pond, which is why the metaphor travels across cultures.
 

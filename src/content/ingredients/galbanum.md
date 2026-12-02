@@ -15,7 +15,7 @@ related: ["asafoetida", "frankincense"]
 
 <img src="/images/galbanum-raw-material-800x533.webp" alt="Raw Galbanum (Ferula gummosa) material, editorial still life" width="800" height="533" loading="lazy">
 
-**Direct answer:** Galbanum (白松香, báisōngxiāng) is a gum-resin harvested from *Ferula gummosa*, a fennel-like perennial of the carrot family that grows in Iran and Central Asia. It smells green, bitter, and balsamic — crushed stems and wet earth over a resin base — and has served Western and Middle-Eastern incense and perfumery since antiquity. It is not a Chinese canonical material: the compendium 香乘 does not list it, and its Chinese names are translations rather than classical coinages.
+**Direct answer:** Galbanum (白松香, báisōngxiāng) is a gum-resin harvested from *Ferula gummosa*, a fennel-like perennial of the carrot family that grows in Iran and Central Asia. It smells green, bitter, and balsamic, crushed stems and wet earth over a resin base, and has served Western and Middle-Eastern incense and perfumery since antiquity. It is not a Chinese canonical material: the compendium 香乘 does not list it, and its Chinese names are translations rather than classical coinages.
 
 ## Key facts
 
@@ -132,7 +132,7 @@ That distinction matters because the incense trade loves a fabricated pedigree. 
 
 The honest formulation is narrow and useful: galbanum is a translated Western material in Chinese-language sources, with no verified 香乘 entry. That is enough for a formulator, who cares about the smell and the behaviour, and enough for a collector, who cares about provenance. It is not enough for anyone who wants a Chinese classical pedigree, because there isn't one to cite.
 
-What this does not mean is that a Chinese maker cannot use galbanum today. It means the material should be described by what it is — *Ferula gummosa*, Western/Middle-Eastern origin — rather than dressed in a canon it never belonged to. Provenance language should be as precise as species language.
+What this does not mean is that a Chinese maker cannot use galbanum today. It means the material should be described by what it is (*Ferula gummosa*, Western/Middle-Eastern origin) rather than dressed in a canon it never belonged to. Provenance language should be as precise as species language.
 
 ## What a tear can and cannot tell you
 
@@ -158,7 +158,7 @@ Texture deserves its own note. A tear that is soft at room temperature has proba
 
 **Direct answer:** Most galbanum arrives with some bark, soil, and fine dust. Cleaning improves the burn, but aggressive washing can strip the aromatic surface and leave a wet, dull material.
 
-Dry cleaning is the safer default: pick out visible bark, sieve off dust, and keep the fines separate. The fines are not worthless — they contain resin — but they burn differently from whole tears, release their volatiles faster, and can clog a sieve or a mill. A maker who blends whole tears and fines as if they were the same material will get inconsistent batches.
+Dry cleaning is the safer default: pick out visible bark, sieve off dust, and keep the fines separate. The fines are not worthless, they contain resin, but they burn differently from whole tears, release their volatiles faster, and can clog a sieve or a mill. A maker who blends whole tears and fines as if they were the same material will get inconsistent batches.
 
 Water is a mixed tool. A quick rinse removes surface dirt, and the gum fraction makes the material slightly tolerant of brief contact, but a long soak leaches aroma and leaves the tear holding moisture. Damp resin is a bad candidate for storage: moisture plus warmth invites mould on the gum fraction, and the smell turns sour rather than green.
 
@@ -184,7 +184,7 @@ Burning is the step most often done badly. A large piece on a hot coal produces 
 
 **Direct answer:** Galbanum travels as tears, essential oil, or extract. Tears are the most stable form, oil the most fragile, and extract sits between them; all three lose the green top before they lose the balsamic base.
 
-The three forms are not interchangeable in a formula. Tears bring the whole resin — gum, waxes, and aromatic fraction — and burn with the characteristics of a solid. Oil is a concentrate of the volatile fraction, convenient for dosing but exposed to oxidation from the moment the bottle is opened. An extract may be a resinoid or a solvent preparation, and its behaviour depends on the solvent and the carrier.
+The three forms are not interchangeable in a formula. Tears bring the whole resin (gum, waxes, and aromatic fraction) and burn with the characteristics of a solid. Oil is a concentrate of the volatile fraction, convenient for dosing but exposed to oxidation from the moment the bottle is opened. An extract may be a resinoid or a solvent preparation, and its behaviour depends on the solvent and the carrier.
 
 For tears, the storage logic is to slow two processes: evaporation and oxidation. A sealed container, a cool and dark shelf, and infrequent opening all help. For oil, the same logic applies more urgently: a half-full bottle holds air, and every opening exchanges the headspace. Decanting into a smaller bottle is a small ritual that pays for itself.
 

@@ -15,7 +15,7 @@ related: ["eupatorium", "agastache-rugosa", "mugwort"]
 
 **Direct answer:** 泽兰 (zélán) is the name this encyclopedia uses for *Eupatorium japonicum*, a perennial aromatic herb of the daisy family (Asteraceae) that Flora of China lists under the Chinese name 白头婆. The same two characters have also described a mint-family plant, and that overlap is treated here as part of the material's identity rather than as a footnote.
 
-Two kinds of reader arrive here by different routes. One carries a supplier list or a formula sheet with 泽兰 on it and no Latin binomial. The other carries a classical text that describes the plant by stem, nodes, and wet ground. Those routes do not always lead to the same species, and the distance between them is what the entry is really about. The aromatic case is modest — green, fresh, lightly sweet — so identity, rather than fragrance, carries most of the page's value.
+Two kinds of reader arrive here by different routes. One carries a supplier list or a formula sheet with 泽兰 on it and no Latin binomial. The other carries a classical text that describes the plant by stem, nodes, and wet ground. Those routes do not always lead to the same species, and the distance between them is what the entry is really about. The aromatic case is modest (green, fresh, lightly sweet) so identity, rather than fragrance, carries most of the page's value.
 
 What follows separates three things that are usually run together: the label, the classical description, and the modern botanical species. Once those are apart, the sourcing decisions become ordinary ones.
 
@@ -73,13 +73,13 @@ The table is the shortest useful summary of the page. Two of the names are botan
 
 ## The classical record and the square stem
 
-**Direct answer:** The *Bencao Gangmu*, in the herb section 草之三, describes 泽兰 as a waterside plant with 方莖紫節 — a square stem and purple nodes — and modern botanists read that combination as the mint-family *Lycopus lucidus*, not as a *Eupatorium*.
+**Direct answer:** The *Bencao Gangmu*, in the herb section 草之三, describes 泽兰 as a waterside plant with 方莖紫節, a square stem and purple nodes, and modern botanists read that combination as the mint-family *Lycopus lucidus*, not as a *Eupatorium*.
 
 The description is more specific than it first appears. A square stem is a familiar trait of the mint family (Lamiaceae), where the stem is typically four-angled rather than round. Purple nodes at the leaf joints add a second structural detail. Growing by water adds a habitat. Put the three together and the picture is a damp-ground mint relative, which is what *Lycopus lucidus* (地笋) is.
 
 Asteraceae stems are generally round or ridged, not square, and the *Eupatorium* herbs are upright meadow and woodland-edge plants rather than waterside ones. So the classical description and the modern *E. japonicum* diverge on exactly the traits a field botanist would use first. This is not a matter of interpretation at the margins. The text is describing a different plant.
 
-The entry also carries its own warning. The *Bencao Gangmu* notes that 泽兰 and 兰草 were treated as one thing in two kinds — 其與蘭草為一物二種 — which is an explicit classical acknowledgement that the naming was already unsettled when the entry was compiled. The confusion is not a modern projection onto an innocent text. The text says so itself.
+The entry also carries its own warning. The *Bencao Gangmu* notes that 泽兰 and 兰草 were treated as one thing in two kinds, 其與蘭草為一物二種, which is an explicit classical acknowledgement that the naming was already unsettled when the entry was compiled. The confusion is not a modern projection onto an innocent text. The text says so itself.
 
 What follows from this is an editorial position. A classical description is evidence about how a plant was understood, not a certificate of identity. It can tell a reader which traits mattered to the author, which habitat the author had in mind, and which neighbouring names were already in play. It cannot tell a buyer which species is in the sack. Those are different kinds of question, and mixing them is how a naming problem becomes a purchasing problem.
 
@@ -87,11 +87,11 @@ What follows from this is an editorial position. A classical description is evid
 
 **Direct answer:** *Eupatorium japonicum* is a herbaceous perennial 50–200 cm tall with short rhizomes, erect purplish-red stems, and opposite leaves 6–20 × 2–6.5 cm, native to China, Japan, and Korea.
 
-Start with the underground part: short rhizomes, which give the plant a clumped rather than a creeping habit. Above them rise erect stems with a purplish-red cast. The leaves are borne in opposite pairs, and the ones botanists measure — from the middle of the stem — run 6–20 cm by 2–6.5 cm, in shapes that range from elliptic through ovate-elliptic to lanceolate, with pinnate veins and scattered yellow glands. Open ground and half-shade are its habitats, and its range covers China, Japan, and Korea. What is collected is everything above ground: leaf and stem, with no root and no resin.
+Start with the underground part: short rhizomes, which give the plant a clumped rather than a creeping habit. Above them rise erect stems with a purplish-red cast. The leaves are borne in opposite pairs, and the ones botanists measure, from the middle of the stem, run 6–20 cm by 2–6.5 cm, in shapes that range from elliptic through ovate-elliptic to lanceolate, with pinnate veins and scattered yellow glands. Open ground and half-shade are its habitats, and its range covers China, Japan, and Korea. What is collected is everything above ground: leaf and stem, with no root and no resin.
 
 Learning the morphology pays because it is the one identity check that does not rely on the seller's word. Three traits work as a set: opposite leaves exclude plants with alternate arrangements; composite flower heads, when the plant is in bloom, put it in Asteraceae; and the yellow glands on the leaf surface are a visible aromatic structure. None of the three is decisive alone, and together they are much harder to fake than a colour.
 
-The glandular dots deserve a note of their own. They are one of the reasons the dried herb still smells of something after weeks in a jar. A leaf that has lost them — through over-drying, rough handling, or age — has lost much of what made it worth using. That is a freshness observation, not an identity observation, and the distinction matters later in this page when quality grading comes up.
+The glandular dots deserve a note of their own. They are one of the reasons the dried herb still smells of something after weeks in a jar. A leaf that has lost them (through over-drying, rough handling, or age) has lost much of what made it worth using. That is a freshness observation, not an identity observation, and the distinction matters later in this page when quality grading comes up.
 
 The botanical record is held by [Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200023936) and by the [GBIF entry for the species](https://www.gbif.org/species/5403118).
 
@@ -133,7 +133,7 @@ The confusion has a mechanism, and it runs through the supply chain rather than 
 
 That chain is worth stating plainly because it is the most common way a naming problem turns into a product problem. Nothing in it requires dishonesty. Each step is locally reasonable. The error is structural.
 
-The fix is procedural. A purchase specification should carry the binomial — *Eupatorium japonicum* for 泽兰, *Eupatorium fortunei* for 佩兰 — plus the part and the form. A supplier who cannot work with a binomial is not necessarily selling the wrong plant, but the buyer has no way to tell. That uncertainty is the actual cost.
+The fix is procedural. A purchase specification should carry the binomial (*Eupatorium japonicum* for 泽兰, *Eupatorium fortunei* for 佩兰) plus the part and the form. A supplier who cannot work with a binomial is not necessarily selling the wrong plant, but the buyer has no way to tell. That uncertainty is the actual cost.
 
 ## Aroma: a green note that supports
 
@@ -147,7 +147,7 @@ That behaviour has a physical explanation. Dried leaf material has a very high s
 
 The result is a material with a short aromatic arc. A formulator who wants 泽兰 to be perceptible for longer has to change the physics, not the percentage: a finer grind, a binder that slows the burn, or a base that holds heat and releases it gradually. Adding more leaf usually just makes the opening sharper.
 
-In practice, 泽兰 belongs with other green and herbal notes — 藿香 (*Agastache rugosa*), 艾草 (*Artemisia argyi*), and the lighter citrus peels — where its job is to keep a blend from smelling heavy. Against sandalwood, agarwood, or a resin base, it is almost invisible. That is not a defect. It is a register, and the formulator's task is to use it where the register is wanted.
+In practice, 泽兰 belongs with other green and herbal notes (藿香 (*Agastache rugosa*), 艾草 (*Artemisia argyi*), and the lighter citrus peels) where its job is to keep a blend from smelling heavy. Against sandalwood, agarwood, or a resin base, it is almost invisible. That is not a defect. It is a register, and the formulator's task is to use it where the register is wanted.
 
 ## From harvest to powder
 
@@ -222,7 +222,7 @@ A formulator who accepts those limits will use the herb well. One who fights the
 
 ## A bench protocol for a new lot
 
-**Direct answer:** Three checks — structure, crush, and a small burn — separate a well-handled lot from a poor one before it enters a blend, and a retained reference sample makes the comparison repeatable.
+**Direct answer:** Three checks (structure, crush, and a small burn) separate a well-handled lot from a poor one before it enters a blend, and a retained reference sample makes the comparison repeatable.
 
 Most buying decisions on leafy herbs are made from a photograph and a sentence. That is not enough, and the gap can be closed cheaply at a bench.
 
@@ -275,11 +275,11 @@ In practice, the useful question is not "is 泽兰 good?" but "what job is this 
 
 ## The leaf as an assistant, not a chief
 
-**Direct answer:** In the classical 君臣佐使 frame — chief, minister, assistant, guide — a light leaf like 泽兰 is normally an assistant or a guide rather than a chief, and judging it outside that role misreads what it is for.
+**Direct answer:** In the classical 君臣佐使 frame (chief, minister, assistant, guide) a light leaf like 泽兰 is normally an assistant or a guide rather than a chief, and judging it outside that role misreads what it is for.
 
 The framework is traditional, not a chemical model, and this page uses it as a vocabulary for roles rather than as a claim about how smoke behaves. Even so, the vocabulary is useful because it names something true about blends: materials do different jobs, and a material judged in the wrong job looks worse than it is.
 
-A chief material carries the composition. It is present in a proportion large enough to define the smell, and it usually has the density to last. A minister supports the chief and shares the centre of the blend. An assistant modifies — brightening, softening, drying, or lifting — without taking over. A guide carries the aroma through the burn or points it in a direction. 泽兰, with its fresh green note and its short arc, belongs in the last two categories.
+A chief material carries the composition. It is present in a proportion large enough to define the smell, and it usually has the density to last. A minister supports the chief and shares the centre of the blend. An assistant modifies (brightening, softening, drying, or lifting) without taking over. A guide carries the aroma through the burn or points it in a direction. 泽兰, with its fresh green note and its short arc, belongs in the last two categories.
 
 Three consequences follow. First, a small proportion can be the right proportion; adding more of an assistant does not make the blend more of it, it makes the blend unbalanced. Second, the material's quality has to be judged in a blend, not only in the jar, because its job is relational. Third, a leaf that fails as a chief has not failed as a material. It has been asked to do a job that its physics does not support.
 
@@ -293,7 +293,7 @@ That is why the classical vocabulary survives in practice. It encodes a division
 
 **Direct answer:** The old materia-medica entry is traditional belief, not proof; the botanical identity is settled, and no clinical claim is made here.
 
-A reader can hold two thoughts at once. The *Bencao Gangmu* discusses a plant it calls 泽兰, and its description — waterside habitat, four-angled stem, purple joints — is the description of a mint-family herb. That is a fact about a text. The species this page catalogues, *Eupatorium japonicum*, is a daisy-family plant with a documented modern identity. That is a fact about a plant.
+A reader can hold two thoughts at once. The *Bencao Gangmu* discusses a plant it calls 泽兰, and its description (waterside habitat, four-angled stem, purple joints) is the description of a mint-family herb. That is a fact about a text. The species this page catalogues, *Eupatorium japonicum*, is a daisy-family plant with a documented modern identity. That is a fact about a plant.
 
 Mixing the two produces the usual errors: treating the old entry as a description of the modern species, or treating the modern species as a correction of the old text. Neither is right. The text described what its author saw and named; the modern species is what a different tradition of botany recognises. The useful question is not which one is true, but which one a buyer is holding.
 

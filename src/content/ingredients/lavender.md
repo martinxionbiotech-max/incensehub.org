@@ -83,11 +83,11 @@ Spike lavender is the third material and the one most often left out of consumer
 
 Two commercial routes turn lavender flowers into a fragrance material, and they produce different things.
 
-Steam distillation is the main route. Flowering tops are loaded into a still, steam is passed through the charge, the volatile fraction vaporizes with the steam, and the condensate separates into oil and water. The water layer — the hydrosol, sold as lavender water — carries a light, water-soluble fraction of the scent and is a product in its own right. The oil layer is the concentrate.
+Steam distillation is the main route. Flowering tops are loaded into a still, steam is passed through the charge, the volatile fraction vaporizes with the steam, and the condensate separates into oil and water. The water layer (the hydrosol, sold as lavender water) carries a light, water-soluble fraction of the scent and is a product in its own right. The oil layer is the concentrate.
 
 The cut matters. The earliest fraction of a distillation is lighter and richer in the small, volatile esters; the later fraction carries more of the heavier, waxier and sometimes camphoraceous material. A distiller can blend the cuts or separate them, and that decision shapes whether the oil reads "fresh and floral" or "sweet and slightly jammy". A long cook at high temperature pushes the oil toward the second reading.
 
-Solvent extraction is the second route. Flowers are washed with a volatile solvent, the solvent is removed, and the result is a concrete — a waxy, dark mass — which is then washed with alcohol to yield an absolute. Lavender absolute is deeper, rounder and less "fresh" than the steam-distilled oil, with a hay-like and slightly honeyed quality. It is a perfumery material, not the clear, clean oil most people picture.
+Solvent extraction is the second route. Flowers are washed with a volatile solvent, the solvent is removed, and the result is a concrete (a waxy, dark mass) which is then washed with alcohol to yield an absolute. Lavender absolute is deeper, rounder and less "fresh" than the steam-distilled oil, with a hay-like and slightly honeyed quality. It is a perfumery material, not the clear, clean oil most people picture.
 
 fresh flowering tops → steam or solvent → volatiles separated from plant wax and water → the cut and the temperature decide which fraction dominates → the oil's "freshness" is a process outcome as much as a field outcome.
 
@@ -180,7 +180,7 @@ The first is species substitution: lavandin sold as lavender, or a blend of the 
 
 The second is chemical topping. Synthetic linalool and linalyl acetate are inexpensive and can be added to lift a weak oil toward the numbers a buyer expects. A naturally balanced oil has a spread of minor constituents around the two headliners; a topped oil is heavy on the headline pair and thin on the rest. This is why a GC report should list more than two peaks.
 
-The third is dilution. Oil cut with a carrier — fractionated coconut oil, propylene glycol, a cheaper terpene stream — still smells of lavender and still passes a casual sniff. It fails in a formula, where the carrier leaves a greasy trace and the projection collapses.
+The third is dilution. Oil cut with a carrier (fractionated coconut oil, propylene glycol, a cheaper terpene stream) still smells of lavender and still passes a casual sniff. It fails in a formula, where the carrier leaves a greasy trace and the projection collapses.
 
 The fourth is standardized trade grades. Large volumes of lavender oil are sold to a specification in which the linalool and linalyl acetate levels are adjusted to a fixed range, so that a soap factory can buy the same material year after year. That is a legitimate industrial product. It is not the same thing as a single-origin, single-harvest oil, and the two should not be priced or described as if they were.
 
@@ -188,7 +188,7 @@ The professional response is boring: name the species, ask for the harvest, ask 
 
 ## Where lavender earns its place in a formula
 
-> **Direct answer:** Lavender works as an opening over structure — coumarin, citrus, chamomile or resin — and turns soapy when asked to carry a formula alone.
+> **Direct answer:** Lavender works as an opening over structure (coumarin, citrus, chamomile or resin) and turns soapy when asked to carry a formula alone.
 
 Lavender's blending behaviour follows from its dual nature. It is a top-to-heart material with a soft floral face and a green edge, and it works best when something else supplies structure.
 
@@ -215,7 +215,7 @@ Lavender and rosemary are both Lamiaceae, both woody, both carrying a camphorace
 
 Lavender is *Lavandula angustifolia*. Rosemary is *Salvia rosmarinus*, a different genus with a different oil profile: more 1,8-cineole and camphor, more pine and eucalyptus, less linalool, almost no linalyl acetate. The result is a green, savory, penetrating herb that belongs with roast lamb and with woody incense, not with soft florals.
 
-The confusion is usually linguistic rather than botanical — both are "the purple-flowered herb in the Mediterranean garden" — and it becomes a sourcing problem when a buyer asks for "the herbal one" without a species name. Specify the binomial. It is the only unambiguous instruction in a trade where common names drift.
+The confusion is usually linguistic rather than botanical, both are "the purple-flowered herb in the Mediterranean garden", and it becomes a sourcing problem when a buyer asks for "the herbal one" without a species name. Specify the binomial. It is the only unambiguous instruction in a trade where common names drift.
 
 Spike lavender is the third member of the confusion set, and the one most often missed. It is closer to rosemary in character than to true lavender: sharp, camphor-forward, low in sweetness. If a "lavender" oil smells more like a medicine cabinet than a flower bed, spike or lavandin is the likely explanation.
 
@@ -326,4 +326,4 @@ The nearest materials in the site's ingredient set are the other mint-family aro
 
 ## Summary
 
-Lavender (薰衣草) is *Lavandula angustifolia*, a dry-hillside shrub in the mint family, and its value as a fragrance material comes from a chemical straddle: soft floral esters over a green, camphoraceous base. The commercial picture is a three-way split between true lavender, lavandin and spike lavender, and most quality problems reduce to which of the three is in the drum. Its Chinese name is a functional description of a European household use, not a classical designation, and the plant has no place in the 香材 canon. In incense it is a difficult material — volatile, short-lived, easily scorched — that works when a resin or wood base carries it and fails when it is simply loaded onto a stick.
+Lavender (薰衣草) is *Lavandula angustifolia*, a dry-hillside shrub in the mint family, and its value as a fragrance material comes from a chemical straddle: soft floral esters over a green, camphoraceous base. The commercial picture is a three-way split between true lavender, lavandin and spike lavender, and most quality problems reduce to which of the three is in the drum. Its Chinese name is a functional description of a European household use, not a classical designation, and the plant has no place in the 香材 canon. In incense it is a difficult material (volatile, short-lived, easily scorched) that works when a resin or wood base carries it and fails when it is simply loaded onto a stick.

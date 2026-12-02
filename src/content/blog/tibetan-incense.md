@@ -11,7 +11,7 @@ brand: "\"IncenseHub\""
 author: "IncenseHub Editorial Team"
 ---
 
-**Direct answer:** 藏香 is a formula, not a note. What arrives in the box is a thick stick rolled by hand from a blended herbal paste, and its character — resinous, herbal, faintly bitter, smouldering rather than sweet — comes from the combination rather than from any single ingredient. A shopper hunting "the smell of Tibet" is hunting the wrong object.
+**Direct answer:** 藏香 is a formula, not a note. What arrives in the box is a thick stick rolled by hand from a blended herbal paste, and its character (resinous, herbal, faintly bitter, smouldering rather than sweet) comes from the combination rather than from any single ingredient. A shopper hunting "the smell of Tibet" is hunting the wrong object.
 
 ## Key facts
 
@@ -92,11 +92,11 @@ The practical question is not "which is most expensive" but "which costs are act
 | Saffron | Precious lift | A subtle top note and colour |
 | Rhododendron | Mountain green note | Extra depth in the green register |
 
-The table is a reading aid, not a recipe. Its point is that a Tibetan stick is built the way a compound perfume is built — several materials each doing one job — and that structure is what a single-name "Tibetan scent" fails to capture.
+The table is a reading aid, not a recipe. Its point is that a Tibetan stick is built the way a compound perfume is built, several materials each doing one job, and that structure is what a single-name "Tibetan scent" fails to capture.
 
 ## Telling the regional styles apart
 
-**Direct answer:** The clearest signal of a traditional Tibetan stick is what is absent — a bamboo core — combined with a thickness no other regional style usually reaches.
+**Direct answer:** The clearest signal of a traditional Tibetan stick is what is absent, a bamboo core, combined with a thickness no other regional style usually reaches.
 
 | Signal | Tibetan stick | Indian agarbatti | Japanese kōh |
 |---|---|---|---|
@@ -127,7 +127,7 @@ Where the line sits: lineage is documented; therapy is not; this page asserts ne
 
 **Direct answer:** When both are in front of you, the decision takes three comparisons: weight in the hand, smell cold, and how the surface looks under a fingernail.
 
-Weight is the first proxy. A dense, heavy baton holds more material and burns longer; a light one is mostly filler and air, and it will be spent quickly. Smell cold is the second: a good herbal stick has a recognisable dry scent at room temperature — juniper, spice, wood — rather than a flat or dusty one. The third is surface texture. A hand-rolled stick varies slightly along its length, and a scrape reveals the same paste inside as outside; a machine-extruded look-alike is uniform, and a coated one shows a different colour at the scratch.
+Weight is the first proxy. A dense, heavy baton holds more material and burns longer; a light one is mostly filler and air, and it will be spent quickly. Smell cold is the second: a good herbal stick has a recognisable dry scent at room temperature (juniper, spice, wood) rather than a flat or dusty one. The third is surface texture. A hand-rolled stick varies slightly along its length, and a scrape reveals the same paste inside as outside; a machine-extruded look-alike is uniform, and a coated one shows a different colour at the scratch.
 
 Ask to break one. A stick that snaps cleanly with a dry, even interior is well made. One that crumbles, or that shows a pale core with a dark sleeve, tells you the paste and the surface were made separately — a sign of a coated product rather than a rolled one.
 
@@ -135,7 +135,7 @@ Ask to break one. A stick that snaps cleanly with a dry, even interior is well m
 
 ## Judging a stick before you light it
 
-**Direct answer:** Three visible signals — the thickness, the presence or absence of a core, and the evenness of the roll — let a buyer read most of a Tibetan stick's character before a single match is struck.
+**Direct answer:** Three visible signals (the thickness, the presence or absence of a core, and the evenness of the roll) let a buyer read most of a Tibetan stick's character before a single match is struck.
 
 The reasoning follows directly from the recipe logic above. A stick that is thin for its type, or built on a bamboo splint, is almost certainly not a traditional roll → the herbal load is lighter → the smoke will be thinner and the scent less dense than a true Tibetan formula. An even, hand-rolled, coreless rod is the honest form. The table lays the signals out plainly:
 
@@ -158,7 +158,7 @@ The sequence is straightforward in outline: dried plants are ground, combined in
 
 **Direct answer:** Three things on a pack are worth checking: whether there is an ingredient list, whether the stick is thick and splint-free, and whether the copy promises something smoke cannot deliver.
 
-- **Composition.** A list of botanicals tells you a formula exists somewhere behind the product. A single flavour name — "juniper" or "sandalwood" — tells you this is a conventional stick wearing a regional costume.
+- **Composition.** A list of botanicals tells you a formula exists somewhere behind the product. A single flavour name, "juniper" or "sandalwood", tells you this is a conventional stick wearing a regional costume.
 - **Construction.** Fat and coreless is the signature. A slim stick around a bamboo splint may be pleasant, but it belongs to a different manufacturing tradition.
 - **Claims.** Words about rooms, mood, and craft are marketing. Words about treating, curing, or balancing are overreach, and they appear most often where the ingredient list is thinnest.
 
@@ -203,7 +203,7 @@ The burn character drives the setup. A dense rod produces more ash and more smok
 
 ## If you want a certain effect, here is where to look
 
-**Direct answer:** The family of Tibetan herbal blends is not one product, so a reader should pick by the register they actually want — greener and smokier, warmer and woodier, or spicier — rather than by the single label "Tibetan."
+**Direct answer:** The family of Tibetan herbal blends is not one product, so a reader should pick by the register they actually want (greener and smokier, warmer and woodier, or spicier) rather than by the single label "Tibetan."
 
 | What you are after | Lean toward | Notes |
 |---|---|---|
@@ -216,7 +216,7 @@ The table is a compass, not a guarantee — recipes shift by lineage, and a give
 
 ## Choosing a Tibetan Stick by Intention
 
-**Direct answer:** Since the family of Tibetan blends is not one product, a reader does best to pick by register and form — what you want the smoke to smell like, and how long you want it to burn — rather than by the single word "Tibetan" on the wrapper.
+**Direct answer:** Since the family of Tibetan blends is not one product, a reader does best to pick by register and form (what you want the smoke to smell like, and how long you want it to burn) rather than by the single word "Tibetan" on the wrapper.
 
 This is the practical close of the whole argument above. The recipe logic means no single "Tibetan scent" exists, so a purchase decision needs concrete anchors. Start from the register: a juniper-forward stick gives the dry, green, high-altitude smoke; a sandalwood-anchored one gives a warmer, creamier burn; a clove-and-saffron-heavy one reads brighter and spicier on top. Then match the form to the session: a thick coreless stick is a slow, dense, hours-long burn, so it suits a long sit or a background room scent, not a quick pause. And read the wrapper for the three signals that matter — an ingredient list, a coreless thick form, and no healing claims. That sequence turns a vague preference into a defensible choice, and it is the honest end of treating Tibetan incense as a recipe tradition rather than a mood.
 
@@ -246,7 +246,7 @@ The recipes come out of a medical system, which is not the same as the product b
 
 ### Q: How does it differ from Indian incense?
 
-Form and intent both diverge. Agarbatti is a slim, bamboo-cored stick built for a bold, immediate, floral-spicy effect — jasmine, rose, champa, sandalwood — and it fills a room quickly. A Tibetan stick is thicker, coreless, and herbal, built from a medicinal formula rather than a single note, and it burns longer with a denser smoke. See [Indian incense](/blog/indian-incense-agarbatti/) for the comparison in full.
+Form and intent both diverge. Agarbatti is a slim, bamboo-cored stick built for a bold, immediate, floral-spicy effect (jasmine, rose, champa, sandalwood) and it fills a room quickly. A Tibetan stick is thicker, coreless, and herbal, built from a medicinal formula rather than a single note, and it burns longer with a denser smoke. See [Indian incense](/blog/indian-incense-agarbatti/) for the comparison in full.
 
 ### Q: How does it differ from Chinese incense?
 

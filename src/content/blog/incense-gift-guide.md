@@ -19,7 +19,7 @@ author: "IncenseHub Editorial Team"
 - **Setting outranks scent.** A room that cannot take smoke rejects the best stick ever made, so the format is chosen before the material.
 - **Three formats survive almost every brief.** A real-material starter with its holder, a no-smoke option (essential-oil beads or an electric heater), and a sample set of three to five genuinely different materials.
 - **A combustion gift is incomplete without a base.** A lit stick needs a heatproof holder; without one the present cannot be used on arrival and hands the recipient a fire risk.
-- **"Gift set" is packaging language.** It says nothing about grade, and the four axes that do — taste fit, completeness, material honesty, smoke fit — are graded on the page's own table.
+- **"Gift set" is packaging language.** It says nothing about grade, and the four axes that do (taste fit, completeness, material honesty, smoke fit) are graded on the page's own table.
 - **Budget follows the same logic.** Money spent on material and hardware survives the first burn; money spent on presentation is discarded within a minute.
 
 ---
@@ -84,7 +84,7 @@ The three are not ranked. They answer different questions: *will they use it*, *
 | Material honesty | Names a wood or resin: sandalwood, frankincense, agarwood | Says only "natural fragrance" or "sandalwood accord" | No — it teaches a false reference |
 | Smoke fit | Low-smoke or no-smoke, matched to the room | Dense smoke for a small or sealed space | Partly — smoking less helps, but the format stays wrong |
 
-Read the table from the right column inward. The two unrecoverable failures — a missing holder and a dishonest material — are the ones that turn a present into an errand or a small deception. Taste is the axis you are allowed to get wrong.
+Read the table from the right column inward. The two unrecoverable failures, a missing holder and a dishonest material, are the ones that turn a present into an errand or a small deception. Taste is the axis you are allowed to get wrong.
 
 *This grading scheme is an editorial judgment, not a standard from any trade body.*
 
@@ -148,7 +148,7 @@ Transit is the second weak point. Long sticks shipped loose in a padded envelope
 
 **Direct answer:** "Gift set" describes how a product is packed and sold, not what grade it is. A box with a bow and six fragrance-oil sticks is a gift set; so is a single piece of real resin in a paper sleeve.
 
-The word earns its place in search results because buyers use it, and it misleads for the same reason. Packaging is cheap; material is not. When a set offers many scents, a burner, a tray, and a bow at a modest total, the arithmetic has to come from somewhere, and the usual place is the material. That is not automatically bad — a well-made synthetic stick can be pleasant and consistent — but it should not be described to the recipient as agarwood.
+The word earns its place in search results because buyers use it, and it misleads for the same reason. Packaging is cheap; material is not. When a set offers many scents, a burner, a tray, and a bow at a modest total, the arithmetic has to come from somewhere, and the usual place is the material. That is not automatically bad, a well-made synthetic stick can be pleasant and consistent, but it should not be described to the recipient as agarwood.
 
 The test is simple. Ask what the set would cost if the packaging disappeared and only the contents remained. If the answer feels implausible, the material is probably the part that was economised. A smaller box with a named wood is the better gift, even though it photographs worse.
 
@@ -176,7 +176,7 @@ The safety line is not optional when the gift involves fire. A first-time user w
 
 ## Evidence status
 
-This page is a selection framework, not a product test. The four-axis grading scheme is an editorial judgment, and no gift was bought, burned, or measured to produce it. The combustion statements rest on the general behaviour of a smouldering stick — heat, a tip that can fall, smoke that has to go somewhere — and on the public indoor-air guidance linked under Sources, not on trials of any product named here. The no-smoke formats are described as a different delivery mechanism with their own limits, not as a safer grade of incense, and no health benefit is claimed for either route.
+This page is a selection framework, not a product test. The four-axis grading scheme is an editorial judgment, and no gift was bought, burned, or measured to produce it. The combustion statements rest on the general behaviour of a smouldering stick (heat, a tip that can fall, smoke that has to go somewhere) and on the public indoor-air guidance linked under Sources, not on trials of any product named here. The no-smoke formats are described as a different delivery mechanism with their own limits, not as a safer grade of incense, and no health benefit is claimed for either route.
 
 ## FAQ
 
@@ -186,7 +186,7 @@ A real-material starter with the holder in the box. Choose sandalwood or frankin
 
 ### Q: What works for a smoke-free home?
 
-A format that releases scent without combustion: essential-oil beads worn or placed in a dish, or an electric heater that warms a small piece of resin. Both avoid the plume and the particulate load that burning creates, which is what makes them acceptable where smoke is not. Neither is a like-for-like substitute — the scent throw is quieter and the material depletes — so describe the trade honestly when you give it. See [aromatherapy beads](/blog/aromatherapy-beads/).
+A format that releases scent without combustion: essential-oil beads worn or placed in a dish, or an electric heater that warms a small piece of resin. Both avoid the plume and the particulate load that burning creates, which is what makes them acceptable where smoke is not. Neither is a like-for-like substitute, the scent throw is quieter and the material depletes, so describe the trade honestly when you give it. See [aromatherapy beads](/blog/aromatherapy-beads/).
 
 ### Q: Is an incense gift set a good idea?
 

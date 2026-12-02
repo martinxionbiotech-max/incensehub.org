@@ -197,7 +197,7 @@ There is a second, quieter use that suits the material better than burning: scen
 
 ## Reading an aroma description critically
 
-> **Direct answer:** Descriptions of this flower tend to borrow the vocabulary of heavier materials — "rich," "deep," "long-lasting" — and those words do not survive a direct comparison. A reader should discount any floral description that promises density.
+> **Direct answer:** Descriptions of this flower tend to borrow the vocabulary of heavier materials ("rich," "deep," "long-lasting") and those words do not survive a direct comparison. A reader should discount any floral description that promises density.
 
 A useful test for any aromatic description is to ask what the material could physically do. A flower built from slender filaments, with no resin ducts and no waxy petal mass, cannot release a heavy, tenacious scent. If a listing calls such a flower "deep," the word is doing marketing work rather than descriptive work.
 
@@ -215,7 +215,7 @@ The practical significance is simple: judge the lot, not the adjectives. A clean
 
 > **Direct answer:** The *Bencao Gangmu* (本草纲目) records 合欢 in its tree section, gives the aliases 合昏 and 夜合, and quotes the line "合欢蠲忿，萱草忘忧." That is a cultural and materia-medica statement about temperament, not a fragrance specification.
 
-The entry sits in 木之二, the second tree section of the materia medica. The aliases it records are the ones discussed above: 合昏 and 夜合, both describing the closing leaves. The quoted line pairs the tree with the daylily: 合欢 dispels 忿 (resentment, anger), 萱草 makes one forget 忧 (sorrow). The pairing is literary and symmetrical — one plant for anger, one for grief — and the line is traditionally traced to Ji Kang's 养生论 (On Nourishing Life), a text about cultivating a settled life rather than a pharmacological manual.
+The entry sits in 木之二, the second tree section of the materia medica. The aliases it records are the ones discussed above: 合昏 and 夜合, both describing the closing leaves. The quoted line pairs the tree with the daylily: 合欢 dispels 忿 (resentment, anger), 萱草 makes one forget 忧 (sorrow). The pairing is literary and symmetrical (one plant for anger, one for grief) and the line is traditionally traced to Ji Kang's 养生论 (On Nourishing Life), a text about cultivating a settled life rather than a pharmacological manual.
 
 Reading that line as a medical claim would be a category error, and reading it as an incense note would be a different one. What the record establishes is that the tree carried a strong association with calm and reconciliation. That association is why the tree appears in gardens, poems, and family imagery. It is not evidence that the flower was burned, and it is not evidence of any clinical effect.
 

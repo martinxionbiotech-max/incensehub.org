@@ -40,13 +40,13 @@ related: ["coriander-seed", "fennel"]
 
 The plant is unremarkable in the field and unmistakable in the hand. It grows as a slender annual, usually less than knee height, with leaves cut into fine threads — a shape that reduces water loss in the dry, sunny places where the species does well. The flowers are small and white to pink, carried in the flat-topped umbels typical of the carrot family. What follows is a dry schizocarp: a fruit that matures as a pair and separates at harvest into two single-seeded halves, each with longitudinal ridges and, beneath the surface, the oil canals that hold the aromatic volatiles.
 
-That botanical detail explains a practical fact. The aroma is not in a resin or a bark; it sits in tiny oil channels inside a thin fruit wall. Anything that breaches the wall — grinding, crushing, rough handling, damp storage — releases those oils and starts the clock on their loss. A whole cumin "seed" is therefore a small sealed package, and a spoon of cumin powder is the same package opened and left open.
+That botanical detail explains a practical fact. The aroma is not in a resin or a bark; it sits in tiny oil channels inside a thin fruit wall. Anything that breaches the wall (grinding, crushing, rough handling, damp storage) releases those oils and starts the clock on their loss. A whole cumin "seed" is therefore a small sealed package, and a spoon of cumin powder is the same package opened and left open.
 
-Wild and feral populations now blur together across the Middle East, South Asia and Central Asia, where the plant has been grown for so long that its original range — the eastern Mediterranean into southwestern Asia — is partly reconstructed rather than observed. Flora of China does not list it as a native species. That absence is consistent with the historical picture: the plant reached China as a crop and a trade good, not as part of the native flora.
+Wild and feral populations now blur together across the Middle East, South Asia and Central Asia, where the plant has been grown for so long that its original range, the eastern Mediterranean into southwestern Asia, is partly reconstructed rather than observed. Flora of China does not list it as a native species. That absence is consistent with the historical picture: the plant reached China as a crop and a trade good, not as part of the native flora.
 
 ## The name is the provenance record
 
-> **Direct answer:** The word 孜然 does not describe the plant; it imitates a foreign one. It transcribes a Central or West Asian term for cumin — compare Persian *zire* and Arabic *kammūn* — and that borrowed form is stronger evidence of the spice's route into China than any later claim of antiquity.
+> **Direct answer:** The word 孜然 does not describe the plant; it imitates a foreign one. It transcribes a Central or West Asian term for cumin, compare Persian *zire* and Arabic *kammūn*, and that borrowed form is stronger evidence of the spice's route into China than any later claim of antiquity.
 
 Chinese plant names usually describe something. 小茴香 ("small fennel-fragrance") names a scent and a resemblance; 八角 ("eight-cornered") names a shape; 花椒 ("flower pepper") names a plant and a taste. 孜然 does neither. It carries no Chinese morpheme that a speaker would recognise as "warm", "seed" or "spice". It is a transcription, and transcriptions enter a language when the thing arrives from outside with its name attached.
 
@@ -149,11 +149,11 @@ There is a useful test that costs nothing. Crush a few fruits between finger and
 
 > **Direct answer:** Cumin appears in modern perfumery and aromatic blending as a warm, savory, food-adjacent note, often used to give a "skin", "grilled" or "spice-market" effect. That is a modern aesthetic choice. It is not a classical Chinese incense role, and no classical text can be cited for it.
 
-The perfume world's cumin is a specific effect rather than a spice-jar smell. In small doses it adds a dry, human warmth — the quality perfumers sometimes call "skin" — and a savory depth under florals. In larger doses it becomes the smell of a spice market or a grill, which is either the point or a disaster depending on the brief. The material is also used in savoury flavour work, where its job is unambiguous.
+The perfume world's cumin is a specific effect rather than a spice-jar smell. In small doses it adds a dry, human warmth, the quality perfumers sometimes call "skin", and a savory depth under florals. In larger doses it becomes the smell of a spice market or a grill, which is either the point or a disaster depending on the brief. The material is also used in savoury flavour work, where its job is unambiguous.
 
 For incense, the honest framing is narrower. Cumin can be burned alone, and it will produce a warm, sharp, food-like smoke. It can sit in a modern blend as a top or middle accent. No classical Chinese temple role exists for it, and no classical text can be cited in support. The distinction is not pedantry. A reader who buys "classical cumin incense" on the strength of a decorative story is buying a story, and the material inside the box may be anything.
 
-The practical question is whether the register suits the composition. Cumin pairs well with resins that can carry its weight — labdanum, benzoin, certain woods — and badly with delicate florals, where its musky edge reads as contamination. It also interacts with smoke: burned cumin's acrid fraction can dominate a censer blend even when the raw material smelled balanced. Testing the actual burn, not just the raw scent, is the only way to know.
+The practical question is whether the register suits the composition. Cumin pairs well with resins that can carry its weight (labdanum, benzoin, certain woods) and badly with delicate florals, where its musky edge reads as contamination. It also interacts with smoke: burned cumin's acrid fraction can dominate a censer blend even when the raw material smelled balanced. Testing the actual burn, not just the raw scent, is the only way to know.
 
 ## Cumin against fennel and coriander seed
 

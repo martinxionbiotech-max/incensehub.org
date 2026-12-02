@@ -77,7 +77,7 @@ The reasoning is arithmetic rather than trade secret. Quote a small run and a la
 
 What you do with that reading depends on which component dominates. If the fixed block is large relative to the variable part, quantity is your lever — a longer run dilutes the block and the unit price falls. If the variable part dominates, quantity buys you very little and you should be arguing about material grade or packaging instead. Buyers routinely push for volume discounts on orders where volume is not the problem, and the two-quote reading is what stops that.
 
-Two cautions keep this honest. The comparison only holds if both quotes describe the same specification; a "larger quantity" quote that quietly drops a grade is not a data point. And many suppliers price in steps tied to how they buy material — a full roll, a full drum, a full pallet — so the curve is a staircase rather than a smooth line. The staircase itself is information: it tells you which lot sizes the factory actually buys in.
+Two cautions keep this honest. The comparison only holds if both quotes describe the same specification; a "larger quantity" quote that quietly drops a grade is not a data point. And many suppliers price in steps tied to how they buy material (a full roll, a full drum, a full pallet) so the curve is a staircase rather than a smooth line. The staircase itself is information: it tells you which lot sizes the factory actually buys in.
 
 ## Three different floors under an order
 
@@ -120,7 +120,7 @@ The fifth is currency and payment structure. A price quoted in one currency and 
 
 ## Briefing a supplier so the number is real
 
-**Direct answer:** Supply five things — product, quantity, packaging, destination, and any hard specification — and the reply becomes a quote rather than an opening bid.
+**Direct answer:** Supply five things (product, quantity, packaging, destination, and any hard specification) and the reply becomes a quote rather than an opening bid.
 
 1. **Product** — format, material family, aroma direction, or a reference product the supplier can inspect.
 2. **Quantity** — a target figure plus the band you would consider, so price breaks can be offered.

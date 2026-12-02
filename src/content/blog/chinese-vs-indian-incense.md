@@ -43,7 +43,7 @@ The judgment boundary worth holding: this difference does not mean one tradition
 
 ## Materials: One Shelf, Two Assignments
 
-**Direct answer:** Both traditions reach for the same aromatic shelf — sandalwood anchors each — but they hand the shared material opposite jobs, and that assignment is the tell.
+**Direct answer:** Both traditions reach for the same aromatic shelf, sandalwood anchors each, but they hand the shared material opposite jobs, and that assignment is the tell.
 
 The Chinese palette runs to agarwood (沉香), sandalwood (檀香), frankincense (乳香), myrrh (没药), borneol (龙脑), clove (丁香) and cassia, folded into structured 合香 recipes where no single note is allowed to dominate. Traditional blending often follows a 君臣佐使 (chief–minister–assistant–guide) hierarchy, which is a way of assigning rank inside the formula rather than a recipe. The Indian palette is narrower at the base and wider at the top: sandalwood as the classic spine, joined by jasmine, rose, champa (plumeria), resins and spice, worked into a masala dough or reduced to a dipped fragrance.
 
@@ -85,7 +85,7 @@ That design produces the most common mismatch in domestic use. "Too strong for m
 
 ## The label question on each side
 
-**Direct answer:** Indian incense has one label question that does real work — masala or dipped — and Chinese incense has its mirror: material or fragrance oil.
+**Direct answer:** Indian incense has one label question that does real work, masala or dipped, and Chinese incense has its mirror: material or fragrance oil.
 
 Start with what the two words describe. Masala is a production route: botanical powders are kneaded into a paste and rolled by hand around the splint, so the aroma is carried by plant material and the price reflects the labour and the load. Dipped is also a route, but a shorter one — a finished core is soaked in liquid fragrance, usually a synthetic or perfume-oil blend, which makes it inexpensive, loud and identical stick to stick. A budget product that smells uniformly strong is almost certainly the second route. China runs the same fork under different words: a stick built from actual wood or resin against one scented with oil. See the [substitution cross-reference](/blog/incense-substitution-cross-reference/).
 
@@ -215,7 +215,7 @@ What you collect follows from the same logic. Chinese incense rewards a keeper o
 
 ## Evidence status
 
-The comparison mixes three kinds of material, and the page keeps them labelled. Production routes are documented practice: masala is a hand-rolled botanical paste, dipped is a core soaked in fragrance oil, and the difference is visible on the stick before it is lit. Historical and etymological claims — 合香 as a compositional discipline, the agar-plus-batti root of agarbatti, the Ming refinement of the stick — are recorded tradition and trade usage, not laboratory findings, and the two gaps the page cannot close are marked `[need-source]` rather than filled with invention. Burn times and moisture behaviour are workshop observation: the direction of the effect is dependable, the specific minutes are not, and a figure printed on a pack outranks any rule of thumb. No health, spiritual, or therapeutic effect is claimed for either tradition; the smoke disclosure applies to both sides.
+The comparison mixes three kinds of material, and the page keeps them labelled. Production routes are documented practice: masala is a hand-rolled botanical paste, dipped is a core soaked in fragrance oil, and the difference is visible on the stick before it is lit. Historical and etymological claims (合香 as a compositional discipline, the agar-plus-batti root of agarbatti, the Ming refinement of the stick) are recorded tradition and trade usage, not laboratory findings, and the two gaps the page cannot close are marked `[need-source]` rather than filled with invention. Burn times and moisture behaviour are workshop observation: the direction of the effect is dependable, the specific minutes are not, and a figure printed on a pack outranks any rule of thumb. No health, spiritual, or therapeutic effect is claimed for either tradition; the smoke disclosure applies to both sides.
 
 ## Summary
 
@@ -249,7 +249,7 @@ The word divides into *agar* (aromatic wood, agarwood) and *batti* (stick or wic
 
 ## Sources
 
-- Trade reporting and supplier documentation on the two production routes — hand-rolled masala and machine-dipped — plus the *agarvarti* root of the name.
+- Trade reporting and supplier documentation on the two production routes, hand-rolled masala and machine-dipped, plus the *agarvarti* root of the name.
 - [Santalum album on GBIF](https://www.gbif.org/species/2889785) — the sandalwood species shared by both traditions.
 - The [what is Chinese incense](/blog/what-is-chinese-incense/) and [Indian incense](/blog/indian-incense-agarbatti/) guides for cross-tradition detail.
 

@@ -97,7 +97,7 @@ The fragrance term descends from Sanskrit *candana*, the scented wood, and passe
 
 **Direct answer:** Both woods are scarce, for unrelated reasons. Sandalwood's constraint is time; red sandalwood's is geography and regulation.
 
-A sandalwood trunk needs decades to load worthwhile oil. Harvest long outran regrowth, and plantations — often intercropped with host plants for the parasitic roots — became the answer. Farmed wood and other *Santalum* species, including Australian *S. spicatum* and Pacific *S. austrocaledonicum*, now fill much of the market.
+A sandalwood trunk needs decades to load worthwhile oil. Harvest long outran regrowth, and plantations, often intercropped with host plants for the parasitic roots, became the answer. Farmed wood and other *Santalum* species, including Australian *S. spicatum* and Pacific *S. austrocaledonicum*, now fill much of the market.
 
 Red sandalwood is constrained by a small wild range and slow growth, and it sits on CITES Appendix II: cross-border movement needs permits and species-level paperwork. The questions differ accordingly. For sandalwood, ask species, origin, and age. For red sandalwood, ask whether the shipment is permitted and whether the permit names the species.
 
@@ -127,9 +127,9 @@ The lesson is narrow and useful: a red colour plus a "sandalwood" name does not 
 
 ## What belongs on a specification
 
-**Direct answer:** Four fields settle the identity of either wood: binomial, origin, form, and — for red sandalwood — permit documentation.
+**Direct answer:** Four fields settle the identity of either wood: binomial, origin, form, and, for red sandalwood, permit documentation.
 
-Put four things on the order: the Latin binomial, the harvest origin, the form, and — for red sandalwood — the permit reference. The binomial is non-negotiable, because no trade name can separate the two. Origin and species together explain the aroma and the price; Indian *S. album* is the benchmark, while Indonesian, Australian, and Pacific wood reads differently. Form decides use: powder for incense, chips for gentle heat, with powder the easier one to stretch, so burn a sample before a bulk order. A legitimate *P. santalinus* shipment carries CITES paperwork that names the species; red powder without it is a legal question before a quality question.
+Put four things on the order: the Latin binomial, the harvest origin, the form, and, for red sandalwood, the permit reference. The binomial is non-negotiable, because no trade name can separate the two. Origin and species together explain the aroma and the price; Indian *S. album* is the benchmark, while Indonesian, Australian, and Pacific wood reads differently. Form decides use: powder for incense, chips for gentle heat, with powder the easier one to stretch, so burn a sample before a bulk order. A legitimate *P. santalinus* shipment carries CITES paperwork that names the species; red powder without it is a legal question before a quality question.
 
 The [sandalwood ingredient page](/ingredients/sandalwood/) and [red sandalwood ingredient page](/ingredients/red-sandalwood/) carry the material profiles; use them as the reference when a supplier's description drifts.
 
@@ -143,7 +143,7 @@ Three ideas cause most of the bad buying here. The first is a misconception wort
 
 ## Evidence status
 
-The botanical and trade statements here are checkable against taxonomy and the CITES checklist: family placement, species names, and Appendix II status are recorded facts rather than inferences. The historical layer is different in kind. 香乘 preserves what 苏颂 wrote, so the yellow-white-purple scheme is evidence of how a Ming reader sorted 檀香, not evidence that the trees belong to one species. Aroma words — creamy, milky, softly spicy — are sensory descriptions, not measurements, and the density test is a field check that sorts a batch without proving a single piece.
+The botanical and trade statements here are checkable against taxonomy and the CITES checklist: family placement, species names, and Appendix II status are recorded facts rather than inferences. The historical layer is different in kind. 香乘 preserves what 苏颂 wrote, so the yellow-white-purple scheme is evidence of how a Ming reader sorted 檀香, not evidence that the trees belong to one species. Aroma words (creamy, milky, softly spicy) are sensory descriptions, not measurements, and the density test is a field check that sorts a batch without proving a single piece.
 
 ## FAQ
 
@@ -153,7 +153,7 @@ No. One is a sandalwood-family evergreen; the other is a legume. *Santalum album
 
 ### Q: Why is red sandalwood called sandalwood at all?
 
-The English phrase is a translation, not a botanical description. 紫檀 ("purple 檀") applied the honorific 檀 to a dense dark wood, and English traders rendered it literally. Because older texts had already sorted 檀香 by shade — yellow, white, purple — the translation looked like a variety name. It is a naming layer, not a family relation.
+The English phrase is a translation, not a botanical description. 紫檀 ("purple 檀") applied the honorific 檀 to a dense dark wood, and English traders rendered it literally. Because older texts had already sorted 檀香 by shade (yellow, white, purple) the translation looked like a variety name. It is a naming layer, not a family relation.
 
 ### Q: Can red sandalwood replace sandalwood in a blend?
 

@@ -40,7 +40,7 @@ The row that determines everything downstream is the material class. Frankincens
 
 ## What the lump is made of
 
-**Direct answer:** Frankincense is an oleo-gum-resin with three fractions — resin acids and diterpenes, a water-soluble polysaccharide gum, and a small volatile oil — and the proportions vary by species, season and tapping.
+**Direct answer:** Frankincense is an oleo-gum-resin with three fractions (resin acids and diterpenes, a water-soluble polysaccharide gum, and a small volatile oil) and the proportions vary by species, season and tapping.
 
 The tree produces the material as a wound response. *Boswellia* species carry resin canals in the bark, and when the bark is cut the canals are severed and the contents flow out. That is a different physiology from the pine resin most people know: conifers produce resin in resin ducts throughout the wood as well as the bark, and the material is dominated by diterpene acids with a large monoterpene fraction. Frankincense is closer to a suspension of resin in a gum solution, with the volatile oil dispersed through both.
 
@@ -52,7 +52,7 @@ This is the reason a fresh tear and a two-year-old tear from the same tree do no
 
 ## Three products from one exudate
 
-**Direct answer:** The same lump becomes three commercial products — whole resin, distilled oil and solvent-extracted absolute — and each holds a different slice of the original material.
+**Direct answer:** The same lump becomes three commercial products (whole resin, distilled oil and solvent-extracted absolute) and each holds a different slice of the original material.
 
 Whole tears are the material with nothing taken away: picked over, freed of bark and grit, sold as they dried. All three fractions are still present, so the lump melts, clings and smells the way it did on the tree. No fraction has been removed or concentrated, which makes this the reference against which the oil and the absolute are judged.
 
@@ -102,7 +102,7 @@ For incense specifically, 乳香 belongs to the stream of blended incense that t
 
 ## Why a resin became ritual
 
-**Direct answer:** Resins earned their place in temples and rites for practical reasons — slow release, portability, visible smoke — long before anyone wrote a theology of incense.
+**Direct answer:** Resins earned their place in temples and rites for practical reasons (slow release, portability, visible smoke) long before anyone wrote a theology of incense.
 
 Start with the map. The trees grow on the dry escarpments of Dhofar in southern Oman and across Hadhramaut in Yemen, and the resin moved north by camel through Sabaean and later Nabataean hands: Shabwa, Petra, Gaza, Alexandria, then the Mediterranean. Pliny the Elder complained about the cost of the Arabian monopoly in the first century, which is a useful reminder that the material was already a luxury good with a long supply chain before the Roman Empire existed.
 
@@ -118,7 +118,7 @@ The loop that formed is worth stating plainly: a resin that volatilises slowly �
 
 **Direct answer:** Frankincense gives up its scent by melting and evaporating, and a flame burns the delicate top notes before they can reach you.
 
-The physical sequence is short and decisive. The resin softens somewhere around 60–100 °C, well below the temperature of any flame. As the melt pool forms, the monoterpenes at the surface evaporate and carry the citrus-pine top. Raise the temperature further and the resin begins to pyrolyse: the molecules crack into smaller, harsher fragments — phenols, aldehydes, soot precursors — and the smell shifts from bright resin to acrid smoke.
+The physical sequence is short and decisive. The resin softens somewhere around 60–100 °C, well below the temperature of any flame. As the melt pool forms, the monoterpenes at the surface evaporate and carry the citrus-pine top. Raise the temperature further and the resin begins to pyrolyse: the molecules crack into smaller, harsher fragments (phenols, aldehydes, soot precursors) and the smell shifts from bright resin to acrid smoke.
 
 | Method | Rough temperature at the material | What happens | Aroma result | Best for |
 |---|---|---|---|---|
@@ -180,7 +180,7 @@ There is no single international grading standard for frankincense. The categori
 | Diluted oil | Evaporation on a warm plate; residue check | Thin, sharp, solvent-like opening; oily residue | Needs a reference |
 | Heavy weighting | Feel and density | Unusually heavy pieces with dull sound | No reliable field test |
 
-These checks are screening tools, not analysis. A water drop can reveal added gum, but frankincense contains its own gum and will react to water anyway; the test is about degree, not presence. A visual inspection can catch crude reconstitution, but a well-made pressed tear is designed to pass a glance. The only definitive methods are laboratory ones — gas chromatography for the volatile profile, microscopy or spectroscopy for structure — and they cost more than most buyers want to spend on a small lot.
+These checks are screening tools, not analysis. A water drop can reveal added gum, but frankincense contains its own gum and will react to water anyway; the test is about degree, not presence. A visual inspection can catch crude reconstitution, but a well-made pressed tear is designed to pass a glance. The only definitive methods are laboratory ones (gas chromatography for the volatile profile, microscopy or spectroscopy for structure) and they cost more than most buyers want to spend on a small lot.
 
 What a buyer can do without a lab is demand specificity. A supplier who names the species, the region, the harvest season and the grade is making claims that can be checked against the material and against other suppliers. A supplier who says only "frankincense, premium grade" is making a claim that cannot be wrong, which is a different and less useful thing.
 
@@ -197,15 +197,15 @@ What a buyer can do without a lab is demand specificity. A supplier who names th
 
 The table's most useful column is the class column. Frankincense and myrrh are exudates; agarwood and sandalwood are woods. That difference decides how each is prepared, how much heat it needs and how it fails. An exudate melts before it burns, so it can be used on a heater; a wood has to smoulder, so it needs a coal or a binder. Substituting one class for another in a formula is not a swap of aromas, it is a swap of physical behaviour.
 
-The frankincense-myrrh pairing is the oldest in the trade and the easiest to misunderstand. They are not two versions of the same smell. Frankincense is bright, volatile and clean; myrrh is darker, heavier and slightly bitter, with a medicinal edge that reads as ancient rather than fresh. Used together they cover a wide band — the bright top and the dark base — which is why the pairing survived in both Chinese medicine and Mediterranean religion. For a deeper comparison, see [frankincense vs myrrh](/blog/frankincense-vs-myrrh/).
+The frankincense-myrrh pairing is the oldest in the trade and the easiest to misunderstand. They are not two versions of the same smell. Frankincense is bright, volatile and clean; myrrh is darker, heavier and slightly bitter, with a medicinal edge that reads as ancient rather than fresh. Used together they cover a wide band, the bright top and the dark base, which is why the pairing survived in both Chinese medicine and Mediterranean religion. For a deeper comparison, see [frankincense vs myrrh](/blog/frankincense-vs-myrrh/).
 
 Set beside the timbers, 乳香 behaves like a brightener rather than a foundation. Layered over agarwood or sandalwood it thins and illuminates them; asked to do their job, it fails, because it has no fibre to smoulder. The [material comparison matrix](/blog/incense-material-comparison-matrix/) maps the whole field, and the [resinous aroma family](/blog/resinous-aroma-family/) places the balsams relative to one another.
 
 ## Boswellic acids: what is in the resin is not what is in the smoke
 
-**Direct answer:** The boswellic acids are heavy triterpenoid compounds locked in the resin fraction — too large to rise with the smoke — and the medical interest in them has not translated into established clinical proof.
+**Direct answer:** The boswellic acids are heavy triterpenoid compounds locked in the resin fraction, too large to rise with the smoke, and the medical interest in them has not translated into established clinical proof.
 
-The boswellic acids — a group that includes KBA and its acetylated form AKBA — are pentacyclic triterpenoid acids. They sit in the resin fraction and they are large, heavy molecules by the standards of aroma chemistry. That size is not a detail; it is the reason they behave the way they do.
+The boswellic acids, a group that includes KBA and its acetylated form AKBA, are pentacyclic triterpenoid acids. They sit in the resin fraction and they are large, heavy molecules by the standards of aroma chemistry. That size is not a detail; it is the reason they behave the way they do.
 
 Volatility falls as molecular size rises. The compounds that reach your nose from a warm lump of resin are small monoterpenes and a few oxygenated derivatives, all light enough to leave the surface at 150–200 °C. The triterpenoid acids are an order of magnitude heavier, and they stay in the residue. What rises is the volatile fraction plus, at higher temperatures, the products of pyrolysis — phenols, aldehydes, furans and particulate matter. None of those is a boswellic acid.
 
@@ -218,7 +218,7 @@ Volatility falls as molecular size rises. The compounds that reach your nose fro
 
 The chain runs: resin heated → volatile monoterpenes leave first → the plume carries those plus pyrolysis products → the heavy acid fraction remains in the residue → inhalation exposure to boswellic acids is minimal and unquantified. Anyone who argues that burning frankincense delivers the studied compounds has skipped the volatility step.
 
-Put the two halves together and the marketing collapses. A sentence that mentions boswellic acids beside a burning tip implies the smoker receives them; the volatility gap says otherwise. Equally, the therapeutic claims made for the resin — joints, breathing, swelling — sit in the traditional-use and early-research pile. Old practice is not proof, and a censer is not a dosing device.
+Put the two halves together and the marketing collapses. A sentence that mentions boswellic acids beside a burning tip implies the smoker receives them; the volatility gap says otherwise. Equally, the therapeutic claims made for the resin (joints, breathing, swelling) sit in the traditional-use and early-research pile. Old practice is not proof, and a censer is not a dosing device.
 
 ## The vocabulary of the trade
 
@@ -293,7 +293,7 @@ For a manufacturer, the consistency question is bigger than any single formula. 
 
 ## Sourcing, sustainability and the tap
 
-**Direct answer:** Nearly all commercial resin is cut from trees growing where they always grew — dry, rocky hillsides with no irrigation and little management — so the real question is how often a tree is wounded and whether young trees survive to replace it.
+**Direct answer:** Nearly all commercial resin is cut from trees growing where they always grew (dry, rocky hillsides with no irrigation and little management) so the real question is how often a tree is wounded and whether young trees survive to replace it.
 
 Tapping is a wounding practice. The harvester cuts shallow strips of bark, the tree responds by exuding resin, and the cut is reopened or extended over a season. A tree can survive this for years, but repeated tapping without rest reduces vigour and yield, and research on *Boswellia* populations in the Horn of Africa has reported poor seedling recruitment and ageing stands in some areas. Land conversion and grazing add pressure that has nothing to do with resin collection.
 
@@ -325,17 +325,17 @@ Follow the decline: warmth and air → the light terpenes leave and oxidise → 
 
 Any burning aromatic produces smoke and fine particles. Burn in a well-ventilated room, keep the burner on a heatproof surface away from curtains and children, and do not inhale concentrated smoke directly. Charcoal discs produce carbon monoxide as well as particulate matter, so they need more ventilation than an electric heater, and they should never be used in a sealed room. People with asthma or other respiratory sensitivity should be cautious with any smoke, and pets should be able to leave the room.
 
-Essential oil is a different exposure route with different rules. Do not swallow frankincense oil, do not apply it undiluted to skin, and treat oxidised oils as more likely to irritate rather than less. None of this page is medical advice, and nothing here supports using frankincense — burned, applied or ingested — to treat a condition. The site's [safety guide](/safety/) and the [incense smoke and air quality evidence](/blog/incense-smoke-air-quality-evidence/) note cover the general case.
+Essential oil is a different exposure route with different rules. Do not swallow frankincense oil, do not apply it undiluted to skin, and treat oxidised oils as more likely to irritate rather than less. None of this page is medical advice, and nothing here supports using frankincense (burned, applied or ingested) to treat a condition. The site's [safety guide](/safety/) and the [incense smoke and air quality evidence](/blog/incense-smoke-air-quality-evidence/) note cover the general case.
 
 ## What this page does not claim
 
 **Direct answer:** This page does not claim that frankincense treats disease, that "natural" means safe, that a grade name proves origin, or that burning resin delivers boswellic acids.
 
-Four boundaries are worth stating, because each is crossed routinely in writing about this resin. Traditional use in Chinese materia medica is a record of practice, and laboratory interest in boswellic acids is a research programme; neither is a clinical finding, and none of this is advice to use the resin for a health condition. "Natural" describes origin, not risk: resin smoke is smoke, and charcoal adds carbon monoxide to the plume. Grade names describe appearance and trade convention, not laboratory results, so "hojari" is a claim about style and origin that only a known supplier — or a paid analysis — can support. And the compounds that interest pharmacologists are not the ones that rise in the smoke, so burning is a way to smell a resin, not a way to take a medicine.
+Four boundaries are worth stating, because each is crossed routinely in writing about this resin. Traditional use in Chinese materia medica is a record of practice, and laboratory interest in boswellic acids is a research programme; neither is a clinical finding, and none of this is advice to use the resin for a health condition. "Natural" describes origin, not risk: resin smoke is smoke, and charcoal adds carbon monoxide to the plume. Grade names describe appearance and trade convention, not laboratory results, so "hojari" is a claim about style and origin that only a known supplier, or a paid analysis, can support. And the compounds that interest pharmacologists are not the ones that rise in the smoke, so burning is a way to smell a resin, not a way to take a medicine.
 
 ## Chinese terms used in this entry
 
-**Direct answer:** The Chinese vocabulary around 乳香 comes from two different systems — the incense trade and the medical materia medica — and the same characters can carry a technical meaning that English paraphrases lose.
+**Direct answer:** The Chinese vocabulary around 乳香 comes from two different systems, the incense trade and the medical materia medica, and the same characters can carry a technical meaning that English paraphrases lose.
 
 | Term | Pinyin | Literal sense | How it is used here |
 |---|---|---|---|
@@ -385,7 +385,7 @@ Frankincense is a dried exudate, not a timber, and everything practical follows 
 
 ## FAQ
 
-**What is the difference between frankincense and myrrh?** Two genera, one family, opposite temperaments. 乳香 is the bright one — lemon peel, pine, a resin that melts into clarity — while 没药 is the dark one, bitter and medicinal, with a weight that sits low in a blend. Chinese physicians named them as a pair and Mediterranean worshippers burned them as a pair, which says they were used together, not that they were alike.
+**What is the difference between frankincense and myrrh?** Two genera, one family, opposite temperaments. 乳香 is the bright one (lemon peel, pine, a resin that melts into clarity) while 没药 is the dark one, bitter and medicinal, with a weight that sits low in a blend. Chinese physicians named them as a pair and Mediterranean worshippers burned them as a pair, which says they were used together, not that they were alike.
 
 **Is frankincense a wood?** No — and the point is practical, not pedantic. What you buy is a dried exudate from the bark, made of resin, gum and a little volatile oil. Timber has fibres and burns as a solid; this material has none, and it liquefies on a warm surface long before it could char.
 

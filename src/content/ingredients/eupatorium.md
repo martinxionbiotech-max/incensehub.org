@@ -29,9 +29,9 @@ related: ["mugwort", "agastache-rugosa"]
 
 ## What eupatorium is
 
-> **Direct answer:** Eupatorium (佩兰, pèilán) is the whole above-ground herb — leaves plus stems — of *Eupatorium fortunei*, gathered and dried. It belongs to the daisy family, not to the orchid family its Chinese name suggests, and it functions in fragrance as a light, leafy, fresh "green" accent.
+> **Direct answer:** Eupatorium (佩兰, pèilán) is the whole above-ground herb, leaves plus stems, of *Eupatorium fortunei*, gathered and dried. It belongs to the daisy family, not to the orchid family its Chinese name suggests, and it functions in fragrance as a light, leafy, fresh "green" accent.
 
-A working definition hinges on three separate ideas that people often collapse into one. First, the material is the *aerial* part of the plant: what gets harvested and dried is the stem-and-leaf mass, never a root, trunk, resin, or seed. Second, the family is Asteraceae — the sunflower-and-daisy clan — which places the herb among leafy aromatics rather than among the woods and gums that dominate incense trade catalogues. Third, the name 佩兰 is a cultural label, not a taxonomic one, and it points to a wearing-and-scenting practice that predates any modern perfumery vocabulary.
+A working definition hinges on three separate ideas that people often collapse into one. First, the material is the *aerial* part of the plant: what gets harvested and dried is the stem-and-leaf mass, never a root, trunk, resin, or seed. Second, the family is Asteraceae, the sunflower-and-daisy clan, which places the herb among leafy aromatics rather than among the woods and gums that dominate incense trade catalogues. Third, the name 佩兰 is a cultural label, not a taxonomic one, and it points to a wearing-and-scenting practice that predates any modern perfumery vocabulary.
 
 The plant reads as a green aromatic in the classical Chinese roster of scented herbs (香草). It shares that bracket with mugwort (艾) and agastache (藿香), two other leafy herbs that lift and brighten a formula. A reader who expects a floral, woody, or resinous character will miss what eupatorium actually does: it supplies a clean, freshly cut-grass note that freshens whatever surrounds it.
 
@@ -45,7 +45,7 @@ The Asteraceae placement carries practical weight. The daisy family is chemicall
 
 ## Chinese name and terminology
 
-> **Direct answer:** 佩兰 (pèilán) means "worn orchid" — 佩 (pèi, "to wear at the belt") joined to 兰 (lán, "orchid") — and it records a sachet-and-clothing practice, while the 兰 itself is a title of fragrance that does not imply botanical kinship with true orchids.
+> **Direct answer:** 佩兰 (pèilán) means "worn orchid" (佩 (pèi, "to wear at the belt") joined to 兰 (lán, "orchid")) and it records a sachet-and-clothing practice, while the 兰 itself is a title of fragrance that does not imply botanical kinship with true orchids.
 
 The two characters unpack cleanly. 佩 means "to wear" or "to carry at the waist," and 兰 means "orchid." Read together they describe an herb that people *wore*, which matches the historical use: the dried herb was packed into sachets and tied into clothing so its fragrance could diffuse against the body. Chinese fragrance culture applied 兰 broadly, bestowing the character on many sweet-smelling plants regardless of family, the way English once used "balsam" or "balm" loosely. Two naming cautions follow from that looseness:
 
@@ -64,7 +64,7 @@ The 兰 trap is a recurring feature of Chinese aromatic nomenclature, and eupato
 | 泽兰 | *Eupatorium japonicum* | Asteraceae | Fresh, herbaceous, lightly aromatic |
 | 泽兰 (classical materia medica) | *Lycopus lucidus* | Lamiaceae | A different, mint-family plant |
 
-Two *Eupatorium* species share the 兰 word with each other, and the classical 泽兰 name attaches to a third plant in an entirely different family. A trader's tag that says only "兰" or "泽兰" has narrowed nothing down; it has only invoked a convention. Pinning the binomial — *Eupatorium fortunei* — is the fix that resolves the whole tangle.
+Two *Eupatorium* species share the 兰 word with each other, and the classical 泽兰 name attaches to a third plant in an entirely different family. A trader's tag that says only "兰" or "泽兰" has narrowed nothing down; it has only invoked a convention. Pinning the binomial, *Eupatorium fortunei*, is the fix that resolves the whole tangle.
 
 ## Where it grows and how it is supplied
 
@@ -72,7 +72,7 @@ Two *Eupatorium* species share the 兰 word with each other, and the classical �
 
 The plant's geography is temperate East Asia. It grows in damp, open, and semi-shaded situations across China, Japan, and Korea. That distribution places it firmly outside the tropical wood-and-resin economy that supplies sandalwood and agarwood; eupatorium moves instead through the everyday herb trade, alongside leafy materia-medica staples. A concrete consequence follows: lots are usually identified by their Chinese materia-medica name, not by any "incense grade," and the herb rarely headlines a catalogue as a standalone aromatic.
 
-For a sourcing buyer the takeaway is that eupatorium is a *secondary* ingredient whose availability rides on broader herb markets. Supply is diffuse, seasonally tied to the harvest, and split between wildcrafted and farm-grown material. The species is not a rare or costly item, so adulteration pressure is low — a point developed later — but correct identification still matters because the 兰/泽兰 confusion persists in the trade.
+For a sourcing buyer the takeaway is that eupatorium is a *secondary* ingredient whose availability rides on broader herb markets. Supply is diffuse, seasonally tied to the harvest, and split between wildcrafted and farm-grown material. The species is not a rare or costly item, so adulteration pressure is low, a point developed later, but correct identification still matters because the 兰/泽兰 confusion persists in the trade.
 
 ## Aroma profile
 
@@ -84,7 +84,7 @@ That mildness has a mechanical explanation worth naming. Light, volatile scent c
 
 ## Why it is used in incense
 
-> **Direct answer:** Eupatorium enters incense as a light, fresh "green" accent that lifts spice- and wood-forward blends, and — more centrally in Chinese tradition — as a sachet and clothing fragrance whose job is to freshen a formula rather than to carry it.
+> **Direct answer:** Eupatorium enters incense as a light, fresh "green" accent that lifts spice- and wood-forward blends, and, more centrally in Chinese tradition, as a sachet and clothing fragrance whose job is to freshen a formula rather than to carry it.
 
 The herb occupies a real but modest niche in Chinese fragrance practice. Two uses stand out:
 
@@ -106,11 +106,11 @@ A buyer who lumps these three together will blend the wrong note into a formula.
 | Mugwort (艾) | *Artemisia argyi* / *A. vulgaris* | Asteraceae | Camphoraceous, bitter, dry |
 | Wormwood (苦艾) | *Artemisia absinthium* | Asteraceae | Strongly bitter, herbaceous, green |
 
-The table shows the pattern: the "green herb" family is wide, and each member leans a different direction. Eupatorium is the gentlest of the set; agastache brings a mint-anise sweetness; mugwort and wormwood lean dry and bitter. Choosing among them is a question of *what kind* of green the formula needs — a soft lift, a minty brightness, or a dry bitter edge — and no single green herb substitutes for another without shifting that character. See the [substitution cross-reference](/blog/incense-substitution-cross-reference/) for the general disambiguation logic.
+The table shows the pattern: the "green herb" family is wide, and each member leans a different direction. Eupatorium is the gentlest of the set; agastache brings a mint-anise sweetness; mugwort and wormwood lean dry and bitter. Choosing among them is a question of *what kind* of green the formula needs (a soft lift, a minty brightness, or a dry bitter edge) and no single green herb substitutes for another without shifting that character. See the [substitution cross-reference](/blog/incense-substitution-cross-reference/) for the general disambiguation logic.
 
 ## Chemistry of the green note
 
-> **Direct answer:** The "green" smell of leafy aromatic herbs is carried by small, volatile molecules — short-chain aldehydes and alcohols plus terpenes — whose low molecular weight lets them diffuse at room temperature and also makes them quick to fade, which is the chemical basis of eupatorium's light, fresh accent.
+> **Direct answer:** The "green" smell of leafy aromatic herbs is carried by small, volatile molecules, short-chain aldehydes and alcohols plus terpenes, whose low molecular weight lets them diffuse at room temperature and also makes them quick to fade, which is the chemical basis of eupatorium's light, fresh accent.
 
 The green register in perfumery has a recognizable chemistry. Freshly cut grass and crushed leaves release a cluster of small volatile compounds — short-chain unsaturated aldehydes and alcohols such as cis-3-hexenol ("leaf alcohol") and hexanal, alongside monoterpenes and sesquiterpenes that round out the herbal body. These molecules are small enough to evaporate freely, which produces the immediate, airy freshness of a bruised leaf. [need-source]
 
@@ -128,13 +128,13 @@ One nuance matters to a blender: drying is where the fresh "green" top note is p
 
 > **Direct answer:** Dried eupatorium is hygroscopic and light-sensitive; it should be stored cool, dry, and away from light in sealed containers, because its value sits in volatile top notes that heat, humidity, and oxygen steadily erode.
 
-Leafy aromatics behave differently from resins and woods in storage. The herb is hygroscopic — it absorbs ambient moisture — and its aromatic payload is a set of volatile compounds that oxidize and evaporate over time. The practical storage rules follow directly:
+Leafy aromatics behave differently from resins and woods in storage. The herb is hygroscopic, it absorbs ambient moisture, and its aromatic payload is a set of volatile compounds that oxidize and evaporate over time. The practical storage rules follow directly:
 
 - **Dry and sealed** — keep the material below a low equilibrium moisture to block mould, and seal it against moisture re-entry.
 - **Cool and dark** — heat accelerates volatile loss and oxidation, and light bleaches the green colour that signals freshness.
 - **Smaller lots, faster turnover** — because the top note fades, buyers are better served buying modest quantities frequently than a large lot that sits for years.
 
-The shelf-life lesson is the mirror image of the incense lesson: the very volatility that makes the note fresh also makes it short-lived. A stale lot — browned, flat, musty — has already surrendered its lift, and no amount of blending will restore it.
+The shelf-life lesson is the mirror image of the incense lesson: the very volatility that makes the note fresh also makes it short-lived. A stale lot (browned, flat, musty) has already surrendered its lift, and no amount of blending will restore it.
 
 ## Sourcing strategy and supply chain
 
@@ -146,13 +146,13 @@ Because the material is inexpensive, the sourcing problem inverts the usual one.
 - **Pin the harvest.** Ask for the harvest year or season; a current-season lot is fresher than one of unknown vintage.
 - **Pin the condition.** Specify clean, green, intact herb with low stem and soil content, and request a sample before committing to volume.
 
-The supply chain itself is short: wild collectors or small growers sell to regional herb wholesalers, who sort and re-sell to incense and materia-medica buyers. Traceability is typically thin — a lot may pass through several hands without a written chain of custody — which is why the buyer's own inspection, not paperwork, is the real quality gate.
+The supply chain itself is short: wild collectors or small growers sell to regional herb wholesalers, who sort and re-sell to incense and materia-medica buyers. Traceability is typically thin, a lot may pass through several hands without a written chain of custody, which is why the buyer's own inspection, not paperwork, is the real quality gate.
 
 ## Economics of the herb
 
 > **Direct answer:** Eupatorium is a low-value, high-volume herb whose economics are dominated by harvest labour and drying, not rarity; its price is flat and its cost advantage comes from buying fresh, correctly identified material rather than chasing grade.
 
-The economics are unglamorous and predictable. Eupatorium is abundant across East Asia, wildcrafted or cheaply cultivated, so scarcity pricing does not apply the way it does to agarwood or sandalwood. The cost of a lot is mostly labour — cutting, gathering, drying, and milling — plus freight. Prices are correspondingly flat, and the price spread between a good lot and a mediocre one is small.
+The economics are unglamorous and predictable. Eupatorium is abundant across East Asia, wildcrafted or cheaply cultivated, so scarcity pricing does not apply the way it does to agarwood or sandalwood. The cost of a lot is mostly labour (cutting, gathering, drying, and milling) plus freight. Prices are correspondingly flat, and the price spread between a good lot and a mediocre one is small.
 
 The commercial implication is counterintuitive for a buyer trained on rare aromatics: paying a premium for "aged" or "special-grade" eupatorium is usually pointless, because the herb has no meaningful age ladder and no scarce high grade. Value comes from buying a *fresh, clean, correctly identified* lot at a fair commodity price and turning it over quickly, not from hunting a premium tier that does not really exist in this material.
 
@@ -170,7 +170,7 @@ The practical quality checks, arranged as a working checklist rather than a narr
 | Cleanliness | Low stem, soil, and foreign herb content | Debris dilutes the aromatic payload |
 | Powder | Even particle-size distribution, correct moisture | Governs packing, burn, and scent release |
 
-There is no standardized numerical grading for this herb, which is itself informative: it is a light, everyday aromatic judged by eye and nose, not by a certified ladder. A buyer who treats the checklist as a routine screen — identity, colour, aroma, cleanliness, powder — will catch nearly every defective lot before it reaches the blend.
+There is no standardized numerical grading for this herb, which is itself informative: it is a light, everyday aromatic judged by eye and nose, not by a certified ladder. A buyer who treats the checklist as a routine screen (identity, colour, aroma, cleanliness, powder) will catch nearly every defective lot before it reaches the blend.
 
 ## Sensory-evaluation method
 
@@ -183,11 +183,11 @@ Sensory evaluation of a leafy herb does not need a laboratory. A repeatable, low
 3. **Visual pass** — compare colour and leaf texture against a known-fresh reference; browning, brittleness, or dustiness counts against the lot.
 4. **Off-note screen** — any musty, sour, or stale odour is disqualifying, because it indicates moisture damage or spoilage.
 
-An organoleptic panel can formalize this with a simple scoring sheet — freshness, greenness, sweetness, and absence of off-notes — but a single careful buyer using the rub-and-sniff method already captures most of the signal that matters.
+An organoleptic panel can formalize this with a simple scoring sheet (freshness, greenness, sweetness, and absence of off-notes) but a single careful buyer using the rub-and-sniff method already captures most of the signal that matters.
 
 ## Buying decision framework
 
-> **Direct answer:** The buying decision for eupatorium reduces to four questions in order — is it the right species, is it fresh, is it clean, and does it fit the formula's dose — with price a distant last because the material is cheap and the real losses are identity and staleness.
+> **Direct answer:** The buying decision for eupatorium reduces to four questions in order (is it the right species, is it fresh, is it clean, and does it fit the formula's dose) with price a distant last because the material is cheap and the real losses are identity and staleness.
 
 A compact decision sequence for a sourcing buyer:
 
@@ -200,9 +200,9 @@ The framework's logic is that eupatorium is a supporting note, so its contributi
 
 ## Adulteration and misidentification
 
-> **Direct answer:** Eupatorium is not a heavily faked aromatic the way agarwood is; its risk is naming — confusion with the same-genus 泽兰 and with the classical materia-medica 泽兰, which is a different, mint-family plant — and the scientific name on the label resolves both.
+> **Direct answer:** Eupatorium is not a heavily faked aromatic the way agarwood is; its risk is naming (confusion with the same-genus 泽兰 and with the classical materia-medica 泽兰, which is a different, mint-family plant) and the scientific name on the label resolves both.
 
-The herb's low value spares it from the sophisticated adulteration that plagues expensive resins and woods. Its actual risk is a naming and identification matter: 佩兰 (*Eupatorium fortunei*) must be kept apart from 泽兰 (*Eupatorium japonicum*), and both must be kept apart from the classical materia-medica 泽兰, which modern botanists place as *Lycopus lucidus*, a Lamiaceae herb. Specifying the binomial — *Eupatorium fortunei* — is the practical fix, and it costs nothing.
+The herb's low value spares it from the sophisticated adulteration that plagues expensive resins and woods. Its actual risk is a naming and identification matter: 佩兰 (*Eupatorium fortunei*) must be kept apart from 泽兰 (*Eupatorium japonicum*), and both must be kept apart from the classical materia-medica 泽兰, which modern botanists place as *Lycopus lucidus*, a Lamiaceae herb. Specifying the binomial, *Eupatorium fortunei*, is the practical fix, and it costs nothing.
 
 A secondary, softer risk is freshness fraud: an old, browned lot sold as if it were current-season. This is not identity fraud in the taxonomic sense, but it is the same kind of quiet misrepresentation, and it is caught by the colour-and-rub screen rather than by any label.
 
@@ -214,7 +214,7 @@ This page is editorial knowledge content, not medical advice. The herb's traditi
 
 ## What a buyer should verify
 
-> **Direct answer:** A buyer should confirm the species (*Eupatorium fortunei*, not the same-genus 泽兰 or the mint-family 泽兰) and then judge freshness by colour and aroma — clean, green, and freshly herbaceous when rubbed — because freshness is the entire margin on a light accent herb.
+> **Direct answer:** A buyer should confirm the species (*Eupatorium fortunei*, not the same-genus 泽兰 or the mint-family 泽兰) and then judge freshness by colour and aroma (clean, green, and freshly herbaceous when rubbed) because freshness is the entire margin on a light accent herb.
 
 The verification list, in order of priority:
 
@@ -247,9 +247,9 @@ Two editorial judgments stand out.
 
 > **Direct answer:** In Japan the same plant, *Eupatorium fortunei*, is known as 藤袴 (fujibakama, "wisteria trousers"), one of the Seven Flowers of Autumn (秋の七草 aki no nanakusa), where it is celebrated as a fragrant seasonal flower rather than as an incense ingredient.
 
-The herb's cultural reach extends past China. Japanese tradition counts 藤袴 (fujibakama) among the Seven Flowers of Autumn — 秋の七草 (aki no nanakusa) — a set of wildflowers tied to the classical poetic calendar. The name 藤袴 literally means "wisteria trousers," a fanciful image for the pale, fringed flower clusters. In this context the plant is admired for its fragrance and its autumnal bloom, and it carries the same species identity, *Eupatorium fortunei*, that the Chinese 佩兰 records under a different name.
+The herb's cultural reach extends past China. Japanese tradition counts 藤袴 (fujibakama) among the Seven Flowers of Autumn, 秋の七草 (aki no nanakusa), a set of wildflowers tied to the classical poetic calendar. The name 藤袴 literally means "wisteria trousers," a fanciful image for the pale, fringed flower clusters. In this context the plant is admired for its fragrance and its autumnal bloom, and it carries the same species identity, *Eupatorium fortunei*, that the Chinese 佩兰 records under a different name.
 
-The parallel is instructive for a buyer. The same species travels under distinct names — 佩兰 in Chinese, 藤袴 in Japanese — and neither name, on its own, tells you the plant is a daisy-family herb. A sourcing label that leans on a local vernacular rather than the binomial repeats the naming trap across a language border, which is one more reason the scientific name stays the anchor.
+The parallel is instructive for a buyer. The same species travels under distinct names (佩兰 in Chinese, 藤袴 in Japanese) and neither name, on its own, tells you the plant is a daisy-family herb. A sourcing label that leans on a local vernacular rather than the binomial repeats the naming trap across a language border, which is one more reason the scientific name stays the anchor.
 
 ## The 香草 tradition in classical poetry
 
@@ -261,7 +261,7 @@ This is a cultural fact, not a botanical or medical one, and it matters for how 
 
 ## Place in the classical fragrance hierarchy (君臣佐使)
 
-> **Direct answer:** In the classical hierarchy of 君臣佐使 — sovereign, minister, assistant, and guide — eupatorium occupies the assistant or guide tier, a light accent that supports heavier base notes rather than leading a formula.
+> **Direct answer:** In the classical hierarchy of 君臣佐使 (sovereign, minister, assistant, and guide) eupatorium occupies the assistant or guide tier, a light accent that supports heavier base notes rather than leading a formula.
 
 Chinese fragrance and formula theory organizes ingredients into roles borrowed from the 君臣佐使 hierarchy: the 君 (sovereign) sets the central character, the 臣 (minister) supports it, the 佐 (assistant) adds nuance or moderates, and the 使 (guide) harmonizes and directs the blend. Under that frame, eupatorium is plainly a 佐 or 使 — a light, green accent that brightens a wood or spice base without claiming the lead.
 
@@ -273,13 +273,13 @@ The assignment follows from the herb's chemistry. Its scent is volatile, mild, a
 
 Placing the herb on a standard aroma wheel clarifies what it is and is not. The "green / herbal" family gathers the fresh, leafy, cut-grass and aromatic-herb scents — the register where eupatorium lives. It does not belong to the woody family (sandalwood, agarwood), the resinous family (frankincense, myrrh), the floral family, or the citrus family, even though it carries a faint sweetness that can read as nearly floral.
 
-That family placement is a useful shorthand for blending. A formula short on brightness benefits from a green-family accent; a formula already heavy with green herbs gains little from another. Knowing the family lets a blender reason about the whole palette — what the blend has too much of, what it lacks — rather than about a single ingredient in isolation. It also explains why eupatorium and mugwort, both green-family herbs, are compared so often and yet are not interchangeable.
+That family placement is a useful shorthand for blending. A formula short on brightness benefits from a green-family accent; a formula already heavy with green herbs gains little from another. Knowing the family lets a blender reason about the whole palette (what the blend has too much of, what it lacks) rather than about a single ingredient in isolation. It also explains why eupatorium and mugwort, both green-family herbs, are compared so often and yet are not interchangeable.
 
 ## Harvest timing and seasonal quality
 
 > **Direct answer:** The aromatic quality of eupatorium tracks the growing season: the herb is at its most fragrant when the aerial parts are in active growth and before heavy flowering, because the volatile "green" compounds peak in young, photosynthetically active tissue.
 
-Like most leafy aromatics, eupatorium's scent is not constant through the year. The volatile green compounds concentrate in young, actively growing tissue, so a harvest taken during vigorous vegetative growth — before the plant puts its energy into flowers and seeds — tends to yield the freshest, most aromatic material. Once flowering is advanced, the leaf oils can thin and the character can shift.
+Like most leafy aromatics, eupatorium's scent is not constant through the year. The volatile green compounds concentrate in young, actively growing tissue, so a harvest taken during vigorous vegetative growth, before the plant puts its energy into flowers and seeds, tends to yield the freshest, most aromatic material. Once flowering is advanced, the leaf oils can thin and the character can shift.
 
 The timing point is practical for a buyer who can ask about it. A lot labelled with its harvest season gives more information than one of unknown vintage, and a current-season cut is the safer bet for a fresh green note. The rule connects back to the chemistry: **young photosynthetically active tissue → peak volatile "green" compounds → a harvest timed to vegetative growth captures the freshest note → a later, flowered harvest trades some of that lift away.** [need-source]
 
@@ -289,7 +289,7 @@ The timing point is practical for a buyer who can ask about it. A lot labelled w
 
 Wild collection carries a responsibility that plantation farming does not. The plant is a perennial, and careless gathering that pulls up the rhizomes destroys the population it depends on. Sustainable practice cuts only the aerial herb, leaves the roots and a portion of the stand intact, spreads pressure across multiple sites, and rests each patch between seasons so it can recover.
 
-For a buyer, sustainability is partly a sourcing preference and partly a supply-security matter: a region that over-harvests today produces less tomorrow. Asking a supplier how their material is collected — wildcrafted or cultivated, and under what restraint — is a legitimate part of due diligence, even for an inexpensive herb, because the long-term availability of a cheap ingredient depends on the health of the wild stands it comes from.
+For a buyer, sustainability is partly a sourcing preference and partly a supply-security matter: a region that over-harvests today produces less tomorrow. Asking a supplier how their material is collected (wildcrafted or cultivated, and under what restraint) is a legitimate part of due diligence, even for an inexpensive herb, because the long-term availability of a cheap ingredient depends on the health of the wild stands it comes from.
 
 ## A blender's dosage notes
 
@@ -297,7 +297,7 @@ For a buyer, sustainability is partly a sourcing preference and partly a supply-
 
 There is no universal percentage for eupatorium, and any figure offered as one would be misleading. The correct dose depends on what the blend already contains: a heavy agarwood or spice base can absorb more green accent than a light floral formula, and a formula that already includes mugwort or agastache may not need eupatorium at all. The practical method is to add in small increments, evaluate the scent before and after combustion, and stop when the green lift appears without the herb's own character becoming obvious.
 
-The logic mirrors the 君臣佐使 role: an assistant is dosed to a purpose, not to a recipe. A blender who treats eupatorium as a brightener — something added until the formula feels fresher — will get more from it than one who chases a number. That is the difference between using a supporting herb well and wasting it.
+The logic mirrors the 君臣佐使 role: an assistant is dosed to a purpose, not to a recipe. A blender who treats eupatorium as a brightener, something added until the formula feels fresher, will get more from it than one who chases a number. That is the difference between using a supporting herb well and wasting it.
 
 ## The genus Eupatorium and its North American relatives
 
@@ -313,11 +313,11 @@ The genus-level perspective is useful chiefly as a reminder of scale: "eupatoriu
 
 Western perfumery has its own vocabulary for the register eupatorium inhabits. Galbanum, a resinous green gum from *Ferula* species, gives the dry, leafy-green top note of classic chypre and fougère perfumes. Violet leaf absolute delivers a fresh, cucumber-green, slightly metallic green. A "fresh-cut grass" accord, built around compounds like cis-3-hexenol and its esters, recreates the smell of a mown lawn. All three live in the same green family that eupatorium occupies by nature, and all three are used the same way: as a brief, bright top note.
 
-The cross-cultural parallel is useful for a blender who thinks only in Chinese terms. The green note is not a Chinese specialty; it is a universal perfume register with shared mechanics. Whatever the tradition calls it — 佩兰, galbanum, violet leaf, cut grass — the behaviour is identical: **low molecular weight volatiles → fast top-note release → immediate freshness → rapid fade → a brightening role, never a fixative.** Recognizing the register lets a blender borrow technique across traditions.
+The cross-cultural parallel is useful for a blender who thinks only in Chinese terms. The green note is not a Chinese specialty; it is a universal perfume register with shared mechanics. Whatever the tradition calls it (佩兰, galbanum, violet leaf, cut grass) the behaviour is identical: **low molecular weight volatiles → fast top-note release → immediate freshness → rapid fade → a brightening role, never a fixative.** Recognizing the register lets a blender borrow technique across traditions.
 
 ## Pairing eupatorium with base notes
 
-> **Direct answer:** Eupatorium's light green lift pairs naturally with heavy, sweet, or camphoraceous bases — sandalwood (檀香), agarwood (沉香), borneol (冰片), camphor (樟脑), and patchouli (广藿香) — where it acts as a counterweight that stops the base from reading heavy or flat.
+> **Direct answer:** Eupatorium's light green lift pairs naturally with heavy, sweet, or camphoraceous bases (sandalwood (檀香), agarwood (沉香), borneol (冰片), camphor (樟脑), and patchouli (广藿香)) where it acts as a counterweight that stops the base from reading heavy or flat.
 
 A supporting note earns its place by contrast with what sits beneath it. The classic bases of Chinese incense each benefit differently from a green lift:
 
@@ -356,7 +356,7 @@ A practical screening step is a simple sieve test: shake the powder through a fe
 
 ## A short glossary of green-note terms
 
-> **Direct answer:** The green register has a small technical vocabulary worth learning, because "green" in practice splits into several distinct sub-characters — leafy, grassy, herbal, and galbanum-green — each with a different aromatic feel.
+> **Direct answer:** The green register has a small technical vocabulary worth learning, because "green" in practice splits into several distinct sub-characters (leafy, grassy, herbal, and galbanum-green) each with a different aromatic feel.
 
 The word "green" is too coarse to be useful on its own. A short glossary of the terms a blender will meet:
 
@@ -371,11 +371,11 @@ Placing eupatorium on this ladder: it is leafy first, herbal second, and only fa
 
 ## Eupatorium across the supply chain
 
-> **Direct answer:** Eupatorium moves through a short, low-margin supply chain — wild collectors or herb farmers (药农) sell to regional brokers (中间商), who sell to wholesalers (批发商) and onward to incense and materia-medica buyers — with thin traceability and seasonally driven availability.
+> **Direct answer:** Eupatorium moves through a short, low-margin supply chain (wild collectors or herb farmers (药农) sell to regional brokers (中间商), who sell to wholesalers (批发商) and onward to incense and materia-medica buyers) with thin traceability and seasonally driven availability.
 
 The chain is unglamorous but worth understanding. Wild collectors or smallholder herb farmers (药农) cut and dry the aerial herb in season. They sell to regional brokers (中间商), who consolidate lots, sort roughly by cleanliness and colour, and pass them to wholesalers (批发商). From the wholesaler the material reaches incense manufacturers, materia-medica dispensaries, and export buyers, often without a written chain of custody.
 
-The structure explains the material's economics and its risks at once. Low margins mean nobody has an incentive to falsify a cheap herb — the adulteration pressure is near zero — but thin traceability means nobody documents the harvest season or the species either. That is why the buyer's own inspection, not paperwork, is the working quality gate for this ingredient.
+The structure explains the material's economics and its risks at once. Low margins mean nobody has an incentive to falsify a cheap herb, the adulteration pressure is near zero, but thin traceability means nobody documents the harvest season or the species either. That is why the buyer's own inspection, not paperwork, is the working quality gate for this ingredient.
 
 ## Regional provenance and its limits
 
@@ -391,7 +391,7 @@ The practical consequence: a buyer should not pay a regional premium for eupator
 
 Every material has a ceiling, and eupatorium's is low. It cannot carry a blend the way sandalwood or agarwood can; its scent lacks the weight and persistence that a base note needs. It fades quickly, both in the jar and on the charcoal or in the stick, so it contributes brightness only in the opening moments of a burn. It has no fixative power, and it will not extend the life of other notes the way a resin or a heavy wood might.
 
-Knowing the ceiling is as useful as knowing the strengths. A buyer or blender who expects eupatorium to lead a fragrance, persist through a long burn, or anchor a formula will be disappointed; one who doses it as a brief green accent gets exactly what the material can give. The honest framing — a light, fresh supporting herb with no staying power — is the accurate one, and it protects a blender from overpaying for an ingredient whose value is character, not endurance.
+Knowing the ceiling is as useful as knowing the strengths. A buyer or blender who expects eupatorium to lead a fragrance, persist through a long burn, or anchor a formula will be disappointed; one who doses it as a brief green accent gets exactly what the material can give. The honest framing (a light, fresh supporting herb with no staying power) is the accurate one, and it protects a blender from overpaying for an ingredient whose value is character, not endurance.
 
 ## Field identification: telling the species apart
 
@@ -405,7 +405,7 @@ None of these terms appear on a sales label, but they are the vocabulary a suppl
 
 > **Direct answer:** *Eupatorium fortunei* is a rhizomatous perennial that overwinters through underground stems, resprouts from the crown each spring, and is propagated by rhizome division or seed — a life cycle that makes it a renewable crop when harvested above ground only.
 
-The plant's biology explains its supply. As a perennial it does not need re-sowing each year; the rhizome overwinters below ground and sends up fresh shoots in spring. Propagation runs two ways: seed germination for establishing new stands, and rhizome division — splitting the underground stem — for multiplying an existing patch. Because the crown and rhizome persist, a stand harvested for its aerial herb will regrow, provided the roots are left intact.
+The plant's biology explains its supply. As a perennial it does not need re-sowing each year; the rhizome overwinters below ground and sends up fresh shoots in spring. Propagation runs two ways: seed germination for establishing new stands, and rhizome division, splitting the underground stem, for multiplying an existing patch. Because the crown and rhizome persist, a stand harvested for its aerial herb will regrow, provided the roots are left intact.
 
 This is the botanical basis of the sustainability rule stated earlier. A harvester who pulls the rhizome kills the plant; one who cuts the aerial herb and leaves the underground stem gets a renewable crop year after year. The life cycle and the harvesting ethics are the same fact seen from two directions, and both point the same way: cut above, leave below.
 
@@ -415,11 +415,11 @@ This is the botanical basis of the sustainability rule stated earlier. A harvest
 
 The cost structure of a leafy herb is simple and honest. The wholesale price per kilogram reflects three inputs: the labour of cutting and gathering, the energy and time of drying, and the freight to move a light, bulky material. There is no scarcity, no ageing ladder, and no expensive extraction to justify a premium. A seller who marks eupatorium up steeply, or invents a "top grade," is adding margin, not value.
 
-For a blender the corollary is that this ingredient should be bought as a bulk commodity — fresh, clean, and correctly named, at a fair flat price — and turned over quickly. Spending scarce attention on price-shopping a cheap herb is misplaced; the real savings come from buying a lot that is actually *Eupatorium fortunei* and actually fresh, because a wrong or stale lot is worth close to nothing no matter how little it cost.
+For a blender the corollary is that this ingredient should be bought as a bulk commodity (fresh, clean, and correctly named, at a fair flat price) and turned over quickly. Spending scarce attention on price-shopping a cheap herb is misplaced; the real savings come from buying a lot that is actually *Eupatorium fortunei* and actually fresh, because a wrong or stale lot is worth close to nothing no matter how little it cost.
 
 ## Testing authenticity without a laboratory
 
-> **Direct answer:** A buyer without laboratory access can still screen eupatorium with four low-tech checks — a visual colour pass, a rub-and-sniff test, an ash-residue look after burning a pinch, and a hand-lens scan for foreign matter — enough to catch the common defects.
+> **Direct answer:** A buyer without laboratory access can still screen eupatorium with four low-tech checks (a visual colour pass, a rub-and-sniff test, an ash-residue look after burning a pinch, and a hand-lens scan for foreign matter) enough to catch the common defects.
 
 Lab confirmation is rare for a cheap herb, so the working screen is organoleptic and observational. Four checks cover most of the risk:
 
@@ -442,7 +442,7 @@ The line drawn here is a fixed policy: cultural and aromatic use is documented a
 
 > **Direct answer:** The way eupatorium is dried shapes its final aroma: gentle shade-drying preserves the delicate green top note, aggressive sun- or kiln-drying volatilizes more of it but speeds throughput, and a slow dry that traps humidity invites mould.
 
-Drying is not a single step but a choice among methods with different trade-offs. Shade-drying, in which the cut herb hangs or spreads under cover with moving air, is slow but gentle and retains the most volatile top note. Sun-drying is faster and cheap, but the radiant heat and ultraviolet degrade the green compounds. Kiln-drying with warm forced air is fastest and most controllable, but an over-hot kiln strips the very note the material is sold for. A batch dried too quickly can also case-harden — a dry outer crust sealing in internal moisture — which later breeds mould bloom in storage.
+Drying is not a single step but a choice among methods with different trade-offs. Shade-drying, in which the cut herb hangs or spreads under cover with moving air, is slow but gentle and retains the most volatile top note. Sun-drying is faster and cheap, but the radiant heat and ultraviolet degrade the green compounds. Kiln-drying with warm forced air is fastest and most controllable, but an over-hot kiln strips the very note the material is sold for. A batch dried too quickly can also case-harden, a dry outer crust sealing in internal moisture, which later breeds mould bloom in storage.
 
 The practical takeaway: a buyer can partly read the drying method in the material itself. Bright green, supple, fragrant herb usually saw careful shade-drying; browned, brittle, flat-smelling herb often saw too much sun or heat. Drying care is invisible on a label but legible in the sample.
 
@@ -452,7 +452,7 @@ The practical takeaway: a buyer can partly read the drying method in the materia
 
 Combustion is a temperature gradient. The smouldering tip of an incense stick holds an ember whose heat vaporizes ingredients in sequence, lightest first. Eupatorium's small volatile molecules are among the first to volatilize, so the green note appears at ignition and is spent while the heavier woods and resins are still warming up. After the opening, the herb contributes ash and a faint herbal char, not fragrance.
 
-For a formulator this is a timing fact, not a defect. A stick built to open bright — green on the inhale, woody on the drydown — uses eupatorium exactly where it belongs: at the front of the evaporation curve. Expecting it to persist is expecting the physics to bend, and the physics will not cooperate.
+For a formulator this is a timing fact, not a defect. A stick built to open bright (green on the inhale, woody on the drydown) uses eupatorium exactly where it belongs: at the front of the evaporation curve. Expecting it to persist is expecting the physics to bend, and the physics will not cooperate.
 
 ## A descriptor bank for the green note
 
@@ -475,7 +475,7 @@ Naming the sub-shading is the difference between "this smells green" and "this l
 
 ## Questions to put to a supplier
 
-> **Direct answer:** A short interrogation — what species, what harvest season, how dried, and what moisture — separates a supplier who controls the herb from one who only resells a name, and the answers cost nothing to obtain.
+> **Direct answer:** A short interrogation (what species, what harvest season, how dried, and what moisture) separates a supplier who controls the herb from one who only resells a name, and the answers cost nothing to obtain.
 
 Before committing to a lot, a buyer should pose a tight set of questions and watch the replies:
 
@@ -502,7 +502,7 @@ Fresh, leafy, and herbaceous, with a gentle sweetness and a clean lift — a "gr
 Primarily as a fragrance — worn in sachets and used to scent clothing, which is exactly what the name 佩兰 ("worn orchid") records. It belongs to the classical roster of scented herbs celebrated in Chinese poetry and ritual. It also appears in traditional materia medica, but this page treats any medicinal use as traditional, not established clinical fact.
 
 ### Q: What part of the plant is used?
-The above-ground herb — the leaves and stems — harvested and dried. The aromatic character comes from the whole aerial herb rather than a root, wood, or seed. The dried material should be clean and green, with a fresh scent when rubbed, and is usually blended rather than burned alone.
+The above-ground herb, the leaves and stems, harvested and dried. The aromatic character comes from the whole aerial herb rather than a root, wood, or seed. The dried material should be clean and green, with a fresh scent when rubbed, and is usually blended rather than burned alone.
 
 ### Q: Why does eupatorium suit sachets more than long-burning incense?
 Its scent compounds are light and volatile enough to diffuse at room temperature, which is what a sachet needs — a fragrance that releases without burning. The same volatility means the note fades quickly, so eupatorium brightens a blend or scents clothing rather than carrying a long burn. The name 佩兰 ("worn orchid") records that non-burning, wearable role.
@@ -516,7 +516,7 @@ See also: [mugwort](/ingredients/mugwort/), [agastache-rugosa](/ingredients/agas
 
 > **Direct answer:** Botanical identity rests on Flora of China and GBIF records for *Eupatorium fortunei*; the 佩兰/泽兰 distinction is a practical screening point, and the aromatic cultural role is historically documented rather than clinical.
 
-The botanical scaffold for this page — height, rhizome, leaf, and inflorescence — comes from the Flora of China treatment and the GBIF occurrence record. The naming distinction between 佩兰 (*Eupatorium fortunei*) and 泽兰 (*Eupatorium japonicum*, plus the classical mint-family 泽兰 *Lycopus lucidus*) is presented as practical disambiguation, not as a botanical novelty. The sachet-and-clothing role and the 香草 cultural tradition are documented aromatic and cultural practice.
+The botanical scaffold for this page (height, rhizome, leaf, and inflorescence) comes from the Flora of China treatment and the GBIF occurrence record. The naming distinction between 佩兰 (*Eupatorium fortunei*) and 泽兰 (*Eupatorium japonicum*, plus the classical mint-family 泽兰 *Lycopus lucidus*) is presented as practical disambiguation, not as a botanical novelty. The sachet-and-clothing role and the 香草 cultural tradition are documented aromatic and cultural practice.
 
 - [Eupatorium fortunei in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200023934)
 - [Eupatorium fortunei on GBIF](https://www.gbif.org/species/5403095)
@@ -525,7 +525,7 @@ The botanical scaffold for this page — height, rhizome, leaf, and inflorescenc
 
 ## Related Resources
 
-> **Direct answer:** The closest companions are the other leafy "green" herbs — mugwort and agastache — plus the same-genus 泽兰 page for disambiguation, the substitution cross-reference for general mix-up logic, and the powder and making guides for practical blending.
+> **Direct answer:** The closest companions are the other leafy "green" herbs, mugwort and agastache, plus the same-genus 泽兰 page for disambiguation, the substitution cross-reference for general mix-up logic, and the powder and making guides for practical blending.
 
 - [mugwort](/ingredients/mugwort/) — the bitter-camphoraceous green herb eupatorium is often measured against.
 - [agastache-rugosa](/ingredients/agastache-rugosa/) — the minty, sweet-anise green herb of the same broad bracket.
@@ -539,4 +539,4 @@ The botanical scaffold for this page — height, rhizome, leaf, and inflorescenc
 
 > **Direct answer:** Eupatorium (佩兰, "worn orchid") is the dried aerial herb of *Eupatorium fortunei*, an Asteraceae perennial Flora of China records at 40–100 cm with three-part stem leaves and corymbs of small heads, valued in Chinese tradition as a sachet-and-clothing fragrance and secondarily as a fresh green incense accent.
 
-The material's whole story compresses to a few lines. Botanically it is *Eupatorium fortunei*, a daisy-family herb of tribe Eupatorieae, whose aromatic part is the stem-and-leaf mass. Its name 佩兰 — "worn orchid" — records a wearing-and-scenting practice, not a taxonomic fact, and the 兰 character is the source of the herb's one real identification hazard: it must be kept apart from the same-genus 泽兰 (*Eupatorium japonicum*) and from the mint-family 泽兰 (*Lycopus lucidus*). Chemically it is a light green note carried by small volatile molecules, which makes it perfect for sachets and quick to fade in a burn. In incense it is a fresh supporting accent, never a base; in trade, correct identification, clean green condition, and freshness outweigh any premium a label might claim. See the [scent guide](/blog/scent-guide/) for where this note sits among the wider aromatic palette.
+The material's whole story compresses to a few lines. Botanically it is *Eupatorium fortunei*, a daisy-family herb of tribe Eupatorieae, whose aromatic part is the stem-and-leaf mass. Its name 佩兰, "worn orchid", records a wearing-and-scenting practice, not a taxonomic fact, and the 兰 character is the source of the herb's one real identification hazard: it must be kept apart from the same-genus 泽兰 (*Eupatorium japonicum*) and from the mint-family 泽兰 (*Lycopus lucidus*). Chemically it is a light green note carried by small volatile molecules, which makes it perfect for sachets and quick to fade in a burn. In incense it is a fresh supporting accent, never a base; in trade, correct identification, clean green condition, and freshness outweigh any premium a label might claim. See the [scent guide](/blog/scent-guide/) for where this note sits among the wider aromatic palette.

@@ -59,7 +59,7 @@ Behind the volatiles sits a fraction that does not travel in smoke. Phenolic aci
 
 The practical result is a middle note. Phthalides leave faster than a resin but slower than anise or citrus, so they arrive after the bright opening and before the heavy base has fully opened. A composition without a middle can feel like two separate smells in the same room; this root is one way to join them.
 
-Bitterness is the other half of the signature. In smoke it reads as depth to one nose and as harshness to another, and the difference is mostly dose. At a trace it gives a blend a grown-up, rooty weight. Pushed harder it takes over and the room smells like a dispensary. No fixed threshold exists — the formula, the format, and the size of the room all move it — but the direction is reliable.
+Bitterness is the other half of the signature. In smoke it reads as depth to one nose and as harshness to another, and the difference is mostly dose. At a trace it gives a blend a grown-up, rooty weight. Pushed harder it takes over and the room smells like a dispensary. No fixed threshold exists (the formula, the format, and the size of the room all move it) but the direction is reliable.
 
 ## Where it sits in a blend
 
@@ -83,7 +83,7 @@ There is a physical side too. Dense tissue grinds to a powder that packs tightly
 
 ## Two binomials, one drug
 
-> **Direct answer:** Two names circulate for the same cultivated material. Chinese and older European sources use *Ligusticum chuanxiong*; several modern databases place it under *Conioselinum anthriscoides*. The plant did not change — the labels did — and 川芎 remains the field that stays stable across documents.
+> **Direct answer:** Two names circulate for the same cultivated material. Chinese and older European sources use *Ligusticum chuanxiong*; several modern databases place it under *Conioselinum anthriscoides*. The plant did not change, the labels did, and 川芎 remains the field that stays stable across documents.
 
 Umbellifer taxonomy drifts for understandable reasons. Genera in this family are separated by fruit anatomy that photographs badly, and molecular work has moved species across genus lines. The result for a buyer is mundane: either binomial can appear on a certificate, a flora entry, or a supplier's sheet, and sometimes both appear on the same page.
 
@@ -116,7 +116,7 @@ The logic belongs to 道地 (dào dì), the convention that a drug raised in its
 | 道地 | Raised in the traditional district | Any measured quality parameter |
 | *Ligusticum chuanxiong* | Botanical identity | Origin entirely |
 
-A name is a claim to be checked, not a certificate. Checking is documentary — a stated district, a harvest year, a supplier who can describe the chain — plus sensory confirmation that the root still has the expected punch. What the name cannot do is prove itself.
+A name is a claim to be checked, not a certificate. Checking is documentary (a stated district, a harvest year, a supplier who can describe the chain) plus sensory confirmation that the root still has the expected punch. What the name cannot do is prove itself.
 
 Here a distinction is worth holding. "Sichuan" in the name has real content: it tells you which regional system produced the reference material and which practices are associated with it. It does not tell you where a particular sack came from. Treating the convention as a guarantee is one mistake; dismissing it as marketing is the opposite mistake, and both lose information.
 
@@ -137,7 +137,7 @@ The confusion is easy to understand. Both are umbellifers of the lovage group, b
 
 Screening is sensory and documentary at the same time. Smell both: chuanxiong reads rounder, with a sweetness beneath the pungency; gaoben reads sharper, with a camphoraceous lift that catches the back of the nose. Look at the piece: chuanxiong is a knotted rhizome with visible bud scars; gaoben tends to be longer and more root-like. Then read the paperwork, where the drug name should be written rather than implied by a genus.
 
-Why does the distinction matter to a reader? Not because of pharmacology — this page makes no medical claims — but because a formula's identity depends on it. A blend that names 川芎 and receives 藁本 has a different aromatic spine, and once the powder is in the mix the error is invisible. Naming the drug is the only defence that survives grinding.
+Why does the distinction matter to a reader? Not because of pharmacology, this page makes no medical claims, but because a formula's identity depends on it. A blend that names 川芎 and receives 藁本 has a different aromatic spine, and once the powder is in the mix the error is invisible. Naming the drug is the only defence that survives grinding.
 
 ## From field to powder
 
@@ -153,7 +153,7 @@ The sequence is short and unforgiving.
 
 Step three is where most failures begin. Dry too fast and the surface seals; the middle stays damp and the lot turns sour in the sack over the following weeks. Dry too slowly in humid weather and mould gains a foothold. The right pace lets water migrate out while staying ahead of spoilage, and it is judged by feel and experience rather than by a fixed schedule.
 
-Traditional pharmacy adds steps that belong to medicine rather than to incense: slicing, wine-frying, steaming with other materials. Those treatments change the nose — wine-frying softens the pepper and adds a fermented note — and they are recorded here as traditional practice, not as recommendations for a burner. Anyone who wants the root's own character should begin with the plain dried rhizome.
+Traditional pharmacy adds steps that belong to medicine rather than to incense: slicing, wine-frying, steaming with other materials. Those treatments change the nose, wine-frying softens the pepper and adds a fermented note, and they are recorded here as traditional practice, not as recommendations for a burner. Anyone who wants the root's own character should begin with the plain dried rhizome.
 
 Grinding is the last chance to spoil the material. A fine powder releases its volatiles in a rush and can read sharp; a coarse powder gives them up slowly and unevenly. For incense a middle-coarse grind, one that passes a standard sieve but keeps some texture, usually meters the aroma across the burn better than a flour-fine powder that dumps everything at the front.
 ## Forms, and what storage costs you
@@ -193,7 +193,7 @@ Grading itself is editorial. No universal commercial scale exists for a small bu
 
 Two sacks that pass the same identity check can still behave differently, because four ordinary variables move between deliveries.
 
-**Moisture.** A slightly damp lot smells muted and turns sour in storage. An over-dried lot is brittle, dusty, and already losing volatiles. The feel in the hand — cool and dry against clammy or bone-dry — is a better guide than appearance.
+**Moisture.** A slightly damp lot smells muted and turns sour in storage. An over-dried lot is brittle, dusty, and already losing volatiles. The feel in the hand, cool and dry against clammy or bone-dry, is a better guide than appearance.
 
 **Piece size.** Whole rhizomes dry and keep differently from slices, and slices differently from powder. A lot of thin slices has far more exposed surface than a lot of whole pieces, so it fades faster and needs a shorter rotation. When a supplier silently changes form between orders, the blend changes even though the material did not.
 
@@ -257,7 +257,7 @@ The boundary is worth stating. Chuanxiong cannot supply brightness, it cannot su
 
 > **Direct answer:** Celery seed and celery leaf carry phthalide notes of their own, and the family resemblance to chuanxiong is real. They are still different materials: one is a kitchen spice with a green, bright lift, the other a dense medicinal root with bitterness and weight. The resemblance explains the confusion; it does not justify the swap.
 
-This is a common shortcut in workshops where the root is hard to buy. The reasoning sounds sensible — same family, same aromatic family, both smell of celery — and the first sniff seems to confirm it. The second sniff usually does not. Celery seed is lighter, greener, and more one-dimensional; it arrives quickly and leaves quickly. Chuanxiong is slower, denser, and carries a bitter floor that celery does not.
+This is a common shortcut in workshops where the root is hard to buy. The reasoning sounds sensible (same family, same aromatic family, both smell of celery) and the first sniff seems to confirm it. The second sniff usually does not. Celery seed is lighter, greener, and more one-dimensional; it arrives quickly and leaves quickly. Chuanxiong is slower, denser, and carries a bitter floor that celery does not.
 
 The substitution also changes the mechanics of a stick. Celery seed is a small, oily fruit; the root is a solid starch-and-fibre mass. Swapping one for the other alters how the mix packs, how fast it draws, and how much smoke the formula produces.
 
@@ -375,7 +375,7 @@ The [safety guide](/safety/) covers the general case for incense smoke. The root
 
 **How is it different from 藁本?** They are siblings, not synonyms. 川芎 comes from *Ligusticum chuanxiong* and is a compact knotted rhizome; 藁本 comes from *Ligusticum sinense* and runs longer, more fibrous, and sharper on the nose. The *Bencao Gangmu* keeps them in adjacent but separate entries, and so should a purchase order.
 
-**Does the name guarantee Sichuan origin?** No. 出蜀中者，為川芎 records a 道地 convention — the district whose material set the reference — and a convention is not a lot certificate. Ask for the growing district and harvest year if the claim matters to you.
+**Does the name guarantee Sichuan origin?** No. 出蜀中者，為川芎 records a 道地 convention, the district whose material set the reference, and a convention is not a lot certificate. Ask for the growing district and harvest year if the claim matters to you.
 
 **Can celery seed stand in for it?** For a green, savoury lift, celery seed can be the better tool. As a direct replacement, it fails: a fruit is not a rhizome, the release is quicker, the bitterness is missing, and the stick packs differently.
 

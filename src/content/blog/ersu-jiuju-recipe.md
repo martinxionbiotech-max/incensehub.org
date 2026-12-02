@@ -12,7 +12,7 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-**Direct answer:** 二苏旧局 is a contemporary 合香 by 陈云君 (Chen Yunjun) from his *燕居香语* — not an ancient 香谱 text — built on a wood core of agarwood and sandalwood, lifted by frankincense, grounded by amber, and finished with a honey binder and a jasmine coat.
+**Direct answer:** 二苏旧局 is a contemporary 合香 by 陈云君 (Chen Yunjun) from his *燕居香语*, not an ancient 香谱 text, built on a wood core of agarwood and sandalwood, lifted by frankincense, grounded by amber, and finished with a honey binder and a jasmine coat.
 
 ## Key facts
 
@@ -33,7 +33,7 @@ The ingredient line reads 沉香、檀香、乳香、琥珀、蜂蜜、茉莉花
 
 ## Why the split assistant is the real lesson
 
-**Direct answer:** The 佐 (assistant) role here is split across two materials pulling opposite ways — frankincense lifts while amber settles — which shows "assistant" is a function, not a count.
+**Direct answer:** The 佐 (assistant) role here is split across two materials pulling opposite ways, frankincense lifts while amber settles, which shows "assistant" is a function, not a count.
 
 In a one-assistant formula, that seat goes to a single material with a single task. Here it is two, and they are not even aligned. Frankincense is a bright, volatile resin that evaporates fast and opens the top of the scent; amber is dense and slow, grounding the base and holding it down. Putting both in the same role shows the role system describes *what a material does in the structure*, not how many materials fill the slot.
 
@@ -45,13 +45,13 @@ There is a second chain in the wood-plus-resin core. The diced woods are held to
 
 **Direct answer:** 二苏旧局 records no fixed 两/钱 ratio — its modern source describes a method, not a measured formula, so the proportions are unverified.
 
-What survives in the source is the material list, not the amounts. The quantities sit loose and shift between retellings, so no figure belongs here. What the recipe hands down is a *structure* — wood core, resin lift, honey binder, floral coat — rather than a measured ratio. The 香谱 and 香乘 entries in this cluster behave differently: those carry actual 两/钱 figures.
+What survives in the source is the material list, not the amounts. The quantities sit loose and shift between retellings, so no figure belongs here. What the recipe hands down is a *structure* (wood core, resin lift, honey binder, floral coat) rather than a measured ratio. The 香谱 and 香乘 entries in this cluster behave differently: those carry actual 两/钱 figures.
 
 For those that weigh, the classical units are 两, 钱, and 分, and the honest rule is to read ratios rather than convert to grams, since the gram value shifts by dynasty. The full unit table lives in the [recipe library](/blog/chinese-incense-recipes/). 二苏旧局 has no ratio to read, which is itself information: a modern source describing a method rather than a measure.
 
 ## Revival vs Original: A Confusion Table
 
-**Direct answer:** The recipe invites one specific mix-up — it looks ancient but is not — and the table is the fastest way to keep the two categories apart.
+**Direct answer:** The recipe invites one specific mix-up, it looks ancient but is not, and the table is the fastest way to keep the two categories apart.
 
 | Signal | 二苏旧局 (this recipe) | A 香谱/香乘 original |
 |---|---|---|
@@ -61,7 +61,7 @@ For those that weigh, the classical units are 两, 钱, and 分, and the honest 
 | Attribution | "Two Su" as poetic label | Famous names as legend, too |
 | Structure | Wood core + resin lift + honey + floral coat | Varies, but weighed |
 
-The trap: "written in the classical idiom" reads to many people as "ancient." It is not. The Su brothers' names are borrowed for atmosphere — a scholar's room, books, a low table, unhurried talk — and no record ties either man to this mixture. Read the revival/original line as part of the recipe's meaning: the formula is honest about being modern, which is exactly why it is a good entry point.
+The trap: "written in the classical idiom" reads to many people as "ancient." It is not. The Su brothers' names are borrowed for atmosphere (a scholar's room, books, a low table, unhurried talk) and no record ties either man to this mixture. Read the revival/original line as part of the recipe's meaning: the formula is honest about being modern, which is exactly why it is a good entry point.
 
 ## The Dicing Decision: Why Cubes, Not Powder
 
@@ -73,7 +73,7 @@ The dicing keeps agarwood and sandalwood as the long, quiet foundation instead o
 
 ## The Honey-Binder Chain
 
-**Direct answer:** Honey is the recipe's structural load — it turns a loose mix of cubes and powders into a solid pill that can smoulder as one object — and its slow caramelization paces the whole release.
+**Direct answer:** Honey is the recipe's structural load, it turns a loose mix of cubes and powders into a solid pill that can smoulder as one object, and its slow caramelization paces the whole release.
 
 Honey does two jobs at two different times. During the making → it coats every particle and, as it dries, welds the mass into a firm pill → the pill holds its shape through rolling and drying. During the burning → heat caramelizes the honey gradually → the sugars darken and melt slowly → the resins and woods release in the order their volatility dictates → the honey's slow melt is the metronome that sets the sequence.
 
@@ -89,7 +89,7 @@ This is the same even-drying logic as a coil or a stick: the surface sets first,
 
 ## The amber question
 
-**Direct answer:** 琥珀 here is the fossil resin — dense, slow, grounding — and its job is the opposite of frankincense's, which is exactly why the two share the assistant seat.
+**Direct answer:** 琥珀 here is the fossil resin (dense, slow, grounding) and its job is the opposite of frankincense's, which is exactly why the two share the assistant seat.
 
 Amber is easy to misread as a wood or a gem. In the classical incense context it is the hardened resin of ancient trees, and it behaves in a specific way: amber is dense and slow → it does not evaporate readily → it grounds the blend and holds the low register → it balances frankincense's quick, bright lift → the two together make the assistant seat do two jobs at once. A reader who understands why amber sits beside frankincense has understood the role system itself. The material has its own entry: [amber](/ingredients/amber/).
 
@@ -108,7 +108,7 @@ Nothing in the list is exotic; the novelty is the *arrangement* — the dicing, 
 
 ## Reading the formula as a template
 
-**Direct answer:** Strip the names away and 二苏旧局 is a reusable pattern — a slow wood body, a two-material assistant, a binder that also paces, and a surface layer that opens — and the pattern, not the ingredient list, is what a maker can carry to another blend.
+**Direct answer:** Strip the names away and 二苏旧局 is a reusable pattern (a slow wood body, a two-material assistant, a binder that also paces, and a surface layer that opens) and the pattern, not the ingredient list, is what a maker can carry to another blend.
 
 The test is what can move and what cannot. The woods can change: another dense, slow-burning wood can hold the 君 seat if it releases over the length of the burn. The assistant pair can change too, provided one material lifts and the other settles — the split is the point, not the specific pair. What cannot move without breaking the design is the order: a coat must sit outside the body, and the binder must outlast the resins it carries.
 
@@ -146,7 +146,7 @@ For a collector the same point lands differently. A period original is valued fo
 Modern, and the distinction is the most important thing to get right. 陈云君's *燕居香语* is a recent manual, and it writes in the old 合香 register. Its name and its shape are old in style; its text is not a Song or Ming 香谱 entry. Retellings often slip and present it as a period formula. "Modern revival" is the accurate frame, and it is why no historical weights are assigned here.
 
 ### Q: Where does the "two Su" name come from?
-苏轼 (Su Shi) and 苏辙 (Su Zhe), the Song-dynasty brothers who rank among the era's celebrated writers. "二苏" gestures at them, but the gesture is poetic rather than documentary: nothing connects either brother to this blend. The recipe uses their names to summon a scholar's study — quiet, bookish, deep-wood — and the reader should treat that as a mood-setting label, not a record.
+苏轼 (Su Shi) and 苏辙 (Su Zhe), the Song-dynasty brothers who rank among the era's celebrated writers. "二苏" gestures at them, but the gesture is poetic rather than documentary: nothing connects either brother to this blend. The recipe uses their names to summon a scholar's study (quiet, bookish, deep-wood) and the reader should treat that as a mood-setting label, not a record.
 
 ### Q: What job does the jasmine coat perform?
 Jasmine forms the shell of the pill, so it speaks first: a clean, bright floral ahead of the agarwood. Because the shell meets heat before the interior, the experience arrives in two stages — a light top yielding to the quiet, resinous body. Within the role system it belongs, with the honey, to the 使 (guide) seat: it governs presentation, not the core.
@@ -155,7 +155,7 @@ Jasmine forms the shell of the pill, so it speaks first: a clean, bright floral 
 Because surface area sets the release rate. Powdered wood warms through at once and spends its note in a quick flash; a cube heats inward slowly and keeps releasing across the whole burn. Grinding everything would flatten the layering the recipe is built on, collapsing the slow wood core into the same fast timeline as the resins. The dice is the cheapest way to keep the body of the blend behind the opening.
 
 ### Q: Why honey rather than another binder?
-It is the binder and the pace-setter, not a flavoring. Honey holds the diced woods and ground resins together as a solid pill, and as the pill smolders it caramelizes slowly, releasing the resins in the order their volatility dictates rather than all at once. That is why the blend reads as a sequence — frankincense first, amber later — instead of a single chord. It turns a pile of powder into a timed release.
+It is the binder and the pace-setter, not a flavoring. Honey holds the diced woods and ground resins together as a solid pill, and as the pill smolders it caramelizes slowly, releasing the resins in the order their volatility dictates rather than all at once. That is why the blend reads as a sequence (frankincense first, amber later) instead of a single chord. It turns a pile of powder into a timed release.
 
 ---
 

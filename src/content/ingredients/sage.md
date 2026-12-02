@@ -69,7 +69,7 @@ One distinction worth making early, because it drives most blending mistakes: th
 | Native Chinese salvia | *Salvia japonica* and relatives | China, Japan, Korea | Variable; often mild and green | Garden and wild plant; regional names |
 | 丹参 | *Salvia miltiorrhiza* | China | Earthy, bitter root | Materia medica; the root, not the leaf |
 
-The naming trap is structural rather than accidental. 鼠尾草 translates the shape of the flower spike — "mouse-tail herb" — and a shape does not identify a species. A Chinese reader meeting 鼠尾草 in a plant guide is likely looking at a native *Salvia*; a Western reader meeting "sage" in a recipe is looking at *S. officinalis*; a reader meeting "sage bundle" in a wellness shop is usually looking at *S. apiana*. Three readers, three plants, one word.
+The naming trap is structural rather than accidental. 鼠尾草 translates the shape of the flower spike, "mouse-tail herb", and a shape does not identify a species. A Chinese reader meeting 鼠尾草 in a plant guide is likely looking at a native *Salvia*; a Western reader meeting "sage" in a recipe is looking at *S. officinalis*; a reader meeting "sage bundle" in a wellness shop is usually looking at *S. apiana*. Three readers, three plants, one word.
 
 This matters because the plants are not interchangeable in the hand. White sage is brighter and more resinous, with a smoke that reads cleaner and sweeter at low mass. Clary sage is muskier and softer, and its oil is a perfumery material rather than a culinary one. 丹参 is a root drug with its own chemistry, and burning its leaf tells you nothing about the root. A buyer who orders "sage" and receives white sage has not been handed a synonym; they have been sent a different plant with a different scent, a different cultural load and a different price.
 
@@ -106,7 +106,7 @@ There is a second, quieter loss that happens after drying: storage. Sage leaf st
 The sequence runs in a fixed order, and knowing it explains most of what people observe at the burner:
 
 1. Heat reaches the leaf → water leaves first → the leaf curls and darkens.
-2. The volatile terpenes — cineole, camphor, thujone, borneol — vaporize ahead of the flame front → this is the aromatic minute, and it is where nearly all the scent lives.
+2. The volatile terpenes (cineole, camphor, thujone, borneol) vaporize ahead of the flame front → this is the aromatic minute, and it is where nearly all the scent lives.
 3. Cellulose and lignin break down → fine particulate, carbon monoxide, and a mixed organic load → the visible smoke.
 4. The residue becomes char and ash → from here on the note is tar, not herb.
 
@@ -170,9 +170,9 @@ Rosemary is the nearest useful comparison for a blender, because it occupies the
 
 > **Direct answer:** Use sage as an accent that sits behind the main material, not as a base. If sage is the first thing a person can name in the smoke, the dose is too high.
 
-The practical rule comes from how the note behaves over heat. Sage's volatiles arrive early and loudly, then fade into char. A blend built around a slow base — sandalwood, agarwood, a resin — will therefore show sage as a bright opening and lose it. That can be exactly the effect wanted: a dry herbal lift at the start of a burn that settles into the base. It is a poor choice for a material meant to hold a constant note for an hour.
+The practical rule comes from how the note behaves over heat. Sage's volatiles arrive early and loudly, then fade into char. A blend built around a slow base (sandalwood, agarwood, a resin) will therefore show sage as a bright opening and lose it. That can be exactly the effect wanted: a dry herbal lift at the start of a burn that settles into the base. It is a poor choice for a material meant to hold a constant note for an hour.
 
-Pairing logic follows the same principle. Resins (benzoin, frankincense) soften the dry edge and give the sage something to sit on. Citrus peel meets the camphor without fighting it. Cedar and sandalwood give a dry-wood floor that the herb can float above. Clove and cassia will overwhelm it if used at normal spice levels. And the one pairing to avoid is another camphor bomb — eucalyptus, borneol, rosemary, camphor — because the stack reads as one undifferentiated medicinal cloud.
+Pairing logic follows the same principle. Resins (benzoin, frankincense) soften the dry edge and give the sage something to sit on. Citrus peel meets the camphor without fighting it. Cedar and sandalwood give a dry-wood floor that the herb can float above. Clove and cassia will overwhelm it if used at normal spice levels. And the one pairing to avoid is another camphor bomb (eucalyptus, borneol, rosemary, camphor) because the stack reads as one undifferentiated medicinal cloud.
 
 In the 君臣佐使 (chief–minister–assistant–guide) grammar of Chinese formulas, sage cannot hold 君. It is not in the canon, so it has no classical rank to hold. In a modern blend it behaves as 佐, an assistant that colours the accord, or at most as 使 when a small dry note is guiding the opening. Treating it as a structural material is the common mistake; the structure has to come from somewhere else. This ranking is an editorial judgment about how the material behaves, not a claim about historical practice.
 
@@ -213,7 +213,7 @@ The general combustion guidance on this site applies here as it does elsewhere: 
 | Burning sage "purifies" air or a room | Not established | Smoke adds particulate; no purification mechanism is demonstrated here |
 | Sage strengthens memory, as herbals claimed | Traditional belief | A long-repeated European herbal claim, not a finding this page relies on |
 
-The last line is the one to handle with care. European herbals did treat sage as a memory herb, and the claim is old enough to have its own Latin tag. Age is not evidence. A traditional belief can be reported as a traditional belief — which is what this page does — without being upgraded into a health claim.
+The last line is the one to handle with care. European herbals did treat sage as a memory herb, and the claim is old enough to have its own Latin tag. Age is not evidence. A traditional belief can be reported as a traditional belief, which is what this page does, without being upgraded into a health claim.
 
 The same discipline applies to the smoke. "Cleansing" is a description of a ritual intention, not a measured effect on air quality. A room that smells of sage smoke smells different; that is a sensory fact. Whether it is cleaner is a different question, and the honest answer is that burning things generally makes indoor air worse, not better.
 

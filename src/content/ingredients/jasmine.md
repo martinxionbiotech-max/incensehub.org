@@ -215,7 +215,7 @@ Dose matters as much in incense as in perfume. Jasmine reads sweet and heavy, an
 
 **Direct answer:** A jasmine accord has to do four jobs at once: supply a sweet-floral body, add a green lift, suggest the indolic depth of the natural flower, and leave a smooth dry-down. Miss one and the note reads as soap, candy, or solvent.
 
-The skeleton is easier to understand than a formula. The sweet-floral body usually comes from benzyl acetate and related esters, the family of materials that gives jasmine its familiar perfumery signature. A green top — a small amount of a grassy or leafy material — keeps the sweetness from collapsing into candy. A trace of indole supplies the animalic depth that makes jasmine recognizable rather than generic. A fruity nuance, often from a lactone or a soft ester, rounds the edges.
+The skeleton is easier to understand than a formula. The sweet-floral body usually comes from benzyl acetate and related esters, the family of materials that gives jasmine its familiar perfumery signature. A green top, a small amount of a grassy or leafy material, keeps the sweetness from collapsing into candy. A trace of indole supplies the animalic depth that makes jasmine recognizable rather than generic. A fruity nuance, often from a lactone or a soft ester, rounds the edges.
 
 sweet esters → floral body → green materials → lift and freshness → trace indole → animalic depth → fixative base → slower release
 
@@ -281,7 +281,7 @@ Jasmine tea is a separate case because it is an infusion of tea leaves. It conta
 
 ## Summary
 
-Jasmine is one of the few flowers whose reputation rests on a process rather than a plant alone. 窨制 — repeated layering of fresh blossoms against tea — is what made it a Chinese institution, and it explains both the price of good jasmine tea and the difficulty of faking it.
+Jasmine is one of the few flowers whose reputation rests on a process rather than a plant alone. 窨制, repeated layering of fresh blossoms against tea, is what made it a Chinese institution, and it explains both the price of good jasmine tea and the difficulty of faking it.
 
 The botany is simpler: 茉莉 is *Jasminum sambac*, 素馨 is *J. grandiflorum*, and 香乘 treats them as separate materials. In incense, heat destroys the delicate volatiles, so the note is rebuilt rather than burned. A buyer's checklist is short: species, form, and an honest label.
 

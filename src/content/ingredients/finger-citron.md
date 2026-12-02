@@ -15,7 +15,7 @@ related: ["citron", "orange-peel"]
 
 <img src="/images/finger-citron-raw-material-800x533.webp" alt="Finger citron fruit with pale yellow finger-like segments on a dark surface" width="800" height="533" loading="lazy">
 
-> **Direct answer:** Finger citron — 佛手 (fóshǒu), "Buddha's hand" — is the fingered form of the citron, *Citrus medica* var. *sarcodactylis*, in the rue family (Rutaceae). Its fruit divides into thick, oil-rich segments instead of closing into a solid rind, and it is used as a display fragrance: a 清供 offering fruit that scents a room by evaporation and is never burned. The name is a trap for buyers, because 佛手柑 in Chinese names the bergamot, a different citrus.
+> **Direct answer:** Finger citron (佛手 (fóshǒu), "Buddha's hand") is the fingered form of the citron, *Citrus medica* var. *sarcodactylis*, in the rue family (Rutaceae). Its fruit divides into thick, oil-rich segments instead of closing into a solid rind, and it is used as a display fragrance: a 清供 offering fruit that scents a room by evaporation and is never burned. The name is a trap for buyers, because 佛手柑 in Chinese names the bergamot, a different citrus.
 
 ## Key facts
 
@@ -64,13 +64,13 @@ For the parent species, see the [citron entry](/ingredients/citron/); for the oi
 
 > **Direct answer:** The finger citron is a variety of *Citrus medica*, one of the oldest cultivated citrus, native to the Himalayan foothills and long grown across China. Its distinguishing trait is developmental: the carpels fail to fuse, so the fruit opens into separate segments instead of closing.
 
-In an ordinary citrus the carpels — the segments that would become the juicy vesicles — fuse into a single body inside a continuous rind. In this variety they do not complete that fusion. The result is a fruit made of diverging sections, each carrying its own stretch of rind, and the whole structure open to the air in a way a closed fruit is not.
+In an ordinary citrus the carpels, the segments that would become the juicy vesicles, fuse into a single body inside a continuous rind. In this variety they do not complete that fusion. The result is a fruit made of diverging sections, each carrying its own stretch of rind, and the whole structure open to the air in a way a closed fruit is not.
 
 Flora of China treats the fingered form within *Citrus medica* and records the varietal name *sarcodactylis*. GBIF lists that variety name as a synonym of *Citrus medica*, which is the taxonomic way of saying the same thing: this is a form of the citron, not a separate species. [Flora of China's *Citrus medica* treatment](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200012432) and the [GBIF record for *Citrus medica*](https://www.gbif.org/species/3190157) are the references used here.
 
-One more botanical point follows from the variety status. A named form is maintained by vegetative propagation — cuttings or grafts — rather than by seed, because seed-grown plants do not reliably reproduce a shape. The fingers are a trait that has to be kept, not a trait that reappears on its own. That is why the fruit on a table in one region looks consistent with the fruit from the same stock in another, and why a seedling grown from a finger citron's seed may produce an ordinary citron.
+One more botanical point follows from the variety status. A named form is maintained by vegetative propagation, cuttings or grafts, rather than by seed, because seed-grown plants do not reliably reproduce a shape. The fingers are a trait that has to be kept, not a trait that reappears on its own. That is why the fruit on a table in one region looks consistent with the fruit from the same stock in another, and why a seedling grown from a finger citron's seed may produce an ordinary citron.
 
-The taxonomy matters to a buyer because it sets the expectation. A fingered citron is not a rare species with a unique chemistry; it is the common citron expressed in an unusual shape. What makes it valuable is the same thing that makes any citron valuable — rind oil — concentrated in a form that exposes much more of that rind to the air.
+The taxonomy matters to a buyer because it sets the expectation. A fingered citron is not a rare species with a unique chemistry; it is the common citron expressed in an unusual shape. What makes it valuable is the same thing that makes any citron valuable, rind oil, concentrated in a form that exposes much more of that rind to the air.
 
 ## Why there is almost no juice
 
@@ -97,7 +97,7 @@ This is the part of Chinese fragrance culture that incense writing tends to skip
 
 The chain runs like this: rind oil sits in glands near the surface → air moves across the rind → volatile molecules leave the oil and enter the room air → the scent is perceptible at a distance of a metre or two → the oil reserve declines → the scent weakens. Every stage is passive. There is no heat to accelerate the process and no smoke to carry it.
 
-That passivity has a practical consequence for anyone used to incense. A burned material announces itself across a room and then stops when the stick ends. A display fruit works the other way: it is quiet, local and continuous, and it ends not with a finish line but with a gradual decline. Judging it by the standards of incense — intensity, throw, a defined burn time — will make it seem weak. Judging it as a room object, it is doing exactly what it was chosen to do.
+That passivity has a practical consequence for anyone used to incense. A burned material announces itself across a room and then stops when the stick ends. A display fruit works the other way: it is quiet, local and continuous, and it ends not with a finish line but with a gradual decline. Judging it by the standards of incense (intensity, throw, a defined burn time) will make it seem weak. Judging it as a room object, it is doing exactly what it was chosen to do.
 
 The distinction is worth keeping in the vocabulary, because the two categories fail differently. A bad incense material fails by smelling harsh or by going out. A bad display fruit fails by having no scent at all, or by having a scent that sours as the rind turns.
 
@@ -117,7 +117,7 @@ There is no useful vocabulary of top, heart and base here, because those terms d
 
 ## 清供: the display tradition
 
-> **Direct answer:** 清供 is the practice of arranging auspicious objects — fruit, flowers, scholars' stones, vessels — for display, especially at the New Year. The finger citron is one of its classic fragrance fruits, valued for scent and shape together.
+> **Direct answer:** 清供 is the practice of arranging auspicious objects (fruit, flowers, scholars' stones, vessels) for display, especially at the New Year. The finger citron is one of its classic fragrance fruits, valued for scent and shape together.
 
 The tradition is an arrangement, not a recipe. Objects are placed on a table or an altar in a composition that carries meaning, and the finger citron earns its place twice: the shape reads as a hand, and the scent fills the space around the arrangement. Neither quality is subordinate to the other.
 
@@ -170,7 +170,7 @@ The same caution applies to colour. Green and yellow fruits are both sold, and b
 | Candied rind | Largely driven off or masked by sugar | Confectionery | The fragrance, replaced by sweetness |
 | Dried rind | Mostly gone; a faint residue may remain | Shape retention, craft use, some infusions | The top notes, the freshness, the volume of scent |
 
-Candying is a preservation method, and preservation always costs the volatile fraction. Heat drives off the light molecules first — the citrus top notes — and sugar covers what is left. The result can be excellent food and is not a fragrance material.
+Candying is a preservation method, and preservation always costs the volatile fraction. Heat drives off the light molecules first, the citrus top notes, and sugar covers what is left. The result can be excellent food and is not a fragrance material.
 
 Drying is the more tempting mistake, because a dried finger citron still looks like a finger citron. It keeps the silhouette and loses the point. The rind shrinks, darkens and stiffens, and the oil that made the fruit worth displaying has largely left. A dried fruit on a table is a decorative object, not a scent source.
 
@@ -232,13 +232,13 @@ Terpene chemistry is the reason citrus oils are described as "light" in perfumer
 
 The order is deliberate. Identity first, because everything downstream is wasted on the wrong citrus. Scent second, because it is the only variable that cannot be repaired. Condition and firmness third, because they determine how long the fruit will last. Form last, because it is the only variable that is purely visual.
 
-The wider sourcing discipline behind these steps is set out in the [wholesale guide](/blog/wholesale-guide/). The finger citron is an unusual case within it — a fresh perishable rather than a stored material — but the discipline of specifying identity before appearance applies throughout.
+The wider sourcing discipline behind these steps is set out in the [wholesale guide](/blog/wholesale-guide/). The finger citron is an unusual case within it, a fresh perishable rather than a stored material, but the discipline of specifying identity before appearance applies throughout.
 
 ## Buying when you cannot smell the fruit
 
 > **Direct answer:** If the fruit is not in front of you, buy on freshness proxies and an agreement about condition, not on a photograph. Scent does not travel through a listing, and no image proves that a rind still holds oil.
 
-This is the normal situation for most buyers, and it is the one where the checklist above needs adjusting. Steps two and four — scent and firmness — cannot be performed at a distance. What remains is a set of proxies, none of them conclusive, all of them better than a picture.
+This is the normal situation for most buyers, and it is the one where the checklist above needs adjusting. Steps two and four, scent and firmness, cannot be performed at a distance. What remains is a set of proxies, none of them conclusive, all of them better than a picture.
 
 - **Harvest timing.** Ask when the fruit was picked and how long it has been in transit. A short answer with a date is worth more than "fresh stock".
 - **Condition language.** Ask specifically about bruising, soft spots and mould at the base, and ask for the answer in writing. A seller who answers precisely is describing a real fruit.
@@ -286,7 +286,7 @@ The boundary is worth stating plainly because the material attracts two kinds of
 
 > **Direct answer:** The finger citron is displayed rather than burned, so the usual incense smoke warnings apply only if someone chooses to burn the rind. Fresh fruit should be kept where it will not be eaten by pets or left to rot.
 
-If the rind is burned anyway — as a scent experiment, not as a tradition — the ordinary combustion cautions apply: smoke and particulate matter are produced, ventilation matters, and concentrated smoke should not be inhaled. Burning is not the recommended use, and it is not how the fruit earned its place. See the site's [safety guide](/safety/) for the general framework.
+If the rind is burned anyway (as a scent experiment, not as a tradition) the ordinary combustion cautions apply: smoke and particulate matter are produced, ventilation matters, and concentrated smoke should not be inhaled. Burning is not the recommended use, and it is not how the fruit earned its place. See the site's [safety guide](/safety/) for the general framework.
 
 ## FAQ
 

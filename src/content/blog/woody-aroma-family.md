@@ -12,7 +12,7 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-**Direct answer:** The woody aroma family is the **dry, toasty, crisp scent of aromatic timber** — the backbone of classical Chinese incense — and its nine canonical constituents run from sandalwood's milky silkiness through agarwood's rich, tiered honeyed quality to cedar's crisp, keen pencil-box nature. Timber is a scent nature, not a botanical category: it admits a grass root (vetiver) and a leafy herb (patchouli) beside true timbers.
+**Direct answer:** The woody aroma family is the **dry, toasty, crisp scent of aromatic timber**, the backbone of classical Chinese incense, and its nine canonical constituents run from sandalwood's milky silkiness through agarwood's rich, tiered honeyed quality to cedar's crisp, keen pencil-box nature. Timber is a scent nature, not a botanical category: it admits a grass root (vetiver) and a leafy herb (patchouli) beside true timbers.
 
 ## Key facts
 
@@ -32,7 +32,7 @@ author: "IncenseHub Editorial Team"
 
 ## How the family holds together
 
-**Direct answer:** Timber hangs together not through a shared ingredient but through a shared *feel* — dry warmth with a crisp finish — and the nine constituents sit at different points along that feel.
+**Direct answer:** Timber hangs together not through a shared ingredient but through a shared *feel*, dry warmth with a crisp finish, and the nine constituents sit at different points along that feel.
 
 The group is easier to grasp as a range than as a list. At one end sits the soft, almost milky band of sandalwood; in the middle sits the tiered, sap-rich depth of agarwood; at the far end sits the bright, pencil-keen accent of cedar. Between those three anchors, the remaining constituents find their place: vetiver leans earthy, patchouli leans balsamic, benzoin leans vanilla, orange-peel leans citrus.
 
@@ -44,7 +44,7 @@ That range is what makes the group useful. A maker does not pick "a timber"; a m
 
 ## What "Timber" Means
 
-**Direct answer:** Timber is the dry, toasty, crisp scent of aromatic timber — distinct from the sticky depth of sap and the honeyed lift of florals — and inside the group it runs a range from milky and soft (sandalwood) through rich and tiered (agarwood) to crisp and keen (cedar).
+**Direct answer:** Timber is the dry, toasty, crisp scent of aromatic timber, distinct from the sticky depth of sap and the honeyed lift of florals, and inside the group it runs a range from milky and soft (sandalwood) through rich and tiered (agarwood) to crisp and keen (cedar).
 
 The woody nature sits on a range of three bands:
 
@@ -52,7 +52,7 @@ The woody nature sits on a range of three bands:
 - **Rich-tiered** — agarwood's woody, sap-rich, honeyed complexity, which develops in stages as it warms.
 - **Crisp-keen** — cedar's dry, slightly honeyed-and-sap-rich accent, clearer and more pencil-box in the *Juniperus* forms.
 
-Timber is the *foundation* family because its botanicals are long-lasting foundations that let clearer accents — florals, citrus, spices — sit on top without clashing. A floral top accent over an unstable foundation reads scattered; the same floral over sandalwood reads composed.
+Timber is the *foundation* family because its botanicals are long-lasting foundations that let clearer accents (florals, citrus, spices) sit on top without clashing. A floral top accent over an unstable foundation reads scattered; the same floral over sandalwood reads composed.
 
 ---
 
@@ -64,7 +64,7 @@ Timber is the *foundation* family because its botanicals are long-lasting founda
 - **The rich band** is the prestige zone. Agarwood lives here, tiered and sap-rich-honeyed, changing shape as heat moves through it. It is expensive, frequently faked, and used sparingly for a reason.
 - **The crisp band** is the airy band. Cedar and thuja give that keen, pencil-box brightness that clears the nose and keeps a room feeling open.
 
-The three bands are not rivals; they are a ladder. A mixture that uses all three — a milky floor, a rich heart, a crisp top — reads as a complete timber, not a single plank. A common misconception is that "woody" means one thing; it does not mean that at all. The skill is placing each band where it belongs.
+The three bands are not rivals; they are a ladder. A mixture that uses all three (a milky floor, a rich heart, a crisp top) reads as a complete timber, not a single plank. A common misconception is that "woody" means one thing; it does not mean that at all. The skill is placing each band where it belongs.
 
 *Editorial judgment, not a verified fact.*
 
@@ -88,13 +88,13 @@ When the corpus names no particular molecule, this page declines to invent one. 
 
 ### Agarwood (沉香) — the rich, tiered premium timber
 
-**Direct answer:** Agarwood is sap-impregnated *Aquilaria* heartwood — timber that turns fragrant only after injury — woody, sap-rich, and honeyed, developing in stages as it warms, and the most prized and most heavily faked incense botanical.
+**Direct answer:** Agarwood is sap-impregnated *Aquilaria* heartwood, timber that turns fragrant only after injury, woody, sap-rich, and honeyed, developing in stages as it warms, and the most prized and most heavily faked incense botanical.
 
 What marks agarwood as different is that it is a *state*, not a species: a wounded *Aquilaria* trunk floods its own heartwood with sap over many years, and only that saturated timber becomes the prized botanical. Its woody side never stands alone — it is always tangled with the sap-rich and honeyed layers. Full detail is on the [agarwood entry page](/ingredients/agarwood/).
 
 ### Sandalwood (檀香) — the milky, mild foundation
 
-**Direct answer:** Sandalwood is the fragrant heartwood of *Santalum* trees — toasty, milky, honeyed, and soft-woody, with a "buttery" silkiness in good botanical — the group's mild, long-lasting foundation accent.
+**Direct answer:** Sandalwood is the fragrant heartwood of *Santalum* trees (toasty, milky, honeyed, and soft-woody, with a "buttery" silkiness in good botanical) the group's mild, long-lasting foundation accent.
 
 Unlike agarwood, sandalwood holds its scent in the living heartwood with no wound needed — that one difference separates the two. Its silkiness makes it the natural floor of a mixture, letting clearer accents rest above it. Full detail is on the [sandalwood entry page](/ingredients/sandalwood/).
 
@@ -122,7 +122,7 @@ Beyond the three flagships, the rest of the group fills in around the edges:
 
 ## A Grading Table: Reading the Nine Members at a Glance
 
-**Direct answer:** The nine woody constituents fall into three functional bands — rich anchors, crisp fillers, and crossover accents — and the band a botanical occupies tells you more about how to use it than its raw scent description does.
+**Direct answer:** The nine woody constituents fall into three functional bands (rich anchors, crisp fillers, and crossover accents) and the band a botanical occupies tells you more about how to use it than its raw scent description does.
 
 | Band | Members | Role in a mixture | Typical band |
 |---|---|---|---|
@@ -136,7 +136,7 @@ The value of the band view is that it corrects a common assumption: a botanical'
 
 ## How timber behaves on heat
 
-**Direct answer:** Timber botanicals are built for slow release — the heavier ones smoulder long and quiet, while the cleaner ones brighten quickly and fade — so heat level, not just botanical choice, decides what you actually smell.
+**Direct answer:** Timber botanicals are built for slow release (the heavier ones smoulder long and quiet, while the cleaner ones brighten quickly and fade) so heat level, not just botanical choice, decides what you actually smell.
 
 - **Low heat, long time.** Sandalwood and agarwood reward a mild, sustained warmth. Too much heat and the fine top accents burn off before you notice them, leaving only the coarse smoke.
 - **High heat, short burst.** Cedar and pine-sap give up their bright, crisp edge fast. They are better as quick room-clearers than as slow meditative smolders.
@@ -162,7 +162,7 @@ The practical consequence for a collector: do not judge a timber on the first th
 
 ## Picking a timber material for a blend
 
-**Direct answer:** Choose a woody material by asking one question first — do you need it to lead, to support, or to bridge — because each band answers a different question and using the wrong band for the job is the most common blending error.
+**Direct answer:** Choose a woody material by asking one question first (do you need it to lead, to support, or to bridge) because each band answers a different question and using the wrong band for the job is the most common blending error.
 
 - **To lead**, reach for the rich band: agarwood when the budget allows, or a good sandalwood when it does not. A leading timber should be layered enough to hold attention across the whole burn.
 - **To support**, reach for the milky band. Sandalwood is the quiet workhorse here; it lifts without competing.
@@ -176,7 +176,7 @@ The error to avoid is reaching for the flagship when the blend only needs a floo
 
 ## The cedar naming trap
 
-**Direct answer:** "Cedar" is the group's most slippery label — it points to at least two botanically unrelated groups — so two products both sold as cedar can sit far apart in scent, and price is no guide to which one you have.
+**Direct answer:** "Cedar" is the group's most slippery label, it points to at least two botanically unrelated groups, so two products both sold as cedar can sit far apart in scent, and price is no guide to which one you have.
 
 The two common meanings are true *Cedrus* (the cedars of the Mediterranean and Himalaya, in the pine family) and the American "cedarwood" oils, which actually come from junipers and other cypress-family trees. The second is the one most Western readers smell in pencil shavings and closet liners; the first reads warmer and more balsamic. Neither is "wrong," but they are not interchangeable, and a blend recipe that works with one can fall flat with the other.
 
@@ -188,7 +188,7 @@ For a buyer, the lesson is to ask what the label means, not just what it says. A
 
 ## Timber in the wider family map
 
-**Direct answer:** Timber is the foundation the other aroma families stand on — floral and citrus sit above it, resinous sits beside it — so understanding woody is the prerequisite for reading the rest of the ten-family map.
+**Direct answer:** Timber is the foundation the other aroma families stand on (floral and citrus sit above it, resinous sits beside it) so understanding woody is the prerequisite for reading the rest of the ten-family map.
 
 The relationship is structural, not social. Florals and citruses are top-weight notes that lift; saps are middle-weight notes that deepen; timbers are the low, slow base that holds the whole thing steady. That is why the [aroma families hub](/blog/incense-aroma-families/) treats woody as the anchor and the brighter families as the accents that ride on it.
 
@@ -202,9 +202,9 @@ A practical rule falls out: you can omit a floral and still have a recognizable 
 
 **Direct answer:** Timber botanicals reward the buyer who buys whole pieces rather than fine dust, and who stores them dry and dark — because both choices protect the slow, heavy aromatics that give the group its value.
 
-The same surface-area logic that separates powder from chips (see the [incense powder vs timber chips](/blog/incense-powder-vs-wood-chips/) comparison) applies here. Ground material surrenders its smell fast and is easier to cut with filler; a solid chip keeps its interior sealed until heat draws it out. For anything precious — agarwood, good sandalwood — whole pieces are the form that lets you verify what you paid for.
+The same surface-area logic that separates powder from chips (see the [incense powder vs timber chips](/blog/incense-powder-vs-wood-chips/) comparison) applies here. Ground material surrenders its smell fast and is easier to cut with filler; a solid chip keeps its interior sealed until heat draws it out. For anything precious (agarwood, good sandalwood) whole pieces are the form that lets you verify what you paid for.
 
-Storage is simpler than most people fear: cool, dry, away from light and strong neighboring smells. Heat and sunlight accelerate the loss of the volatiles you wanted to keep; damp invites mould; a spice shelf next to it will trade smells. A sealed container in a cupboard is enough for most home collections, and the same rule that governs tea — keep it dry, dark, and isolated — governs timber.
+Storage is simpler than most people fear: cool, dry, away from light and strong neighboring smells. Heat and sunlight accelerate the loss of the volatiles you wanted to keep; damp invites mould; a spice shelf next to it will trade smells. A sealed container in a cupboard is enough for most home collections, and the same rule that governs tea (keep it dry, dark, and isolated) governs timber.
 
 *Editorial judgment, not a verified fact.*
 
@@ -233,7 +233,7 @@ For a modern reader, the practical takeaway is that the cultural weight of timbe
 
 ## Choosing a timber material by heat source
 
-**Direct answer:** Your heating method — open flame, charcoal, or electric — filters which woody materials will show their best side, so the same timber can read as ordinary or excellent depending on the setup.
+**Direct answer:** Your heating method (open flame, charcoal, or electric) filters which woody materials will show their best side, so the same timber can read as ordinary or excellent depending on the setup.
 
 - **Open flame (a stick or cone).** This is a fast, hot burn. The clean band and the crossover set do well here; the deep, sap-laden materials can waste their fine top registers on the rush.
 - **Charcoal buried in ash (隔火焚香).** A slow, moderated heat, and the classic home for agarwood and good sandalwood. The point is to stretch the release so the layers surface one by one.
@@ -247,7 +247,7 @@ The rule is simple: the more you paid for the material, the gentler the heat you
 
 ## Why timber anchors a mixture
 
-**Direct answer:** Timber botanicals are foundations — long-lasting, mild, and grounding — so they anchor a mixture and let clearer top accents (florals, citrus, spices) sit on top without clashing, which is why timbers are the foundation of classical Chinese incense.
+**Direct answer:** Timber botanicals are foundations (long-lasting, mild, and grounding) so they anchor a mixture and let clearer top accents (florals, citrus, spices) sit on top without clashing, which is why timbers are the foundation of classical Chinese incense.
 
 The mixture logic follows from the aroma behaviour:
 
@@ -255,7 +255,7 @@ The mixture logic follows from the aroma behaviour:
 - A **floral** or **citrus** top accent (see the [floral family](/blog/floral-aroma-family/)) lifts that floor.
 - A **sap-rich** accent (see the [sap-rich family](/blog/resinous-aroma-family/)) adds depth in the middle.
 
-The classical pairing — agarwood and sandalwood as the "two reference timbers" of Chinese incense — is exactly this: two woody foundations with different bands, one rich and tiered, one milky and mild. See the [botanical comparison matrix](/blog/incense-material-comparison-matrix/).
+The classical pairing, agarwood and sandalwood as the "two reference timbers" of Chinese incense, is exactly this: two woody foundations with different bands, one rich and tiered, one milky and mild. See the [botanical comparison matrix](/blog/incense-material-comparison-matrix/).
 
 The mechanism can be stated as a chain: a mixture needs an accent that evaporates slowly → a slow-evaporating accent has to be heavy and low-volatility → heavy, low-volatility aromatics are almost always timbers and saps → so the foundation of a classical mixture is woody by necessity, not by taste. That is why florals and citruses, which evaporate fast, sit on top, and why the timber group keeps showing up as the spine rather than the ornament.
 
@@ -271,7 +271,7 @@ The canonical membership and the per-entry tags agree: the woody tag appears on 
 
 ## Reading a timber by what it leaves behind
 
-**Direct answer:** Two timbers that smell alike on first light can separate sharply in the room's after-state — the ash, the lingering note, and how long the surfaces hold the scent — and those traces are a slower but more reliable fingerprint than the opening.
+**Direct answer:** Two timbers that smell alike on first light can separate sharply in the room's after-state (the ash, the lingering note, and how long the surfaces hold the scent) and those traces are a slower but more reliable fingerprint than the opening.
 
 Scent is the headline, but it is not the whole record. After the ember is out, each timber leaves a different residue of evidence. A resin-heavy material such as agarwood tends to leave a faintly sweet, persistent note that clings to fabric for a long while; a cleaner wood such as cedar fades from the air faster but can leave a dry, pencil-like trace on the fingers or a wooden surface. The ash tells its own story: a pure, well-aged botanical burns to a fine, light ash, while a material loaded with filler or binder often leaves a denser, grittier remnant.
 
@@ -297,7 +297,7 @@ The matrix is a judgment aid, not a recipe. Its message is that substitution wor
 
 ## Matching a timber to a delivery method
 
-**Direct answer:** The way you heat a timber — stick, cone, charcoal, or electric — is not a neutral choice, because each method lands on a different part of the three-band spectrum and can flatter one botanical while burying another.
+**Direct answer:** The way you heat a timber (stick, cone, charcoal, or electric) is not a neutral choice, because each method lands on a different part of the three-band spectrum and can flatter one botanical while burying another.
 
 Consider two timbers that seem interchangeable on a spec sheet. A sandalwood stick and an agarwood stick both read as "woody," yet the flame pushes both toward their fast, hot end, where the crisp top volatiles dominate and the slow, honeyed tail never gets a chance to develop. Move the same two materials onto a low electric heater, and the relationship reverses: the milky and the tiered bands unfold fully, while a material that relies on a bright, keen top note goes quiet. The delivery method is a filter, and each filter favours a different band.
 
@@ -327,7 +327,7 @@ The practical read is a caution against false conclusions. If your cedar stopped
 
 ## Reading smoke character as a timber clue
 
-**Direct answer:** The way a timber smokes — thin and fine versus thick and oily — is a secondary signal about its resin load, and a careful nose can read it as a rough map of where a material sits on the three bands.
+**Direct answer:** The way a timber smokes, thin and fine versus thick and oily, is a secondary signal about its resin load, and a careful nose can read it as a rough map of where a material sits on the three bands.
 
 Smoke is rarely discussed as an aroma signal, yet it tracks the material underneath. A dry, clean timber such as cedar or thuja tends to produce a thin, pale wisp that clears quickly, matching its crisp band. A sap-laden timber such as agarwood burns with a denser, slightly heavier smoke that lingers and carries the honeyed layers with it. The difference is a direct consequence of resin content: more resin means more combustible mass per gram → a denser smoke column → a slower, weightier release. It is the same band logic read through the air instead of the nose.
 
@@ -347,7 +347,7 @@ No. Timber is a scent nature, not a botanical class. A grass root (vetiver), a l
 Agarwood (沉香), sandalwood (檀香), and cedar (雪松). Agarwood is the rich, tiered premium timber; sandalwood the milky, mild foundation; cedar the crisp, keen timber. The three are the group's flagship bands.
 
 ### Q: What separates woody from earthy?
-Timber is the dry, toasty, crisp band; earthy is the heavier, darker root-and-soil band. They overlap — vetiver reads as both — but woody leans crisp and toasty while earthy leans rooted and grounded. See the [aroma families hub](/blog/incense-aroma-families/).
+Timber is the dry, toasty, crisp band; earthy is the heavier, darker root-and-soil band. They overlap, vetiver reads as both, but woody leans crisp and toasty while earthy leans rooted and grounded. See the [aroma families hub](/blog/incense-aroma-families/).
 
 ### Q: Is there one molecule behind the timber group?
 None does. The entry pages tie agarwood's sap to sesquiterpenes and related compounds, and call borneol a bicyclic monoterpene, but for sandalwood, cedar, vetiver, and patchouli they stop at "well-characterized essential-oil chemistry" and name no single molecule. Timber is a smell grouping, not a chemical class.

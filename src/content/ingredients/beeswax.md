@@ -15,7 +15,7 @@ related: ["honey", "musk"]
 
 <img src="/images/beeswax-raw-material-800x533.webp" alt="Raw Beeswax (Apis cerana & A. mellifera (bee product) — beeswax) material, editorial still life" width="800" height="533" loading="lazy">
 
-> **Direct answer:** Beeswax (蜂蜡, fēnglà; classical 蜜蜡, mìlà) is the wax that honey bees secrete from glands on the underside of the abdomen to build comb. It is an animal product, not a botanical, and in incense work it is a structural material — melted to mould, coat, seal and slow a burn — rather than a fragrance. Honey binds powder; wax holds shape and surface. The *Bencao Gangmu* treats them as separate entries for exactly that reason.
+> **Direct answer:** Beeswax (蜂蜡, fēnglà; classical 蜜蜡, mìlà) is the wax that honey bees secrete from glands on the underside of the abdomen to build comb. It is an animal product, not a botanical, and in incense work it is a structural material (melted to mould, coat, seal and slow a burn) rather than a fragrance. Honey binds powder; wax holds shape and surface. The *Bencao Gangmu* treats them as separate entries for exactly that reason.
 
 ## Key facts
 
@@ -65,7 +65,7 @@ The wax side fails differently:
 
 That is the mechanism behind every successful wax coating, from a sealed jar to a waxed thread. A coating that merely sits on a smooth, cold, dusty surface has no key, and it will lift at the first flex. Preparation is not fussiness; it is the difference between a seal and a film.
 
-The classical literature draws the same line in different vocabulary. In the *Bencao Gangmu* (本草纲目), the insect section (虫之一) gives 蜂蜜, 蜜蜡 and 蜜蜂 three separate entries. The wax entry states its own origin in four characters — 蜂造蜜蜡, "bees make beeswax" — which is about as plain as the classical record gets. Honey is the sweet used to blend incense (以蜜和香); wax is the comb material. Two products, two entries, two jobs.
+The classical literature draws the same line in different vocabulary. In the *Bencao Gangmu* (本草纲目), the insect section (虫之一) gives 蜂蜜, 蜜蜡 and 蜜蜂 three separate entries. The wax entry states its own origin in four characters (蜂造蜜蜡, "bees make beeswax") which is about as plain as the classical record gets. Honey is the sweet used to blend incense (以蜜和香); wax is the comb material. Two products, two entries, two jobs.
 
 ## What wax does in an incense workshop
 
@@ -95,7 +95,7 @@ The sequence is worth following closely, because it explains both the useful and
 
 At a low loading, that is exactly what a fast, hot, thin-burning formula needs. It steadies the front, lengthens the burn, and thickens the smoke enough to carry heavier notes. At a high loading, the same mechanism starves the burn: the wick cannot draw enough heat through the melting layer, the front stalls, and the stick goes out or tunnels.
 
-There is a second-order effect that matters for flavour of the smoke. A cooler burn front volatilises aromatic compounds more gently than a hot one, so some materials smell rounder in a wax-modified mix and duller in a bare one. That is not a universal rule — some resins need heat to open — which is why wax loading has to be tested against the specific formula rather than set by habit.
+There is a second-order effect that matters for flavour of the smoke. A cooler burn front volatilises aromatic compounds more gently than a hot one, so some materials smell rounder in a wax-modified mix and duller in a bare one. That is not a universal rule, some resins need heat to open, which is why wax loading has to be tested against the specific formula rather than set by habit.
 
 In practice, wax belongs at the low end of the formula, in the same conceptual slot as a binder or a burn regulator rather than an aromatic. A maker who adds wax hoping for a honey note is usually disappointed: the scent contribution is faint, and the structural effect dominates. The honest framing is that wax buys burn behaviour and surface finish, and any aroma it adds is a small bonus.
 
@@ -231,7 +231,7 @@ Beeswax (蜂蜡, classical 蜜蜡) is the comb wax secreted by honey bees, an an
 - [*Apis mellifera* (Western honey bee) on GBIF](https://www.gbif.org/species/1341976) — the taxonomic record for the widely distributed Western honey bee.
 - [本草纲目 虫之一 on Wikisource](https://zh.wikisource.org/wiki/本草綱目/蟲之一) — the insect section that lists 蜂蜜, 蜜蜡 and 蜜蜂 as separate entries and records "蜂造蜜蜡."
 
-The physical descriptions on this page — melting behaviour, water repellency, penetration into porous substrates, cooling stress — are standard properties of the material and can be checked in any workshop. The specification and screening advice is editorial craft judgment rather than a published standard, and the medicinal language of the classical entry is presented as traditional belief, not as evidence.
+The physical descriptions on this page (melting behaviour, water repellency, penetration into porous substrates, cooling stress) are standard properties of the material and can be checked in any workshop. The specification and screening advice is editorial craft judgment rather than a published standard, and the medicinal language of the classical entry is presented as traditional belief, not as evidence.
 
 ## Related Resources
 

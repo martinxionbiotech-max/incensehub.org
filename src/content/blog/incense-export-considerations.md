@@ -13,7 +13,7 @@ author: "IncenseHub Editorial Team"
 
 
 
-**Direct answer:** Three authorities can look at one carton of incense and see three different objects: a plant product, a fire risk, and a declared import. Export work means satisfying all three before the carton leaves the yard, and the four tracks below — documents, species, classification and label, packaging and transport — are the order in which those answers are needed.
+**Direct answer:** Three authorities can look at one carton of incense and see three different objects: a plant product, a fire risk, and a declared import. Export work means satisfying all three before the carton leaves the yard, and the four tracks below (documents, species, classification and label, packaging and transport) are the order in which those answers are needed.
 
 ## Key facts
 
@@ -56,7 +56,7 @@ Read the table as an audit rather than a checklist. A "yes" in three rows and a 
 
 ## Documents: each paper answers one question
 
-**Direct answer:** The core set is small — invoice, packing list, certificate of origin, and whatever permit the species or destination requires — and each document exists to answer a single question at the border.
+**Direct answer:** The core set is small (invoice, packing list, certificate of origin, and whatever permit the species or destination requires) and each document exists to answer a single question at the border.
 
 | Document | The question it answers | Who usually issues it |
 |---|---|---|
@@ -73,7 +73,7 @@ Consistency across the set matters more than the presence of each page. The invo
 
 ## CITES: the species layer
 
-**Direct answer:** CITES regulates trade in listed species, and two incense materials dominate the exposure — agarwood-producing *Aquilaria* species and red sandalwood — so the species name, not the product name, is what has to be documented.
+**Direct answer:** CITES regulates trade in listed species, and two incense materials dominate the exposure, agarwood-producing *Aquilaria* species and red sandalwood, so the species name, not the product name, is what has to be documented.
 
 The material that generates most of the paperwork is agarwood: the dark, resin-soaked heartwood of *Aquilaria* trees. Every *Aquilaria* species sits in CITES Appendix II, and the listing follows the material through its forms — block, chip, powder, oil. A finished stick therefore does not escape the species question. Plantation supply has become the commercial mainstream partly because cultivated material is easier to document, yet cultivation changes the permit route rather than removing it. The material side of that problem is covered on the [agarwood ingredient page](/ingredients/agarwood/) and in the [agarwood incense guide](/blog/agarwood-incense/).
 
@@ -107,7 +107,7 @@ Misclassification has a second life. A wrong code can clear once and be discover
 
 For U.S. imports, the reference is the [Harmonized Tariff Schedule search](https://hts.usitc.gov/) — the official USITC tool. Other markets publish their own tariff schedules, and a code that is correct in one country is not automatically correct in another. The practical rule: confirm the code for the destination, write down what you confirmed, and re-confirm when the product or the destination changes.
 
-For general export mechanics — licensing, market entry, and trade finance — the [International Trade Administration's export solutions](https://www.trade.gov/export-solutions) is a starting point rather than a substitute for the destination's own customs authority.
+For general export mechanics (licensing, market entry, and trade finance) the [International Trade Administration's export solutions](https://www.trade.gov/export-solutions) is a starting point rather than a substitute for the destination's own customs authority.
 
 ## Labelling: the destination writes the label
 

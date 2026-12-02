@@ -68,7 +68,7 @@ Nothing in that table is unusual for fire; a candle, a wood stove, and a hot pan
 | Concentration | Mass of pollutant per volume of room air at a moment | Emission rate, room volume, air turnover, time since ignition |
 | Exposure | What a person present actually inhales | Concentration, time in the room, breathing rate |
 
-Most disputes fail in the middle column. Air turnover — how many times an hour the room's volume is exchanged — sets the ceiling that concentration climbs toward. Add particles at a steady rate, remove a fraction of the air each hour, and the reading rises until removal matches input. That plateau is what lungs meet.
+Most disputes fail in the middle column. Air turnover, how many times an hour the room's volume is exchanged, sets the ceiling that concentration climbs toward. Add particles at a steady rate, remove a fraction of the air each hour, and the reading rises until removal matches input. That plateau is what lungs meet.
 
 Which is why a heavily emitting stick in a cross-ventilated room can sit below a lightly emitting stick in a sealed bedroom. It is also why mitigation here targets the room rather than the label, and why [the ventilation guide](/blog/incense-ventilation-indoor-air/) puts airflow first.
 
@@ -200,7 +200,7 @@ Two boundaries hold the table. No medical claim is made about any group; one con
 | HEPA console | 200 CFM clean-air delivery | 1,000 ft³ | ~12 | Solids; gases need a carbon bed |
 | Ceiling fan, no outlet | 0 net | 1,000 ft³ | ~0 | Mixes the air, removes nothing |
 
-Divide rated airflow by room volume, multiply by sixty, and you have the fourth column. The arithmetic is rough — furniture, door gaps, and duct losses take a cut — but it ranks hardware honestly. A ducted hood beats every portable appliance because it removes the plume before it spreads, and it alone also expels carbon monoxide. Recirculating filters cannot, whatever their CADR figure says.
+Divide rated airflow by room volume, multiply by sixty, and you have the fourth column. The arithmetic is rough (furniture, door gaps, and duct losses take a cut) but it ranks hardware honestly. A ducted hood beats every portable appliance because it removes the plume before it spreads, and it alone also expels carbon monoxide. Recirculating filters cannot, whatever their CADR figure says.
 
 Two questions sort a purifier quickly: how many grams of carbon media does it hold, and is that media impregnated for polar gases. A thin carbon fleece saturates in weeks and then releases what it captured — worse than no carbon stage at all. *The author's view, not a verified fact.*
 
@@ -210,7 +210,7 @@ Two questions sort a purifier quickly: how many grams of carbon media does it ho
 
 **Direct answer:** Most of the exposure decision is settled before the match is struck, because volume, openings, and air direction set the ceiling the smoke will reach.
 
-Start with volume: floor area times ceiling height. A 12 by 14 foot bedroom with an eight-foot ceiling holds about 1,300 cubic feet, the figure every airflow rating is quoted against. Then count openings. One window gives dilution but not exchange, since air entering and leaving through the same gap mostly mixes at the frame; two openings on opposite sides — a window and a hallway door, or a window and a bathroom fan — give a path, and a path is what replaces air.
+Start with volume: floor area times ceiling height. A 12 by 14 foot bedroom with an eight-foot ceiling holds about 1,300 cubic feet, the figure every airflow rating is quoted against. Then count openings. One window gives dilution but not exchange, since air entering and leaving through the same gap mostly mixes at the frame; two openings on opposite sides (a window and a hallway door, or a window and a bathroom fan) give a path, and a path is what replaces air.
 
 Direction counts as much as size. A kitchen or bathroom extractor pulls air toward itself and leaves slight negative pressure, so a stick burned near it clears faster than one across the hall. A window on the windward wall pushes air in; on the leeward wall it pulls air out.
 
@@ -282,7 +282,7 @@ Watch the air, not the clock. If the haze thins within minutes and the room stop
 
 ## Summary
 
-- Incense emits roughly 45 mg of particles per gram burned — four times the ~10 mg/g reported for cigarettes — and the plume carries fine solids, aldehydes, volatile organics, carbon monoxide, and PAHs.
+- Incense emits roughly 45 mg of particles per gram burned, four times the ~10 mg/g reported for cigarettes, and the plume carries fine solids, aldehydes, volatile organics, carbon monoxide, and PAHs.
 - "Natural" changes the ingredient list, not the chemistry of burning.
 - Hanoi, Taiwan, and Singapore findings are observational associations whose size tracks amount, frequency, and airflow.
 - Emission, concentration, and exposure are different numbers; only the last describes what a person breathes.

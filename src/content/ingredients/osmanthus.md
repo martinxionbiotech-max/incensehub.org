@@ -35,7 +35,7 @@ related: ["jasmine", "rose"]
 
 > **Direct answer:** The part of *Osmanthus fragrans* used in fragrance is the small, four-lobed flower, picked in clusters and dried whole. The tree's wood is not aromatic in any useful way, so osmanthus never behaves like agarwood or sandalwood on a burner.
 
-*Osmanthus fragrans* belongs to Oleaceae, the olive family. English catalogues sometimes call it "sweet olive" or "fragrant tea olive," both of which describe the plant rather than the product. It grows as an evergreen shrub or a small tree, and it is planted as much for ornament and shade as for its flowers. The bloom is tiny — a few millimetres across — and appears in dense clusters along the branches. In most varieties the flowering window is short and sharply seasonal, which is why fresh osmanthus is a treat and dried osmanthus is the normal commercial material.
+*Osmanthus fragrans* belongs to Oleaceae, the olive family. English catalogues sometimes call it "sweet olive" or "fragrant tea olive," both of which describe the plant rather than the product. It grows as an evergreen shrub or a small tree, and it is planted as much for ornament and shade as for its flowers. The bloom is tiny, a few millimetres across, and appears in dense clusters along the branches. In most varieties the flowering window is short and sharply seasonal, which is why fresh osmanthus is a treat and dried osmanthus is the normal commercial material.
 
 That botanical placement matters for anyone blending incense. A resin like agarwood is a defence secretion, rich in heavy molecules that release slowly under heat. A heartwood like sandalwood is dense and oil-bearing throughout its fibre. A petal is neither. It is soft tissue with a thin wall, a high surface-to-volume ratio, and a volatile load that begins escaping the moment the flower is picked. You cannot treat flower material like wood chips and expect the same curve of release.
 
@@ -49,7 +49,7 @@ Two records anchor the identity question. The [Flora of China entry for the genu
 
 Most floral absolutes sit somewhere on a spectrum from green to powdery to narcotic. Osmanthus sits off to the side, in a register that perfume writers usually reserve for fruit: stewed apricot, peach skin, a spoonful of honey stirred into weak black tea. That is not a metaphor imposed by marketing. It is the first thing most people say on smelling the flower, and it is why osmanthus appears in fragrances that want a soft, edible warmth without going sugary.
 
-The mechanism behind that impression is a small group of molecules rather than one single compound. Ionone-type materials — the family that gives violets their powdery-woody character and contributes to the smell of some stone fruit — are part of the picture, which is exactly why reconstructed "osmanthus" accords so often lean on them. The flower's own volatiles are a mixture: fruity lactonic facets, honeyed notes, a green edge that keeps the sweetness from collapsing into syrup, and a mild tea-like base. Good material keeps all of those in proportion. Poor material flattens into one note, usually the honey.
+The mechanism behind that impression is a small group of molecules rather than one single compound. Ionone-type materials, the family that gives violets their powdery-woody character and contributes to the smell of some stone fruit, are part of the picture, which is exactly why reconstructed "osmanthus" accords so often lean on them. The flower's own volatiles are a mixture: fruity lactonic facets, honeyed notes, a green edge that keeps the sweetness from collapsing into syrup, and a mild tea-like base. Good material keeps all of those in proportion. Poor material flattens into one note, usually the honey.
 
 There is a useful distinction between **fresh flower**, **dried flower**, and **absolute**, because the three do not smell the same:
 
@@ -107,11 +107,11 @@ This is the single most common source of confusion around osmanthus, and it is a
 | 桂皮 | *Cinnamomum cassia* | Lauraceae | Bark | Warm, sweet spice |
 | 月桂 (classical texts) | Usually osmanthus | — | Flower | As 桂花 |
 
-The classical trap is 月桂. In older Chinese writing the phrase generally points to the osmanthus, the tree of the moon, not to the Mediterranean laurel that English readers call bay. So a line that mentions 月桂子 — literally "moon laurel seed" — is describing osmanthus fruit, not bay berries. Translators who render it as "laurel" send the reader to the wrong plant, and from there to the wrong aroma and the wrong safety profile.
+The classical trap is 月桂. In older Chinese writing the phrase generally points to the osmanthus, the tree of the moon, not to the Mediterranean laurel that English readers call bay. So a line that mentions 月桂子, literally "moon laurel seed", is describing osmanthus fruit, not bay berries. Translators who render it as "laurel" send the reader to the wrong plant, and from there to the wrong aroma and the wrong safety profile.
 
 A second layer of the trap is that 桂皮 is a bark and 桂花 is a flower, yet both appear in food contexts. Osmanthus sugar and cassia-bark braises belong to different culinary traditions, and a recipe that says 桂 alone can mean either depending on region and era.
 
-For anyone buying material, the fix is simple: insist on the full name. 桂花 is the flower. 月桂叶 is bay. 桂皮 is cassia bark. Each has its own entry here — see [bay leaf](/ingredients/bay-leaf/) and [cinnamon](/ingredients/cinnamon/) — and the three should never be substituted for one another in an incense formula.
+For anyone buying material, the fix is simple: insist on the full name. 桂花 is the flower. 月桂叶 is bay. 桂皮 is cassia bark. Each has its own entry here, see [bay leaf](/ingredients/bay-leaf/) and [cinnamon](/ingredients/cinnamon/), and the three should never be substituted for one another in an incense formula.
 
 ## From tree to trade: how the flower becomes an incense material
 
@@ -172,9 +172,9 @@ The points of agreement are real. Both channels want flowers free of mould, soil
 | Dust and fragments | Undesirable | Tolerable in small amounts |
 | Age | Best within one season | Declines, but slower than tea grade |
 
-The practical consequence for a buyer is that a "premium tea osmanthus" claim says very little about how the material will behave in a stick. It may be excellent — clean, fresh, well handled — or it may be a mild cultivar selected for infusion and too quiet for burning. Neither outcome is a scandal. The label is simply answering a different question.
+The practical consequence for a buyer is that a "premium tea osmanthus" claim says very little about how the material will behave in a stick. It may be excellent (clean, fresh, well handled) or it may be a mild cultivar selected for infusion and too quiet for burning. Neither outcome is a scandal. The label is simply answering a different question.
 
-For anyone blending at home, the test is straightforward. Put a small pinch on a warm surface — a heated tile, a mica sheet over a low burner — and smell what comes off. A flower with a strong, clean apricot lift is worth keeping for incense. One that only smells sweet when it is steeped in water belongs in the teapot.
+For anyone blending at home, the test is straightforward. Put a small pinch on a warm surface (a heated tile, a mica sheet over a low burner) and smell what comes off. A flower with a strong, clean apricot lift is worth keeping for incense. One that only smells sweet when it is steeped in water belongs in the teapot.
 
 ## A vocabulary for judging a sample
 
@@ -200,7 +200,7 @@ Written down as a note, a good sample reads something like: *bright apricot, med
 
 Three mechanisms explain most of what a maker observes.
 
-**The release curve.** Heat travels through a stick from the lit end. The lightest molecules — the fruity, green, honeyed top of the flower — vaporise first, at relatively low temperature. The heavier, waxier, less volatile fraction stays behind and reads as a faint dry, tea-like note.
+**The release curve.** Heat travels through a stick from the lit end. The lightest molecules (the fruity, green, honeyed top of the flower) vaporise first, at relatively low temperature. The heavier, waxier, less volatile fraction stays behind and reads as a faint dry, tea-like note.
 
 petal volatiles, low molecular weight → vaporise at low temperature → released in the first third of the stick → the fruity signature peaks early → the dry-down carries only the base materials.
 
@@ -237,13 +237,13 @@ Applied to osmanthus, the ranking is fairly clear:
 
 The reasoning is structural. A chief material has to survive the whole burn and define the dry-down; osmanthus is gone too early for that job. An assistant, by contrast, is judged by what it changes in the materials around it, and that is exactly where a fruity-floral note earns its place. A small amount can make a resinous blend feel less austere, or stop a sandalwood-heavy stick from reading flat and monotonous.
 
-This also explains a common disappointment. A buyer encounters a beautiful osmanthus note in a temple or a shop, buys "osmanthus incense," and finds a stick that smells of almost nothing after the first minute. The stick was probably built correctly: the flower was an assistant doing an assistant's job. Expecting it to behave like a chief is a category error, not a manufacturing fault. If you want osmanthus to dominate, you need a different product — a dipped stick or a cone built around the absolute — and even then the note will fade before the base does.
+This also explains a common disappointment. A buyer encounters a beautiful osmanthus note in a temple or a shop, buys "osmanthus incense," and finds a stick that smells of almost nothing after the first minute. The stick was probably built correctly: the flower was an assistant doing an assistant's job. Expecting it to behave like a chief is a category error, not a manufacturing fault. If you want osmanthus to dominate, you need a different product, a dipped stick or a cone built around the absolute, and even then the note will fade before the base does.
 
 The 合香 lens has one more practical use. It gives a buyer a question to ask: *what is the osmanthus doing here?* If the answer is "it is the main note," the material should be dosed and priced accordingly. If the answer is "it lifts the opening," a small, clean flower lot is entirely sufficient, and paying for a premium absolute in that slot is money spent on something the burn will not reveal.
 
 ## Pairing logic: what osmanthus lifts, and what it fights
 
-> **Direct answer:** Osmanthus pairs best with creamy or resinous woods — sandalwood, agarwood, vetiver — and with other florals such as jasmine and rose. It clashes with strongly camphoraceous or smoky materials that flatten its fruit.
+> **Direct answer:** Osmanthus pairs best with creamy or resinous woods (sandalwood, agarwood, vetiver) and with other florals such as jasmine and rose. It clashes with strongly camphoraceous or smoky materials that flatten its fruit.
 
 The pairing rule is a matter of weight and temperature, not of tradition alone.
 
@@ -270,7 +270,7 @@ The flower's cultural weight comes from its timing. It blooms as the autumn moon
 
 Tea is where most Chinese readers first meet the flower. 桂花茶 can mean petals scattered through green or oolong leaf, or a pure infusion with nothing else in the cup. Either way the liquor is soft, floral, and faintly fruity, and it forgives water that is a little too hot — a rare virtue among flower teas. The kitchen takes the same profile further: 桂花糕, a translucent steamed cake, and 桂花酒, a sweet wine, both depend on the flower's honeyed top to carry them.
 
-The moon association runs deeper than the festival. Chinese legend places a cassia or osmanthus tree on the moon, tended by the figure Wu Gang, who is condemned to chop at it forever while it heals. The idiom 蟾宫折桂 — "plucking the cassia in the toad palace" — became a metaphor for success in the imperial examinations. None of this is botanical evidence, and none of it should be read as a health claim. It is the reason the flower carries so much meaning, and the reason a Chinese reader recognises 桂花 instantly in a way that "osmanthus" does not convey in English.
+The moon association runs deeper than the festival. Chinese legend places a cassia or osmanthus tree on the moon, tended by the figure Wu Gang, who is condemned to chop at it forever while it heals. The idiom 蟾宫折桂, "plucking the cassia in the toad palace", became a metaphor for success in the imperial examinations. None of this is botanical evidence, and none of it should be read as a health claim. It is the reason the flower carries so much meaning, and the reason a Chinese reader recognises 桂花 instantly in a way that "osmanthus" does not convey in English.
 
 There is a toponymic trace too: the city name 桂林 reads literally as "forest of osmanthus," a reminder of how deeply the tree is woven into the southern landscape. For a reader approaching Chinese incense, this cultural layer is part of the material's identity, not decoration around it.
 
@@ -358,7 +358,7 @@ The botanical identity of this material rests on two reference records, both of 
 - [Flora of China — *Osmanthus* treatment](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=210001392): the taxonomic description of the genus and its placement in Oleaceae.
 - [GBIF — *Osmanthus fragrans*](https://www.gbif.org/species/3172278): the global biodiversity record, useful for confirming the accepted scientific name and distribution.
 
-The cultural and trade material on this page — the Tang-era record, the Mid-Autumn association, the four colour variants, the 桂 naming confusion — is editorial synthesis of standard Chinese horticultural and culinary reference knowledge. It is presented as documented tradition and trade terminology, not as clinical evidence.
+The cultural and trade material on this page (the Tang-era record, the Mid-Autumn association, the four colour variants, the 桂 naming confusion) is editorial synthesis of standard Chinese horticultural and culinary reference knowledge. It is presented as documented tradition and trade terminology, not as clinical evidence.
 
 ## Related resources
 
@@ -372,4 +372,4 @@ The cultural and trade material on this page — the Tang-era record, the Mid-Au
 
 ## Summary
 
-桂花 is a tiny golden petal from *Osmanthus fragrans*, the olive-family tree that scents southern China each autumn. Its scent is fruity-floral — apricot, peach, honey, soft tea — and it functions in incense as a bright opening accent rather than a base. The colour variants 金桂, 银桂, 丹桂, and 四季桂 describe real differences in scent strength, but the name is a prior, not a guarantee. The 桂 character it shares with bay leaf and cinnamon cassia is the main naming trap, and classical 月桂 usually means osmanthus. Buy by form and freshness, store airtight and dark, and remember that a food-safe flower does not produce harmless smoke.
+桂花 is a tiny golden petal from *Osmanthus fragrans*, the olive-family tree that scents southern China each autumn. Its scent is fruity-floral (apricot, peach, honey, soft tea) and it functions in incense as a bright opening accent rather than a base. The colour variants 金桂, 银桂, 丹桂, and 四季桂 describe real differences in scent strength, but the name is a prior, not a guarantee. The 桂 character it shares with bay leaf and cinnamon cassia is the main naming trap, and classical 月桂 usually means osmanthus. Buy by form and freshness, store airtight and dark, and remember that a food-safe flower does not produce harmless smoke.

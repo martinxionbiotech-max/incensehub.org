@@ -91,7 +91,7 @@ Two woods carry more than four-fifths of the blend. That is the aromatic core, a
 
 The arithmetic corrects a habit of speech. Lac is often called a "minor ingredient," which is true in the sense that it is not the fragrance, and misleading if it suggests a pinch. At 8.3% it outweighs frankincense and benzoin combined. Whatever the material was doing in that formula, it was doing it at a mass fraction large enough to matter.
 
-What was it doing? The recipe does not say. A quantity list is not a job description, and the classical texts generally record proportions rather than rationales. Three roles are plausible from the material's properties — colour, binding, and fixative support — and they are not mutually exclusive. The colour role is the best evidenced, because lac's dye value is documented independently. The binding role is the most speculative, because a resin that melts at low temperature can act as a binder, but the text does not claim it does.
+What was it doing? The recipe does not say. A quantity list is not a job description, and the classical texts generally record proportions rather than rationales. Three roles are plausible from the material's properties (colour, binding, and fixative support) and they are not mutually exclusive. The colour role is the best evidenced, because lac's dye value is documented independently. The binding role is the most speculative, because a resin that melts at low temperature can act as a binder, but the text does not claim it does.
 
 > **Editorial note:** Reading function into an old formula is inference, and it should be labelled as inference. The numbers are evidence; the explanation is ours. A page that presents "lac was used as a binder in 宝金香" as though the recipe said so has moved from citation to invention.
 
@@ -126,7 +126,7 @@ Notice what the wash does. The dye and the resin behave differently in water: th
 
 This is why colour grade and purity are linked in a way that is easy to misread. A deep red lac is not necessarily "better" than a pale shellac; the two are different products aimed at different uses. For a dyer or a classical formula, colour is the point. For a varnish maker, pale and clear is the point, because colour in a finish is a defect.
 
-Heat is the second lever. Lac softens at a low temperature — well below the temperature of boiling water — which is convenient for melting and dangerous for over-processing. Push the melt too hot and the resin darkens and takes on a cooked note. That is one reason the classical material and the modern varnish grade are not simply interchangeable: the modern product has been through a controlled melt that the raw material never saw.
+Heat is the second lever. Lac softens at a low temperature, well below the temperature of boiling water, which is convenient for melting and dangerous for over-processing. Push the melt too hot and the resin darkens and takes on a cooked note. That is one reason the classical material and the modern varnish grade are not simply interchangeable: the modern product has been through a controlled melt that the raw material never saw.
 
 | Form | What it is | Typical use | What to watch |
 |---|---|---|---|
@@ -140,7 +140,7 @@ The forms are stages, not varieties. A buyer who specifies "shellac" and receive
 
 ## The dye that came off in the wash
 
-> **Direct answer:** Lac's red colour comes from laccaic acids, which dissolve in water while the resin does not. Washing crude lac therefore splits one harvest into two products — a dye liquor and a resin grain — and that split explains why pale shellac and deep red lac are the same starting material.
+> **Direct answer:** Lac's red colour comes from laccaic acids, which dissolve in water while the resin does not. Washing crude lac therefore splits one harvest into two products, a dye liquor and a resin grain, and that split explains why pale shellac and deep red lac are the same starting material.
 
 Anyone who has washed a red textile knows how readily some natural reds run. Lac dye behaves in that tradition: it is water-soluble, and the traditional processing exploits the fact. Crude lac is steeped and agitated, the colour passes into the water, and the resin remains as a paler grain. The liquor can then be concentrated and dried into a dye, while the grain is melted into shellac.
 
@@ -170,7 +170,7 @@ That last check is the most useful one for a buyer who suspects a substitution. 
 
 ## Why shellac left the incense bench
 
-> **Direct answer:** Shellac became an industrial material — a wood finish, a record substrate, an electrical insulator, a food glaze — and the modern supply is built around those uses. Classical incense formulas predate that industry, and the shellac available today is a varnish-grade product rather than a formula-grade one.
+> **Direct answer:** Shellac became an industrial material (a wood finish, a record substrate, an electrical insulator, a food glaze) and the modern supply is built around those uses. Classical incense formulas predate that industry, and the shellac available today is a varnish-grade product rather than a formula-grade one.
 
 The history is a useful corrective to the assumption that an old material is still sold the way it was. For much of the twentieth century, shellac was a bulk industrial resin. It coated furniture and floors, it was moulded into gramophone records, it insulated electrical windings, and in food it appeared as a glaze. Those uses drove the specification: pale colour, consistent melting, low wax, predictable solubility.
 
@@ -180,13 +180,13 @@ When synthetic resins displaced shellac in the mid-twentieth century, the surviv
 
 The practical consequence is that identity and provenance questions have to be asked explicitly. A supplier may sell a perfectly good varnish flake and have no idea whether it corresponds to the material a classical formula assumed. That is not a criticism of the supplier; it is a mismatch of categories, and it is the buyer's job to notice it.
 
-For the historical recipe, the closer match is usually a less-refined grade — seedlac or a crude lac — precisely because it retains more dye and has been through less heat. The catch is that less-refined material is dirtier and more variable, so the maker trades consistency for authenticity. That trade-off should be made deliberately rather than by accident.
+For the historical recipe, the closer match is usually a less-refined grade, seedlac or a crude lac, precisely because it retains more dye and has been through less heat. The catch is that less-refined material is dirtier and more variable, so the maker trades consistency for authenticity. That trade-off should be made deliberately rather than by accident.
 
 ## If you cannot get lac
 
 > **Direct answer:** There is no neutral substitute. Every replacement changes the colour, the burn, or the smell, and usually more than one of them. The useful question is which function the formula actually depends on, then which substitute preserves that function at the least cost to the others.
 
-Substitution questions usually arrive as "what can I use instead of 紫草茸?" The honest answer is that the question is underspecified. Lac does three things at once — it colours, it adds a small amount of resinous mass, and it may help bind — and a substitute that matches one of those will usually miss the others.
+Substitution questions usually arrive as "what can I use instead of 紫草茸?" The honest answer is that the question is underspecified. Lac does three things at once (it colours, it adds a small amount of resinous mass, and it may help bind) and a substitute that matches one of those will usually miss the others.
 
 | What the formula needs | Closest option | What changes | What to watch |
 |---|---|---|---|
@@ -313,7 +313,7 @@ Two 钱 against one 两 each of agarwood and sandalwood, plus one 钱 each of fr
 No. Lac dye is the water-soluble red colourant washed out of the crude resin; shellac is the resin left behind, melted and purified. They come from the same insect and the same harvest, but they are different products with different solubilities and different uses.
 
 **Does lac make incense smell better?**
-Not really. Its aroma is waxy and faint, and at formula level it contributes texture more than scent. The reason it appears in classical recipes is functional — colour, and possibly binding — not aromatic. A maker looking for a red resin with a strong smell is looking for dragon's blood, not lac.
+Not really. Its aroma is waxy and faint, and at formula level it contributes texture more than scent. The reason it appears in classical recipes is functional (colour, and possibly binding) not aromatic. A maker looking for a red resin with a strong smell is looking for dragon's blood, not lac.
 
 **Can shellac be used as a binder in pressed incense?**
 It can be dissolved and used as one, and its low melting point makes it behave differently from a gum binder. The catch is that a resin film can reduce the porosity of a stick and interfere with the burn if the dose is high. Treat it as a small functional addition rather than a primary binder, and test the burn before scaling up.
@@ -339,4 +339,4 @@ It can be dissolved and used as one, and its low melting point makes it behave d
 
 ## Summary
 
-Shellac — 紫草茸, classically 紫鉚 and 紫矿 — is the resinous secretion of the lac insect *Kerria lacca*, and it belongs to the small group of animal materials used in an otherwise plant-based craft. The *Bencao Gangmu* described its insect origin accurately, and the Ming *Xiangcheng* lists it in the 宝金香 formula at 二钱 against 一两 each of agarwood and sandalwood. Read as weights, that is roughly one twelfth of the blend: a functional share large enough to colour a paste, small enough not to govern the burn. Its role in incense was colour and structural support rather than fragrance; its aroma is waxy, faint, and easily overlooked. The persistent confusion is with dragon's blood, a plant resin of similar redness but different origin and a much stronger scent. Buy it by identity and purity, keep it cool and dry, and treat its classical record as documentation of use rather than as evidence of effect.
+Shellac (紫草茸, classically 紫鉚 and 紫矿) is the resinous secretion of the lac insect *Kerria lacca*, and it belongs to the small group of animal materials used in an otherwise plant-based craft. The *Bencao Gangmu* described its insect origin accurately, and the Ming *Xiangcheng* lists it in the 宝金香 formula at 二钱 against 一两 each of agarwood and sandalwood. Read as weights, that is roughly one twelfth of the blend: a functional share large enough to colour a paste, small enough not to govern the burn. Its role in incense was colour and structural support rather than fragrance; its aroma is waxy, faint, and easily overlooked. The persistent confusion is with dragon's blood, a plant resin of similar redness but different origin and a much stronger scent. Buy it by identity and purity, keep it cool and dry, and treat its classical record as documentation of use rather than as evidence of effect.

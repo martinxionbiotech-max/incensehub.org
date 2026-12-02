@@ -67,7 +67,7 @@ The table does work that a page of hedging cannot: the two columns are not the s
 
 ## What makes a scent stick as a cue
 
-**Direct answer:** Three conditions decide whether a fragrance becomes a reliable cue — distinctiveness, a fixed moment, and enough repetitions — and all three sit under the user's control.
+**Direct answer:** Three conditions decide whether a fragrance becomes a reliable cue (distinctiveness, a fixed moment, and enough repetitions) and all three sit under the user's control.
 
 Distinctiveness matters because a cue has to be separable from the background. If the same scent runs all day, it stops marking anything. A fixed moment matters because the brain files the pairing by context; the same fragrance at random hours teaches nothing. Repetition does the rest, and it does not need to be elaborate — a week of the same scent at the same evening ritual is enough for most people to notice the association taking hold.
 
@@ -97,7 +97,7 @@ That is why universality is a red flag in fragrance writing. A blend can be well
 
 ## When the nose changes under you
 
-**Direct answer:** Sensitivity to a scent is not fixed — congestion, age, and other ordinary states move it — and a cue that stops working may be a nose problem rather than a fragrance problem.
+**Direct answer:** Sensitivity to a scent is not fixed (congestion, age, and other ordinary states move it) and a cue that stops working may be a nose problem rather than a fragrance problem.
 
 A blocked nose narrows the airway that volatiles travel to reach the epithelium. Less airflow means fewer molecules arrive, and the pattern reaching the bulb is weaker and less complete. The stick that filled a room last week can read as faint during a cold, then return to normal afterward.
 

@@ -51,13 +51,13 @@ The four names are worth keeping apart:
 | 佛手柑 | *Citrus bergamia* | Small, smooth, pear-shaped fruit | Thin peel, high perfume | Oil, fragrance, tea |
 | 柠檬 | *Citrus × limon* | Ordinary lemon | Thin peel, sharp acid | Food, drink, peel |
 
-The practical consequence is simple. A supplier who answers "香橼" without a botanical name has told you the trade name, not the plant. For a display fruit that may be enough. For anything where the scent matters — a reorder, a substitution, a written description — ask for the species.
+The practical consequence is simple. A supplier who answers "香橼" without a botanical name has told you the trade name, not the plant. For a display fruit that may be enough. For anything where the scent matters (a reorder, a substitution, a written description) ask for the species.
 
 ## The fruit, part by part
 
 > **Direct answer:** A citron is mostly peel. The outer coloured layer (flavedo) carries the oil glands, the white sponge beneath it (albedo) carries water and pectin, and the pulp is a thin, dry afterthought. Every property that makes the fruit useful follows from that proportion.
 
-Cut one open and the anatomy explains the economics. The flavedo is the thin, coloured skin — yellow when ripe, sometimes green in tropical climates — and it is studded with tiny translucent vesicles. Those vesicles are the oil glands. Press one and a bead of aromatic oil comes out; that bead is the material. Underneath sits the albedo, a white, spongy layer that can be several times thicker than the coloured skin. It holds water, it is rich in pectin, and it tastes bitter rather than aromatic. At the centre, the pulp segments are small, pale, and dry compared with an orange, and the seeds are few.
+Cut one open and the anatomy explains the economics. The flavedo is the thin, coloured skin (yellow when ripe, sometimes green in tropical climates) and it is studded with tiny translucent vesicles. Those vesicles are the oil glands. Press one and a bead of aromatic oil comes out; that bead is the material. Underneath sits the albedo, a white, spongy layer that can be several times thicker than the coloured skin. It holds water, it is rich in pectin, and it tastes bitter rather than aromatic. At the centre, the pulp segments are small, pale, and dry compared with an orange, and the seeds are few.
 
 - **Flavedo** — the scent. Oil glands are densest here, and the oil is a mixture of monoterpenes, limonene chief among them, plus smaller amounts of other volatiles.
 - **Albedo** — the bulk. Thick, spongy, pectin-rich, bitter. It is what makes candied peel possible and what makes a fresh fruit heavy.
@@ -82,7 +82,7 @@ Three variables do most of the work:
 2. **Air movement.** Still air builds a boundary layer of vapour around the peel, which slows further release. A gentle draught strips that layer away. This is why a fruit on a windowsill with a crack of ventilation reads stronger than one in a sealed alcove.
 3. **Exposed surface.** Scent comes off the outside of the fruit. A fruit lying on one side has roughly half its surface doing the work; a fruit in a shallow dish with air underneath has more.
 
-**Mechanism:** warm, dry, moving air → faster evaporation → a stronger first impression → the oil reservoir drains sooner → the display peaks early and fades early. The opposite combination — cool, still, humid — gives a quieter scent that lasts longer. Neither is "correct". A reception desk wants the first; a closed study wants the second.
+**Mechanism:** warm, dry, moving air → faster evaporation → a stronger first impression → the oil reservoir drains sooner → the display peaks early and fades early. The opposite combination (cool, still, humid) gives a quieter scent that lasts longer. Neither is "correct". A reception desk wants the first; a closed study wants the second.
 
 There is a boundary worth stating. Heat does not improve a citron, it only speeds it up. Warmth also accelerates ripening, water loss, and mould, so a fruit parked next to a radiator or in direct sun will smell wonderful for a few days and then fail suddenly. The old practice of setting the fruit on a cool, shaded table is not superstition; it is a way of trading peak intensity for duration.
 
@@ -92,7 +92,7 @@ There is a boundary worth stating. Heat does not improve a citron, it only speed
 
 The opening is citrus, but not the thin, acidic citrus of juice. It is the smell of the outside of the peel: bright, slightly waxy, with a sweetness that reads as ripe rather than sugary. Behind that sits a floral quality — not a flower's perfume exactly, more the suggestion of orange blossom without the honey. The finish is where the citron separates itself: a bitter, almost tonic edge that lingers on the skin after you have handled the fruit.
 
-That bitterness is not a defect. It comes from the same chemistry that makes marmalade taste grown-up: flavonoid compounds in the peel, plus the terpene profile of the oil. At low intensity the bitterness reads as complexity. At high intensity — a fruit past its best, or a handful of peel crushed in the hand — it reads as harsh.
+That bitterness is not a defect. It comes from the same chemistry that makes marmalade taste grown-up: flavonoid compounds in the peel, plus the terpene profile of the oil. At low intensity the bitterness reads as complexity. At high intensity (a fruit past its best, or a handful of peel crushed in the hand) it reads as harsh.
 
 The comparisons that actually help a buyer:
 
@@ -130,13 +130,13 @@ The substitution question deserves a direct answer. If a display calls for 佛�
 
 > **Direct answer:** *Citrus medica* is native to the Himalayan foothills and northeastern India, and it is one of the oldest citrus in cultivation. It moved west along trade routes long before the modern citrus hybrids existed, and it acquired local names and local forms at every stop.
 
-The citron is old in a way that is easy to underestimate. While the sweet orange and the grapefruit are recent hybrids — products of a few centuries of accidental and deliberate crossing — the citron was already a cultivated fruit when those hybrids were impossible. It appears early in Sanskrit, Hebrew, and Chinese records under different names, and its spread can be traced through ritual and medicine as much as through food.
+The citron is old in a way that is easy to underestimate. While the sweet orange and the grapefruit are recent hybrids, products of a few centuries of accidental and deliberate crossing, the citron was already a cultivated fruit when those hybrids were impossible. It appears early in Sanskrit, Hebrew, and Chinese records under different names, and its spread can be traced through ritual and medicine as much as through food.
 
 Cultivation shaped the fruit. Because citrus propagates readily from cuttings and layerings, a good tree could be copied and carried, and local growers selected for what their market wanted: larger fruit for display, thicker peel for candying, more fingers for the ornamental trade. The result is a species with a wide range of fruit forms and a set of regional names that do not line up neatly.
 
 **Mechanism:** long cultivation plus easy vegetative propagation → many local landraces → visible variation in shape and rind → identification by appearance alone becomes unreliable → the botanical name, not the market name, is what settles a dispute. That chain is the reason this page keeps returning to species.
 
-The Mediterranean chapter is worth knowing even though it is not Chinese. In Jewish practice the etrog — a citron, grown under close supervision for the purpose — is one of the four species used at Sukkot. The fruit is the same species as 香橼, selected and certified along a different cultural track. For a reader trying to understand why the citron is so often described as "ancient" and "ritual", that parallel explains more than any aroma description.
+The Mediterranean chapter is worth knowing even though it is not Chinese. In Jewish practice the etrog (a citron, grown under close supervision for the purpose) is one of the four species used at Sukkot. The fruit is the same species as 香橼, selected and certified along a different cultural track. For a reader trying to understand why the citron is so often described as "ancient" and "ritual", that parallel explains more than any aroma description.
 
 ## The family tree in plain terms
 
@@ -155,7 +155,7 @@ This matters for reading labels. A bottle described as "citrus" may contain the 
 | Grapefruit | Pomelo × sweet orange | No direct citron line |
 | Finger citron | *C. medica* variety | Same species, different form |
 
-Two corrections follow. The first is that "citron is the ancestor of all citrus" is an overstatement: it is one of three ancestors, and several major fruits — sweet orange, grapefruit, mandarin — owe it nothing directly. The second is that ancestry is not identity. A lemon carries citron genes and tastes like a lemon; you cannot candy a lemon peel and call it 香橼.
+Two corrections follow. The first is that "citron is the ancestor of all citrus" is an overstatement: it is one of three ancestors, and several major fruits (sweet orange, grapefruit, mandarin) owe it nothing directly. The second is that ancestry is not identity. A lemon carries citron genes and tastes like a lemon; you cannot candy a lemon peel and call it 香橼.
 
 That distinction has practical weight in a substitution. If a formula or a display calls for citron peel and you have lemon peel, you have a sharper, thinner, more acidic material with far less of the floral-bitter middle. The direction of the substitution is predictable, which is useful; the equivalence is not there.
 
@@ -163,7 +163,7 @@ That distinction has practical weight in a substitution. If a formula or a displ
 
 > **Direct answer:** 清供 ("pure offerings") is the Chinese practice of arranging fruit, flowers, and objects on a table for scent and auspicious meaning, especially around the New Year. 香橼 and 佛手 are staples of the arrangement, valued as much for what they signify as for how they smell.
 
-The word 清 carries the sense of pure, quiet, refined; 供 is an offering. A 清供 table is not a religious altar in the strict sense and not a bouquet either. It is a composed still life — a shallow dish, a few fruits, a branch of plum or a pot of narcissus, perhaps a stone or a small censer — set where the household will see and smell it. The genre has a long history in painting, which is why the arrangement is often recognised before it is understood.
+The word 清 carries the sense of pure, quiet, refined; 供 is an offering. A 清供 table is not a religious altar in the strict sense and not a bouquet either. It is a composed still life (a shallow dish, a few fruits, a branch of plum or a pot of narcissus, perhaps a stone or a small censer) set where the household will see and smell it. The genre has a long history in painting, which is why the arrangement is often recognised before it is understood.
 
 What the citron contributes is duration. Cut flowers fade in days; a citron keeps releasing oil for weeks if it is handled well. It also contributes a shape that reads as abundance: roundness, weight, a rough skin that suggests a harvest rather than a decoration.
 
@@ -261,7 +261,7 @@ Authenticity language arrives from the resin and wood trades, where a material c
 
 The trade-facing version of this is blunt. A serious seller can write *Citrus medica* and distinguish it from *C. medica* var. *sarcodactylis* and *Citrus bergamia*. A seller who can only say "fragrant fruit" is not necessarily cheating, but they are not giving you anything to verify against either. In a category where the name is the main risk, that silence is the thing to price in. The [wholesale guide](/blog/wholesale-guide/) sets out the wider framework for vetting a supplier on exactly this kind of written specification.
 
-One asymmetry is worth naming. A whole fruit is hard to fake and easy to check: the shape, the rind, the smell at the stem end, and the weight all give the buyer something to work with. A peel product — candied, dried, powdered — removes every one of those signals and leaves only taste and smell. That is why the identity argument belongs at the moment of purchase, while the fruit is still whole. Once it has been processed, the practical question shifts from "which species" to "how much of the aroma survived", and the second question is much harder to answer from a sample.
+One asymmetry is worth naming. A whole fruit is hard to fake and easy to check: the shape, the rind, the smell at the stem end, and the weight all give the buyer something to work with. A peel product (candied, dried, powdered) removes every one of those signals and leaves only taste and smell. That is why the identity argument belongs at the moment of purchase, while the fruit is still whole. Once it has been processed, the practical question shifts from "which species" to "how much of the aroma survived", and the second question is much harder to answer from a sample.
 
 ## Safety
 
@@ -282,7 +282,7 @@ Citron (香橼) is *Citrus medica*: an ancient citrus grown for a peel that is t
 
 **What is citron (香橼) exactly?** It is the fruit of *Citrus medica*, a citrus in the rue family with a very thick, oil-rich peel and little pulp. In Chinese use it is a fragrant table fruit, displayed as part of a 清供 arrangement and sometimes candied. It is not a wood, a resin, or a grass, and it is not burned as incense.
 
-**Is 香橼 the same as 佛手?** They are the same species in different forms. 香橼 is the undivided citron; 佛手 is *Citrus medica* var. *sarcodactylis*, whose fruit splits into finger-like sections. The scent is related but not identical — the fingered form is sweeter and more floral — and the shapes serve different roles in an arrangement.
+**Is 香橼 the same as 佛手?** They are the same species in different forms. 香橼 is the undivided citron; 佛手 is *Citrus medica* var. *sarcodactylis*, whose fruit splits into finger-like sections. The scent is related but not identical, the fingered form is sweeter and more floral, and the shapes serve different roles in an arrangement.
 
 **Does citron repel insects?** No. That reputation belongs to 香茅 (lemongrass, *Cymbopogon citratus*) and to the citronella grasses, which are grasses, not citrus. The similarity of the English words is a coincidence of naming, not a shared property. See [citronella](/ingredients/citronella/) for the plant that actually carries the repellent trade.
 

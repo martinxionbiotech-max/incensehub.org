@@ -114,7 +114,7 @@ Order matters more than any single row. Smelling before lighting and again mid-b
 
 Ash colour deserves its own warning. The pale-ash-equals-quality rule travels widely and does not hold — ash colour follows the mineral content of paste and core, so a charcoal-loaded stick can produce fine pale ash while a mineral-rich masala leaves grey flakes. It is the weakest row in the table, and treating it as decisive is a common mistake.
 
-These are workshop and buyer checks, not laboratory assays. Hybrid builds exist — a thin paste body with a fragrance top-up — and such a stick reads ambiguously on every row. In practice, "masala" is a claim about method, and the only enforcement is the maker's own standard.
+These are workshop and buyer checks, not laboratory assays. Hybrid builds exist, a thin paste body with a fragrance top-up, and such a stick reads ambiguously on every row. In practice, "masala" is a claim about method, and the only enforcement is the maker's own standard.
 
 **For a buyer:** open one stick before committing to a box. A single stick burned to halfway tells you more than the front panel, and the unlit smell of a good masala stick is often faint and dusty — the lit smell is where the price gets justified.
 
@@ -159,7 +159,7 @@ Cost follows from the use. The stick has to be cheap enough to burn daily and by
 | Craft or blending work | Plain masala | Predictable botanical base | Fragrance-dipped sticks fighting your blend |
 | Gifting | Sealed masala pack | Holds its character longer | Loose sticks stored beside spices |
 
-**Editorial judgment:** first-time buyers tend to overpay for the wrong object — a decorated dipped stick priced like a masala — and underpay for the plain masala that would show them what the tradition can do. Spending a little more on one honest masala pack teaches more than a shelf of gift boxes.
+**Editorial judgment:** first-time buyers tend to overpay for the wrong object, a decorated dipped stick priced like a masala, and underpay for the plain masala that would show them what the tradition can do. Spending a little more on one honest masala pack teaches more than a shelf of gift boxes.
 
 ## Where the grade story breaks down
 
@@ -190,7 +190,7 @@ Two practical notes. State the method in the purchase document before the number
 
 **Direct answer:** Every stick on this page produces smoke and fine particulate when it burns, and managing that matters more than the grade debate.
 
-Combustion is the mechanism: plant material plus heat, starved of oxygen at the tip, yields char, gases and particles. The visible plume is only the part you can see; much of what affects indoor air is invisible. Masala and dipped differ in what else travels in the plume — a paste body carries more plant ash, a dipped film depends on its carrier having fully left during curing — but neither is smoke-free, and no grade claim changes that.
+Combustion is the mechanism: plant material plus heat, starved of oxygen at the tip, yields char, gases and particles. The visible plume is only the part you can see; much of what affects indoor air is invisible. Masala and dipped differ in what else travels in the plume (a paste body carries more plant ash, a dipped film depends on its carrier having fully left during curing) but neither is smoke-free, and no grade claim changes that.
 
 Practical limits: ventilate the room, since an open window or a running extractor does more than any label; burn fewer and shorter sticks rather than many long ones; keep the burner clear of curtains and paper; never leave a lit stick unattended, and keep it away from children and pets. Smoke irritates some people's airways, and anyone who reacts to it should treat incense as a scent to avoid rather than one to evaluate — a general precaution about smoke, not a medical claim about a product.
 
@@ -211,7 +211,7 @@ The page holds three kinds of statement, and they do not carry the same weight. 
 ## FAQ
 
 ### Q: Why do cheap packets from different brands smell alike?
-Because the scent is a purchased input rather than a made one. A dipped operation buys an accord — a prepared fragrance blend — and applies it to cores, so producers buying from the same class of supplier converge on the same smell. Masala production starts from raw material that varies by harvest and supplier, so batch-to-batch difference is normal and even desirable. Shared smell across brands is a quiet tell about how the stick was built.
+Because the scent is a purchased input rather than a made one. A dipped operation buys an accord, a prepared fragrance blend, and applies it to cores, so producers buying from the same class of supplier converge on the same smell. Masala production starts from raw material that varies by harvest and supplier, so batch-to-batch difference is normal and even desirable. Shared smell across brands is a quiet tell about how the stick was built.
 
 ### Q: Can a stick be both masala and dipped?
 In construction terms, yes. Nothing stops a maker from applying a thin paste body to the reed and then adding a surface fragrance, and the result resists easy classification: grainy texture with a sharp uniform smell, or a body that behaves like a film once lit. Ask what the scent is made of rather than what the box calls it. **Editorial judgment:** hybrid construction is not inherently bad, but a seller who cannot say which routes were used is telling you something about how well they know their own product.

@@ -32,7 +32,7 @@ related: ["honeysuckle", "chrysanthemum", "mulberry-leaf"]
 
 ## What this material is, and what it is not
 
-> **Direct answer:** 槐花 is a soft, honey-sweet blossom, not a strong 香材. Its fame rests on the tree that bears it — a symbol of officialdom in classical China — and on its materia-medica record, while its fragrance stays modest by the standards of the incense florals.
+> **Direct answer:** 槐花 is a soft, honey-sweet blossom, not a strong 香材. Its fame rests on the tree that bears it, a symbol of officialdom in classical China, and on its materia-medica record, while its fragrance stays modest by the standards of the incense florals.
 
 The first thing to establish is that 槐花 is a gentle material. It smells of sweet, delicate, honey-like floral notes with a slightly green edge, but it lacks the carrying power of jasmine, osmanthus, or rose. Its value in Chinese tradition is split between two things that are easy to run together: a quiet fragrant-flower use, and a much larger cultural and materia-medica presence. The tree's fame, not the flower's scent, is what made 槐 a household character.
 
@@ -44,7 +44,7 @@ That framing matters for anyone approaching this material with incense in mind. 
 
 The plant belongs to the legume family, Fabaceae, and the Flora of China treatment sets out its dimensions in full: **trees to 25 m** with grey-brown, longitudinally striate bark; leaves 15–25 cm carrying **9–15 leaflets**, ovate-lanceolate to ovate-oblong, 2.5–6 × 1.5–3 cm; terminal panicles to **30 cm**; the corolla **white or creamy yellow** (rarely purple-red); legumes green and **moniliform** (constricted between the seeds), 2.5–5 × about 1 cm, indehiscent, with 1–6 seeds; flowering **July–August**, fruiting August–October. The species is recorded as **cultivated throughout China, with the native range given as Japan and Korea**, and widely cultivated elsewhere. See [Styphnolobium japonicum in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200012322) and [Styphnolobium japonicum on GBIF](https://www.gbif.org/species/2963569).
 
-The native-range point is a useful correction to a common assumption. The tree's deep Chinese cultural associations — the 三槐 officialdom symbol developed below — are so strong that the tree is often described as native Chinese. Flora of China instead gives Japan and Korea as the native range and China as the cultivation range, a distinction that does not diminish the cultural record but does keep the botanical facts straight.
+The native-range point is a useful correction to a common assumption. The tree's deep Chinese cultural associations, the 三槐 officialdom symbol developed below, are so strong that the tree is often described as native Chinese. Flora of China instead gives Japan and Korea as the native range and China as the cultivation range, a distinction that does not diminish the cultural record but does keep the botanical facts straight.
 
 ## Chinese name and terminology
 
@@ -56,7 +56,7 @@ The terminology resolves into a part question:
 - **槐花 (huáihuā)** — the flower. This entry.
 - **槐实 (huáishí) / 槐角 (huáijiǎo)** — the fruit, a distinct part with distinct uses.
 
-The *Bencao Gangmu* (本草纲目), tree section (木之二), records the tree under 槐 and folds the flower (槐花) in among its parts. Because flower and fruit are different materials from the same tree, a reader should pin down which part is meant — 槐花 (flower) versus 槐实 (fruit) — rather than reading "槐" as a single material.
+The *Bencao Gangmu* (本草纲目), tree section (木之二), records the tree under 槐 and folds the flower (槐花) in among its parts. Because flower and fruit are different materials from the same tree, a reader should pin down which part is meant, 槐花 (flower) versus 槐实 (fruit), rather than reading "槐" as a single material.
 
 ## The flower-versus-fruit question
 
@@ -77,7 +77,7 @@ The tree's cultural weight comes from office-holding, not fragrance. The *Bencao
 
 > "面三槐，三公位焉" — facing the three pagoda trees, the three highest ministers (三公) took their seats.
 
-Three 槐 trees marked the seats of the three highest ministers of state, so the tree became an emblem of official standing and courtly rank. This is a cultural-symbolic meaning — a matter of status and setting, not of scent — and it explains why the tree looms large in the classical record while its flower's fragrance stays modest. The two facts sit side by side in the source, and a reader should not let the symbolism inflate the flower's aromatic importance.
+Three 槐 trees marked the seats of the three highest ministers of state, so the tree became an emblem of official standing and courtly rank. This is a cultural-symbolic meaning (a matter of status and setting, not of scent) and it explains why the tree looms large in the classical record while its flower's fragrance stays modest. The two facts sit side by side in the source, and a reader should not let the symbolism inflate the flower's aromatic importance.
 
 ## Aroma profile
 
@@ -109,7 +109,7 @@ The practical takeaway is a role assignment. 槐花 belongs in the supporting ca
 
 ## Role inside a 合香 (héxiāng) blend
 
-> **Direct answer:** Within the classical Chinese blending framework of 君臣佐使 — chief, minister, assistant, and guide — 槐花 functions as a quiet assistant, smoothing and rounding rather than leading. It can temper a dry or sharp composition, but it never occupies the chief position.
+> **Direct answer:** Within the classical Chinese blending framework of 君臣佐使 (chief, minister, assistant, and guide) 槐花 functions as a quiet assistant, smoothing and rounding rather than leading. It can temper a dry or sharp composition, but it never occupies the chief position.
 
 The 合香 system distributes each ingredient a structural role: the 君 (chief) sets the theme, the 臣 (minister) reinforces it, the 佐 (assistant) corrects and harmonizes, and the 使 (guide) leads and clears the way. A muted, honey-sweet floral like 槐花 lands in the 佐 tier — it softens edges, adds a faint sweetness, and blends the louder voices together, but its scent is too gentle to stand as 君 or even 臣.
 
@@ -133,7 +133,7 @@ The economics carry a subtle warning. Because the material is cheap and abundant
 
 ## Adulteration and substitution patterns
 
-> **Direct answer:** The realistic risk for 槐花 is part-level substitution rather than adulteration — the fruit sold where the flower was specified, or a stale lot passed off as fresh — because the material is too cheap for sophisticated fakery to pay. The buyer's job is to confirm the part and the freshness, not to unmask a counterfeit.
+> **Direct answer:** The realistic risk for 槐花 is part-level substitution rather than adulteration (the fruit sold where the flower was specified, or a stale lot passed off as fresh) because the material is too cheap for sophisticated fakery to pay. The buyer's job is to confirm the part and the freshness, not to unmask a counterfeit.
 
 The substitution patterns follow from the tree's structure. The first and most common is part confusion: a seller holding a warehouse of dried 槐实 (fruit) has every reason to let a vague "槐" label slide, since the fruit and the flower come from the same tree and the fruit is bulkier and easier to collect. The second is freshness substitution, where a faded, long-stored lot is presented as fresh on the strength of appearance alone, because a dried flower can look intact while its honey note has long gone.
 
@@ -141,7 +141,7 @@ A third, quieter risk is species drift, where blossoms from a related legume tre
 
 ## Storage and shelf life
 
-> **Direct answer:** 槐花 is a delicate dried flower with a modest scent that fades with time and exposure, so storage is about slowing that fade — airtight, dry, cool, and dark — and the material should be used within a season rather than stockpiled for years.
+> **Direct answer:** 槐花 is a delicate dried flower with a modest scent that fades with time and exposure, so storage is about slowing that fade (airtight, dry, cool, and dark) and the material should be used within a season rather than stockpiled for years.
 
 The note is light to begin with, which makes its shelf life a matter of managing a small margin. A floral scent that starts gentle has little headroom before it reads as faded: **delicate scent compounds → slow evaporative loss in open air → a note that flattens toward a dry hay character → a flower that looks intact but smells spent.** Storage exists to slow that evaporation.
 
@@ -149,7 +149,7 @@ The rules are the standard dried-floral rules, applied with the awareness that t
 
 ## Quality-control checklist
 
-> **Direct answer:** Quality control for 槐花 is a short list — part clarity, freshness, condition, and expectation — and because the scent starts mild, freshness is the entire margin: a faded batch has little aromatic value left no matter how clean it looks.
+> **Direct answer:** Quality control for 槐花 is a short list (part clarity, freshness, condition, and expectation) and because the scent starts mild, freshness is the entire margin: a faded batch has little aromatic value left no matter how clean it looks.
 
 The checks, in order:
 
@@ -168,11 +168,11 @@ The part-clarity check comes first because a label that stops at "槐" has not i
 
 The method follows from the material's mildness. A strong floral can be judged from a distance; a gentle one must be brought close. Take a few dried flowers, rub them lightly to release the volatiles, and smell immediately. The signal is a sweet, honey-like floral with a slightly green edge — soft and pollen-like, pleasant but quiet, with no musty or stale undertone.
 
-A comparative step sharpens the result. Place the material next to honeysuckle, its closest register, and the difference in projection becomes clear: honeysuckle pushes its sweetness outward, while 槐花 holds it close and quiet. If a batch smells of nothing when rubbed, it is either faded or was picked and dried without care, and it has no aromatic role to play. The evaluation is not about finding intensity — 槐花 has none to offer — it is about confirming that the quiet note is actually there.
+A comparative step sharpens the result. Place the material next to honeysuckle, its closest register, and the difference in projection becomes clear: honeysuckle pushes its sweetness outward, while 槐花 holds it close and quiet. If a batch smells of nothing when rubbed, it is either faded or was picked and dried without care, and it has no aromatic role to play. The evaluation is not about finding intensity, 槐花 has none to offer, it is about confirming that the quiet note is actually there.
 
 ## A buying decision framework
 
-> **Direct answer:** The buying decision for 槐花 reduces to confirming the plant part, checking freshness, and setting the right expectation — a gentle, honey-sweet supporting floral, not a lead material — after which the price, which is low, should be judged against care of harvest rather than rarity.
+> **Direct answer:** The buying decision for 槐花 reduces to confirming the plant part, checking freshness, and setting the right expectation (a gentle, honey-sweet supporting floral, not a lead material) after which the price, which is low, should be judged against care of harvest rather than rarity.
 
 A blender or sourcing buyer can run the decision as a short gate sequence:
 
@@ -185,7 +185,7 @@ The framework's value is that it prevents the two classic errors at once: orderi
 
 ## The causal chains, laid out
 
-> **Direct answer:** Two causal chains explain the material's behaviour — one for why its scent stays mild, and one for why its fame outruns its fragrance — and each ends in a buying or positioning rule.
+> **Direct answer:** Two causal chains explain the material's behaviour (one for why its scent stays mild, and one for why its fame outruns its fragrance) and each ends in a buying or positioning rule.
 
 The first chain is chemical. The flower's scent compounds are light and gentle: **light, gentle volatiles → low intensity even when fresh → a note that reads as a quiet accent → easily masked by stronger materials in the same blend → a supporting flower that must never be asked to lead.** This chain is the reason 槐花's role in any composition is background by necessity.
 
@@ -193,7 +193,7 @@ The second chain is cultural. The tree's prominence comes from a symbol, not a s
 
 ## Common names and the reclassification
 
-> **Direct answer:** The tree travels under several English names — pagoda tree, Chinese scholar tree, and Japanese pagoda tree — and its scientific name has shifted within living memory from *Sophora japonica* to *Styphnolobium japonicum*. Both scientific names point to the same tree, and a reader may meet either.
+> **Direct answer:** The tree travels under several English names (pagoda tree, Chinese scholar tree, and Japanese pagoda tree) and its scientific name has shifted within living memory from *Sophora japonica* to *Styphnolobium japonicum*. Both scientific names point to the same tree, and a reader may meet either.
 
 The tree has accumulated more than one name in each language. In English it is the pagoda tree, the Chinese scholar tree, or the Japanese pagoda tree; in Chinese it is simply 槐. The scientific name has also moved: for most of its botanical history the species was recorded as *Sophora japonica*, and it was later transferred to the genus *Styphnolobium*, a change that reflects modern taxonomic reassessment rather than any change in the plant itself. The older name lingers in catalogues and older references, which is why this entry carries both.
 
@@ -246,13 +246,13 @@ The distinction matters for accuracy. 槐花 in the *Bencao Gangmu* sense is the
 
 > **Direct answer:** An illustrative formula shows where 槐花 belongs: a small portion of the flower as a softening accent in a blend built on a wood base, where it contributes a quiet honey sweetness without competing with the base.
 
-As an illustration — not a prescription — consider a dry, woody composition: a sandalwood base for warmth, a faint herbal middle such as chrysanthemum, and a pinch of 槐花 as a softening top accent. The flower would be a minor fraction, because its job is to round the edges and add a quiet honey note, not to lead. The base carries the burn; the flower only softens it.
+As an illustration, not a prescription, consider a dry, woody composition: a sandalwood base for warmth, a faint herbal middle such as chrysanthemum, and a pinch of 槐花 as a softening top accent. The flower would be a minor fraction, because its job is to round the edges and add a quiet honey note, not to lead. The base carries the burn; the flower only softens it.
 
 The sketch makes the role concrete. A blend that leads with 槐花 would be faint and short-lived, because a mild floral cannot sustain a burn. A blend that uses it as a small supporting accent gets the honeyed softness and loses nothing. The proportion is the lesson: small in support, never large at the lead.
 
 ## Questions to put to a supplier
 
-> **Direct answer:** A buyer should press a supplier on three concrete points — plant part, tree identity, and freshness — because the answers decide whether the material is the classical pagoda-tree flower or something else gathered under the same loose name.
+> **Direct answer:** A buyer should press a supplier on three concrete points (plant part, tree identity, and freshness) because the answers decide whether the material is the classical pagoda-tree flower or something else gathered under the same loose name.
 
 The three questions, and the answers that matter:
 
@@ -264,7 +264,7 @@ A supplier who answers all three precisely is selling the classical pagoda-tree 
 
 ## The tree in the classical landscape
 
-> **Direct answer:** The pagoda tree's classical standing rests on the "三槐" image — three pagoda trees marking the seats of the three highest ministers — which turned 槐 into a symbol of office and rank. That symbolism is cultural, and it carries no information about the flower's scent.
+> **Direct answer:** The pagoda tree's classical standing rests on the "三槐" image, three pagoda trees marking the seats of the three highest ministers, which turned 槐 into a symbol of office and rank. That symbolism is cultural, and it carries no information about the flower's scent.
 
 The image is compact and weighty. The *Bencao Gangmu* records "面三槐，三公位焉": facing the three pagoda trees, the three highest ministers (三公) took their seats. Three 槐 trees thus stood for the three top offices of state, and the tree absorbed that association, becoming an emblem of official standing and courtly rank across the classical period.
 
@@ -284,11 +284,11 @@ That family membership is the cleanest way to see the flower-versus-fruit relati
 
 The phenology is specific: flowering **July–August**, fruiting August–October. 槐花 is therefore a high-summer flower, opening in upright panicles to 30 cm when most spring blossoms are long gone, and the fruit follows quickly, the green pods constricting into their bead-like form through late summer and autumn. The harvest of the flower is a narrow summer window.
 
-That seasonality shapes the supply. A late-summer blossom gathered from shade trees is a by-product of the landscape's rhythm, available in a burst and then gone for the year. A buyer should expect the flower to be a seasonal commodity — fresh in late summer, fading through the autumn and winter — rather than a year-round staple.
+That seasonality shapes the supply. A late-summer blossom gathered from shade trees is a by-product of the landscape's rhythm, available in a burst and then gone for the year. A buyer should expect the flower to be a seasonal commodity (fresh in late summer, fading through the autumn and winter) rather than a year-round staple.
 
 ## Other tree blossoms in the classical repertoire
 
-> **Direct answer:** 槐花 sits in a wider family of tree blossoms used across the classical tradition — 梅花 (plum), 桃花 (peach), 桂花 (osmanthus), and 茉莉 (jasmine) among them — and it is the mildest of the group, a quiet honey note beside more assertive florals.
+> **Direct answer:** 槐花 sits in a wider family of tree blossoms used across the classical tradition (梅花 (plum), 桃花 (peach), 桂花 (osmanthus), and 茉莉 (jasmine) among them) and it is the mildest of the group, a quiet honey note beside more assertive florals.
 
 The classical tree-and-shrub blossoms form a spectrum. 梅花 (plum blossom) is a cool, clean, early-spring note; 桃花 (peach blossom) a soft, faintly fruity spring floral; 桂花 (osmanthus) a rich, apricot-sweet autumn blossom; 茉莉 (jasmine) an indolic, heady white flower. 槐花 sits at the quiet end of that spectrum — honey-sweet and gentle, with none of osmanthus's richness or jasmine's intensity.
 
@@ -298,7 +298,7 @@ The comparison reinforces the role. Where 桂花 and 茉莉 can carry a blend, �
 
 > **Direct answer:** The *Bencao Gangmu* is organised by category, and the pagoda tree is recorded in its tree section, 木之二, under the head 槐, with the flower and fruit folded in among the tree's parts. That structure is why the part qualifier matters: the pharmacopoeia records the tree, not a single material.
 
-The *Bencao Gangmu* (本草纲目) is a classified compendium, arranged by category — trees under 木, herbs under 草, and so on — and each entry lists a plant with its parts and their uses. The pagoda tree is recorded under 槐 in the tree section 木之二, and the flower (槐花), the fruit (槐实), and the tree itself all sit within that single head. The same structure carries the "面三槐，三公位焉" line about the three ministers' seats.
+The *Bencao Gangmu* (本草纲目) is a classified compendium, arranged by category (trees under 木, herbs under 草, and so on) and each entry lists a plant with its parts and their uses. The pagoda tree is recorded under 槐 in the tree section 木之二, and the flower (槐花), the fruit (槐实), and the tree itself all sit within that single head. The same structure carries the "面三槐，三公位焉" line about the three ministers' seats.
 
 The consequence for reading is direct. Because the record is organised around the tree, a reader who meets "槐" in the text is meeting a whole plant, not one material, and must ask which part is meant. The pharmacopoeia's structure is itself the reason this entry insists on the part qualifier: the classical record does not hand over a single material, it hands over a tree.
 
@@ -306,7 +306,7 @@ The consequence for reading is direct. Because the record is organised around th
 
 > **Direct answer:** The pagoda tree yields three separately named materials, not one: 槐花 (the open flower), 槐米 (the unopened flower bud), and 槐实 or 槐角 (the fruit). Each is a distinct part with a distinct record, and the names must not be collapsed.
 
-The tree's parts carry distinct names in the classical record. 槐花 (huáihuā) is the open flower; 槐米 (huáimǐ) is the unopened bud, gathered before the blossom unfolds; 槐实 (huáishí), also 槐角 (huáijiǎo), is the fruit. The three are stages of one reproductive sequence — bud, flower, pod — but they are recorded and handled as separate materials.
+The tree's parts carry distinct names in the classical record. 槐花 (huáihuā) is the open flower; 槐米 (huáimǐ) is the unopened bud, gathered before the blossom unfolds; 槐实 (huáishí), also 槐角 (huáijiǎo), is the fruit. The three are stages of one reproductive sequence (bud, flower, pod) but they are recorded and handled as separate materials.
 
 The practical point is a sharper version of the earlier flower-versus-fruit warning. A label that says only "槐" could mean any of the three, and even "槐花" is distinct from "槐米" — the bud versus the open blossom. A buyer who wants the open flower should name it precisely, because the bud and the fruit are different harvests with different uses.
 
@@ -320,7 +320,7 @@ The boundary matters. This page records the documented chemistry and the traditi
 
 ## The botany of the panicle and legume
 
-> **Direct answer:** The pagoda tree's flowers are arranged in terminal panicles — branched, indeterminate inflorescences to 30 cm — and its fruit is a moniliform, indehiscent legume, a pod constricted between its seeds. The two structures are the flower and the fruit in botanical terms.
+> **Direct answer:** The pagoda tree's flowers are arranged in terminal panicles (branched, indeterminate inflorescences to 30 cm) and its fruit is a moniliform, indehiscent legume, a pod constricted between its seeds. The two structures are the flower and the fruit in botanical terms.
 
 The flower cluster is a panicle, a branched inflorescence in which the lower branches bloom first and the tip keeps growing — an indeterminate arrangement that spreads the blossom over time. The panicle reaches 30 cm, carrying the white or creamy-yellow corollas through July and August. The fruit that follows is a legume, the pod typical of the family, but moniliform — constricted into a bead-like string between the seeds — and indehiscent, meaning it does not split open to release them.
 
@@ -330,31 +330,31 @@ The two structures map directly onto the two materials. The panicle is where 槐
 
 > **Direct answer:** 槐花 is gathered in high summer, at the July–August bloom, and dried gently to hold its honey-sweet note. The bud (槐米) is gathered earlier, before opening, and is a separate harvest from the open flower.
 
-The harvest window is July–August, when the panicles open. The open flower is picked and dried gently — in shade, away from direct sun — to preserve its light, honey-sweet volatiles; harsh heat or sunlight flattens the note. The bud, 槐米, is a different harvest, gathered earlier while still closed, and it is not the same material as the open flower even though both come from the same clusters.
+The harvest window is July–August, when the panicles open. The open flower is picked and dried gently (in shade, away from direct sun) to preserve its light, honey-sweet volatiles; harsh heat or sunlight flattens the note. The bud, 槐米, is a different harvest, gathered earlier while still closed, and it is not the same material as the open flower even though both come from the same clusters.
 
-The practical consequence follows. A buyer of 槐花 is buying the open flower, dried gently in high summer; a buyer of 槐米 is buying the bud. The two are gathered at different moments and handled as different materials, which is why the precise name — flower, not bud, not fruit — is the specification that matters.
+The practical consequence follows. A buyer of 槐花 is buying the open flower, dried gently in high summer; a buyer of 槐米 is buying the bud. The two are gathered at different moments and handled as different materials, which is why the precise name (flower, not bud, not fruit) is the specification that matters.
 
 ## Why the flower is gentle: a volatility argument
 
 > **Direct answer:** 槐花's gentleness is a matter of volatility — its scent compounds are light and quick to evaporate, with low tenacity, so the note arrives soft and leaves fast. A heavy wood's note persists because its compounds are heavier and slower to rise.
 
-Scent intensity in a blend tracks volatility: the lighter and more volatile a compound, the more quickly it reaches the nose and the sooner it is gone, while heavier, less volatile compounds linger and build tenacity. A honey-sweet blossom note sits at the light end of that scale — quick to arrive, quick to leave, and never very loud — whereas a sandalwood or agarwood base sits at the heavy end, persistent and sustained.
+Scent intensity in a blend tracks volatility: the lighter and more volatile a compound, the more quickly it reaches the nose and the sooner it is gone, while heavier, less volatile compounds linger and build tenacity. A honey-sweet blossom note sits at the light end of that scale (quick to arrive, quick to leave, and never very loud) whereas a sandalwood or agarwood base sits at the heavy end, persistent and sustained.
 
 That is the physical reason for 槐花's role. Its low tenacity means it reads as a soft accent, not a lead: **light, volatile scent compounds → rapid evaporation → a brief, quiet presence → a note that must be supported by heavier materials.** A blender who thinks in volatility terms assigns the flower to the top of the blend and never asks it to carry the base.
 
-*The author's view, not a verified fact: the volatility account above is a general principle of scent physics applied to a flower whose precise volatile profile this page does not measure from its sources; the general point — that light compounds leave first — holds whether or not the exact compounds are catalogued here.*
+*The author's view, not a verified fact: the volatility account above is a general principle of scent physics applied to a flower whose precise volatile profile this page does not measure from its sources; the general point, that light compounds leave first, holds whether or not the exact compounds are catalogued here.*
 
 ## How a blender uses 槐花: three patterns
 
-> **Direct answer:** 槐花 is used in three recurring ways — to soften a dry herbal composition, to sweeten a woody base, and to round a sharp green note — and in each case it works as a small supporting fraction, never as the lead.
+> **Direct answer:** 槐花 is used in three recurring ways (to soften a dry herbal composition, to sweeten a woody base, and to round a sharp green note) and in each case it works as a small supporting fraction, never as the lead.
 
 Three patterns cover its practical use. First, softening: a dry herbal blend built on chrysanthemum or mulberry leaf benefits from a pinch of 槐花, whose honey note rounds the dryness. Second, sweetening: a woody base of sandalwood gains a faint floral sweetness from a small 槐花 fraction without losing its warmth. Third, rounding: a sharp green or camphoraceous top note is gentled by the flower's mild honey-sweetness, which blunts the edge.
 
-In all three, the proportion is small and the role is support. The flower's job is to adjust the texture of the blend — softer, sweeter, rounder — rather than to announce itself. That is the consistent lesson of the material: it changes the whole by being a small part, and it never works as the centre.
+In all three, the proportion is small and the role is support. The flower's job is to adjust the texture of the blend (softer, sweeter, rounder) rather than to announce itself. That is the consistent lesson of the material: it changes the whole by being a small part, and it never works as the centre.
 
 ## The tree outside China
 
-> **Direct answer:** The pagoda tree's native range is Japan and Korea, and it has been carried across East Asia and beyond as a shade and street tree. Outside China it is known under its own names — エンジュ (enju) in Japanese — while remaining the same botanical species.
+> **Direct answer:** The pagoda tree's native range is Japan and Korea, and it has been carried across East Asia and beyond as a shade and street tree. Outside China it is known under its own names, エンジュ (enju) in Japanese, while remaining the same botanical species.
 
 Flora of China gives the native range as Japan and Korea, with China as the cultivation range, and the tree has been planted far beyond East Asia as an ornamental shade tree. In Japan it carries the name エンジュ (enju), the same 槐 tree, and it appears in temple grounds and streets across the region. The species is one, the names several.
 
@@ -362,7 +362,7 @@ The point for a reader is continuity across names. A reference to the pagoda tre
 
 ## From dried flower to finished stick
 
-> **Direct answer:** In an incense stick, 槐花 is ground and blended with a combustible binder — often a bark powder such as tabu (makko, タブ粉) — moistened, kneaded, extruded, and dried. The flower supplies scent; the binder supplies the burn.
+> **Direct answer:** In an incense stick, 槐花 is ground and blended with a combustible binder (often a bark powder such as tabu (makko, タブ粉)) moistened, kneaded, extruded, and dried. The flower supplies scent; the binder supplies the burn.
 
 A stick is a composite. Aromatic materials are ground fine, mixed with a binding powder that also sustains combustion, moistened with water, kneaded into a paste, extruded into thin rods, and dried slowly. The classic binder is tabu powder, called makko (タブ粉) in Japanese, milled from the bark of a laurel-family tree; it burns evenly and holds the blend together. 槐花, being a light floral, is ground in as a small fraction, its mild scent riding on the binder's steady burn.
 
@@ -378,23 +378,23 @@ The vocabulary matters for evaluation. A buyer who can name "nectarous, pollen-l
 
 ## Quality tiers, stated plainly
 
-> **Direct answer:** 槐花 falls into three rough quality tiers — fresh and honeyed, faded but clean, and spent — and the tiers track freshness rather than grade, because the material is cheap and the only real variable is how recently and carefully it was picked and dried.
+> **Direct answer:** 槐花 falls into three rough quality tiers (fresh and honeyed, faded but clean, and spent) and the tiers track freshness rather than grade, because the material is cheap and the only real variable is how recently and carefully it was picked and dried.
 
 The three tiers are simple. The top tier is a fresh, gently dried flower that still carries its honey-sweet, pollen-like note on a light rub. The middle tier is clean but faded — intact, dry, mould-free, yet flat, its scent largely gone. The bottom tier is spent or damaged — musty, crushed, or so old that nothing of the note remains. There is no formal grading ladder, but the tiers are real and easy to recognize.
 
-The point is that the tiers are a function of time and care, not of rarity or provenance. A cheap material with a short aromatic life has only one quality axis: how much of its brief scent survived the journey from tree to buyer. A buyer who grades by that axis — fresh, faded, or spent — has the whole quality question in hand.
+The point is that the tiers are a function of time and care, not of rarity or provenance. A cheap material with a short aromatic life has only one quality axis: how much of its brief scent survived the journey from tree to buyer. A buyer who grades by that axis (fresh, faded, or spent) has the whole quality question in hand.
 
 ## Reading the evidence trail
 
-> **Direct answer:** The botanical facts on this page trace to two kinds of primary reference — the Flora of China taxon account and the GBIF species record — while the traditional use traces to the 本草纲目 tree entry. A reader can follow each claim back to its source.
+> **Direct answer:** The botanical facts on this page trace to two kinds of primary reference, the Flora of China taxon account and the GBIF species record, while the traditional use traces to the 本草纲目 tree entry. A reader can follow each claim back to its source.
 
-The evidence trail has three stops. The botanical description — the 25 m height, the 9–15 leaflets, the 30 cm panicles, the moniliform legumes — comes from the Flora of China account and the GBIF occurrence record for *Styphnolobium japonicum*. The traditional use and the officialdom line come from the 本草纲目 tree section, 木之二, under 槐. The name and the flower-versus-fruit distinction are assembled from those same records.
+The evidence trail has three stops. The botanical description (the 25 m height, the 9–15 leaflets, the 30 cm panicles, the moniliform legumes) comes from the Flora of China account and the GBIF occurrence record for *Styphnolobium japonicum*. The traditional use and the officialdom line come from the 本草纲目 tree section, 木之二, under 槐. The name and the flower-versus-fruit distinction are assembled from those same records.
 
 The value of the trail is that it separates three kinds of claim. The measurements are botanical fact; the materia-medica language is a historical record, not a clinical finding; and the cultural symbolism is a literary fact, not a fragrance one. A reader who can trace each claim to its source is able to tell what is established, what is historical, and what is neither.
 
 ## The flower against the broader materia medica florals
 
-> **Direct answer:** Within the materia medica tradition, 槐花 sits among a family of medicinal florals — 金银花 (honeysuckle), 菊花 (chrysanthemum), 玫瑰花 (rose), 茉莉花 (jasmine) — and its place there is a matter of the part and the record, not the scent.
+> **Direct answer:** Within the materia medica tradition, 槐花 sits among a family of medicinal florals (金银花 (honeysuckle), 菊花 (chrysanthemum), 玫瑰花 (rose), 茉莉花 (jasmine)) and its place there is a matter of the part and the record, not the scent.
 
 The materia medica groups several blossoms under distinct names: 金银花 (honeysuckle), 菊花 (chrysanthemum), 玫瑰花 (rose), 茉莉花 (jasmine). 槐花 belongs to that list as the pagoda-tree flower, and its identity is pinned by the part qualifier — the flower, not the bud 槐米, not the fruit 槐实. The scent is secondary to the naming; what matters in the record is which part of which plant is meant.
 
@@ -404,9 +404,9 @@ The comparison is a reminder that "flower" is a category, not a material. Each f
 
 > **Direct answer:** In a finished blend, 槐花's note is the first to leave — its light volatiles evaporate in the opening and are gone while the base materials are still burning. This is the drydown, and it is why the flower's contribution is felt as an opening, not a finish.
 
-Every blend unfolds in stages: the top notes flash first, the heart notes hold the middle, and the base notes carry the finish. 槐花 is a top note, so its honey-sweet, pollen-like impression arrives in the opening minutes and is gone well before the woods and resins underneath have finished. The drydown — the late, lingering phase of a burn — belongs entirely to the base; the flower is no longer present.
+Every blend unfolds in stages: the top notes flash first, the heart notes hold the middle, and the base notes carry the finish. 槐花 is a top note, so its honey-sweet, pollen-like impression arrives in the opening minutes and is gone well before the woods and resins underneath have finished. The drydown (the late, lingering phase of a burn) belongs entirely to the base; the flower is no longer present.
 
-That timing is the practical meaning of "supporting floral." A flower that leaves first can only shape the opening; it cannot sign the ending. A blender who wants a honey note in the drydown must reach for a heavier material — a resin or a fixative — because 槐花 will have evaporated long before the finish.
+That timing is the practical meaning of "supporting floral." A flower that leaves first can only shape the opening; it cannot sign the ending. A blender who wants a honey note in the drydown must reach for a heavier material, a resin or a fixative, because 槐花 will have evaporated long before the finish.
 
 ## The tree's wood: a separate material
 
@@ -418,7 +418,7 @@ The distinction closes the loop on the part question. This entry is about the fl
 
 ## A final practical rule of thumb
 
-> **Direct answer:** The whole of this entry reduces to a single rule: specify the flower, judge its freshness, and assign it a supporting role. Everything else — the officialdom symbolism, the materia-medica record, the cheap price — is context, not specification.
+> **Direct answer:** The whole of this entry reduces to a single rule: specify the flower, judge its freshness, and assign it a supporting role. Everything else (the officialdom symbolism, the materia-medica record, the cheap price) is context, not specification.
 
 The rule of thumb is a one-liner that compresses the page. Name the part (槐花, the flower), check the freshness (honey note still present on a rub), and place it as a supporting accent (never a lead). Those three steps cover the identity question, the quality question, and the role question, which are the only three questions that matter in practice.
 

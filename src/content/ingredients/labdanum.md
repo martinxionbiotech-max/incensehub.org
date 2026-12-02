@@ -215,7 +215,7 @@ The same caution applies to the word "amber" in Chinese marketing. 琥珀 is fos
 
 Resin incenses are often treated as "natural" and therefore mild. The combustion chemistry does not support that assumption. A resin burns with a rich, dark smoke that carries particulate matter and a complex mixture of breakdown products. The aromatic experience may be pleasant; the exposure is still smoke. Ventilation and distance from the source are the basic protections, and they apply regardless of how traditional or natural the material is.
 
-Labdanum adds a soot consideration. Resinous materials can burn incompletely if they are overcrowded or starved of air, producing a black, tarry smoke and a burnt-resin smell. That is unpleasant at best and a sign of poor combustion at worst. A clean burn — a small dose, enough air, a suitable burner — reduces the problem and also gives a better scent. The safety advice and the aesthetic advice point in the same direction.
+Labdanum adds a soot consideration. Resinous materials can burn incompletely if they are overcrowded or starved of air, producing a black, tarry smoke and a burnt-resin smell. That is unpleasant at best and a sign of poor combustion at worst. A clean burn (a small dose, enough air, a suitable burner) reduces the problem and also gives a better scent. The safety advice and the aesthetic advice point in the same direction.
 
 This page is editorial knowledge content, not medical advice. It makes no claims that labdanum treats, cures, or prevents any condition. Anyone with a respiratory condition or a sensitivity to smoke should be especially careful and should seek qualified advice about their own situation. The [safety guide](/safety/) covers ventilation, burners, and responsible use in more detail.
 
@@ -249,7 +249,7 @@ The health layer is empty by design. Labdanum is not a medicine, and this page m
 
 > **Direct answer:** These references support the botanical identity, the Mediterranean resin trade, and the perfumery role. They do not support a classical Chinese incense pedigree or any medical claim.
 
-The botanical identity of *Cistus ladanifer* is documented in the [GBIF taxonomic record](https://www.gbif.org/species/6437976). The description of labdanum as a Mediterranean resin gathered from the leaves and twigs, refined into a concrete and an absolute, and used as a base and fixative in Western perfumery is drawn from standard perfumery accounts and treated as industry practice. The classical Chinese category statement — that labdanum is absent from the 香譜 and 香乘 as a 合香 material and enters modern Chinese incense as a Western crossover — is a historical and editorial judgment rather than a laboratory finding. The safety note on combustion smoke is an established exposure concern.
+The botanical identity of *Cistus ladanifer* is documented in the [GBIF taxonomic record](https://www.gbif.org/species/6437976). The description of labdanum as a Mediterranean resin gathered from the leaves and twigs, refined into a concrete and an absolute, and used as a base and fixative in Western perfumery is drawn from standard perfumery accounts and treated as industry practice. The classical Chinese category statement, that labdanum is absent from the 香譜 and 香乘 as a 合香 material and enters modern Chinese incense as a Western crossover, is a historical and editorial judgment rather than a laboratory finding. The safety note on combustion smoke is an established exposure concern.
 
 ## Related Resources
 

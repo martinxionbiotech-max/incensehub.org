@@ -42,13 +42,13 @@ The shrub is a familiar garden plant across warm-temperate East Asia. Flora of C
 
 Those two facts sit at the centre of everything below. A flower buyer and a fruit buyer are not in the same market, do not judge the same qualities, and cannot use each other's material. The flower is delicate, seasonal, and aromatic; the fruit is a hard, pigmented, storable commodity. Treating "gardenia" as one ingredient is the most common mistake made about this plant.
 
-The English common name adds a second layer of confusion. *Gardenia jasminoides* is widely called **cape jasmine**, and the name suggests a relationship that does not exist: true jasmine (茉莉, mòlì) sits in Oleaceae, the olive family, while gardenia sits in Rubiaceae, the coffee family. The resemblance is in the scent — both are heavy white florals — not in the botany. A blend described as "jasmine and gardenia" is pairing two plants from different families that happen to share a fragrance register.
+The English common name adds a second layer of confusion. *Gardenia jasminoides* is widely called **cape jasmine**, and the name suggests a relationship that does not exist: true jasmine (茉莉, mòlì) sits in Oleaceae, the olive family, while gardenia sits in Rubiaceae, the coffee family. The resemblance is in the scent, both are heavy white florals, not in the botany. A blend described as "jasmine and gardenia" is pairing two plants from different families that happen to share a fragrance register.
 
 ## Why one shrub supports two unrelated trades
 
 > **Direct answer:** The flower sells as scent and the fruit sells as colour. The fruit's yellow pigments are extracted as a natural colorant, and one of its constituents, genipin, reacts with amino acids to produce a blue colorant. Both are fruit businesses, and neither has anything to do with the flower's perfume.
 
-The fruit's chemistry is worth knowing because it explains why 栀子 appears in dyeing, food colouring, and materia medica rather than in the incense jar. The yellow fraction is extracted and concentrated into a colourant that has been used on textiles and in food. A separate reaction path takes genipin — a constituent of the fruit — and combines it with amino acids to give a blue pigment. That is a processing sequence, not a scent:
+The fruit's chemistry is worth knowing because it explains why 栀子 appears in dyeing, food colouring, and materia medica rather than in the incense jar. The yellow fraction is extracted and concentrated into a colourant that has been used on textiles and in food. A separate reaction path takes genipin, a constituent of the fruit, and combines it with amino acids to give a blue pigment. That is a processing sequence, not a scent:
 
 fruit harvested at maturity → pigment-bearing tissue extracted → yellow fraction concentrated into a colorant, while the genipin fraction is reacted with amino acids → blue colorant
 
@@ -58,7 +58,7 @@ There is a practical consequence for anyone sourcing across categories. A suppli
 
 ## What gardenia smells like
 
-> **Direct answer:** Gardenia is a heavy, creamy white-floral with a sweet, almost coconut-adjacent richness and a faint indolic edge. It reads as dense rather than bright — closer to tuberose in weight than to orange blossom — and it is at its fullest in the first days after opening.
+> **Direct answer:** Gardenia is a heavy, creamy white-floral with a sweet, almost coconut-adjacent richness and a faint indolic edge. It reads as dense rather than bright, closer to tuberose in weight than to orange blossom, and it is at its fullest in the first days after opening.
 
 The scent is not a simple "flower shop" sweetness. Three impressions arrive together: a creamy middle that reads almost waxy, a sweet top that suggests tropical fruit without naming one, and a faint animalic shadow that perfumers call indolic. That last note is what separates a real white floral from a floral accord built only from sweeteners. It is also the note that makes gardenia polarising in a room.
 
@@ -125,7 +125,7 @@ There is an editorial judgement here that readers should take as such: gardenia 
 
 ## Forms, and what each one is for
 
-> **Direct answer:** Gardenia moves as fresh flowers, dried flowers, powder, an extracted absolute for perfumery, and — on a separate track — as fruit for colour. The form determines whether you are buying a scent, a texture, or a pigment.
+> **Direct answer:** Gardenia moves as fresh flowers, dried flowers, powder, an extracted absolute for perfumery, and, on a separate track, as fruit for colour. The form determines whether you are buying a scent, a texture, or a pigment.
 
 | Presentation | How it reaches the buyer | Best use | Failure to watch |
 |---|---|---|---|
@@ -155,7 +155,7 @@ The order matters. Scent is the most persuasive signal and the least reliable on
 
 ## Testing a sample before you commit
 
-> **Direct answer:** A gardenia sample is tested in three passes — dry, rubbed, and burned — and each pass answers a different question. The dry pass confirms identity and storage; the rubbed pass estimates how much scent survives; the burn pass shows what the material does in a real formula.
+> **Direct answer:** A gardenia sample is tested in three passes (dry, rubbed, and burned) and each pass answers a different question. The dry pass confirms identity and storage; the rubbed pass estimates how much scent survives; the burn pass shows what the material does in a real formula.
 
 The protocol is deliberately small. It assumes a few grams and an hour, not a laboratory.
 
@@ -190,7 +190,7 @@ That is why the burn pass belongs in any serious sample routine. A floral can sm
 
 Read as a group, the four are not interchangeable, and the common habit of treating "white floral" as a single note is a mistake. A blend that swaps gardenia for jasmine will get brighter and more diffusive; a blend that swaps jasmine for gardenia will get quieter and heavier, and may lose its top entirely.
 
-In the language of 合香 (hé xiāng, blended incense) and its 君臣佐使 (chief–minister–assistant–guide) framework, gardenia's behaviour points to a supporting role. It does not carry a formula the way a resin or a wood can; it modifies the surface of one. That reading is editorial — the classical framework was written for a different material set — but it matches what the powder actually does in practice.
+In the language of 合香 (hé xiāng, blended incense) and its 君臣佐使 (chief–minister–assistant–guide) framework, gardenia's behaviour points to a supporting role. It does not carry a formula the way a resin or a wood can; it modifies the surface of one. That reading is editorial, the classical framework was written for a different material set, but it matches what the powder actually does in practice.
 
 ## Substitutions, and why most of them fail
 
@@ -206,7 +206,7 @@ When a formula calls for gardenia and the material is unavailable, the temptatio
 | Ylang-ylang | Adds heavy sweetness cheaply | Introduces a banana-and-clove signature that dominates | Not a substitute |
 | Compounded accord | Reproduces the idea consistently | Is not a botanical material and cannot be sold as one | A different product category |
 
-The pattern is that every candidate trades one property for another. Gardenia's value in a blend is a specific combination — sweet, creamy, dense, faintly indolic — and no single material carries all four. That is also why "gardenia" accords are common in perfumery while "gardenia" absolutes are scarce: the accord can approximate the combination by design, whereas a single flower has to supply it as it is.
+The pattern is that every candidate trades one property for another. Gardenia's value in a blend is a specific combination (sweet, creamy, dense, faintly indolic) and no single material carries all four. That is also why "gardenia" accords are common in perfumery while "gardenia" absolutes are scarce: the accord can approximate the combination by design, whereas a single flower has to supply it as it is.
 
 For a buyer, this is a useful test of honesty. A supplier who says "we use a gardenia accord because the dried flower is too faint to carry the note" is describing a real constraint. A supplier who says the accord *is* gardenia is describing a different product with the same word on it.
 
@@ -270,7 +270,7 @@ Gardenia's identity changes none of this. A floral note from a compounded fragra
 
 ## The traditional record
 
-> **Direct answer:** Gardenia's documented roles are floral fragrance, tea scenting, and — through the fruit — dye and materia medica. The first three are historical records; the medicinal use is traditional belief, not established clinical fact.
+> **Direct answer:** Gardenia's documented roles are floral fragrance, tea scenting, and, through the fruit, dye and materia medica. The first three are historical records; the medicinal use is traditional belief, not established clinical fact.
 
 - **Floral reference (Historical Record).** Within Chinese floral fragrance the creamy white-floral works as a point of comparison — the note against which jasmine, osmanthus, and champaca are placed. What the record documents is a reference flower, not a classical incense wood.
 - **Tea scenting (Historical Record).** Fresh blossoms have been layered with prepared leaf so that the dry leaf takes up their bouquet, the same family of practice used with jasmine and osmanthus.
@@ -289,7 +289,7 @@ The distinction between the flower's record and the fruit's record is the part m
 
 **Is cape jasmine a real jasmine?** No. *Gardenia jasminoides* is called cape jasmine in English, but it belongs to Rubiaceae, the coffee family, while true jasmines belong to Oleaceae. The common name describes a scent resemblance, not a botanical relationship — which is why the two behave differently in a blend despite the shared adjective.
 
-**What is gardenia fruit used for?** Yellow colour for textiles and food, materia medica, and — through its genipin fraction — the starting material for a blue colorant made by reaction with amino acids. Every one of those is a fruit application; none of them is a fragrance use.
+**What is gardenia fruit used for?** Yellow colour for textiles and food, materia medica, and, through its genipin fraction, the starting material for a blue colorant made by reaction with amino acids. Every one of those is a fruit application; none of them is a fragrance use.
 
 ## Summary
 

@@ -15,7 +15,7 @@ related: ["torreya", "cypress-seed", "kumquat"]
 
 <img src="/images/ginkgo-raw-material-800x533.webp" alt="Raw Ginkgo Nut (Ginkgo biloba) botanical material, editorial still life" width="800" height="533" loading="lazy">
 
-**Direct answer:** Ginkgo (银杏, yínxìng) is the seed of *Ginkgo biloba*, the last surviving species of an entire plant division and a tree that has been cultivated in China for so long that its wild origin is uncertain. The seed — 白果 (báiguǒ, "white fruit") — is a mild, nutty, faintly bitter kernel eaten roasted or boiled, and it carries a documented safety file that matters more than any aromatic claim. It is not an incense material: it has no classical role in 合香 (hé xiāng, blended incense), its scent is a quiet food note, and this page records it as a food seed rather than inflating it into a 香材 (fragrant material).
+**Direct answer:** Ginkgo (银杏, yínxìng) is the seed of *Ginkgo biloba*, the last surviving species of an entire plant division and a tree that has been cultivated in China for so long that its wild origin is uncertain. The seed (白果 (báiguǒ, "white fruit")) is a mild, nutty, faintly bitter kernel eaten roasted or boiled, and it carries a documented safety file that matters more than any aromatic claim. It is not an incense material: it has no classical role in 合香 (hé xiāng, blended incense), its scent is a quiet food note, and this page records it as a food seed rather than inflating it into a 香材 (fragrant material).
 
 ## Key facts
 
@@ -68,7 +68,7 @@ Botanical fame of this kind is unusual, and it is worth stating precisely what i
 
 The reproductive biology is the detail most readers have never heard. Ginkgo is dioecious, meaning a given tree is male or female rather than both. Pollen moves by wind from male trees to ovules on female trees, and the male gametes are motile — flagellated cells that swim, a trait more familiar in ferns and cycads than in a large tree. That combination of wind pollination and swimming gametes is one of the reasons the species is studied as an evolutionary holdover.
 
-The autumn colour deserves its own sentence, because it explains why the tree is planted where it is. As the season turns, the leaves stop making chlorophyll — the green pigment that masks everything else — and yellow carotenoids that were present all along become visible. Nothing is added; a mask is lifted. The display is short and dependable, which is exactly what a street planting wants, and it is a large part of why a tree with such an awkward fruit still earns its place in cities.
+The autumn colour deserves its own sentence, because it explains why the tree is planted where it is. As the season turns, the leaves stop making chlorophyll, the green pigment that masks everything else, and yellow carotenoids that were present all along become visible. Nothing is added; a mask is lifted. The display is short and dependable, which is exactly what a street planting wants, and it is a large part of why a tree with such an awkward fruit still earns its place in cities.
 
 The practical consequences of dioecy are what a reader is more likely to notice on a street:
 
@@ -120,7 +120,7 @@ Four properties decide whether any plant part belongs in a burner:
 1. **Volatile yield.** The material must release aromatic molecules at combustion or smouldering temperatures, in enough quantity to be perceived. A kernel that smells of nuts when hot is releasing Maillard products from cooking, not a stored aromatic oil.
 2. **Resin or oil chemistry.** Woods and resins work because they carry terpenes, resins, and gums that volatilise in a controlled way. A starchy seed carries none of that in quantity.
 3. **Combustion behaviour.** The material must smoulder steadily, hold an ash, and not produce a harsh or acrid smoke out of proportion to its scent. Dense starch tends to smoulder poorly.
-4. **Cultural placement.** The material needs a documented role in a blending tradition — a reason to be in the formula beyond novelty — or it will always be an experiment rather than a recipe.
+4. **Cultural placement.** The material needs a documented role in a blending tradition, a reason to be in the formula beyond novelty, or it will always be an experiment rather than a recipe.
 
 Ginkgo seed scores low on every line. Its aroma is heat-generated and faint; its chemistry is starch and protein rather than resin; its burn is a food burn rather than an aromatic one; and the classical record places it in the kitchen and the materia medica, not in 合香.
 
@@ -134,7 +134,7 @@ A bench test takes ten minutes and settles most of it. Put a small piece on a bu
 
 Raw kernels are bland and slightly astringent. Heat changes them: roasting or boiling develops a soft, sweet nuttiness and softens the bitterness, while the texture becomes dense and slightly waxy, like a chestnut. Overcooking turns them mealy; undercooking leaves both the texture and the bitterness raw.
 
-The bitterness is not a defect to be eliminated. It is part of the seed's character, and it sits at the edge of the sweetness rather than dominating it. Cooks usually balance it with something else — a sweet syrup in a dessert, a savoury broth in a stew — rather than trying to remove it.
+The bitterness is not a defect to be eliminated. It is part of the seed's character, and it sits at the edge of the sweetness rather than dominating it. Cooks usually balance it with something else (a sweet syrup in a dessert, a savoury broth in a stew) rather than trying to remove it.
 
 For aromatic purposes, the honest assessment is that there is very little to work with:
 
@@ -146,7 +146,7 @@ That is not a criticism of the seed. It is a description of what kind of materia
 
 ## From fallen seed to kernel
 
-> **Direct answer:** Processing is culinary and sequential: collect the ripe seed, remove the fleshy, foul-smelling outer coat, crack the white shell, and cook the kernel. The coat is the part that stains and irritates skin, and the cooking step is the part that reduces — but does not eliminate — the seed's toxin.
+> **Direct answer:** Processing is culinary and sequential: collect the ripe seed, remove the fleshy, foul-smelling outer coat, crack the white shell, and cook the kernel. The coat is the part that stains and irritates skin, and the cooking step is the part that reduces, but does not eliminate, the seed's toxin.
 
 The sequence matters because each step has a hazard or a quality consequence attached to it:
 
@@ -166,12 +166,12 @@ A workable home sequence looks like this:
 
 1. **Crack the shell** along one of the longitudinal ridges with a light tap, keeping the kernel whole.
 2. **Blanch** the shelled kernels briefly in boiling water. The thin brown skin loosens and can be rubbed off; leaving it on adds bitterness and a slightly gritty texture.
-3. **Cook properly** — simmer in a soup or syrup, or roast in salt — until the kernel is tender through, not al dente.
+3. **Cook properly** (simmer in a soup or syrup, or roast in salt) until the kernel is tender through, not al dente.
 4. **Season around it**, not on it. The kernel is bland and slightly sweet, so it takes on the flavours around it.
 
 Roasting in coarse salt is the street-food method and the one that develops the nuttiest aroma: the salt bed distributes heat evenly and keeps the kernels from scorching. Boiling is gentler and is the usual route when the seed will go into a soup or a sweet syrup.
 
-Pairings follow the starch logic. In Cantonese sweet soups the kernel sits with tofu skin, barley, and rock sugar, where its mildness balances the sweetness. In savoury cooking it goes into chicken or pork stews and braised dishes, where it absorbs the sauce and adds body rather than flavour. Japanese cooking treats it as a beer snack — grilled, salted, eaten by the handful — which is exactly the pattern of consumption that calls for portion discipline.
+Pairings follow the starch logic. In Cantonese sweet soups the kernel sits with tofu skin, barley, and rock sugar, where its mildness balances the sweetness. In savoury cooking it goes into chicken or pork stews and braised dishes, where it absorbs the sauce and adds body rather than flavour. Japanese cooking treats it as a beer snack (grilled, salted, eaten by the handful) which is exactly the pattern of consumption that calls for portion discipline.
 
 Storage is unglamorous. Keep whole seed dry and cool, shell only what you will cook, and refrigerate or freeze surplus kernels. Cooked kernels are perishable and should be treated like any cooked starch. The seed does not improve with age; the bitterness sharpens and the texture dries.
 
@@ -283,7 +283,7 @@ The record here is thin in one direction and rich in another, and the shape of t
 
 On the culinary side, the kernel has been eaten roasted or boiled for as long as the tree has been cultivated, appearing in everyday dishes rather than only in festival food. That is the best-attested use by a wide margin, and it is the one a modern buyer is actually participating in.
 
-On the naming side, the *Bencao Gangmu* (本草纲目) lists the seed in its fruit section under 白果 and 鸭脚子, and explains the name 银杏 — "silver apricot" — as a court-era coinage tied to the tree's entry into tribute during the Song dynasty. The detail is a record of how a name travelled, not of how the seed was used.
+On the naming side, the *Bencao Gangmu* (本草纲目) lists the seed in its fruit section under 白果 and 鸭脚子, and explains the name 银杏, "silver apricot", as a court-era coinage tied to the tree's entry into tribute during the Song dynasty. The detail is a record of how a name travelled, not of how the seed was used.
 
 The tribute detail is worth pausing on, because it explains the name rather than the plant. A name that enters the record through tribute tells you about court fashion and regional offerings; it does not tell you that the seed was burned, prized as an aromatic, or used in ritual. Readers sometimes infer ceremonial status from the word "tribute", and that inference is not supported by anything in the entry.
 

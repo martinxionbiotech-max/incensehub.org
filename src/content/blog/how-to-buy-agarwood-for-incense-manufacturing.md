@@ -27,7 +27,7 @@ author: "IncenseHub Editorial Team"
 
 **Direct answer:** The word names a state of wood, not a product line. A healthy *Aquilaria* stem is pale, light, and nearly scentless; the dark deposit comes only after the tree is wounded or infected, and it settles unevenly around the damage.
 
-The biology sets the trade difficulty. A tree that has never been damaged has barely anything to sell. Once bark or sapwood is breached — by weather, insects, animals, or a grower's blade — the tree walls off the injury with a dense, scented deposit. That deposit is what a burner recognises. The pale fibre around it is filler.
+The biology sets the trade difficulty. A tree that has never been damaged has barely anything to sell. Once bark or sapwood is breached (by weather, insects, animals, or a grower's blade) the tree walls off the injury with a dense, scented deposit. That deposit is what a burner recognises. The pale fibre around it is filler.
 
 The deposit rarely fills a trunk like liquid in a bottle. It follows the wound, spreads along the grain, and leaves untouched wood beside loaded wood. Two blocks cut from one log can sit at opposite ends of the quality range, and neither is mislabelled. This is the first reason a bare figure is unreadable: the seller may be describing the best face of a mixed lot, the average, or the worst.
 
@@ -81,7 +81,7 @@ Three lines belong in every order, whatever the band: form, grind for powder, an
 - **Grind.** The sieve the powder passes, plus the allowance for oversize. An even spread packs and burns evenly; a wide one leaves hard flecks that scorch.
 - **Water.** The reading at dispatch and the method behind it — oven, meter, or estimate. A figure with no method behind it is a rumour with a decimal point.
 
-Grind is easier to check than to describe. A sieve stack sorts powder into bands, and the useful figure is not one number but the shape of the spread: how much rests above the working screen, how much passes the finest, and how much sits in the middle. Oversize particles behave like grit — they scorch at the tip before the rest of the rod has caught — while the finest dust packs into the binder and slows the burn. A mill that reports only "fine powder" has told you little about the spread. Ask for the sieve designation, the share held on each screen, and the milling date; powder shifts as it sits, and a sheet from last season covers another lot.
+Grind is easier to check than to describe. A sieve stack sorts powder into bands, and the useful figure is not one number but the shape of the spread: how much rests above the working screen, how much passes the finest, and how much sits in the middle. Oversize particles behave like grit, they scorch at the tip before the rest of the rod has caught, while the finest dust packs into the binder and slows the burn. A mill that reports only "fine powder" has told you little about the spread. Ask for the sieve designation, the share held on each screen, and the milling date; powder shifts as it sits, and a sheet from last season covers another lot.
 
 Dust brings a handling cost too. A powder with a heavy fine fraction cakes at the bag mouth, lifts when the lid comes off, and coats the mixer before it reaches the paste. Static in a dry room makes it worse. That is a workshop nuisance rather than a defect in the wood, and it becomes a wood fault when the dust is lost in handling and the delivered weight no longer matches the recipe.
 
@@ -149,7 +149,7 @@ Then run the checks: warm a sliver, burn a sliver, cut a face, float a piece. Se
 | District | "The region" | District, farm or forest, seller batch code |
 | Acceptance | "Buyer's satisfaction" | Named inspector, window, sealed reference, remedy |
 
-The acceptance clause decides if a dispute can be won. "Buyer's satisfaction" sounds protective and is close to unenforceable, as it names a feeling rather than a test. A named inspector, a stated inspection window, a sealed reference piece, and a remedy — replacement, credit, or return — turn the feeling into a procedure.
+The acceptance clause decides if a dispute can be won. "Buyer's satisfaction" sounds protective and is close to unenforceable, as it names a feeling rather than a test. A named inspector, a stated inspection window, a sealed reference piece, and a remedy (replacement, credit, or return) turn the feeling into a procedure.
 
 Figure and order floor belong in the same paper, but they come last. Band, form, amount, port, and paper all move the figure. Ask what shifts it, what the floor is for this exact combination, and which papers travel with the batch. Currency and validity belong in the same conversation; a number with no expiry is not an offer.
 
@@ -194,7 +194,7 @@ The habit is to compare landed cost per usable unit. That needs a trial, a yield
 
 Each weak version removes the middle ground. A contract that offers only accept and reject pushes both sides toward a fight; tolerance, rework, and a named reference give them a path out. Agreeing those clauses before the first order is not pessimism. It is what makes the relationship usable when trouble turns up.
 
-Payment terms deserve the same precision as the stock. A deposit before output, a balance once papers are presented, and a letter of credit each shift risk somewhere. The cheaper-looking term often moves exposure to the moment when the buyer has the least leverage. Freight holds its own constraints: agarwood is bulky relative to value in some forms, picks up water, and frequently crosses borders with licences attached. Stowage factor — the space a given mass occupies — can matter more than weight when a container is planned, and damp in the hold can undo a water target that was right at dispatch. The [packaging and shipping guide](/blog/packaging-shipping-guide/) covers the workings; the buying point is that freight belongs in the brief, not in the aftermath.
+Payment terms deserve the same precision as the stock. A deposit before output, a balance once papers are presented, and a letter of credit each shift risk somewhere. The cheaper-looking term often moves exposure to the moment when the buyer has the least leverage. Freight holds its own constraints: agarwood is bulky relative to value in some forms, picks up water, and frequently crosses borders with licences attached. Stowage factor, the space a given mass occupies, can matter more than weight when a container is planned, and damp in the hold can undo a water target that was right at dispatch. The [packaging and shipping guide](/blog/packaging-shipping-guide/) covers the workings; the buying point is that freight belongs in the brief, not in the aftermath.
 
 Insurance is a set of definitions, and one definition counts more than the rest to a plant buyer: the exclusion for loss caused by the goods' own state. A policy priced on a low declared value caps recovery at that figure. The chain runs quietly: declare low to save premium → the policy is priced on the declared figure → a total loss occurs → the payout stops at the figure you declared → the gap becomes an uninsured loss. Under-insuring is not a saving. It is a bet that the cargo will not fail.
 
@@ -210,7 +210,7 @@ A buyer who treats storage as part of purchasing avoids complaints that look lik
 
 ## The broker in the middle
 
-**Direct answer:** Many lots pass from hand to hand and never change owner. A broker can add real service — translation, aggregation, licences, freight — and can also add distance between the buyer and the party who must fix a fault.
+**Direct answer:** Many lots pass from hand to hand and never change owner. A broker can add real service (translation, aggregation, licences, freight) and can also add distance between the buyer and the party who must fix a fault.
 
 Trace the chain and the risk becomes clear. Farm, aggregator, broker, exporter, importer: each hand adds cost and removes a little information. A broker may never see the lot, may quote from a photograph, and may be paid by the seller, the buyer, or both. None of that is improper. It becomes trouble only when the buyer assumes the broker is the principal.
 
@@ -288,7 +288,7 @@ None of this is an argument for rejecting top-band wood. The argument is about b
 
 ## Old texts, modern claims
 
-**Direct answer:** The old pharmacy had its own words for this wood — it moves qi and warms the centre — and that is traditional belief, not clinical proof.
+**Direct answer:** The old pharmacy had its own words for this wood, it moves qi and warms the centre, and that is traditional belief, not clinical proof.
 
 Three kinds of record get conflated in a sales pitch. Ritual: centuries of use in temples and homes, real as custom. Textual: a high place in the old manuals of scent, with the basin check as old trade custom. Lab bench: modern work on the resin's volatile fraction. Each stands inside its own category. None is a claim about what the wood does inside a person. Buy on provenance, band, and steadiness; this page offers no health claim.
 

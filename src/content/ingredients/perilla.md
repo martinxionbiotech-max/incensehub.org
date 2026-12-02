@@ -54,7 +54,7 @@ That is why perilla has no vintage story and no "aged" category. The closest thi
 
 ## The name problem: 紫苏, 白苏, shiso, kkaennip
 
-> **Direct answer:** Two Chinese labels — 紫苏 for pigment-rich leaves, 白苏 for green ones — describe a single species. Japanese shiso, Korean kkaennip and deulkkae, and the antique English "beefsteak plant" are aliases rather than separate botanicals.
+> **Direct answer:** Two Chinese labels (紫苏 for pigment-rich leaves, 白苏 for green ones) describe a single species. Japanese shiso, Korean kkaennip and deulkkae, and the antique English "beefsteak plant" are aliases rather than separate botanicals.
 
 Chinese gives the two colour forms separate labels, which is why they read like separate commodities in a price list. They are not. 紫苏 (zǐsū) is the purple-leaf expression, the one with the longer culinary and aromatic reputation; 白苏 (báisū) is the green-leaf expression. A seller can move between them without any change of species, and often does.
 
@@ -98,7 +98,7 @@ Two colour forms are the visible variation. The purple pigment is concentrated i
 
 > **Direct answer:** Its wild range runs from the Himalayan foothills through China and onward to Japan, Korea, and mainland Southeast Asia. The plant colonises broken ground and garden edges, a habit that made it a weed, a crop, and a kitchen staple in turn.
 
-Flora of China documents it from the southern provinces through the centre and north of the country, and westward into Sichuan, Yunnan, and Xizang, as well as in Bhutan, Cambodia, India, Indonesia, Japan, Korea, Laos, and Vietnam. The habitat note — waste areas and gardens — says as much as the list: this is a plant that follows people.
+Flora of China documents it from the southern provinces through the centre and north of the country, and westward into Sichuan, Yunnan, and Xizang, as well as in Bhutan, Cambodia, India, Indonesia, Japan, Korea, Laos, and Vietnam. The habitat note, waste areas and gardens, says as much as the list: this is a plant that follows people.
 
 That wide, weedy distribution has a commercial meaning. There is no single famous growing district to pay a premium for, and no scarcity story to tell. Perilla is grown, cut, and sold as an ordinary crop, and the trade is organised around freshness and volume rather than origin and mystique.
 
@@ -150,7 +150,7 @@ There is also a practical reason for restraint. Leafy material burns fast and le
 
 > **Direct answer:** Give it the first thirty seconds and nothing more. A middle-weight partner underneath turns its brevity from a defect into a deliberate bright entrance.
 
-The traditional 君臣佐使 (jun-chen-zuo-shi) frame — chief, minister, assistant, guide — is useful here because it forces a decision about role. Perilla is an assistant or a guide: it lifts the opening and points the blend in a green direction. It is a poor chief, because it cannot sustain the composition, and a poor minister, because it has no weight to support anything.
+The traditional 君臣佐使 (jun-chen-zuo-shi) frame (chief, minister, assistant, guide) is useful here because it forces a decision about role. Perilla is an assistant or a guide: it lifts the opening and points the blend in a green direction. It is a poor chief, because it cannot sustain the composition, and a poor minister, because it has no weight to support anything.
 
 Two skeleton approaches work.
 
@@ -211,7 +211,7 @@ Distillation runs on a separate line. Steam passed through the herb yields an es
 - Broken leaf gives up its aroma faster and blends more easily.
 - Powder is for sticks and cones, where the leaf must pass a screen and bind with the paste.
 
-The mechanical side of that powder — mesh size, water, binder, drying of the formed stick — sits inside the wider [how incense is made](/blog/how-incense-is-made/) process. The numbers change with every recipe, so a trial batch is worth more than a specification sheet.
+The mechanical side of that powder (mesh size, water, binder, drying of the formed stick) sits inside the wider [how incense is made](/blog/how-incense-is-made/) process. The numbers change with every recipe, so a trial batch is worth more than a specification sheet.
 
 ## Seed, oil, and the other perilla
 
@@ -418,7 +418,7 @@ This page makes no medical claims for perilla, its oil, or its smoke. Readers lo
 
 ## Summary
 
-Perilla is a food plant that learned to be a top note. Its leaf carries a green, sweet, anise-like scent that opens a blend and then disappears, which makes it useful as an accent and useless as a foundation. The commercial picture is unusually simple — one species, two leaf colours, four physical forms — while the naming is unusually messy: 紫苏, 白苏, shiso, kkaennip, and beefsteak plant all describe the same herb. Quality is freshness rather than grade, and the tests that matter are smell, texture, and a small burn trial. Buy it for the opening, store it away from air and light, and do not ask it to do a base note's job.
+Perilla is a food plant that learned to be a top note. Its leaf carries a green, sweet, anise-like scent that opens a blend and then disappears, which makes it useful as an accent and useless as a foundation. The commercial picture is unusually simple (one species, two leaf colours, four physical forms) while the naming is unusually messy: 紫苏, 白苏, shiso, kkaennip, and beefsteak plant all describe the same herb. Quality is freshness rather than grade, and the tests that matter are smell, texture, and a small burn trial. Buy it for the opening, store it away from air and light, and do not ask it to do a base note's job.
 
 ## Sources
 
@@ -427,7 +427,7 @@ Botanical identity, morphology, and distribution follow the Flora of China treat
 - [Perilla frutescens in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200019964)
 - [Perilla frutescens on GBIF](https://www.gbif.org/species/5341394)
 
-The naming discussion — 紫苏, 白苏, shiso, deulkkae — reflects standard East Asian usage. The culinary and materia medica references are historical, and the medicinal language is treated as traditional rather than clinical. Processing, freshness, and blending observations are editorial, drawn from trade practice.
+The naming discussion (紫苏, 白苏, shiso, deulkkae) reflects standard East Asian usage. The culinary and materia medica references are historical, and the medicinal language is treated as traditional rather than clinical. Processing, freshness, and blending observations are editorial, drawn from trade practice.
 
 ## Related Resources
 

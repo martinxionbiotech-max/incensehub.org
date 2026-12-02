@@ -35,7 +35,7 @@ related: ["jasmine", "osmanthus"]
 
 The characters 玫瑰 also name a reddish stone in older Chinese, and the plant sense is a later layer on top of that. This is a useful reminder that plant names are historical objects, not botanical keys. They drift with trade, with fashion, and with the habits of the people selling the material.
 
-In the tea and medicine trade the drift is small. 玫瑰花 means the dried bud of *R. rugosa*: deep pink to purple, tight, heavily fragrant when crushed. In a flower shop the same word usually points at a cut stem of 月季 — the China rose and its modern hybrids — because that is what the cut-flower market grows. Neither usage is wrong. They are different industries naming different plants with one word.
+In the tea and medicine trade the drift is small. 玫瑰花 means the dried bud of *R. rugosa*: deep pink to purple, tight, heavily fragrant when crushed. In a flower shop the same word usually points at a cut stem of 月季, the China rose and its modern hybrids, because that is what the cut-flower market grows. Neither usage is wrong. They are different industries naming different plants with one word.
 
 English adds a third layer. On an incense box, "rose" is a scent description rather than a botanical claim. It may mean a natural extract, a blend of isolates, or a fragrance oil with no rose material at all. The word describes what you will smell, not what was weighed.
 
@@ -49,7 +49,7 @@ English adds a third layer. On an incense box, "rose" is a scent description rat
 
 ## What the plant actually is
 
-**Direct answer:** *Rosa rugosa* is a suckering shrub of the rose family, native to coastal dunes and sea cliffs from northeastern China through Korea and Japan to the Russian Far East. Its leaves are deeply veined — *rugosa* means wrinkled — its stems are densely prickly, and its hips are unusually large. Only the flower is used in incense.
+**Direct answer:** *Rosa rugosa* is a suckering shrub of the rose family, native to coastal dunes and sea cliffs from northeastern China through Korea and Japan to the Russian Far East. Its leaves are deeply veined, *rugosa* means wrinkled, its stems are densely prickly, and its hips are unusually large. Only the flower is used in incense.
 
 The coastal origin explains the plant's character. Salt spray, wind, and thin sandy soil favour a low, spreading shrub that spreads by underground runners and forms dense thickets. Those same traits make it useful for stabilising dunes, and they are why the species has escaped cultivation in parts of Europe and North America. Conservation status is not a concern; in some places the plant is the problem rather than the victim.
 
@@ -67,7 +67,7 @@ Damask production is organised around a single constraint: the petals lose their
 
 The classic districts each have a signature. The Rose Valley around Kazanlak in Bulgaria, Isparta in Turkey, Kashan and Fars in Iran, Kannauj in India, and the Dadès valley in Morocco all produce damask material, and the local distillation traditions differ. Kannauj's attar houses still use copper degs and bamboo receivers, capturing the distillate into a sandalwood base — a technique built for a hot climate and a small-scale still.
 
-*R. rugosa* runs on a different logic. Buds are picked, dried, sorted, and sold by appearance and aroma. The material is light, stores well if kept dry, and travels as a dried good. Oil from rugosa exists — the Pingyin and Kushui districts produce it — but the volume is small beside the damask trade, and the scent profile is greener and less honeyed.
+*R. rugosa* runs on a different logic. Buds are picked, dried, sorted, and sold by appearance and aroma. The material is light, stores well if kept dry, and travels as a dried good. Oil from rugosa exists, the Pingyin and Kushui districts produce it, but the volume is small beside the damask trade, and the scent profile is greener and less honeyed.
 
 The two chains cannot be swapped in a formula. A stick built on bud powder will not reproduce with an absolute, and an absolute-based formula will not reproduce with powder. The physical state, the dosage, and the burn behaviour all change together.
 
@@ -85,7 +85,7 @@ For a reader, the distinction has a practical use. If you want the historical ex
 
 ## How a rose note is assembled
 
-**Direct answer:** A rose smell is not one molecule. It is a small set of alcohols — citronellol, geraniol, nerol, phenylethanol — carried by traces of damascenone and rose oxides, and the proportions decide whether the result reads as a garden rose, a waxy otto, or a bar of soap.
+**Direct answer:** A rose smell is not one molecule. It is a small set of alcohols (citronellol, geraniol, nerol, phenylethanol) carried by traces of damascenone and rose oxides, and the proportions decide whether the result reads as a garden rose, a waxy otto, or a bar of soap.
 
 The main building blocks are well characterised. Citronellol and geraniol give the soft, oily petal body. Nerol is a little greener and more citrus-like. Phenylethanol is heavier and honeyed, and on its own it smells like a cheap cosmetic. Damascenone, present only in traces, supplies the fruity-tea lift that makes a rose smell alive rather than painted. The rose oxides add a metallic-green top note that reads as "fresh petal" in small amounts and as "hair spray" in large ones. Beta-ionone contributes a violet-raspberry shade, and eugenol or methyl eugenol adds the clove-like spice that separates a real rose from a sweet floral blur.
 
@@ -154,7 +154,7 @@ The bud and the petal are not grades of the same thing. A bud is a whole flower 
 
 **Direct answer:** Most of a rose note never survives the ember. Petal powder chars before it can release a clean floral, and an oil applied to the surface flashes off in the first minutes. Rose works in incense as a small accent carried on a base, or as a heated material rather than a burned one.
 
-The physics is straightforward. A smouldering coal front runs hot — far above the boiling range of the rose alcohols — and the material immediately ahead of it is heated by conduction and by the gas stream. That pre-heat zone is where useful scent is released: volatiles evaporate before the fire arrives and travel upward with the smoke. Everything the fire actually reaches is pyrolysed into char and smoke compounds.
+The physics is straightforward. A smouldering coal front runs hot, far above the boiling range of the rose alcohols, and the material immediately ahead of it is heated by conduction and by the gas stream. That pre-heat zone is where useful scent is released: volatiles evaporate before the fire arrives and travel upward with the smoke. Everything the fire actually reaches is pyrolysed into char and smoke compounds.
 
 Three chains follow from this, and they explain most of what goes wrong with rose sticks.
 
@@ -170,7 +170,7 @@ A sachet is the third option. Sealed in cloth with other aromatics, rose release
 
 ## Quality: what can be graded, and what cannot
 
-**Direct answer:** Rose has no formal grade ladder. What buyers actually compare is species, form, harvest freshness, and — for extracts — authenticity. A grade name invented by a seller is not a standard, and the scent is still the practical test.
+**Direct answer:** Rose has no formal grade ladder. What buyers actually compare is species, form, harvest freshness, and, for extracts, authenticity. A grade name invented by a seller is not a standard, and the scent is still the practical test.
 
 | Form | What good looks like | Typical failure | Test a buyer can run |
 |---|---|---|---|
@@ -213,7 +213,7 @@ Detection runs in tiers. A GC-MS fingerprint shows whether the ratio of constitu
 
 The sensory test is cruder but still useful. A genuine rose oil smells of rose plus green, waxy, and spicy facets, and it changes on the blotter over hours. A citronellol-heavy extension smells like soap or geranium from the start and stays flat. If the opening is a clean cosmetic rose with no green edge and no spice, the material is probably not a complete natural extract.
 
-There is an honest version of the same practice. A declared accord — "rose accord", "fragrance", "reconstructed rose" — is a legitimate commercial product, and often a better one than a variable natural extract. The problem is not reconstruction. The problem is a natural claim attached to a reconstructed material, because that is where the buyer pays a price that the contents do not justify.
+There is an honest version of the same practice. A declared accord ("rose accord", "fragrance", "reconstructed rose") is a legitimate commercial product, and often a better one than a variable natural extract. The problem is not reconstruction. The problem is a natural claim attached to a reconstructed material, because that is where the buyer pays a price that the contents do not justify.
 
 ## The traditional record and the kitchen
 
@@ -254,7 +254,7 @@ Rose (玫瑰) is the flower of *Rosa* — most often *R. rugosa* in Chinese tea 
 
 ## FAQ
 
-**Are the roses in a bouquet the same as 玫瑰?** Usually not. Florist roses are 月季 — *Rosa chinensis* and its modern hybrids — grown for stem length, vase life, and colour. The 玫瑰花 of tea and materia medica is *Rosa rugosa*, a different species with a tighter bud, a rougher leaf, and a stronger, simpler scent. English calls both "rose", which is why the confusion survives translation.
+**Are the roses in a bouquet the same as 玫瑰?** Usually not. Florist roses are 月季, *Rosa chinensis* and its modern hybrids, grown for stem length, vase life, and colour. The 玫瑰花 of tea and materia medica is *Rosa rugosa*, a different species with a tighter bud, a rougher leaf, and a stronger, simpler scent. English calls both "rose", which is why the confusion survives translation.
 
 **Why does some rose incense smell like soap?** Because the accord is built from the heavy, honeyed part of the flower and skips the traces. Phenylethanol and citronellol in quantity read as cosmetic; the green rose oxides, the clove-like eugenol, and the fruity damascenone are what make the smell recognisably a flower. A soapy rose is not a cheap smell so much as an incomplete one.
 
@@ -264,7 +264,7 @@ Rose (玫瑰) is the flower of *Rosa* — most often *R. rugosa* in Chinese tea 
 
 **What is the difference between rose otto and rose absolute?** Otto is steam-distilled; absolute is solvent-extracted and then washed with ethanol. Otto is paler and cleaner, with a sharper green top. Absolute is darker, waxier, and fuller, and it holds more of the fragile top notes. Perfumers choose between them by the effect they want, not by a quality ranking.
 
-**Which part of the rose is used in incense?** The flower — bud or petal — never the wood or leaf. Buds are dried whole for tea, medicine, and sachets; petals are distilled or extracted for oil, absolute, and hydrosol; powder from either goes into sticks and cones. The rest of the plant has no aromatic role.
+**Which part of the rose is used in incense?** The flower, bud or petal, never the wood or leaf. Buds are dried whole for tea, medicine, and sachets; petals are distilled or extracted for oil, absolute, and hydrosol; powder from either goes into sticks and cones. The rest of the plant has no aromatic role.
 
 ## Sources
 

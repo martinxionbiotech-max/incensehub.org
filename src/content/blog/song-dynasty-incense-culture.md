@@ -11,7 +11,7 @@ brand: "IncenseHub"
 author: "IncenseHub Editorial Team"
 ---
 
-**Direct answer:** Song-dynasty incense culture was less about bigger burners than about finer control. Between 960 and 1279, Chinese households, shops, temples and officials turned aromatic material into an administered commodity, a literary subject, and a technique for releasing scent without setting it alight. The surviving record is unusually rich — customs ledgers, city memoirs, recipe manuals, a painted street — and unusually easy to misread.
+**Direct answer:** Song-dynasty incense culture was less about bigger burners than about finer control. Between 960 and 1279, Chinese households, shops, temples and officials turned aromatic material into an administered commodity, a literary subject, and a technique for releasing scent without setting it alight. The surviving record is unusually rich (customs ledgers, city memoirs, recipe manuals, a painted street) and unusually easy to misread.
 
 ## Key facts
 
@@ -33,7 +33,7 @@ That is why I treat the Song as a technical threshold rather than a golden age. 
 
 ## A state-sized trade in scent
 
-The fiscal side is easier to document than the aesthetic side, and it begins with a date. In 971, the Song court established a maritime trade office — 市舶司 — at Guangzhou. Offices at Hangzhou and Mingzhou followed. The [Song History's trade chapter](https://zh.wikisource.org/wiki/宋史/卷186) lists what official buyers took in exchange for gold, silver, coin, lead, tin, silk and porcelain: aromatics first, then rhinoceros horn, ivory, coral, amber, pearls, sapphires, tortoiseshell, agate and sappanwood.
+The fiscal side is easier to document than the aesthetic side, and it begins with a date. In 971, the Song court established a maritime trade office, 市舶司, at Guangzhou. Offices at Hangzhou and Mingzhou followed. The [Song History's trade chapter](https://zh.wikisource.org/wiki/宋史/卷186) lists what official buyers took in exchange for gold, silver, coin, lead, tin, silk and porcelain: aromatics first, then rhinoceros horn, ivory, coral, amber, pearls, sapphires, tortoiseshell, agate and sappanwood.
 
 Aromatics were not a marginal import. They appear at the head of the list, and the same chapter records that from the TianSheng era (1023–1032) "elephants, rhinoceros, pearls, jade, aromatics and precious goods filled the treasuries."
 
@@ -41,7 +41,7 @@ The state did not simply tax scent; it traded it. Frankincense was among the goo
 
 The numbers are where most retellings go wrong. The same chapter says that in the Huangyou period the annual intake of "elephants, rhinoceros, pearls, jade, aromatics and the like" was 530,000 and more, and that by Zhiping it had increased by 100,000. It is tempting to turn that into "incense earned the Song 630,000." Don't. The figure covers a basket of goods, the units are mixed (strings of coin, bolts, catties, ounces, pieces), and the passage is describing receipts, not profit. The honest reading is narrower: the aromatic trade was large enough to be counted alongside the court's most valuable imports.
 
-A second set of entries shows the machinery. In 1127, an edict complained that trade offices were spending state money on "useless things" and singled out imports such as 篤耨香環 — an aromatic ring — for prohibition. In 1171, coarse aromatic goods from the south were packed in convoys of 20,000 jin, with a 600-jin allowance for spillage and moisture: bulk logistics, not boutique trade.
+A second set of entries shows the machinery. In 1127, an edict complained that trade offices were spending state money on "useless things" and singled out imports such as 篤耨香環, an aromatic ring, for prohibition. In 1171, coarse aromatic goods from the south were packed in convoys of 20,000 jin, with a 600-jin allowance for spillage and moisture: bulk logistics, not boutique trade.
 
 And bulk logistics changes the product. When aromatics arrive by the boatload, the buyer needs a vocabulary for comparing one lot against another. That need produces grades, and grades produce the inspection culture I describe below.
 
@@ -61,7 +61,7 @@ That is the useful inference. The painting cannot tell us what the shop charged,
 
 The most refined Song method was designed to avoid the thing most modern incense produces: smoke.
 
-The setup is simple and easy to get wrong. Charcoal is lit until it is fully hot, then buried in a bed of fine ash. The ash is shaped into a small mound and a channel is made to the coal so it can breathe. A thin plate — mica, silver leaf, sometimes a ceramic disc — rests on the mound. The aromatic chip goes on the plate. Heat reaches the chip by conduction and radiation; the chip warms, releases volatile compounds, and never ignites.
+The setup is simple and easy to get wrong. Charcoal is lit until it is fully hot, then buried in a bed of fine ash. The ash is shaped into a small mound and a channel is made to the coal so it can breathe. A thin plate (mica, silver leaf, sometimes a ceramic disc) rests on the mound. The aromatic chip goes on the plate. Heat reaches the chip by conduction and radiation; the chip warms, releases volatile compounds, and never ignites.
 
 The [香乘](https://zh.wikisource.org/wiki/香乘), the great Ming compilation of incense lore, describes the plate method in its instructions and adds the practical warning: keep the fire gentle. That warning is the whole craft. Too much heat and the wood scorches; too little and nothing arrives. The skill lies in the gap.
 
@@ -75,13 +75,13 @@ The third object, the pomander, is the one most often left out. A metal sphere w
 
 The Song produced a body of incense literature that later compilers treated as foundational. The evidence for that claim comes from a later source, which is itself instructive.
 
-Zhou Jiazhu's 香乘, first drafted in 1618 and printed in 1641, is a 28-juan encyclopedia. In its preface and bibliographic notes, Zhou names four families of Song-era manuals — Hong, Yan, Shen and Ye — and complains that each was thin, that they repeated one another, and that their blending formulas were nonetheless useful. He also notes that the Song bibliographer Chen Zhensun catalogued a ten-juan work called 香嚴三昧, now lost.
+Zhou Jiazhu's 香乘, first drafted in 1618 and printed in 1641, is a 28-juan encyclopedia. In its preface and bibliographic notes, Zhou names four families of Song-era manuals (Hong, Yan, Shen and Ye) and complains that each was thin, that they repeated one another, and that their blending formulas were nonetheless useful. He also notes that the Song bibliographer Chen Zhensun catalogued a ten-juan work called 香嚴三昧, now lost.
 
 This is a useful corrective to the tidy "three great manuals" story. The canon was assembled retrospectively. Zhou had access to texts that no longer survive, and he treated them as raw material rather than scripture. When a modern page lists "the three canonical Song incense manuals," ask which library and which century produced that list.
 
 What did the manuals actually contain? More than formulas. The 香乘's opening chapters classify materials by origin, part and grade; its middle chapters give blending recipes; its later chapters cover storage, vessels, seal patterns and the social occasions of incense. The genre is closer to a practical handbook than to a poem.
 
-The most durable technical distinction in that literature is density grading. 香乘's agarwood section divides the material into 沉 (sinks), 棧 (half-sinks) and 黃熟 (floats), with the explanation that the heartwood's resin content determines whether it sinks. The names survive in today's trade, often with less precision than the original text. A buyer who understands the physical basis — resin loading, not species — is harder to mislead than one who memorises the labels. The [agarwood grading guide](/blog/agarwood-grading-guide/) follows that distinction into the modern market.
+The most durable technical distinction in that literature is density grading. 香乘's agarwood section divides the material into 沉 (sinks), 棧 (half-sinks) and 黃熟 (floats), with the explanation that the heartwood's resin content determines whether it sinks. The names survive in today's trade, often with less precision than the original text. A buyer who understands the physical basis (resin loading, not species) is harder to mislead than one who memorises the labels. The [agarwood grading guide](/blog/agarwood-grading-guide/) follows that distinction into the modern market.
 
 ## Four leisure arts, one social frame
 

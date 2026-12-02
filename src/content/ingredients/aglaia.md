@@ -36,7 +36,7 @@ related: ["michelia-figo", "champaca"]
 
 > **Direct answer:** 米仔兰 translates roughly as "rice-grain orchid", and the plant is not an orchid at all. The 兰 in its name is a fragrance word applied across several unrelated plant families; every dependable identification of this material runs through the binomial *Aglaia odorata*, never through the common name.
 
-The character 兰 does a lot of work in Chinese plant naming and almost none of it is taxonomic. It attaches to the orchids proper (兰花), to the yulan magnolia (玉兰), to champaca (白兰), to the small white-flowered shrub gardeners call 含笑, and to this plant in three or four regional variants. A reader who treats 兰 as a family label will conclude that all of these are relatives. They are not: the group spans Orchidaceae, Magnoliaceae, and — in this case — Meliaceae, three families that share a scent register and nothing else.
+The character 兰 does a lot of work in Chinese plant naming and almost none of it is taxonomic. It attaches to the orchids proper (兰花), to the yulan magnolia (玉兰), to champaca (白兰), to the small white-flowered shrub gardeners call 含笑, and to this plant in three or four regional variants. A reader who treats 兰 as a family label will conclude that all of these are relatives. They are not: the group spans Orchidaceae, Magnoliaceae, and, in this case, Meliaceae, three families that share a scent register and nothing else.
 
 There is a historical reason the character is so loose. Commentators have argued for centuries about which plant the classical 兰 of the poetry actually names, and a respectable body of opinion reads it as a fragrant herb rather than an orchid. The disagreement is the useful part: 兰 was a word for something that smelled good, attached to plants by poets and gardeners long before botanists needed it to mean a particular flower. Treating it as a botanical claim is a modern misreading of an old aesthetic word.
 
@@ -52,7 +52,7 @@ Meliaceae is a family most people meet through furniture rather than fragrance. 
 
 The habit is woody and upright, eventually tree-like where winters are warm enough, and it holds glossy pinnate leaves through the year. The flowers are the entire point of the plant commercially and culturally; the wood is unremarkable, the fruit is small and ornamental at best, and nobody grows it for either. A mature specimen in flower reads as a green shrub dusted with yellow points, and the scent arrives before the eye finds the individual blossoms.
 
-That combination — woody, evergreen, repeatedly flowering in warm weather, and fragrant at close range — is what made it a courtyard plant rather than a crop. A crop needs a harvestable part with enough mass and enough value per kilo to justify picking. A courtyard plant needs only to be pleasant where people sit. 米仔兰 was selected for the second job, and every later question about it follows from that selection.
+That combination (woody, evergreen, repeatedly flowering in warm weather, and fragrant at close range) is what made it a courtyard plant rather than a crop. A crop needs a harvestable part with enough mass and enough value per kilo to justify picking. A courtyard plant needs only to be pleasant where people sit. 米仔兰 was selected for the second job, and every later question about it follows from that selection.
 
 ## Where it grows and how it is kept
 
@@ -60,7 +60,7 @@ That combination — woody, evergreen, repeatedly flowering in warm weather, and
 
 Its range runs through the warm, humid south — the sort of climate with mild winters, long summers and regular rain. In those places it is ordinary garden furniture: hedged, potted, planted by a gate, sometimes trained into a dense screen. The plant's tolerance of repeated warm-season flowering, rather than a single short bloom, is part of why gardeners keep it; the scent returns through the season instead of arriving once.
 
-Move north or uphill into real frost and the relationship changes. The plant does not take hard cold, so it becomes a container specimen, summered outdoors and wintered under glass or in a sheltered room. That is a different horticultural proposition — more attention, slower growth, a smaller plant — but the reward is the same: a few weeks of a scent that fills the space immediately around the pot and nowhere else.
+Move north or uphill into real frost and the relationship changes. The plant does not take hard cold, so it becomes a container specimen, summered outdoors and wintered under glass or in a sheltered room. That is a different horticultural proposition (more attention, slower growth, a smaller plant) but the reward is the same: a few weeks of a scent that fills the space immediately around the pot and nowhere else.
 
 Two consequences follow for anyone reading this as a materials page. First, supply is nursery supply: the plant moves as rooted stock, not as sacks of dried flower. Second, the value sits in the specimen, not in a harvest. A large, well-grown, flowering shrub is worth more than the sum of its flowers, which is the reverse of how an aromatic crop is priced.
 
@@ -80,7 +80,7 @@ Warm, still air holds the plume together; a breeze tears it apart and the plant 
 
 > **Direct answer:** Calling the scent lemon-adjacent names a resemblance, not an ingredient. Nothing in the flower is lemon oil, and a formulator who builds from the description will reproduce the comparison while losing the flower it was meant to point at.
 
-Scent vocabulary is thin, so description proceeds by analogy: this smells like that. The habit is necessary — there is no other way to put a smell into words — and it carries a predictable failure. A reader who wants the smell takes the analogy as a recipe and reaches for the named material. Add lemon oil to a blend and you get lemon: bright, sharp, unmistakable, and nothing like the quiet fruit edge of a rice-grain flower.
+Scent vocabulary is thin, so description proceeds by analogy: this smells like that. The habit is necessary, there is no other way to put a smell into words, and it carries a predictable failure. A reader who wants the smell takes the analogy as a recipe and reaches for the named material. Add lemon oil to a blend and you get lemon: bright, sharp, unmistakable, and nothing like the quiet fruit edge of a rice-grain flower.
 
 The chain is worth watching for because it recurs across every aromatic family:
 
@@ -92,7 +92,7 @@ thin vocabulary for smell → description by comparison to something familiar �
 
 ## Judging the scent honestly
 
-> **Direct answer:** A close-range flower has to be judged at close range, in the air and at the hour when you will actually meet it. Three simple conditions — distance, time of day, and still versus moving air — explain most disagreements about whether the plant smells strong.
+> **Direct answer:** A close-range flower has to be judged at close range, in the air and at the hour when you will actually meet it. Three simple conditions (distance, time of day, and still versus moving air) explain most disagreements about whether the plant smells strong.
 
 The first condition is distance. Smelling a cluster held to the nose measures the flower; standing where you would sit measures the garden. Those are different questions and they give different answers, which is why a nursery description and a visitor's impression can both be honest and still disagree.
 
@@ -115,13 +115,13 @@ The third is condition. A cut branch is a depleting sample: the aromatic charge 
 | 桂花 | 桂花 | Apricot-honey, fruity, dry | Absolute; tea and pastry | Documented in food and scenting |
 | 栀子 | 栀子 | Creamy coconut-adjacent white floral | Garden plant; small-scale extraction | Garden and perfumery, limited scale |
 
-Read the table down the projection column and the logic of the category appears. The plants that project — champaca, jasmine, osmanthus — are the ones that became extraction crops, because a flower that throws its scent into the air also gives it up to a solvent. The plants that whisper stay in gardens. 米仔兰 sits at the quiet end, and no amount of enthusiasm changes the arithmetic of yield per kilo of blossom.
+Read the table down the projection column and the logic of the category appears. The plants that project (champaca, jasmine, osmanthus) are the ones that became extraction crops, because a flower that throws its scent into the air also gives it up to a solvent. The plants that whisper stay in gardens. 米仔兰 sits at the quiet end, and no amount of enthusiasm changes the arithmetic of yield per kilo of blossom.
 
 **Editorial judgment:** this is not a ranking. A garden plant that scents one square metre perfectly is doing its job; a jasmine absolute that perfumes a room is doing a different job. The mistake is to assume the second job is the higher one.
 
 ## Is 米仔兰 a 香材? A category test
 
-> **Direct answer:** Measured against the tests this encyclopedia applies to an incense material — storage stability, a workable delivery form, trade quantity, formulary record and a known burning practice — 米仔兰 fails every one. It is a garden fragrance, which is a category, not a consolation prize.
+> **Direct answer:** Measured against the tests this encyclopedia applies to an incense material (storage stability, a workable delivery form, trade quantity, formulary record and a known burning practice) 米仔兰 fails every one. It is a garden fragrance, which is a category, not a consolation prize.
 
 | Test | The question it asks | 米仔兰 |
 |---|---|---|
@@ -147,7 +147,7 @@ Compare the materials that do dry well. Resins keep their aromatics because the 
 
 This also explains a disappointment that recurs in craft incense. Someone dries a scented flower, grinds it, burns the powder, and gets a brown acrid smoke with a ghost of the original smell. The ghost is real; the failure is not in the method. Most of the aromatic mass left the flower on the first day of drying, and what stayed behind is cellulose and mineral ash.
 
-**What this means for a buyer:** any product sold as aglaia incense is a base material — charcoal, wood powder, binder — carrying an added fragrance, or it is a different flower wearing the name. There is no traditional aglaia burner to compare it against, so the label has nothing to be checked against except the ingredient list.
+**What this means for a buyer:** any product sold as aglaia incense is a base material (charcoal, wood powder, binder) carrying an added fragrance, or it is a different flower wearing the name. There is no traditional aglaia burner to compare it against, so the label has nothing to be checked against except the ingredient list.
 
 ## The 珠兰 collision, and other name traps
 
@@ -169,7 +169,7 @@ The screening rule is dull and it works. Ask for the binomial and the family. If
 
 ## If a formula wants this smell
 
-> **Direct answer:** You cannot buy the flower as an aromatic material, so the practical question becomes which available material carries the idea you are actually after. Match on the axis you want — tea-fruit, soft white floral, or citrus lift — rather than on the name.
+> **Direct answer:** You cannot buy the flower as an aromatic material, so the practical question becomes which available material carries the idea you are actually after. Match on the axis you want (tea-fruit, soft white floral, or citrus lift) rather than on the name.
 
 | If you want | Reach for | Why it works | What you give up |
 |---|---|---|---|
@@ -179,7 +179,7 @@ The screening rule is dull and it works. Ask for the binomial and the family. If
 | Creamy weight under a floral | Ylang-ylang, first grades | Dense sweet floral body | Subtlety, if overdosed |
 | The actual living-plant effect | The plant itself | Only the plant carries it | Permanence — the scent is seasonal |
 
-Substitution in this craft is axis-matching, not identity theft. You choose the property the formula needs — lift, body, fruit, dryness — and accept that the result is a new thing rather than a reconstruction. What no substitution delivers is the specific pleasure of a flower smelled at arm's length on a warm evening, because that pleasure depends on the flower being alive and the air being still.
+Substitution in this craft is axis-matching, not identity theft. You choose the property the formula needs (lift, body, fruit, dryness) and accept that the result is a new thing rather than a reconstruction. What no substitution delivers is the specific pleasure of a flower smelled at arm's length on a warm evening, because that pleasure depends on the flower being alive and the air being still.
 
 **Editorial judgment:** burning anything adds combustion notes that the fresh flower never had. A formulator chasing the exact scent of 米仔兰 in a censer is chasing a target that the physics rules out. Better to borrow the idea and let the blend be its own composition.
 
@@ -204,7 +204,7 @@ For the plant itself the considerations are ordinary horticulture. A strongly sc
 
 ## Summary
 
-米仔兰 is *Aglaia odorata*, a meliaceous shrub of southern China and Southeast Asia, grown for a scent that lives at arm's length and dies at the picking. Its 兰 is an honorific from a fragrance vocabulary, not a claim about orchids; its 米 is a measurement of the blossom. It fails every test this encyclopedia uses for a 香材 — no storage stability, no delivery form, no trade lots, no formulary entry in the *Xiangcheng* (香乘), no burning practice — and that failure is the most interesting thing about it. A plant can be genuinely fragrant and still belong to the garden. Saying so plainly is more useful than borrowing a pedigree it never had.
+米仔兰 is *Aglaia odorata*, a meliaceous shrub of southern China and Southeast Asia, grown for a scent that lives at arm's length and dies at the picking. Its 兰 is an honorific from a fragrance vocabulary, not a claim about orchids; its 米 is a measurement of the blossom. It fails every test this encyclopedia uses for a 香材 (no storage stability, no delivery form, no trade lots, no formulary entry in the *Xiangcheng* (香乘), no burning practice) and that failure is the most interesting thing about it. A plant can be genuinely fragrant and still belong to the garden. Saying so plainly is more useful than borrowing a pedigree it never had.
 
 ## FAQ
 
@@ -225,7 +225,7 @@ The botanical placement and native range rest on standard floristic treatments. 
 - [Aglaia odorata in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200012497)
 - [Aglaia odorata on GBIF](https://www.gbif.org/species/5597349)
 
-The negative claim — no entry in the Ming *Xiangcheng* (香乘) — is an observation about that compendium's contents, not proof that no one in history ever enjoyed the flower. Garden and courtyard use is documented by ordinary horticultural practice across the subtropical south.
+The negative claim, no entry in the Ming *Xiangcheng* (香乘), is an observation about that compendium's contents, not proof that no one in history ever enjoyed the flower. Garden and courtyard use is documented by ordinary horticultural practice across the subtropical south.
 
 ## Related Resources
 

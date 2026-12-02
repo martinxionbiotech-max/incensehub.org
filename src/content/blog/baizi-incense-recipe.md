@@ -12,7 +12,7 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-> **Direct answer:** 柏子香 (bǎi zǐ xiāng) is the most unpretentious formula in the classical Chinese canon — the kernel of the oriental arborvitae (*Platycladus orientalis*, 侧柏), dropped briefly into boiling water, steeped in wine and honey, then dried out of the sun — and its entire significance rests on the fact that it could be made for almost nothing.
+> **Direct answer:** 柏子香 (bǎi zǐ xiāng) is the most unpretentious formula in the classical Chinese canon (the kernel of the oriental arborvitae (*Platycladus orientalis*, 侧柏), dropped briefly into boiling water, steeped in wine and honey, then dried out of the sun) and its entire significance rests on the fact that it could be made for almost nothing.
 
 ## Key facts
 
@@ -27,7 +27,7 @@ author: "IncenseHub Editorial Team"
 
 ## What the manual actually records
 
-**Direct answer:** Four actions and a seal — scald, steep, honey-seal for a week, shade-dry — and not a single weight anywhere in the entry.
+**Direct answer:** Four actions and a seal (scald, steep, honey-seal for a week, shade-dry) and not a single weight anywhere in the entry.
 
 The source line reads 柏子实不计多少，带青色，未开破者: gather the seeds in any amount, still green, with the husk intact. Drop them into boiling water (沸汤焯), steep them in wine, seal them in honey for seven days (蜜封七日), remove them, and dry them away from direct sun before they are burned.
 
@@ -85,7 +85,7 @@ The snag is linguistic rather than botanical. Chinese 柏 sweeps up a loose clus
 
 ## Reading a batch of seeds before you use them
 
-**Direct answer:** Three visible cues — hue, whether the husk is closed, and surface oil — separate a workable batch of 柏子 from one the classical method never assumed.
+**Direct answer:** Three visible cues (hue, whether the husk is closed, and surface oil) separate a workable batch of 柏子 from one the classical method never assumed.
 
 | Cue | What to look for | What it tells you |
 |---|---|---|
@@ -152,7 +152,7 @@ The boundary condition, though, runs the other way too: **the simplicity that ma
 
 ## Evidence status
 
-What is documented here is a text: the 香乘 entry, its wording, and the order of steps it records. What is not documented is a measurement. The account of why those steps run in that order — the blanch loosening the husk so wine and honey can enter, the honey's sugars caramelizing at the ember into the roasted note — is a present-day reconstruction, marked on this page as traditional belief. No analysis of the seed's volatiles, no burn trial and no side-by-side batch comparison is cited, because the source presents none. The notes on the 两 are convention rather than metrology: the unit drifted by dynasty and region, so ratios are the trustworthy reading and gram figures are an editorial convenience.
+What is documented here is a text: the 香乘 entry, its wording, and the order of steps it records. What is not documented is a measurement. The account of why those steps run in that order (the blanch loosening the husk so wine and honey can enter, the honey's sugars caramelizing at the ember into the roasted note) is a present-day reconstruction, marked on this page as traditional belief. No analysis of the seed's volatiles, no burn trial and no side-by-side batch comparison is cited, because the source presents none. The notes on the 两 are convention rather than metrology: the unit drifted by dynasty and region, so ratios are the trustworthy reading and gram figures are an editorial convenience.
 
 ---
 

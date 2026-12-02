@@ -35,7 +35,7 @@ The first row does most of the work. A grass leaf is thin, short-lived, and low 
 
 ## A grass that the old books filed under wood
 
-> **Direct answer:** Bamboo is a woody grass in the family Poaceae, not a tree. Its leaf is therefore a grass blade — thin, parallel-veined, and quick to dry — which is a different material from the tree leaves it is often grouped with in scent writing.
+> **Direct answer:** Bamboo is a woody grass in the family Poaceae, not a tree. Its leaf is therefore a grass blade (thin, parallel-veined, and quick to dry) which is a different material from the tree leaves it is often grouped with in scent writing.
 
 The culm of a bamboo looks like a stem and behaves like a stem: hard, hollow between the nodes, useful for building. That appearance has led generations of writers to treat bamboo as a timber species, and the *Bencao Gangmu* (本草纲目) files 竹 under 木之五 — the "wood" section of the work. The placement is practical rather than phylogenetic. The old compendia sorted by use and stature, and a plant that builds houses belonged with the builders' materials.
 
@@ -70,7 +70,7 @@ The confusion is easy to understand. Both names contain 竹, both plants are gra
 | Traditional setting | Tea, sachet, household use | Its own materia-medica entry |
 | Confusion risk | High, because the names differ by one character | High, for the same reason |
 
-The trap has a twist worth naming: because both plants are grasses, the usual reassurance — "it's a grass, so it must be the same kind of thing" — proves nothing. Family is not identity. The genus is the level at which the two separate, and the binomial is the only label that settles it.
+The trap has a twist worth naming: because both plants are grasses, the usual reassurance ("it's a grass, so it must be the same kind of thing") proves nothing. Family is not identity. The genus is the level at which the two separate, and the binomial is the only label that settles it.
 
 For a buyer, the practical rule is short. Ask for *Phyllostachys* if you want bamboo leaf. If the supplier answers with a Chinese name only, ask them to write the characters and the Latin name together. A supplier who can do that is working from a real specification; one who cannot is repeating a trade name.
 
@@ -96,7 +96,7 @@ The chain is worth following because it explains most bad dried leaf: fresh blad
 
 Dried leaf is the trade form, and tea is its main destination. 竹叶茶 is a traditional infusion: dried blades steeped in hot water, drunk for the fresh, cool impression they give. The first infusion carries most of the green note; later ones read flatter, which is normal for a leaf and not a sign of poor material.
 
-For incense work, dried leaf is milled or used whole in sachets. Whole leaf in a sachet releases slowly and lasts; milled leaf releases fast and fades. That trade-off — speed against duration — is the same one that governs every aromatic powder, and it is the reason a sachet recipe and a stick recipe cannot use the leaf in the same way.
+For incense work, dried leaf is milled or used whole in sachets. Whole leaf in a sachet releases slowly and lasts; milled leaf releases fast and fades. That trade-off, speed against duration, is the same one that governs every aromatic powder, and it is the reason a sachet recipe and a stick recipe cannot use the leaf in the same way.
 
 | Form | How it is prepared | Release | Best use | Usual failure |
 |---|---|---|---|---|
@@ -127,11 +127,11 @@ The construction is simple and old. An inner pouch of thin cloth or paper holds 
 
 Cut size is the main design decision. A coarse cut releases slowly and keeps its character for months; a fine powder gives a strong first impression and fades within weeks. The chain is the same one that governs every aromatic: smaller particles → more surface exposed to air → faster loss of volatiles → a shorter, sharper life. For a sachet meant to sit in a drawer through a season, coarse is the better bet.
 
-Placement follows the same logic as the leaf itself. A sachet works in an enclosed space — a drawer, a wardrobe, a suitcase, a small cabinet — where the scent can accumulate. Hung in the open air of a room, it reads faintly for a few days and then seems to stop, not because the leaf is exhausted but because the air keeps carrying the scent away.
+Placement follows the same logic as the leaf itself. A sachet works in an enclosed space (a drawer, a wardrobe, a suitcase, a small cabinet) where the scent can accumulate. Hung in the open air of a room, it reads faintly for a few days and then seems to stop, not because the leaf is exhausted but because the air keeps carrying the scent away.
 
 Refresh by crushing the pouch between the fingers. That breaks more of the leaf and releases a fresh green note without adding material. It is a small trick and an old one, and it is the reason a sachet can remain useful long after its first impression has gone.
 
-Bamboo leaf is rarely the whole filling. It is a light note, and a sachet built only from it smells pleasant but thin. In practice it sits alongside stronger materials — a resin, a woody chip, a floral — where it softens the opening and keeps the composition from feeling heavy. That supporting role is the same one it plays in a burning blend, and it is the role it performs best.
+Bamboo leaf is rarely the whole filling. It is a light note, and a sachet built only from it smells pleasant but thin. In practice it sits alongside stronger materials (a resin, a woody chip, a floral) where it softens the opening and keeps the composition from feeling heavy. That supporting role is the same one it plays in a burning blend, and it is the role it performs best.
 
 ## Judging a lot
 
@@ -176,7 +176,7 @@ The tea is the most familiar form. 竹叶茶 is a household infusion, taken for 
 
 The sachet is the second setting. Dried leaf went into 香囊 (fragrant bags) alongside other aromatics, where its job was a light green lift rather than a statement. A sachet is a gentle technology: it releases scent slowly, it can be refreshed, and it never burns.
 
-The written record is the third. The *Bencao Gangmu* (本草纲目), in the 木之五 section, lists 竹 and notes its parts, with a line that singles out the leaf: "竹類甚多…葉最勝". The gloss is not obvious — the phrase can be read as praising the leaf among the many parts of a numerous genus — and this page treats it as a record of regard rather than as a technical instruction.
+The written record is the third. The *Bencao Gangmu* (本草纲目), in the 木之五 section, lists 竹 and notes its parts, with a line that singles out the leaf: "竹類甚多…葉最勝". The gloss is not obvious, the phrase can be read as praising the leaf among the many parts of a numerous genus, and this page treats it as a record of regard rather than as a technical instruction.
 
 Bamboo also supplies other materia-medica items: 竹茹, the shaved middle layer of the culm, and 竹沥, a liquid prepared from heated culm. Those are different materials from the leaf, and a reader who sees "bamboo" on a label should check which part is meant.
 
@@ -204,7 +204,7 @@ The safety profile is unremarkable, which is exactly why it deserves a plain sta
 
 ## FAQ
 
-**What is 竹叶 exactly?** The leaf of bamboo — chiefly *Phyllostachys* species — used dried as a tea and a sachet material. It is a grass blade, thin and parallel-veined, with a mild green smell. It is not the culm, the shoot, or the sap, each of which is a different material with a different use.
+**What is 竹叶 exactly?** The leaf of bamboo, chiefly *Phyllostachys* species, used dried as a tea and a sachet material. It is a grass blade, thin and parallel-veined, with a mild green smell. It is not the culm, the shoot, or the sap, each of which is a different material with a different use.
 
 **Is 竹叶 the same as 淡竹叶?** No. 淡竹叶 is *Lophatherum gracile*, a separate grass with its own materia-medica entry. The names differ by one character and the plants differ by a genus. Both are in Poaceae, so "it's a grass" does not distinguish them; the binomial does.
 
@@ -220,7 +220,7 @@ The safety profile is unremarkable, which is exactly why it deserves a plain sta
 
 ## Summary
 
-竹叶 is the leaf of bamboo, a grass in the family Poaceae, and it carries a mild green, hay-like scent that belongs to the quiet end of the aromatic range. Chinese tradition uses it as a cooling tea and a sachet material; it is not a lead incense ingredient and has no structural role in composed fragrance. Its practical limits follow from its anatomy — thin, fast-drying, low in the resins that make a base — and its main identification risk is confusion with 淡竹叶. Buy it by binomial, judge it by dryness and smell, and use it where a small green accent is the point.
+竹叶 is the leaf of bamboo, a grass in the family Poaceae, and it carries a mild green, hay-like scent that belongs to the quiet end of the aromatic range. Chinese tradition uses it as a cooling tea and a sachet material; it is not a lead incense ingredient and has no structural role in composed fragrance. Its practical limits follow from its anatomy (thin, fast-drying, low in the resins that make a base) and its main identification risk is confusion with 淡竹叶. Buy it by binomial, judge it by dryness and smell, and use it where a small green accent is the point.
 
 ## Sources
 

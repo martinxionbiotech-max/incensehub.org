@@ -15,9 +15,9 @@ related: ["plum-blossom", "champaca", "gardenia"]
 
 <img src="/images/magnolia-flower-raw-material-800x533.webp" alt="Raw Magnolia Flower (Magnolia biondii (Flora of China: Yulania biondii)) material, editorial still life" width="800" height="533" loading="lazy">
 
-**Direct answer:** 辛夷 (xīnyí) is the dried, still-closed flower bud of a spring magnolia, classically *Magnolia biondii* — placed by Flora of China in the segregate genus as *Yulania biondii* — a small deciduous tree of central China. Incense makers use it as a green-spicy floral top note and as a scenting material for cloth and rooms. The word also covers buds of closely related magnolias, *Magnolia denudata* (玉兰) among them, so the trade name describes a plant part at a particular stage more than it names a single species.
+**Direct answer:** 辛夷 (xīnyí) is the dried, still-closed flower bud of a spring magnolia, classically *Magnolia biondii*, placed by Flora of China in the segregate genus as *Yulania biondii*, a small deciduous tree of central China. Incense makers use it as a green-spicy floral top note and as a scenting material for cloth and rooms. The word also covers buds of closely related magnolias, *Magnolia denudata* (玉兰) among them, so the trade name describes a plant part at a particular stage more than it names a single species.
 
-A flower bud is an awkward thing to sell. It is small, seasonal, easily crushed, and it loses the quality that makes it worth buying — the closed, oil-rich stage — the moment it opens. That fragility explains most of the practical rules on this page, from the narrow harvest window to the advice to buy whole and grind small. It also explains why 辛夷 is one of the few incense materials whose specification is a *date* as much as a species.
+A flower bud is an awkward thing to sell. It is small, seasonal, easily crushed, and it loses the quality that makes it worth buying (the closed, oil-rich stage) the moment it opens. That fragility explains most of the practical rules on this page, from the narrow harvest window to the advice to buy whole and grind small. It also explains why 辛夷 is one of the few incense materials whose specification is a *date* as much as a species.
 
 What follows treats 辛夷 as a working material: what the bud is botanically, how the name behaves in the trade, how the aroma is built, where it sits in a blended formula, and which claims about it can be supported. The traditional record is included, but it is kept in its own section and labelled for what it is.
 
@@ -119,7 +119,7 @@ There is a second, less obvious effect. 辛夷 powder is light and bulky, so it 
 
 > **Direct answer:** Whole 辛夷 buds are at their most convincing in a cloth sachet or a shallow dish, where they release aroma slowly at room temperature and never see a flame. No smoke, no scorched bracts, no binder — just a dry bud giving up its oil over weeks.
 
-The Chinese 香囊 (xiāng náng) — a small cloth bag of aromatics — is an old form, and floral buds were made for it. The bag is porous enough to pass scent, dense enough to hold fragments, and small enough to live in a drawer, a wardrobe, a suitcase or beside a bed. The material works without heat because the volatile fraction leaves a dry bud at room temperature anyway; the sachet simply slows the loss and concentrates it in a small volume of air.
+The Chinese 香囊 (xiāng náng), a small cloth bag of aromatics, is an old form, and floral buds were made for it. The bag is porous enough to pass scent, dense enough to hold fragments, and small enough to live in a drawer, a wardrobe, a suitcase or beside a bed. The material works without heat because the volatile fraction leaves a dry bud at room temperature anyway; the sachet simply slows the loss and concentrates it in a small volume of air.
 
 Building one is mostly a matter of restraint. Whole buds, lightly crushed between the fingers to break a few scales, fill the bag two-thirds full and leave room for the material to move. A tight pack crushes the buds into dust and releases everything at once; a loose pack lets air circulate and stretches the life of the fill. Some makers add a few whole cloves for warmth or a spoonful of a dry wood powder to slow the release, and both are reasonable as long as the floral note stays audible.
 
@@ -131,7 +131,7 @@ A shallow dish works the same way with less craft. Whole buds in an open bowl on
 
 > **Direct answer:** 辛夷 gives its best reading under indirect heat, where the bud is warmed rather than set alight. On a live coal the outer bracts char before the interior warms, and the smoke from that charring covers the green-spicy note the material was bought for.
 
-The traditional Chinese method for delicate aromatics is separated-fire heating — 隔火熏香 (gé huǒ xūn xiāng), literally "separated-fire incense" — in which a heat source is buried in ash and the material sits on a mica or ceramic plate above it. Nothing burns. The bud is warmed from below, its volatile fraction leaves in order, and the room receives the aroma without the combustion products that would otherwise sit on top of it.
+The traditional Chinese method for delicate aromatics is separated-fire heating (隔火熏香 (gé huǒ xūn xiāng), literally "separated-fire incense") in which a heat source is buried in ash and the material sits on a mica or ceramic plate above it. Nothing burns. The bud is warmed from below, its volatile fraction leaves in order, and the room receives the aroma without the combustion products that would otherwise sit on top of it.
 
 The order of release is the interesting part. Gentle heat → the lightest, greenest molecules leave first → the opening reads fresh and slightly bitter → as the plate warms, the spicy-floral body arrives → the waxy, softer tail comes last and lingers on the plate. Raise the heat too quickly → the whole sequence compresses into a minute → the tail scorches → a burnt-sugar note appears that no amount of blending can hide.
 
@@ -151,7 +151,7 @@ The same logic applies to substitutions. If a listing offers "magnolia flower" a
 
 ## Quality: a screening frame, not an official ladder
 
-> **Direct answer:** There is no published commercial grading standard for 辛夷. What exists is a set of practical checks — bud integrity, stage, colour, aroma, cleanliness — that separate a usable lot from a tired one, and the frame below is editorial rather than a trade rule.
+> **Direct answer:** There is no published commercial grading standard for 辛夷. What exists is a set of practical checks (bud integrity, stage, colour, aroma, cleanliness) that separate a usable lot from a tired one, and the frame below is editorial rather than a trade rule.
 
 | Editorial grade | Bud condition | Colour | Aroma when broken | Foreign matter | Realistic use |
 |---|---|---|---|---|---|
@@ -161,11 +161,11 @@ The same logic applies to substitutions. If a listing offers "magnolia flower" a
 
 Two notes on using the table. First, the grade names are ours; a supplier's "premium" means whatever that supplier decides it means. Second, grade is not the same as species. A clean, well-handled lot of *M. denudata* buds can be better material than a tired lot of *M. biondii*, and a label that names the more famous species does not upgrade the bud in the bag.
 
-The checks that matter most, in order: is the bud closed, is it intact, does it smell when broken, and is it clean. Species comes fourth because it is a labelling question. A buyer who reverses that order — species first, condition last — is buying a story rather than a material.
+The checks that matter most, in order: is the bud closed, is it intact, does it smell when broken, and is it clean. Species comes fourth because it is a labelling question. A buyer who reverses that order (species first, condition last) is buying a story rather than a material.
 
 ## In a blended formula: assistant, not chief
 
-> **Direct answer:** 辛夷 rarely leads a 合香 (hé xiāng, blended incense) formula. It works as an assistant or guide material — the 佐使 (zuǒ shǐ) role in the 君臣佐使 framework — where a small proportion lifts the opening and keeps a heavy blend from smelling flat.
+> **Direct answer:** 辛夷 rarely leads a 合香 (hé xiāng, blended incense) formula. It works as an assistant or guide material, the 佐使 (zuǒ shǐ) role in the 君臣佐使 framework, where a small proportion lifts the opening and keeps a heavy blend from smelling flat.
 
 The 君臣佐使 framework is a way of describing rank in a formula: the chief (君) sets the character, the minister (臣) supports it, the assistant (佐) modifies or balances it, and the guide (使) carries it through. It is a design vocabulary, not a laboratory assay, and it is most useful when a blender is deciding what a material is *for* rather than what it is made of.
 
@@ -217,7 +217,7 @@ The distinction matters for a reader who arrives from a search about 辛夷 as a
 
 ## FAQ
 
-**Is 辛夷 the same as the magnolia flower in a garden?** Only partly. Garden magnolias are usually grown for the open bloom — 玉兰 in the Chinese case — while 辛夷 is the dried bud picked before that bloom appears. The same tree can supply both, but the bud is a different material with a tighter, spicier, more camphoraceous scent. If a listing says "magnolia flower" without naming the part, ask which one is in the bag.
+**Is 辛夷 the same as the magnolia flower in a garden?** Only partly. Garden magnolias are usually grown for the open bloom, 玉兰 in the Chinese case, while 辛夷 is the dried bud picked before that bloom appears. The same tree can supply both, but the bud is a different material with a tighter, spicier, more camphoraceous scent. If a listing says "magnolia flower" without naming the part, ask which one is in the bag.
 
 **Why does whole 辛夷 smell stronger than the powder I bought last month?** Because the whole bud protects its volatile oil inside intact scales, while powder exposes that oil across a large surface. Freshly ground bud smells loud for a few days and then flattens; a sealed bag of whole buds holds its character far longer. Buy whole, grind small amounts, and treat the powder as a working stock rather than a pantry staple.
 

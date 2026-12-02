@@ -15,11 +15,11 @@ author: "IncenseHub Editorial Team"
 
 **Direct answer:** 隔火焚香 (gé huǒ fén xiāng, "incense held apart from fire") is a heat-transfer method rather than a burning method. A live ember is tucked beneath a bed of fine ash, a thin sheet of silver or mica is laid across the surface, and the aromatic material rests on that sheet. Warmth reaches the material; flame never does. What rises is scent, not the smoke a lit stick produces.
 
-That single move — replacing flame with conducted heat — is the answer to "how to burn incense without smoke," and it is the least particulate approach in the tradition. It is also the reason this method keeps appearing in this site's [air-quality guidance](/blog/incense-smoke-air-quality-evidence/): the cleanest session is the one where nothing actually combusts.
+That single move, replacing flame with conducted heat, is the answer to "how to burn incense without smoke," and it is the least particulate approach in the tradition. It is also the reason this method keeps appearing in this site's [air-quality guidance](/blog/incense-smoke-air-quality-evidence/): the cleanest session is the one where nothing actually combusts.
 
 ## Key Facts
 
-- The material is **warmed, not ignited**. Heat crosses three interfaces — ember to ash, ash to plate, plate to material — and each interface throttles the temperature.
+- The material is **warmed, not ignited**. Heat crosses three interfaces (ember to ash, ash to plate, plate to material) and each interface throttles the temperature.
 - The plate is the functional centre of the setup. Silver leaf (银叶) and mica (云母片) dominate because they are thin, conduct heat, and add no odour of their own.
 - Control lives in two adjustments: how much ash sits between ember and plate, and how close the ember sits to the surface.
 - An electric heater produces the same below-ignition condition with a dial instead of a coal bed.
@@ -120,7 +120,7 @@ The comparison is not a ranking. A stick wins on convenience and on the ritual o
 
 ## The electric shortcut and what it costs
 
-**Direct answer:** A plug-in heater reproduces the physical condition — gentle heat below ignition — while removing the ash bed and the ember. What it removes along with them is the tuning.
+**Direct answer:** A plug-in heater reproduces the physical condition, gentle heat below ignition, while removing the ash bed and the ember. What it removes along with them is the tuning.
 
 An electric unit holds a set temperature far more steadily than a coal bed can. For someone who wants a low-smoke session without learning ash management, that is a genuine advantage, and it is why the heater is the sensible first purchase for many households. The [burner selection guide](/blog/incense-holder-burner-guide/) sets the two routes side by side.
 
@@ -136,7 +136,7 @@ This is an editorial judgment, and it cuts against the instinct that more smoke 
 
 ## An author's position
 
-**Position:** 隔火焚香 is the most transferable technique in the tradition for a modern household, because it separates the two things a burning stick bundles together — the scent and the smoke — and lets you keep one without the other.
+**Position:** 隔火焚香 is the most transferable technique in the tradition for a modern household, because it separates the two things a burning stick bundles together, the scent and the smoke, and lets you keep one without the other.
 
 **Reasoning:**
 
@@ -188,7 +188,7 @@ Yes, and most practitioners do. Let the bowl cool completely, then sift the ash 
 ## Summary
 
 - 隔火焚香 warms aromatic material through a plate instead of burning it, producing scent with very little smoke.
-- The five-part stack — bowl, ash, ember, plate, material — works as a chain of heat throttles, and the ash bed is the main control.
+- The five-part stack (bowl, ash, ember, plate, material) works as a chain of heat throttles, and the ash bed is the main control.
 - Most failures are local and diagnostic: acrid means too hot, silent means too cool, patchy means an uneven bed.
 - Low smoke is not low risk. The ember stays live, produces carbon monoxide, and demands ventilation and a heat-safe base.
 - An electric heater reaches the same physical condition with less craft and less feedback; both routes are legitimate, and they train different sensitivities.

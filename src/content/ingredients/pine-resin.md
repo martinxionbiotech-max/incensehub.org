@@ -36,7 +36,7 @@ related: ["cedar", "borneol"]
 - Three products share one source: the raw oleoresin, the refined rosin, and the volatile turpentine that distillation drives off. They are not interchangeable.
 - The resin supplies the tree's warm base; the needles supply its green top. Same tree, different chemistry, different job.
 - Most rosin in world trade is an industrial byproduct stream, not a material tapped for incense. That fact shapes quality, colour and availability.
-- The safety story has two separate halves — combustion smoke and skin sensitisation — and neither is dissolved by calling the material natural.
+- The safety story has two separate halves, combustion smoke and skin sensitisation, and neither is dissolved by calling the material natural.
 
 ## One tree, several products
 
@@ -91,7 +91,7 @@ None of this is exotic chemistry. It is the behaviour of a natural acidic resin,
 
 ## Three industrial streams, one name on the drum
 
-> **Direct answer:** Rosin reaches the market through three distinct streams — gum, wood and tall oil — and they differ in colour, odour and consistency. A buyer who specifies only "rosin" has specified a category, not a material.
+> **Direct answer:** Rosin reaches the market through three distinct streams (gum, wood and tall oil) and they differ in colour, odour and consistency. A buyer who specifies only "rosin" has specified a category, not a material.
 
 | Route | Starting point | What it looks and smells like | Reading it at purchase |
 |---|---|---|---|
@@ -141,7 +141,7 @@ No temperature figures are given here, because none are published for this mater
 
 > **Direct answer:** Pine has a long history of being burned for its carbon rather than its fragrance. Soot collected from pine combustion became ink; the same chemistry explains why overheating pine resin in an incense burner leaves a black deposit instead of a clean aroma.
 
-The traditional pine-soot ink of East Asia — 松烟墨 — was made by burning pine material in a restricted-air chamber and collecting the fine carbon that settled. The product was valued for the quality of its blackness, not for any scent. That is a useful corrective to the assumption that burning aromatic material is always about the smell. Sometimes the point is what remains after the smell has gone.
+The traditional pine-soot ink of East Asia, 松烟墨, was made by burning pine material in a restricted-air chamber and collecting the fine carbon that settled. The product was valued for the quality of its blackness, not for any scent. That is a useful corrective to the assumption that burning aromatic material is always about the smell. Sometimes the point is what remains after the smell has gone.
 
 The physical link to incense is direct. Incomplete combustion of any carbon-rich material produces soot, and pine resin is carbon-rich. A burner that runs too hot, or a stick with too much resin in the mix, moves the process from distillation-by-heat toward pyrolysis. The aroma thins, the smoke thickens, and a black film appears on the burner and the surrounding surfaces. That film is the same kind of material the ink-makers wanted, and it is a nuisance in a room where the goal was fragrance.
 
@@ -195,7 +195,7 @@ Amber is the easiest to rule out and the most often mis-sold. It is fossil, it i
 
 ## Quality without a grading standard
 
-> **Direct answer:** There is no single international grade scale for pine resin sold to incense makers. What exists is a set of observable checks — colour, clarity, debris, stage and smell — that separate a clean aromatic gum from industrial residue.
+> **Direct answer:** There is no single international grade scale for pine resin sold to incense makers. What exists is a set of observable checks (colour, clarity, debris, stage and smell) that separate a clean aromatic gum from industrial residue.
 
 | Inspection | Sign of sound material | What the opposite implies |
 |---|---|---|
@@ -206,7 +206,7 @@ Amber is the easiest to rule out and the most often mis-sold. It is fossil, it i
 | Vapour on warming | Resin and pine, no sting | A solvent sting points to leftover turpentine or a cut |
 | Surface feel | Dry and hard at room temperature | Lasting tack points to a soft or impure lot |
 
-Colour is the easiest check and the least reliable on its own. Rosin darkens with age and with heat, so a dark lump may be old rather than poor. The trade does use colour as a sorting convention — pale grades command more attention than dark ones — but colour is a proxy for handling history, not a direct measure of aroma.
+Colour is the easiest check and the least reliable on its own. Rosin darkens with age and with heat, so a dark lump may be old rather than poor. The trade does use colour as a sorting convention, pale grades command more attention than dark ones, but colour is a proxy for handling history, not a direct measure of aroma.
 
 The more informative check is the break. Snap a lump and look at the fresh surface. Clean, glassy fracture with a translucent interior suggests a well-collected gum. A crumbly, opaque or gritty break suggests dirt, oxidation or a wood-rosin stream. This is a two-second test that requires no equipment, and it tells a buyer more than most certificates.
 
@@ -246,7 +246,7 @@ There is a boundary to state clearly. Ageing is not the same as adulteration, an
 
 ## What an industrial spec sheet tracks
 
-> **Direct answer:** Industrial rosin is bought on a handful of measured parameters — colour grade, softening point, acid value, insoluble matter — none of which describe aroma. An incense buyer should recognise them because they appear on the paperwork, not because they decide quality for aromatic use.
+> **Direct answer:** Industrial rosin is bought on a handful of measured parameters (colour grade, softening point, acid value, insoluble matter) none of which describe aroma. An incense buyer should recognise them because they appear on the paperwork, not because they decide quality for aromatic use.
 
 **Colour grade** is the oldest measure and the least chemical. Rosin is sorted against a standard series of glassy reference blocks, from very pale to very dark. The grade reflects the raw material and the amount of heat it has seen, which is why it correlates loosely with aroma: a pale gum rosin usually smells cleaner than a dark one. It is a proxy, not a guarantee, and two samples of the same grade can smell different.
 
@@ -282,7 +282,7 @@ Start with fire. Rosin melts at modest heat and will burn if it reaches ignition
 
 Move to smoke. Burning aromatic material always produces smoke and particulate matter, and pine resin produces more than most because of its resin content. A room that smells pleasantly of pine is still a room with combustion products in the air. Ventilation, small quantities and a heat source that stays below the smoking point are the practical controls. Anyone with respiratory sensitivity should treat incense smoke as an exposure to manage, not a background pleasure.
 
-Then there is skin. Rosin — colophony — is one of the more frequently reported contact allergens in patch-test series, and it appears in adhesives, plasters and cosmetics as well as in incense. The sensitisers are generally understood to be oxidation products of the resin acids rather than the fresh acid itself, which is why aged, darkened material can be more problematic than a fresh lump. A formulator should assume skin contact is a hazard to control, and a finished product that touches skin needs the appropriate declaration.
+Then there is skin. Rosin, colophony, is one of the more frequently reported contact allergens in patch-test series, and it appears in adhesives, plasters and cosmetics as well as in incense. The sensitisers are generally understood to be oxidation products of the resin acids rather than the fresh acid itself, which is why aged, darkened material can be more problematic than a fresh lump. A formulator should assume skin contact is a hazard to control, and a finished product that touches skin needs the appropriate declaration.
 
 Turpentine is the fourth issue and the one most often blurred. It is the volatile fraction, a solvent with a strong smell, a flammability hazard and irritant properties. It is not a fragrance ingredient, it is not something to distil in a kitchen, and a workshop that evaporates it indoors is creating a solvent exposure rather than an aroma. Buy rosin from a supplier who has already done the separation; do not try to do it yourself.
 
@@ -302,9 +302,9 @@ The honest summary is that pine resin is a low-risk aromatic with a complex supp
 
 ## The classical framing: an emblem and a material
 
-> **Direct answer:** 松 carries a long association with endurance — evergreen, wind-bent, long-lived — and pine products enter the traditional materia medica as practical substances. The poetic weight belongs to the tree, not to the lump of resin on the bench.
+> **Direct answer:** 松 carries a long association with endurance (evergreen, wind-bent, long-lived) and pine products enter the traditional materia medica as practical substances. The poetic weight belongs to the tree, not to the lump of resin on the bench.
 
-Chinese poetry and painting use the pine as a figure of constancy: evergreen through winter, rooted on rock, unchanged across seasons. That symbolism attaches to the whole tree — trunk, needle, shadow — and it is easy to let it spill over onto the resin. A wooden spoon of 松香 is not a piece of classical symbolism; it is a workshop material with a documented practical history.
+Chinese poetry and painting use the pine as a figure of constancy: evergreen through winter, rooted on rock, unchanged across seasons. That symbolism attaches to the whole tree (trunk, needle, shadow) and it is easy to let it spill over onto the resin. A wooden spoon of 松香 is not a piece of classical symbolism; it is a workshop material with a documented practical history.
 
 The material's record is practical rather than poetic. Pine resin was used as an adhesive, a sealant, a coating and an aromatic, and it appears among tree-derived substances in the traditional pharmacopoeia. That is a historical record of use, not evidence of efficacy, and this page treats it as such.
 
@@ -332,7 +332,7 @@ Three things share one origin here, and the differences between them matter more
 
 ## FAQ
 
-**Are pine resin and rosin the same material?** Not quite. Colophony — rosin — is the residue once turpentine has been driven out of pine oleoresin. The raw gum and the refined solid are stages of one material, and they behave differently: the gum still carries the sharp pine top, while the solid is harder, denser and flatter in smell. Buying "rosin" when you wanted the aromatic gum is a common and avoidable mistake.
+**Are pine resin and rosin the same material?** Not quite. Colophony, rosin, is the residue once turpentine has been driven out of pine oleoresin. The raw gum and the refined solid are stages of one material, and they behave differently: the gum still carries the sharp pine top, while the solid is harder, denser and flatter in smell. Buying "rosin" when you wanted the aromatic gum is a common and avoidable mistake.
 
 **Is the resin's smell the same as the needles'?** Related, but not the same. Crushed needles give a green, sharp, almost citrus edge; the resin gives the tree's heavy balsamic floor, and that sweetness belongs to it alone. In a blend, the resin sits low and the needles sit high; using both can build a fuller conifer profile than either alone.
 
@@ -364,7 +364,7 @@ Three neighbours are worth reading next: [pine needles](/ingredients/pine-needle
 | Is rosin an allergen? | Patch-test literature and fragrance labelling rules | Firm as a hazard |
 | Does it cure anything? | Nothing used on this page | Not established |
 
-The weakest row is the handling one, and it is worth being explicit about why. "Gentle heat" is a description of a technique, not a specification. Two workshops can disagree about what gentle means and both can be right for their own equipment. That is why this page gives a method — start low, watch for smoke, adjust — instead of a number.
+The weakest row is the handling one, and it is worth being explicit about why. "Gentle heat" is a description of a technique, not a specification. Two workshops can disagree about what gentle means and both can be right for their own equipment. That is why this page gives a method (start low, watch for smoke, adjust) instead of a number.
 
 ## Sources
 

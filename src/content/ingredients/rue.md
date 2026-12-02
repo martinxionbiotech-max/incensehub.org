@@ -32,23 +32,23 @@ related: ["mugwort", "citronella"]
 
 ## The two names folded into 芸香
 
-> **Direct answer:** The characters 芸香 do not point to one object. They name rue (*Ruta graveolens*) and, at the same time, a functional category — the aromatic herbs tucked among books to deter insects — which is what gives a library its classical epithets 芸阁 and 芸台. A bare label of 芸香 therefore signals a use as much as a species.
+> **Direct answer:** The characters 芸香 do not point to one object. They name rue (*Ruta graveolens*) and, at the same time, a functional category, the aromatic herbs tucked among books to deter insects, which is what gives a library its classical epithets 芸阁 and 芸台. A bare label of 芸香 therefore signals a use as much as a species.
 
-The word carries a split that any careful reader has to resolve. One sense is a specific plant: rue, the bitter Mediterranean herb of the citrus family. The other sense is a job description: 芸香 as "book herb," the fragrant greenery that Chinese readers laid between scrolls and volumes so that the sharp volatile oils would discourage the insects that eat paper and silk. Out of that practice the study acquired its literary names — 芸阁 (yún'gé), the "yun pavilion," and 芸台 (yúntái), the "yun terrace" — both of them metonymies that stand for a library by naming the herb shelved inside it.
+The word carries a split that any careful reader has to resolve. One sense is a specific plant: rue, the bitter Mediterranean herb of the citrus family. The other sense is a job description: 芸香 as "book herb," the fragrant greenery that Chinese readers laid between scrolls and volumes so that the sharp volatile oils would discourage the insects that eat paper and silk. Out of that practice the study acquired its literary names (芸阁 (yún'gé), the "yun pavilion," and 芸台 (yúntái), the "yun terrace") both of them metonymies that stand for a library by naming the herb shelved inside it.
 
-The relationship between the two senses is real but not an identity. Both draw on the same quality — a strong, green, protective scent — yet one names a plant and the other names a category. A label that reads only 芸香 should be treated as a starting point, not a species determination. The practical move is to pin down whether the material in hand is rue leaf or one of the several aromatic herbs that share the functional name.
+The relationship between the two senses is real but not an identity. Both draw on the same quality (a strong, green, protective scent) yet one names a plant and the other names a category. A label that reads only 芸香 should be treated as a starting point, not a species determination. The practical move is to pin down whether the material in hand is rue leaf or one of the several aromatic herbs that share the functional name.
 
 ## Botanical identity
 
 > **Direct answer:** *Ruta graveolens* is a small evergreen shrub belonging to the rue family (Rutaceae), the same botanical household as the citrus trees, though it stands apart from the edible citruses in its intensely bitter, pungent leaf chemistry. The part used is the dried aerial herb, whose green, penetrating note comes from the plant's own volatile compounds rather than from any resin or distilled oil fraction.
 
-The family placement matters more than it first appears. Rutaceae is a large and commercially central family — the citrus family — and rue sits inside it as a chemically unusual cousin. Where orange, lemon, and mandarin produce sweet, juicy fruit and bright peel oils, rue produces a bitter leaf oil dominated by pungent methyl ketones, compounds that give the plant its sharp, green, almost acrid edge. It is the same family, but the aromatic register could hardly be further from sweet citrus.
+The family placement matters more than it first appears. Rutaceae is a large and commercially central family, the citrus family, and rue sits inside it as a chemically unusual cousin. Where orange, lemon, and mandarin produce sweet, juicy fruit and bright peel oils, rue produces a bitter leaf oil dominated by pungent methyl ketones, compounds that give the plant its sharp, green, almost acrid edge. It is the same family, but the aromatic register could hardly be further from sweet citrus.
 
 The shrub itself is compact and woody at the base, with finely divided, blue-green foliage that feels gland-dotted and releases its scent when bruised. As a material, rue is handled as the dried leafy herb — the whole aerial part, gathered and cured to hold its volatile character. See [Ruta graveolens on GBIF](https://www.gbif.org/species/3190382).
 
 ## The chemistry that makes rue piercing
 
-> **Direct answer:** Rue's distinctive edge is built from methyl ketones — chiefly 2-undecanone, the dominant volatile in rue essential oil — along with smaller ketones and a set of furanocoumarins such as bergapten and psoralen. The ketones carry the green, biting scent; the furanocoumarins sit behind the plant's well-known skin-irritation caution.
+> **Direct answer:** Rue's distinctive edge is built from methyl ketones (chiefly 2-undecanone, the dominant volatile in rue essential oil) along with smaller ketones and a set of furanocoumarins such as bergapten and psoralen. The ketones carry the green, biting scent; the furanocoumarins sit behind the plant's well-known skin-irritation caution.
 
 Two chemical families account for almost everything a buyer needs to understand about the material. The first is the methyl ketone group: rue oil is unusually rich in 2-undecanone (also called methyl nonyl ketone), a compound with a sharp, green, slightly waxy-herbal smell that is the backbone of the plant's pungency. Minor ketones such as 2-nonanone and 2-undecanone's shorter homologues round out that bitter-vegetal profile. These are the molecules that make rue smell the way it does, and they are the same class of compound that appears in the defensive chemistry of several aromatic herbs.
 
@@ -85,7 +85,7 @@ A side-by-side reading against its nearest relatives makes the material legible.
 | Mugwort (艾草) | *Artemisia* species (Asteraceae) | Herbal, camphoraceous, bitter-sweet | Medicinal-herbal note; moxa | Related bitter-herbal register, different botanical family |
 | Citronella | *Cymbopogon* grasses (Poaceae) | Lemony, green, pungent | Insect-repelling top note | Shares the "deterrent" job but from a citrus-grass register, not a bitter one |
 
-The table's lesson is that rue and its neighbors share a broad protective-herb function while diverging sharply in scent. Eupatorium is the closest in name and cultural role yet the softest in smell; mugwort is bitter in its own way but camphoraceous rather than piercing; citronella borrows its deterrent reputation from a lemony grass rather than a bitter shrub. Rue sits at the most extreme end — the most bitter, the most green, the most insistent — which is exactly why it is dosed the smallest.
+The table's lesson is that rue and its neighbors share a broad protective-herb function while diverging sharply in scent. Eupatorium is the closest in name and cultural role yet the softest in smell; mugwort is bitter in its own way but camphoraceous rather than piercing; citronella borrows its deterrent reputation from a lemony grass rather than a bitter shrub. Rue sits at the most extreme end (the most bitter, the most green, the most insistent) which is exactly why it is dosed the smallest.
 
 ## Rue and eupatorium: the "兰" naming trap
 
@@ -101,14 +101,14 @@ The identification rule that falls out of this is simple: 兰 is a name of honor
 
 ## The classical record in 香乘
 
-> **Direct answer:** The Ming compendium 香乘 gathers the 芸香 record from a chain of earlier texts — the *Shuowen* ("芸香草也，似苜蓿"), the *Erya Yi* (其叶生於仲春), and Zheng Xuan's note that people cultivate it — and devotes entries to 芸香 planted before palace halls and to the 芸香室 library, the origin of the classical library name. It also records the practice of laying 芸香 leaves under a mat to drive off fleas.
+> **Direct answer:** The Ming compendium 香乘 gathers the 芸香 record from a chain of earlier texts (the *Shuowen* ("芸香草也，似苜蓿"), the *Erya Yi* (其叶生於仲春), and Zheng Xuan's note that people cultivate it) and devotes entries to 芸香 planted before palace halls and to the 芸香室 library, the origin of the classical library name. It also records the practice of laying 芸香 leaves under a mat to drive off fleas.
 
 The *Xiangcheng* (香乘) assembles its 芸香 material from several early documentary layers:
 
 - **《说文》 (Shuowen)** — "芸香草也，似苜蓿" (the yun herb, resembling medic/alfalfa).
 - **《尔雅翼》 (Erya Yi)** — "仲春之月，芸始生……秋复生，叶间微白如粉" (the yun begins to grow in the second spring month; it regrows in autumn, its leaves faintly white).
 - **郑玄 (Zheng Xuan)** — "芸香草，世人种之" (the yun herb is cultivated by people).
-- **宫殿植芸香 (palace plantings)** — 显阳殿前芸香一株, 徽音殿前芸香二株, 含英殿前……太极殿前芸香四畦, 式干殿前芸香八畦 — the herb planted in measured rows before the palace halls.
+- **宫殿植芸香 (palace plantings)** (显阳殿前芸香一株, 徽音殿前芸香二株, 含英殿前……太极殿前芸香四畦, 式干殿前芸香八畦) the herb planted in measured rows before the palace halls.
 - **芸香室** — the "yun-fragrance room," from the 陈子昂集 (Chen Zi'ang's collection), the origin of the library's poetic name.
 - **芸香去虱** — "采芸香叶置席下能去蚤虱" (laying yun leaves under a mat drives off fleas and lice), from the *Xu Bowuzhi*.
 
@@ -120,7 +120,7 @@ These passages are the documentary roots of the book-herb tradition. The library
 
 The plant's home range is the Mediterranean basin and the lands east of it in western Asia, where it grows on dry, stony, sun-baked ground. From there it travelled widely as an ornamental and aromatic, carried by garden tradition across Europe and into China. By the time the Ming sources recorded it, rue was a planted herb — the *Shuowen*'s "芸香草也" and Zheng Xuan's "世人种之" both describe a cultivated plant, and the palace rows of 芸香 before 显阳殿 and 太极殿 are garden plantings, not wild stands.
 
-That history shapes sourcing in a concrete way. Rue is a field crop. The commercial dried herb comes from cultivation, chiefly in Mediterranean Europe — Italy, Spain, southern France — and increasingly from growers elsewhere who raise it for the aromatic market. The material a buyer receives is therefore a harvest of leafy tops cut at the flowering stage and dried, and the questions that matter at purchase are agronomic rather than ecological: where it was grown, how it was dried, and how recently.
+That history shapes sourcing in a concrete way. Rue is a field crop. The commercial dried herb comes from cultivation, chiefly in Mediterranean Europe (Italy, Spain, southern France) and increasingly from growers elsewhere who raise it for the aromatic market. The material a buyer receives is therefore a harvest of leafy tops cut at the flowering stage and dried, and the questions that matter at purchase are agronomic rather than ecological: where it was grown, how it was dried, and how recently.
 
 ## Supply chain and economics
 
@@ -132,7 +132,7 @@ What keeps rue from being a pure commodity is its volatility. The bitter methyl-
 
 ## Storage and shelf life
 
-> **Direct answer:** Rue's piercing green note is volatile and fades with time, so storage is about preserving the methyl-ketone fraction — sealed against air, cool, dark, and dry — and the material should be bought small and used promptly rather than stockpiled.
+> **Direct answer:** Rue's piercing green note is volatile and fades with time, so storage is about preserving the methyl-ketone fraction (sealed against air, cool, dark, and dry) and the material should be bought small and used promptly rather than stockpiled.
 
 The governing fact is that rue's character lives in its volatile leaf oil, and that oil is constantly leaving. **Exposure to air → slow evaporation of the ketone fraction → a note that flattens toward dry hay → a herb that is botanically intact but aromatically spent → a batch with nothing left to offer a blend.** Storage is the practice of slowing that sequence down.
 
@@ -140,7 +140,7 @@ The rules are the standard dried-leaf rules, applied with unusual strictness bec
 
 ## Quality-control checklist
 
-> **Direct answer:** Quality control for rue runs as a gated list — identity, intensity, freshness, and condition — and a lot that fails any one check should be rejected, because the checks are sequential: a correctly named but faded batch is worthless no matter how clean it looks.
+> **Direct answer:** Quality control for rue runs as a gated list (identity, intensity, freshness, and condition) and a lot that fails any one check should be rejected, because the checks are sequential: a correctly named but faded batch is worthless no matter how clean it looks.
 
 The checks, in the order they should be run:
 
@@ -159,11 +159,11 @@ The order is the point. Confirming the species comes first because the name is t
 
 The evaluation method follows the material's volatility. A resin or a dense wood can be judged across a long, slow burn; a bitter-green leaf herb is best judged as it warms. The working sequence is: take a small pinch of the dried herb, hold it in the palm or set it on a gentle heat source, and smell as the warmth frees the ketone fraction. The signal to look for is a sharp, green, bitter edge — present and immediate, with a faint woody tail and no stale or musty note.
 
-A second, comparative step sharpens the verdict. Set the rue beside a known bitter-herbal material — mugwort works well — and the difference in character becomes immediate: rue reads greener and more piercing, mugwort more camphoraceous. A batch that smells of nothing when warmed, or that smells only of dry hay, is a spent batch, and it has no role in a blend. The test is not about rating strength on a scale; it is about confirming that the volatile character is actually still there.
+A second, comparative step sharpens the verdict. Set the rue beside a known bitter-herbal material, mugwort works well, and the difference in character becomes immediate: rue reads greener and more piercing, mugwort more camphoraceous. A batch that smells of nothing when warmed, or that smells only of dry hay, is a spent batch, and it has no role in a blend. The test is not about rating strength on a scale; it is about confirming that the volatile character is actually still there.
 
 ## A buying decision framework
 
-> **Direct answer:** The buying decision for rue reduces to a short gate sequence — confirm the species, confirm the intensity, confirm the freshness, and assign it a small-dose role — because the material's value is a sharp, green, bitter edge that is easy to name and easy to lose.
+> **Direct answer:** The buying decision for rue reduces to a short gate sequence (confirm the species, confirm the intensity, confirm the freshness, and assign it a small-dose role) because the material's value is a sharp, green, bitter edge that is easy to name and easy to lose.
 
 A formulator or sourcing buyer can run the decision as four questions in order:
 
@@ -176,7 +176,7 @@ The framework's value is that it blocks the two classic buying errors at once �
 
 ## Two mechanism chains, laid out
 
-> **Direct answer:** Two causal chains explain most of what a buyer needs to know about rue — one for why the name keeps colliding with other fragrant herbs, and one for why the material's value is tied to freshness — and each chain ends in a sourcing or handling rule.
+> **Direct answer:** Two causal chains explain most of what a buyer needs to know about rue (one for why the name keeps colliding with other fragrant herbs, and one for why the material's value is tied to freshness) and each chain ends in a sourcing or handling rule.
 
 The first chain is lexical and cultural. A functional category and a species share two characters: **the book-preserving "芸香" tradition and the plant *Ruta graveolens* both answer to 芸香 → a label that reads only 芸香 signals a use and a family of herbs → the reader cannot tell species from function → the "兰"-named herbs (佩兰, 泽兰) sit beside it in the same register → the classical record steps in to separate them by family and character.** The chain terminates in the rule: pin the botanical name before the cultural one.
 
@@ -184,7 +184,7 @@ The second chain is chemical and commercial. The material's value lives in a vol
 
 ## Role inside a 合香 (héxiāng) blend
 
-> **Direct answer:** Within the classical Chinese blending framework of 君臣佐使 — chief, minister, assistant, and guide — rue functions as an assistant or a guide, never the chief. It supplies a green, protective edge that corrects and sharpens a blend, but it cannot carry the theme.
+> **Direct answer:** Within the classical Chinese blending framework of 君臣佐使 (chief, minister, assistant, and guide) rue functions as an assistant or a guide, never the chief. It supplies a green, protective edge that corrects and sharpens a blend, but it cannot carry the theme.
 
 The 合香 system assigns each ingredient a structural role: the 君 (chief) states the theme, the 臣 (minister) supports it, the 佐 (assistant) corrects and harmonizes, and the 使 (guide) leads the blend and clears the way. A bitter-green accent like rue naturally lands in the 佐 or 使 position — it sharpens, it protects, it clears, but its piercing character is too narrow to stand as 君.
 
@@ -192,11 +192,11 @@ That placement explains rue's behaviour in recipes. It appears as a small suppor
 
 ## Processing: drying, not distilling
 
-> **Direct answer:** Rue is handled by drying rather than by tapping or distilling. The dried leafy herb — gathered and cured to hold its bitter-green intensity — is the material of use, and the practical concern is freshness, because the piercing note fades with age while resins hold their character for far longer.
+> **Direct answer:** Rue is handled by drying rather than by tapping or distilling. The dried leafy herb, gathered and cured to hold its bitter-green intensity, is the material of use, and the practical concern is freshness, because the piercing note fades with age while resins hold their character for far longer.
 
 As a leaf aromatic, rue follows the leaf route rather than the resin route. The harvest is the aerial top cut at flowering, and the processing is simple drying in shade, which preserves the ketone-rich oil better than sun or heat. There is no tapping, no long ageing, no distillation step in the traditional handling — the dried herb is the finished material.
 
-The contrast with resins is the instructive part. A resin hardens on the tree and keeps its character for years or decades; a leafy herb gives its scent up to the air from the moment it is cut. That difference is why rue is a fresh-use material where resins are storeable assets, and why the drying step — done quickly, in shade, to a stable moisture — is the single processing decision that matters most for the finished quality.
+The contrast with resins is the instructive part. A resin hardens on the tree and keeps its character for years or decades; a leafy herb gives its scent up to the air from the moment it is cut. That difference is why rue is a fresh-use material where resins are storeable assets, and why the drying step (done quickly, in shade, to a stable moisture) is the single processing decision that matters most for the finished quality.
 
 ## Forms the material comes in
 
@@ -207,7 +207,7 @@ The contrast with resins is the instructive part. A resin hardens on the tree an
 | Dried whole herb | Scenting; book-preserving (traditional) |
 | Cut / ground herb | 合香 blending (small-dose accent) |
 
-The whole herb and the cut herb serve two ends of the same material. The intact dried top is what the classical practice called for — leaves laid whole among books or under a mat — while the cut or ground form is the blender's convenience, reduced to a powder so a small dose disperses evenly through a 合香 mix. Each maps to a register: whole leaf to the protective, scenting tradition, and cut leaf to the incense accent.
+The whole herb and the cut herb serve two ends of the same material. The intact dried top is what the classical practice called for, leaves laid whole among books or under a mat, while the cut or ground form is the blender's convenience, reduced to a powder so a small dose disperses evenly through a 合香 mix. Each maps to a register: whole leaf to the protective, scenting tradition, and cut leaf to the incense accent.
 
 ## In Chinese tradition
 
@@ -254,7 +254,7 @@ Two editorial judgments stand out, and both are judgments rather than verified f
 
 *First, intensity is the specification, not a flaw.* Most incense ingredients are chosen for a note that pleases; rue is chosen for a note that pierces. The practical consequence is that freshness counts more than it does for many herbs, because the bitter-green character fades with age and leaves nothing pleasant behind. The check is the same as for any leaf herb — warm it, smell it, and reject the flat batch.
 
-*Second, the name points to a function.* 芸香 labels both a plant and a job — the book-preserving herb — and it sits beside the "兰"-named fragrant herbs that are not orchids. A buyer who reads "芸香" as a species determination is assuming more than the two characters guarantee. The species, and the dose, must be pinned down separately.
+*Second, the name points to a function.* 芸香 labels both a plant and a job, the book-preserving herb, and it sits beside the "兰"-named fragrant herbs that are not orchids. A buyer who reads "芸香" as a species determination is assuming more than the two characters guarantee. The species, and the dose, must be pinned down separately.
 
 *The author's view, not a verified fact.*
 
@@ -284,7 +284,7 @@ See also: [eupatorium](/ingredients/eupatorium/), [mugwort](/ingredients/mugwort
 
 > **Direct answer:** Outside China, rue carries a parallel history as the "herb of grace" of European gardens — a bitter, strongly aromatic shrub that served as a culinary seasoning, a garden hedge, and a symbolic plant long before anyone in the West thought of it as an incense material. The two traditions converge on the same plant and the same intensity.
 
-The Western record is a useful mirror for the Chinese one. In Mediterranean and northern European gardens, rue was a staple of the herb plot, valued for its grey-green foliage and its insistent smell. Cooks used it in minute quantities — a few leaves in a savory dish or an olive-oil infusion — because its bitterness, like its scent, needed restraint. The folk names that attached to it ("herb of grace" chief among them) reflect its place in garden culture and in old custom, where its strong odor was read as protective. Shakespeare's gardeners knew it, and the plant appears in English herbals as a bitter, warming herb of the garden.
+The Western record is a useful mirror for the Chinese one. In Mediterranean and northern European gardens, rue was a staple of the herb plot, valued for its grey-green foliage and its insistent smell. Cooks used it in minute quantities, a few leaves in a savory dish or an olive-oil infusion, because its bitterness, like its scent, needed restraint. The folk names that attached to it ("herb of grace" chief among them) reflect its place in garden culture and in old custom, where its strong odor was read as protective. Shakespeare's gardeners knew it, and the plant appears in English herbals as a bitter, warming herb of the garden.
 
 The overlap with the Chinese record is the point. Two separate traditions, with no need to borrow from each other, both landed on rue as an intense, bitter, protective green — used sparingly, kept near the things one wanted shielded. That convergence is a reminder that the material's value is not a cultural accident but a property of the plant itself: its sharpness is the specification, in any language.
 
@@ -301,27 +301,27 @@ A second comparison table, this time against the wider bitter-green family, shar
 | Angelica (白芷) | *Angelica dahurica* (Apiaceae) | Musky, herbaceous, warm | Warmer and more musky; an umbellifer, not a rue |
 | Patchouli | *Pogostemon cablin* (Lamiaceae) | Earthy, dark, balsamic | Dark and earthy, at the opposite pole of the green register |
 
-The lesson of the table is that "green and bitter" is a zone, not a single scent. Wormwood leans herbal and faintly sweet; angelica carries a musky warmth; patchouli drops into dark earth. Rue is the sharpest member of the zone — the least sweet, the most piercing — and that is what keeps it dosed smallest of all.
+The lesson of the table is that "green and bitter" is a zone, not a single scent. Wormwood leans herbal and faintly sweet; angelica carries a musky warmth; patchouli drops into dark earth. Rue is the sharpest member of the zone (the least sweet, the most piercing) and that is what keeps it dosed smallest of all.
 
 ## Burn behaviour on an incense heater
 
 > **Direct answer:** On a gentle heat source, rue gives up its bitter-green volatiles quickly and then goes quiet, which makes it a low-temperature ingredient rather than a combustion one. The sharp note is best caught on a mica plate over charcoal or an electric burner set well below burning.
 
-A dried leaf herb behaves on heat exactly as its chemistry predicts. The methyl-ketone fraction — the sharp, green compounds that give rue its bite — is the most volatile part of the material, so it leaves first when warmth is applied. On a low-temperature heater the sequence runs: **gentle warmth → the ketone fraction volatilizes → a brief, piercing green opening → the leaf is spent and falls silent → the material contributes its accent at the start and nothing later.** Burned directly in a stick, that same opening is lost to the smoke while the base woods and resins dominate the burn.
+A dried leaf herb behaves on heat exactly as its chemistry predicts. The methyl-ketone fraction (the sharp, green compounds that give rue its bite) is the most volatile part of the material, so it leaves first when warmth is applied. On a low-temperature heater the sequence runs: **gentle warmth → the ketone fraction volatilizes → a brief, piercing green opening → the leaf is spent and falls silent → the material contributes its accent at the start and nothing later.** Burned directly in a stick, that same opening is lost to the smoke while the base woods and resins dominate the burn.
 
-The practical conclusion is that rue is a gentle-warmth accent. A blender should think of it as a short, sharp opening — best on a heater, or as a small top dressing in a stick blend where the heavier materials do the real work — and should not expect it to hold the line across a long session.
+The practical conclusion is that rue is a gentle-warmth accent. A blender should think of it as a short, sharp opening (best on a heater, or as a small top dressing in a stick blend where the heavier materials do the real work) and should not expect it to hold the line across a long session.
 
 ## A working blend sketch
 
 > **Direct answer:** A simple illustrative formula shows where rue belongs: a tiny share at the top of a blend built on a wood base and a resin heart, where it adds a green, protective edge without competing with the base.
 
-As an illustration — not a prescription — picture a vertical stack: a sandalwood base for warmth and persistence, a small resin heart such as frankincense for body, and a pinch of rue at the top for a green, bitter lift. The rue would be a minor fraction, because its job is to open the blend with a sharp edge and then step back. The base carries the burn; the rue only sharpens the first impression.
+As an illustration, not a prescription, picture a vertical stack: a sandalwood base for warmth and persistence, a small resin heart such as frankincense for body, and a pinch of rue at the top for a green, bitter lift. The rue would be a minor fraction, because its job is to open the blend with a sharp edge and then step back. The base carries the burn; the rue only sharpens the first impression.
 
-The sketch makes the role concrete. A blend that leads with rue — making it the largest share — would be harsh and one-note, because a piercing bitter herb cannot sustain a pleasant burn. A blend that uses it as a small top dressing gets the green edge and loses nothing. The proportion is the lesson: small at the top, never large at the base.
+The sketch makes the role concrete. A blend that leads with rue, making it the largest share, would be harsh and one-note, because a piercing bitter herb cannot sustain a pleasant burn. A blend that uses it as a small top dressing gets the green edge and loses nothing. The proportion is the lesson: small at the top, never large at the base.
 
 ## Questions to put to a supplier
 
-> **Direct answer:** A buyer should press a supplier on three concrete points — species, intensity, and freshness — because the answers to those three questions decide whether the material is a usable rue or a mislabeled or faded herb.
+> **Direct answer:** A buyer should press a supplier on three concrete points (species, intensity, and freshness) because the answers to those three questions decide whether the material is a usable rue or a mislabeled or faded herb.
 
 The three questions, and the answers that matter:
 
@@ -360,7 +360,7 @@ The consistency is the point. Across all three frameworks the material does one 
 
 ## Rue oil versus the dried herb
 
-> **Direct answer:** Rue exists in two aromatic forms — the dried leaf herb and the steam-distilled essential oil — and they are not interchangeable. The oil concentrates the methyl-ketone bite into a few drops, while the dried herb carries the same note in a milder, leafy form suited to direct use in 合香.
+> **Direct answer:** Rue exists in two aromatic forms, the dried leaf herb and the steam-distilled essential oil, and they are not interchangeable. The oil concentrates the methyl-ketone bite into a few drops, while the dried herb carries the same note in a milder, leafy form suited to direct use in 合香.
 
 Distillers produce a rue essential oil from the fresh flowering tops by steam distillation, a small, intensely pungent oil dominated by 2-undecanone and its shorter methyl-ketone relatives. The oil is a niche product, used in trace amounts in some fragrances and flavor compounds, and its character is far more concentrated than the dried leaf — a drop of the oil is roughly the aromatic equivalent of a large pinch of the herb. The dried herb, by contrast, delivers the same register in a form a blender can actually weigh out and grind into a mix.
 
@@ -388,7 +388,7 @@ The consequence for a buyer is a subtle sourcing trap. An abundant, inexpensive 
 
 The etymology is a compact map of the plant's spread. The genus name *Ruta* is the classical Latin word for the herb, and English "rue" descends from it directly. The ancient Greek name was πήγανον (*peganon*), recorded by classical writers, and the German *Weinraute* and *Gartenraute* ("garden rue") reflect its place in the medieval kitchen and herb garden. French calls it *rue officinale* or *rue fétide* — the latter meaning "stinking rue," a frank acknowledgement of the smell that is the plant's signature.
 
-The linguistic point is the same as the botanical one. A plant whose name survives intact across two thousand years and half a dozen languages is a plant people kept deliberately — for its bitterness, its smell, and its usefulness — and that persistence is itself evidence of how firmly rue sits in the Western herb tradition, parallel to its place in the Chinese record.
+The linguistic point is the same as the botanical one. A plant whose name survives intact across two thousand years and half a dozen languages is a plant people kept deliberately (for its bitterness, its smell, and its usefulness) and that persistence is itself evidence of how firmly rue sits in the Western herb tradition, parallel to its place in the Chinese record.
 
 ## Reading rue against citrus peel
 
@@ -404,13 +404,13 @@ The split is a useful caution against assuming that a botanical family predicts 
 
 The storage problem is the volatility problem restated in economic terms. A resin holds its character for decades because its scent compounds are heavy and slow to evaporate; rue's character lives in light ketones that depart as vapor from the moment the leaf is cut. Every week of storage, every degree of warmth, every exposure to air takes a toll: **volatile ketones → slow vapor loss in storage → a note that flattens from sharp to hay → a herb whose market value declines with its scent → a buyer who paid for sharpness and holds too long has paid for something that is already leaving.**
 
-The cost is not dramatic in absolute terms — rue is a cheap herb — but it is real in relative terms, because the premium grade is the fresh, volatile-rich leaf, and that grade is precisely the one that storage erodes. The rational buying rule is the same as for any volatile green: buy small, buy often, and let the supplier bear the storage risk rather than carrying it in one's own shelf.
+The cost is not dramatic in absolute terms, rue is a cheap herb, but it is real in relative terms, because the premium grade is the fresh, volatile-rich leaf, and that grade is precisely the one that storage erodes. The rational buying rule is the same as for any volatile green: buy small, buy often, and let the supplier bear the storage risk rather than carrying it in one's own shelf.
 
 ## A morphology primer: reading a rue leaf
 
-> **Direct answer:** Rue's leaves are pinnately divided into small, bluish-green, gland-dotted segments, and the flowers are small and yellow with four petals. Those glands — the translucent oil cells that dot the foliage — are the physical seat of the plant's scent, visible under a lens even on the dried herb.
+> **Direct answer:** Rue's leaves are pinnately divided into small, bluish-green, gland-dotted segments, and the flowers are small and yellow with four petals. Those glands, the translucent oil cells that dot the foliage, are the physical seat of the plant's scent, visible under a lens even on the dried herb.
 
-The foliage deserves a closer look because it explains the scent. Rue leaves are compound, divided repeatedly into small, oblong to spoon-shaped leaflets with a characteristic blue-green, somewhat glaucous cast. Across the surface sit minute translucent glands — pellucid oil dots — which hold the volatile oil that gives the plant its smell; bruise a leaf and the glands rupture, releasing the sharp methyl-ketone note. The flowers are small, yellow, and four-petaled, carried in loose clusters, and the fruit is a small, deeply lobed capsule. The whole plant is compact, woody at the base, and strongly scented in every part.
+The foliage deserves a closer look because it explains the scent. Rue leaves are compound, divided repeatedly into small, oblong to spoon-shaped leaflets with a characteristic blue-green, somewhat glaucous cast. Across the surface sit minute translucent glands, pellucid oil dots, which hold the volatile oil that gives the plant its smell; bruise a leaf and the glands rupture, releasing the sharp methyl-ketone note. The flowers are small, yellow, and four-petaled, carried in loose clusters, and the fruit is a small, deeply lobed capsule. The whole plant is compact, woody at the base, and strongly scented in every part.
 
 The glands are the practical takeaway. Because the oil sits in surface glands rather than deep tissue, the dried herb sheds its scent readily — which is why the material is sharp when fresh and flat when stale. A buyer examining a lot can look for leaves that still show intact, glistening glands as a rough proxy for unspent volatile content, though the smell test remains the reliable check.
 
@@ -424,7 +424,7 @@ The comparison is a standing reminder that botanical kinship does not predict sm
 
 ## Provenance in detail
 
-> **Direct answer:** The commercial dried rue herb comes mostly from Mediterranean Europe — southern France, Italy, Spain, and the Balkans — with smaller supplies from North Africa and growers in other warm, dry regions. The plant favours lean, sunny, well-drained ground, and its volatile content tracks the growing conditions.
+> **Direct answer:** The commercial dried rue herb comes mostly from Mediterranean Europe (southern France, Italy, Spain, and the Balkans) with smaller supplies from North Africa and growers in other warm, dry regions. The plant favours lean, sunny, well-drained ground, and its volatile content tracks the growing conditions.
 
 The plant is a creature of dry, stony, sun-exposed sites, and that preference maps onto the growing map. Mediterranean Europe is the historical and commercial heartland: southern France, Italy, Spain, and parts of the Balkans grow rue for both the herb and the essential-oil trades, and North African growers supply additional leaf. The plant tolerates poor, alkaline, sharply drained soil and full sun, conditions under which its oil content runs highest; rich, wet, shaded ground grows a lusher leaf with less of the characteristic bite.
 
@@ -444,11 +444,11 @@ A comparison table against the wider bitter-herb field sharpens the identificati
 | Wormwood | *Artemisia absinthium* (Asteraceae) | Bitter, herbal, anise-tinged | More herbal and anise-leaning, less green |
 | Southernwood | *Artemisia abrotanum* (Asteraceae) | Sweet, camphoraceous, lemony | Sweeter and camphoraceous, at the pleasant end |
 
-The table's lesson is that "bitter herb" spans a wide band. Valerian is rooty and musty; horehound is cool and mentholated; wormwood leans herbal and anise; southernwood is sweet and camphoraceous. Rue is the greenest and most piercing of the set — the member with the least sweetness to soften its bite — which is why it is dosed smallest and judged hardest on freshness.
+The table's lesson is that "bitter herb" spans a wide band. Valerian is rooty and musty; horehound is cool and mentholated; wormwood leans herbal and anise; southernwood is sweet and camphoraceous. Rue is the greenest and most piercing of the set, the member with the least sweetness to soften its bite, which is why it is dosed smallest and judged hardest on freshness.
 
 ## Sensory thresholds and evaluation terms
 
-> **Direct answer:** Rue's sharpness sits at a low sensory threshold — a tiny amount registers clearly — which is both why it works as a small-dose accent and why a taster should evaluate it at dilution rather than from a full jar. The practical vocabulary of evaluation is about intensity, persistence, and off-notes.
+> **Direct answer:** Rue's sharpness sits at a low sensory threshold, a tiny amount registers clearly, which is both why it works as a small-dose accent and why a taster should evaluate it at dilution rather than from a full jar. The practical vocabulary of evaluation is about intensity, persistence, and off-notes.
 
 The evaluation vocabulary borrows from the formal language of fragrance assessment. A taster speaks of intensity (how strongly the note registers), persistence (how long it lingers), and off-notes (the flat, hay-like, or musty faults that signal a faded or contaminated batch). Because rue's methyl ketones have a low odor threshold, a small sample on a scent strip or a gentle warmth is enough to judge the material — a full jar held to the nose overwhelms and distorts.
 
@@ -456,9 +456,9 @@ The method, restated in those terms: take a small sample, warm it gently to rele
 
 ## Incense blending theory: where a sharp accent lives
 
-> **Direct answer:** In the layered structure of a blended incense — a bright opening, a rounded heart, and a persistent base — a bitter-green herb like rue belongs at the opening, where a sharp accent can cut through before the base materials rise. Its volatility places it there automatically: light compounds evaporate first, so a piercing leaf note reads at the start and then yields.
+> **Direct answer:** In the layered structure of a blended incense (a bright opening, a rounded heart, and a persistent base) a bitter-green herb like rue belongs at the opening, where a sharp accent can cut through before the base materials rise. Its volatility places it there automatically: light compounds evaporate first, so a piercing leaf note reads at the start and then yields.
 
-Blending theory divides a composition into vertical bands by volatility. The most volatile compounds — light citrus, green, and bitter notes — evaporate first and form the opening; the mid-weight florals and spices form the heart; and the heavy woods, resins, and musks persist as the base. A material's place in that stack is not chosen freely; it is fixed by the molecular weight of its scent compounds. Rue's methyl ketones are light, so rue sits at the top of the stack whether the formulator wants it there or not.
+Blending theory divides a composition into vertical bands by volatility. The most volatile compounds (light citrus, green, and bitter notes) evaporate first and form the opening; the mid-weight florals and spices form the heart; and the heavy woods, resins, and musks persist as the base. A material's place in that stack is not chosen freely; it is fixed by the molecular weight of its scent compounds. Rue's methyl ketones are light, so rue sits at the top of the stack whether the formulator wants it there or not.
 
 The consequence for composition is a fixed job. A sharp top note works as an accent that enlivens the first impression and then steps back, which is exactly how rue functions — a green, bitter edge at the opening that clears as the base materials rise. A formulator who wants that edge to persist through the burn would be fighting the material's physics, because a light volatile cannot be made to behave like a heavy fixative no matter the dose.
 
@@ -466,13 +466,13 @@ The consequence for composition is a fixed job. A sharp top note works as an acc
 
 > **Direct answer:** Bitter, strongly aromatic herbs trade as a class of low-cost, high-volume leaf commodities whose value is set by volatile content and freshness rather than rarity. Rue sits inside that class, and its economics are the class's economics: cheap to grow, cheap to buy, but priced by how much scent remains in the leaf.
 
-The bitter-herb class — rue, wormwood, horehound, southernwood, tansy — shares a common commercial profile. These are hardy, fast-growing plants that yield a leafy top easily dried and shipped, so their raw material is abundant and inexpensive. What differentiates one lot from another is not the species (which is easy to confirm) but the volatile content, which declines from the moment of harvest. The market therefore prices these herbs on a sliding scale of freshness: a recently dried, well-stored lot commands a modest premium, while an aged lot sells into the indifferent bulk channel.
+The bitter-herb class (rue, wormwood, horehound, southernwood, tansy) shares a common commercial profile. These are hardy, fast-growing plants that yield a leafy top easily dried and shipped, so their raw material is abundant and inexpensive. What differentiates one lot from another is not the species (which is easy to confirm) but the volatile content, which declines from the moment of harvest. The market therefore prices these herbs on a sliding scale of freshness: a recently dried, well-stored lot commands a modest premium, while an aged lot sells into the indifferent bulk channel.
 
 For a buyer the class economics carry a simple rule. Because the base material is cheap, there is little incentive for the kind of sophisticated adulteration that afflicts precious resins and woods; the realistic risk is not a fake but a stale batch. The buyer's money is best spent on verification of freshness and identity, not on chasing rarity — the material is abundant, and the only scarce thing is its scent.
 
 ## A buyer's reading list and further checks
 
-> **Direct answer:** A buyer who wants to go beyond the smell test can lean on a short set of further checks — a herbarium or botanical reference for identity, an organoleptic panel for intensity and off-notes, and, for the essential oil, a chromatographic profile — but for the dried herb the practical verification remains the nose, applied to a warmed sample.
+> **Direct answer:** A buyer who wants to go beyond the smell test can lean on a short set of further checks (a herbarium or botanical reference for identity, an organoleptic panel for intensity and off-notes, and, for the essential oil, a chromatographic profile) but for the dried herb the practical verification remains the nose, applied to a warmed sample.
 
 The further checks exist on a spectrum of cost and rigor. Identity can be confirmed against a botanical reference or a pressed herbarium specimen, which settles the species question that the 芸香 label leaves open. Intensity and off-notes are best judged by an organoleptic panel — more than one nose, working from a warmed sample, scoring presence, persistence, and taint. For the essential oil, a chromatographic profile (gas chromatography with mass spectrometry) identifies the methyl-ketone fingerprint and catches dilution, though that level of testing is rarely warranted for a cheap leaf herb.
 
@@ -480,7 +480,7 @@ The realistic conclusion is that the dried herb is best verified by the simplest
 
 ## The bookworm and the shelf: what the book herb was for
 
-> **Direct answer:** The book-herb practice targeted the insects that consume paper, silk, and starch — silverfish, booklice, and dermestid beetles chief among them — using rue's sharp volatiles as a repellent barrier around stored documents. Understanding the pests explains why a bitter, strongly scented leaf was chosen for the shelf rather than a sweeter one.
+> **Direct answer:** The book-herb practice targeted the insects that consume paper, silk, and starch (silverfish, booklice, and dermestid beetles chief among them) using rue's sharp volatiles as a repellent barrier around stored documents. Understanding the pests explains why a bitter, strongly scented leaf was chosen for the shelf rather than a sweeter one.
 
 The classical custom of shelving 芸香 among books makes sense only against the biology of what it was meant to repel. Stored documents face a small cast of destructive insects: silverfish (*Lepisma saccharina*), which graze on starch and sizing; booklice (psocids), which feed on mould and glue; and dermestid beetles, whose larvae tunnel through paper and hide. These pests share a preference for the quiet, dark, humid conditions of a library, and a taste for the starches, glues, and fibres that bind a book together.
 
@@ -490,13 +490,13 @@ The choice of a bitter, strongly scented leaf follows from that biology. A deter
 
 > **Direct answer:** Rue appears in the Western materia medica tradition as far back as Dioscorides and Pliny, and it carried forward through medieval herbals into early modern usage, where it was valued for its bitterness and its strong, warming smell. The parallel records, Eastern and Western, both treat it as a potent, sharply scented plant used sparingly.
 
-The Western textual record runs deep and runs parallel to the Chinese one. Dioscorides, in the first-century *De Materia Medica*, describes rue as a sharp, warming herb; Pliny the Elder catalogues its many garden and medicinal applications; and the medieval and early modern herbals — Hildegard of Bingen's writings, then the printed herbals of the Renaissance — carry it forward as a staple bitter. Across these sources the same two qualities recur: the plant is intensely scented, and it is used in small amounts, whether as a flavoring, a strewing herb, or a remedy.
+The Western textual record runs deep and runs parallel to the Chinese one. Dioscorides, in the first-century *De Materia Medica*, describes rue as a sharp, warming herb; Pliny the Elder catalogues its many garden and medicinal applications; and the medieval and early modern herbals (Hildegard of Bingen's writings, then the printed herbals of the Renaissance) carry it forward as a staple bitter. Across these sources the same two qualities recur: the plant is intensely scented, and it is used in small amounts, whether as a flavoring, a strewing herb, or a remedy.
 
-The value of this parallel is that it is independent. The Chinese book-herb record and the Western herbals reached the same conclusions about the plant — sharp, protective, used sparingly — without borrowing from each other. A material whose two great documentary traditions agree on its character is a material whose character is a property of the plant, not a regional reading.
+The value of this parallel is that it is independent. The Chinese book-herb record and the Western herbals reached the same conclusions about the plant (sharp, protective, used sparingly) without borrowing from each other. A material whose two great documentary traditions agree on its character is a material whose character is a property of the plant, not a regional reading.
 
 ## The market channels for green incense herbs
 
-> **Direct answer:** Green, leafy incense herbs move through a different channel than resins and woods — the dried-herb and spice trade rather than the precious-materials market — which means the buyer's counterparty is an herb merchant, and the buying language is freshness, grade, and lot rather than carat, age, or provenance of a tree.
+> **Direct answer:** Green, leafy incense herbs move through a different channel than resins and woods, the dried-herb and spice trade rather than the precious-materials market, which means the buyer's counterparty is an herb merchant, and the buying language is freshness, grade, and lot rather than carat, age, or provenance of a tree.
 
 The supply map for a leaf herb is structurally different from that of a resin or a wood. Precious materials such as agarwood move through specialized dealers, graded by resin content and age, priced like gemstones. Green herbs such as rue move instead through the dried-herb and spice trade, alongside culinary and medicinal botanicals, graded loosely by cut, cleanliness, and (implicitly) freshness, priced by weight in a commodity register. The buyer's counterparty is likely an herb merchant or a spice house rather than an incense specialist.
 
@@ -519,4 +519,4 @@ The botanical identity rests on the GBIF species record for *Ruta graveolens*, a
 
 ## Summary
 
-芸香 (yúnxiāng) is the dried herb of *Ruta graveolens*, a Mediterranean and western Asian Rutaceae shrub whose strongly bitter, herbaceous, penetrating scent made it a classical "book herb" — placed among books and scrolls to repel insects, the origin of the library names 芸阁 and 芸台 — recorded in the Ming *Xiangcheng* (香乘) through the *Shuowen*, *Erya Yi*, and Zheng Xuan. In incense it is a small-dose, bitter-green accent, distinct from the "兰"-named fragrant herbs such as 佩兰 (*Eupatorium fortunei*), and its piercing methyl-ketone note fades with age, making freshness part of the specification. Its medicinal uses are traditional language, not clinical evidence, and no medical claims are made here.
+芸香 (yúnxiāng) is the dried herb of *Ruta graveolens*, a Mediterranean and western Asian Rutaceae shrub whose strongly bitter, herbaceous, penetrating scent made it a classical "book herb" (placed among books and scrolls to repel insects, the origin of the library names 芸阁 and 芸台) recorded in the Ming *Xiangcheng* (香乘) through the *Shuowen*, *Erya Yi*, and Zheng Xuan. In incense it is a small-dose, bitter-green accent, distinct from the "兰"-named fragrant herbs such as 佩兰 (*Eupatorium fortunei*), and its piercing methyl-ketone note fades with age, making freshness part of the specification. Its medicinal uses are traditional language, not clinical evidence, and no medical claims are made here.

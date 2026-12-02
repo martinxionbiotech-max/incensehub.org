@@ -42,7 +42,7 @@ The flower is the bottleneck. Vanilla flowers are short-lived, and outside the p
 
 The fruit itself is a long, slender capsule filled with tiny seeds and a dark, oily pulp. It takes months to mature on the vine. Picked green, it is firm, waxy, and almost odourless. Left too long, it splits and spoils. The harvest window is narrow, and the picker's judgment matters as much as the curer's.
 
-Commercial cultivation is a trellis crop, not an orchard. Vines are trained up living trees or wooden posts, shaded during establishment, and pruned so that the flowering stems hang within arm's reach. The plants need high humidity, steady warmth, and protection from wind; a dry spell at flowering can cost the crop. Because the flowers must be pollinated by hand outside the Americas, the grower's labour calendar is set by a single short window. That combination — a long growing season, a brief pollination window, and months of curing — explains why vanilla is among the most labour-intensive flavour crops in the world, and why cheap "vanilla" is usually something else.
+Commercial cultivation is a trellis crop, not an orchard. Vines are trained up living trees or wooden posts, shaded during establishment, and pruned so that the flowering stems hang within arm's reach. The plants need high humidity, steady warmth, and protection from wind; a dry spell at flowering can cost the crop. Because the flowers must be pollinated by hand outside the Americas, the grower's labour calendar is set by a single short window. That combination (a long growing season, a brief pollination window, and months of curing) explains why vanilla is among the most labour-intensive flavour crops in the world, and why cheap "vanilla" is usually something else.
 
 Botanically, vanilla is the only orchid that supplies a major traded aroma. That fact is worth pausing on, because orchids are usually grown for flowers, not for pods. The vanilla trade is a fruit trade inside a flower family, and the pod's value comes from a chemical transformation that no other orchid is cultivated to perform at scale.
 
@@ -66,7 +66,7 @@ This is why the word "fresh" behaves oddly around vanilla. A fresh pod is not th
 
 ## Curing, step by step
 
-**Direct answer:** Traditional curing moves through four overlapping movements — picking, killing, sweating, and drying — and the schedule bends to the weather rather than to a clock. The curer is managing heat, water, and enzyme activity at once.
+**Direct answer:** Traditional curing moves through four overlapping movements (picking, killing, sweating, and drying) and the schedule bends to the weather rather than to a clock. The curer is managing heat, water, and enzyme activity at once.
 
 The pods come off the vine mature but still green. They are sorted by size and condition, because a thick pod and a thin one will not dry at the same rate; damaged pods are diverted before they can spoil the batch. The kill comes next, either as a hot-water dip or as a stay in a heated room. The point is to stop the fruit's own growth and to make the tissue permeable, so that the enzymes are free to act.
 
@@ -118,7 +118,7 @@ For incense, the form determines the behaviour. A whole pod is a leathery plant 
 | Best use | Premium flavour, fine fragrance | Volume flavour, industrial fragrance |
 | Risk | Adulteration and mislabelling | Overuse; flat, one-dimensional profile |
 
-The chemistry is identical in the pure compound. The difference is in the company it keeps. A natural vanilla extract contains vanillin plus hundreds of other compounds — phenolic, fruity, floral, woody — that shape the way the sweetness is perceived. Synthetic vanillin is a solo note. In a blind smell test, many people can tell the difference in a custard; in a heavily flavoured product, many cannot.
+The chemistry is identical in the pure compound. The difference is in the company it keeps. A natural vanilla extract contains vanillin plus hundreds of other compounds (phenolic, fruity, floral, woody) that shape the way the sweetness is perceived. Synthetic vanillin is a solo note. In a blind smell test, many people can tell the difference in a custard; in a heavily flavoured product, many cannot.
 
 This is not an argument that natural is always better. It is an argument that the two are separate products with separate economics. A buyer who specifies "vanilla" without specifying the form or the source has left the most important variable open. A formulator who uses synthetic vanillin where a whole-bean infusion was intended will get a cleaner, flatter result and may need to add other materials to restore the missing depth.
 
@@ -259,7 +259,7 @@ Keep aromatic materials and finished incense out of reach of children and animal
 
 **Direct answer:** 香草荚 is a cured orchid pod whose scent is created in the curing shed, not on the vine; it is a modern flavour and fragrance material with no classical Chinese incense pedigree.
 
-香草荚 is the cured fruit of *Vanilla planifolia*, an orchid vine with a wild range from Mexico into Central America. The green pod carries no vanilla scent; curing kills the tissue, enzymes split glucovanillin, and slow drying turns the fruit into the dark, supple bean of trade. The trade recognises four forms — bean, extract, absolute, and vanillin — and the natural-versus-synthetic question is a specification issue, not a slogan. In fragrance it works as a sweet base and blender; in China it arrived through modern food and perfumery, not through the old incense canon. The material is real, useful, and modern; the page says so without inventing a pedigree.
+香草荚 is the cured fruit of *Vanilla planifolia*, an orchid vine with a wild range from Mexico into Central America. The green pod carries no vanilla scent; curing kills the tissue, enzymes split glucovanillin, and slow drying turns the fruit into the dark, supple bean of trade. The trade recognises four forms (bean, extract, absolute, and vanillin) and the natural-versus-synthetic question is a specification issue, not a slogan. In fragrance it works as a sweet base and blender; in China it arrived through modern food and perfumery, not through the old incense canon. The material is real, useful, and modern; the page says so without inventing a pedigree.
 
 ## Sources
 

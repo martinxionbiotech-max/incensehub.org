@@ -36,7 +36,7 @@ related: ["cinnamon", "rosemary"]
 
 > **Direct answer:** *Laurus nobilis* is a leathery-leaved evergreen of Mediterranean scrub, grown as a small tree or kept as a dense bush by cutting. It is dioecious, bearing small pale flowers and, on female plants, small dark berries. The leaf is the part sold as a culinary herb and as an incense material.
 
-The bay laurel grows as an evergreen shrub or small tree, usually somewhere between two and ten metres depending on how it is managed, with alternate, lance-shaped leaves that are stiff, glossy on top and paler underneath. The margin is entire and the blade leathery; that does not separate it from its California relative, which is also entire, and the two are told apart by size, proportion and a much sharper smell. Plants are dioecious: male and female flowers sit on separate individuals, and the small dark purple-black berry that follows pollination appears only on female trees. Those berries — laurel berries — are a separate aromatic material with a heavier, oilier, more resinous scent than the leaf, and they are not interchangeable with it.
+The bay laurel grows as an evergreen shrub or small tree, usually somewhere between two and ten metres depending on how it is managed, with alternate, lance-shaped leaves that are stiff, glossy on top and paler underneath. The margin is entire and the blade leathery; that does not separate it from its California relative, which is also entire, and the two are told apart by size, proportion and a much sharper smell. Plants are dioecious: male and female flowers sit on separate individuals, and the small dark purple-black berry that follows pollination appears only on female trees. Those berries, laurel berries, are a separate aromatic material with a heavier, oilier, more resinous scent than the leaf, and they are not interchangeable with it.
 
 The plant's native range runs around the Mediterranean basin, from the eastern Aegean through Italy and into North Africa and southern Spain. It has been carried so far by cultivation that the exact wild boundary is arguable, but the centre of gravity is Mediterranean, and that matters for the material's behaviour. A leaf adapted to hot, dry summers and winter rain is built to retain volatiles: a thick cuticle, sunken stomata, and oil-bearing cells embedded in the mesophyll. That architecture is why a dried Mediterranean leaf still smells of something a year after harvest, while a leaf grown in a wet, shaded site tends to read thin.
 
@@ -48,7 +48,7 @@ The cultural footprint is worth one paragraph because it explains a persistent m
 
 > **Direct answer:** 月桂叶 names this leaf precisely. The bare word 月桂 does not. In classical and modern Chinese, 月桂 is a name for osmanthus, and 月桂子 is osmanthus fruit; 桂皮 is cassia bark. Three different plants sit behind one character, and the character is not evidence of kinship.
 
-Here is the mistake I see most often in English-language ingredient writing: an author finds 月桂 in a Ming or Qing text, looks up "laurel," and produces a sentence claiming bay leaf was used in classical Chinese incense. The plant in the text is almost always *Osmanthus fragrans*, the sweet osmanthus of the olive family, whose tiny flowers are the source of a very different, apricot-sweet aroma. The character 桂 was borrowed across unrelated aromatics because they shared a reputational field — fragrant, precious, auspicious — not because they shared a lineage.
+Here is the mistake I see most often in English-language ingredient writing: an author finds 月桂 in a Ming or Qing text, looks up "laurel," and produces a sentence claiming bay leaf was used in classical Chinese incense. The plant in the text is almost always *Osmanthus fragrans*, the sweet osmanthus of the olive family, whose tiny flowers are the source of a very different, apricot-sweet aroma. The character 桂 was borrowed across unrelated aromatics because they shared a reputational field (fragrant, precious, auspicious) not because they shared a lineage.
 
 A short map of the collision:
 
@@ -105,7 +105,7 @@ That is why bay leaf reads as a bright opening rather than a body note, and why 
 
 > **Direct answer:** Bay leaf contributes lift, dryness and a green-camphor edge. It does not contribute sweetness, depth or fixative power. Used well, it makes a heavy blend feel aired out; used badly, it makes everything smell like a cough drop.
 
-The note sits high and forward. In a well-built formula it does the work that a squeeze of citrus peel does in cooking: it cuts through fat. Resinous and woody materials — agarwood, sandalwood, benzoin, frankincense — can read dense and closed in the first minute of a burn. A small proportion of bay leaf opens that opening moment, giving the nose something cool and green to register before the heavier notes arrive.
+The note sits high and forward. In a well-built formula it does the work that a squeeze of citrus peel does in cooking: it cuts through fat. Resinous and woody materials (agarwood, sandalwood, benzoin, frankincense) can read dense and closed in the first minute of a burn. A small proportion of bay leaf opens that opening moment, giving the nose something cool and green to register before the heavier notes arrive.
 
 The failure mode is stacking. 1,8-Cineole is not exclusive to bay; rosemary carries it, eucalyptus carries a great deal of it, and a number of mint-family materials sit in the same cool register. Build a blend with bay, rosemary and a cineole-rich oil and the individual materials disappear into a single wall of camphor. The nose reads one blunt note where the formula intended three. This is a real limit, not a stylistic preference: the constituents overlap, so the perceptions merge.
 
@@ -242,7 +242,7 @@ Bay leaf (月桂叶, also sold as 香叶) is the dried leaf of *Laurus nobilis*,
 
 - [*Laurus nobilis* on GBIF](https://www.gbif.org/species/3034015) — the taxonomic anchor for the species, its family placement, and its native range.
 
-The page also rests on the standard Western culinary and botanical literature for bay laurel, and on the negative evidence of the Chinese classical corpus: 香乘 does not list bay laurel as a material, and its 月桂子 references are read as osmanthus fruit. Where this page describes a workshop practice — grading, grinding behaviour, retained samples — that is editorial craft judgment, not a citation.
+The page also rests on the standard Western culinary and botanical literature for bay laurel, and on the negative evidence of the Chinese classical corpus: 香乘 does not list bay laurel as a material, and its 月桂子 references are read as osmanthus fruit. Where this page describes a workshop practice (grading, grinding behaviour, retained samples) that is editorial craft judgment, not a citation.
 
 ## Related Resources
 

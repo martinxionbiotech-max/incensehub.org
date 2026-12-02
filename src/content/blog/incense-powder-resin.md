@@ -12,7 +12,7 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-> **Direct answer:** Loose incense is raw material handled directly — powdered wood, or the dried exudate a tree pushes out and hardens into tears — warmed rather than lit, so the scent arrives with little smoke and no binder or fragrance oil standing between you and the material.
+> **Direct answer:** Loose incense is raw material handled directly (powdered wood, or the dried exudate a tree pushes out and hardens into tears) warmed rather than lit, so the scent arrives with little smoke and no binder or fragrance oil standing between you and the material.
 
 ## Key facts
 
@@ -65,7 +65,7 @@ The seal-pattern method sits apart. It is a way of burning powder itself, not of
 
 ## The Two Dials: Heat and Amount
 
-**Direct answer:** Every failure on a resin heater traces back to one of two variables turned too far — temperature, or quantity — and the fix is to turn the offending dial back rather than to compensate with the other.
+**Direct answer:** Every failure on a resin heater traces back to one of two variables turned too far (temperature, or quantity) and the fix is to turn the offending dial back rather than to compensate with the other.
 
 Run the loop and it becomes obvious. The scent fades → the instinct is to add more material → the pile scorches underneath before the top warms through → the acrid note replaces the faint one → the instinct blames the heat and adds more → the scorch deepens. The loop only tightens. The way out is to run smaller and warmer than feels natural, and to let the material release on its own schedule.
 
@@ -113,7 +113,7 @@ The trade-off appears again in blending. Powder measures and mixes evenly, which
 
 ## Where authenticity matters most
 
-**Direct answer:** Loose material is the format with nowhere to hide — no binder, no fragrance oil, no wrapper — which makes it both the truest test of a material and the easiest place to be sold a substitute.
+**Direct answer:** Loose material is the format with nowhere to hide (no binder, no fragrance oil, no wrapper) which makes it both the truest test of a material and the easiest place to be sold a substitute.
 
 A stick can carry a modest material and still smell pleasant, because the binder and the fragrance oil do some of the work. A resin tear cannot. What is on the plate is what you smell, so the quality of the material is the entire result. That is the format's appeal and its risk.
 
@@ -129,7 +129,7 @@ For the wider question of material versus fragrance oil, see [natural vs synthet
 
 ## A field check for loose resin
 
-**Direct answer:** Five visible and tactile checks — colour, clarity, tack, debris, and rubbed scent — tell you most of what the heater will confirm later.
+**Direct answer:** Five visible and tactile checks (colour, clarity, tack, debris, and rubbed scent) tell you most of what the heater will confirm later.
 
 | Check | What sound material looks like | What should slow you down |
 |---|---|---|
@@ -156,7 +156,7 @@ Debris deserves a second look. A little bark or sand is normal in hand-collected
 
 Two consequences follow. The first is that a buyer comparing "frankincense" prices across sellers may be comparing different species, different harvests, and different grades, not the same goods at different margins. The second is that the heat setting learned on one batch may not transfer to the next: a tear from a hot, dry season can behave differently from one grown in a wetter year, because the resin's volatile load varies with the tree's conditions.
 
-For a collector, that variability is part of the appeal rather than a defect. It also means the first session with an unfamiliar lot should be treated as a calibration run — small material, low heat, and attention to when the scent peaks — rather than as a performance.
+For a collector, that variability is part of the appeal rather than a defect. It also means the first session with an unfamiliar lot should be treated as a calibration run (small material, low heat, and attention to when the scent peaks) rather than as a performance.
 
 ## Storage, and why powder ages faster than tears
 
@@ -170,7 +170,7 @@ Freezing is sometimes suggested for long storage. It slows the loss, but every o
 
 ## What a session should teach you
 
-**Direct answer:** A well-run session answers three questions — how the material opens, where it peaks, and how it fails — and those answers are worth more than any description.
+**Direct answer:** A well-run session answers three questions (how the material opens, where it peaks, and how it fails) and those answers are worth more than any description.
 
 Watch the opening. A resin that gives its best scent in the first thirty seconds is usually releasing surface volatiles, not the body of the material. A wood that says nothing for two minutes and then unfolds is behaving normally; patience is the technique.
 
@@ -196,7 +196,7 @@ No. Charcoal gives a fast, room-filling release and suits sessions where smoke b
 
 ### Q: Why does my resin turn bitter instead of fragrant?
 
-Heat, nearly always. Every resin has a narrow window between too cool and too hot; past the top of that window the aromatic fraction burns away and the residue turns acrid. Lower the plate, use less material, and let the temperature climb slowly. If a single small tear at low heat still turns bitter, the problem is the material — old stock or an adulterated lot — rather than your technique.
+Heat, nearly always. Every resin has a narrow window between too cool and too hot; past the top of that window the aromatic fraction burns away and the residue turns acrid. Lower the plate, use less material, and let the temperature climb slowly. If a single small tear at low heat still turns bitter, the problem is the material, old stock or an adulterated lot, rather than your technique.
 
 ### Q: Can I use loose incense without special equipment?
 
@@ -204,7 +204,7 @@ Up to a point. A dry pan over the lowest heat can warm a pinch, though control i
 
 ## Evidence status
 
-The material descriptions here come from trade and craft practice, not from laboratory work: no volatile analysis, species assay, or controlled burn test is cited, and the field checks for colour, clarity, tack, debris, and rubbed scent are heuristics a buyer applies by hand. Statements about which resin suits a low plate, or how a powder behaves against a chip, are reasoning from how these materials respond to heat rather than readings from an instrument. Species and origin lists are trade categories rather than botanical certifications. The safety notes — ventilation, a heatproof vessel, a coal bedded in ash — are precautions, and nothing on this page is a health claim.
+The material descriptions here come from trade and craft practice, not from laboratory work: no volatile analysis, species assay, or controlled burn test is cited, and the field checks for colour, clarity, tack, debris, and rubbed scent are heuristics a buyer applies by hand. Statements about which resin suits a low plate, or how a powder behaves against a chip, are reasoning from how these materials respond to heat rather than readings from an instrument. Species and origin lists are trade categories rather than botanical certifications. The safety notes (ventilation, a heatproof vessel, a coal bedded in ash) are precautions, and nothing on this page is a health claim.
 
 ## Sources
 

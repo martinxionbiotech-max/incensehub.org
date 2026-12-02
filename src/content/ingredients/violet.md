@@ -66,7 +66,7 @@ The scent is soft rather than loud: sweet, powdery, slightly cool, with a green 
 
 That disappearance is worth explaining, because it is often mistaken for weakness in the material. The flower's scent is carried by highly volatile molecules, and the human nose adapts to a constant smell quickly. Many people report that a violet smells strong for a minute and then vanishes, then reappears when they step away and return. The flower has not stopped producing scent; the perceiver has stopped registering it. Rapid adaptation, not a fragile bloom, is the usual explanation.
 
-The powdery quality is the part perfumers chase. It reads as cosmetic — face powder, rice powder, the inside of a makeup compact — and it is the bridge between violet and orris. Where the green top of the flower fades, the powder persists, which is why violet accords tend to be built on powdery materials rather than on green ones.
+The powdery quality is the part perfumers chase. It reads as cosmetic (face powder, rice powder, the inside of a makeup compact) and it is the bridge between violet and orris. Where the green top of the flower fades, the powder persists, which is why violet accords tend to be built on powdery materials rather than on green ones.
 
 Culturally, the flower carries a European garden history: candied violets on cakes, violet pastilles, the violet as a symbol in poetry. None of that is Chinese incense history. It is the context in which the note became a perfumery staple, and it explains why the material feels nostalgic to some readers and entirely foreign to others.
 
@@ -238,7 +238,7 @@ Fragrance materials vary in their handling requirements. An ionone or an accord 
 
 > **Direct answer:** The short version: 紫罗兰 is usually a different plant, the note is usually a substitute, and the flower is a poor thing to burn. The answers below take each point in turn.
 
-**Is 紫罗兰 the same as the sweet violet?** Often not. Chinese speakers usually attach the word to garden stock — *Matthiola incana*, a Brassicaceae ornamental — while the perfumery flower is *Viola odorata*, a Violaceae herb. The two share a label and nothing that matters for a blend.
+**Is 紫罗兰 the same as the sweet violet?** Often not. Chinese speakers usually attach the word to garden stock (*Matthiola incana*, a Brassicaceae ornamental) while the perfumery flower is *Viola odorata*, a Violaceae herb. The two share a label and nothing that matters for a blend.
 
 **Why does violet perfume rarely contain violet flowers?** Because the flower yields too little extract to support a bulk market. Perfumery reaches the smell through orris rhizome, which supplies the powder, or through ionones, which supply the violet itself. Both are legitimate routes, and most commercial "violet" is one of them.
 

@@ -12,7 +12,7 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-**Direct answer:** A stick lit before a sitting does three jobs, none of them chemical. It times the session, because the coal runs out and the sit ends with it. It gives a wandering attention one fixed smell to come back to. And it marks a threshold, so that striking the match becomes the act of beginning. The materials that dominate the tradition — sandalwood 檀香, agarwood 沉香, frankincense 乳香 — earn their place by staying quiet, not by being impressive.
+**Direct answer:** A stick lit before a sitting does three jobs, none of them chemical. It times the session, because the coal runs out and the sit ends with it. It gives a wandering attention one fixed smell to come back to. And it marks a threshold, so that striking the match becomes the act of beginning. The materials that dominate the tradition (sandalwood 檀香, agarwood 沉香, frankincense 乳香) earn their place by staying quiet, not by being impressive.
 
 <img src="/images/incense-formats-lineup-sticks-coils-cones-1600x675.webp" alt="Sticks, a coil and cones side by side" width="1600" height="675" loading="lazy">
 
@@ -46,7 +46,7 @@ One further effect deserves naming. A known end makes it easier to stay, because
 
 ## What each format buys you
 
-**Direct answer:** Shape fixes three things at once — how long it burns, how much smoke it puts into the air, and how much attention the setup demands — and no shape wins on all three.
+**Direct answer:** Shape fixes three things at once (how long it burns, how much smoke it puts into the air, and how much attention the setup demands) and no shape wins on all three.
 
 | Format | Span to plan around | Smoke behaviour | Setup effort | The trade you accept |
 |---|---|---|---|---|
@@ -56,7 +56,7 @@ One further effect deserves naming. A known end makes it easier to stay, because
 | Coil 盘香 | Hours | Continuous; accumulates in still air | Stand, plus somewhere for the ash | Needs moving air or the room thickens |
 | Seal / trail 篆香 | Set by the pattern | Fine, even, follows the groove | Tray, sieve, steady hand | High setup cost for a short burn |
 
-Read the table downward rather than across, because the columns trade against each other. A stick is the default for a reason: it balances a sit-length burn against a plume that ordinary rooms can absorb. A cone only wins when the sitting really is short — ten minutes of settling before something else — since ten minutes of dense smoke in a shut bedroom is a much larger presence than the duration suggests. A coil wins for long or shared practice and loses instantly wherever air is still, because hours of smoulder in a sealed box become a haze rather than a scent.
+Read the table downward rather than across, because the columns trade against each other. A stick is the default for a reason: it balances a sit-length burn against a plume that ordinary rooms can absorb. A cone only wins when the sitting really is short, ten minutes of settling before something else, since ten minutes of dense smoke in a shut bedroom is a much larger presence than the duration suggests. A coil wins for long or shared practice and loses instantly wherever air is still, because hours of smoulder in a sealed box become a haze rather than a scent.
 
 For a wider comparison of shapes, including which ones suit different rooms, see [which incense format](/blog/which-incense-format/) fits a given space. The seal is the outlier. Its duration is not a manufacturer's figure at all: you dress powder into a pattern, light one end, and the path is the clock. That makes it the most deliberate option and the least forgiving, since a shaky hand leaves a gap, and a gap stops the clock mid-session.
 
@@ -74,7 +74,7 @@ For a wider comparison of shapes, including which ones suit different rooms, see
 
 Sandalwood is the safest first purchase because it does least. There is little in it to argue with: no opening flare, no sweetness that turns cloying, just a woody constant that a distracted mind can relocate. Agarwood is the interesting choice and the riskier one, since the change across a burn is exactly what makes it worth buying and exactly what makes it a distraction on a bad day. Frankincense sits between them — resinous enough to feel ceremonial, bright enough that some sitters find it crisp rather than calm.
 
-Nothing in the repertoire forbids flowers; they answer a different brief. A floral blend is built to be noticed — the whole point of it is the lift you get walking into the room — and a sitting asks its materials for the reverse. Where a floral earns a place is at the close of an evening: five minutes of it is pleasant, an hour of it is a guest who will not leave. The individual material guides go deeper on [sandalwood](/blog/sandalwood-incense/), [agarwood](/blog/agarwood-incense/) and [lavender](/blog/lavender-incense/).
+Nothing in the repertoire forbids flowers; they answer a different brief. A floral blend is built to be noticed, the whole point of it is the lift you get walking into the room, and a sitting asks its materials for the reverse. Where a floral earns a place is at the close of an evening: five minutes of it is pleasant, an hour of it is a guest who will not leave. The individual material guides go deeper on [sandalwood](/blog/sandalwood-incense/), [agarwood](/blog/agarwood-incense/) and [lavender](/blog/lavender-incense/).
 
 One selection rule that ranking articles skip: match intensity to room volume, not to taste. The stick that is lovely in a tall, airy space is oppressive in a small one with the window shut, and no amount of personal preference changes that arithmetic.
 
@@ -114,7 +114,7 @@ Anything that smoulders adds particles to the air, and that is the plainest argu
 
 **Direct answer:** Most disappointing sticks were ruined in the box, not in the making.
 
-Incense is a dried, bound material, and it behaves like one. A box left open in a humid kitchen takes up moisture; the coal then fights the water and the stick sputters or dies. A box left on a sunny sill dries unevenly and can crack along the grain. A box stored beside something strongly scented — soap, spices, a candle — will pick up that smell, and no amount of careful lighting will remove it.
+Incense is a dried, bound material, and it behaves like one. A box left open in a humid kitchen takes up moisture; the coal then fights the water and the stick sputters or dies. A box left on a sunny sill dries unevenly and can crack along the grain. A box stored beside something strongly scented (soap, spices, a candle) will pick up that smell, and no amount of careful lighting will remove it.
 
 The routine that avoids all three is unglamorous: keep the sticks in their original sleeve, keep the sleeve in a tin or a drawer away from the kettle and the window, and keep the drawer away from anything loud. If a stick will not hold a coal at all, the batch is the suspect rather than your technique.
 
@@ -124,7 +124,7 @@ There is a second-order point that matters for anyone buying in quantity. A coil
 
 ## A holder is a piece of equipment
 
-**Direct answer:** The dish under the stick is doing three jobs — catching ash, steadying the column, and putting a heat barrier between the coal and the table — and most decorative holders do only the first.
+**Direct answer:** The dish under the stick is doing three jobs (catching ash, steadying the column, and putting a heat barrier between the coal and the table) and most decorative holders do only the first.
 
 Start with the weight. A holder that can be knocked over by a sleeve is a fire risk, and the lighter the object, the smaller the knock required. Ceramic with a wide foot, or a metal dish heavy enough to stay put, both pass. A slim wooden block with a drilled hole passes too, provided the block itself is wide enough not to tip when the stick is two-thirds gone and top-heavy.
 

@@ -62,7 +62,7 @@ That profile explains the note's usual job. A perfumer or incense maker reaches 
 
 ## The Symbol That Outlasted the Scent
 
-**Direct answer:** The lotus matters in Chinese culture because of what it represents — purity that survives a muddy environment — and that image, not the fragrance, is what keeps the word alive in incense.
+**Direct answer:** The lotus matters in Chinese culture because of what it represents, purity that survives a muddy environment, and that image, not the fragrance, is what keeps the word alive in incense.
 
 Zhou Dunyi's Song-dynasty essay 《爱莲说》 supplies the canonical phrasing: 出淤泥而不染 — a flower that leaves the mud without taking a stain. The picture is literal, a clean bloom lifted on a stalk above murky water. Buddhist art adopts the same image as the lotus throne (莲座/莲台), the seat of a buddha or bodhisattva, and the motif spreads through painting, architecture, poetry and ceramics.
 
@@ -70,7 +70,7 @@ The gap this opens is worth noticing. A flower can be culturally central and com
 
 ## Why the classical canon skips the flower
 
-**Direct answer:** The traditional Chinese incense books are built around woods and resins — agarwood, sandalwood, frankincense, myrrh — and the lotus never joined that list because its fresh scent does not survive burning well and the genuine concentrate is scarce.
+**Direct answer:** The traditional Chinese incense books are built around woods and resins (agarwood, sandalwood, frankincense, myrrh) and the lotus never joined that list because its fresh scent does not survive burning well and the genuine concentrate is scarce.
 
 The canon's logic is material. A wood or a resin holds aromatic compounds that release steadily under heat; that is what makes it useful as incense. A delicate floral loses its volatile top notes quickly and leaves little behind. The old formulators were not ignoring the lotus out of indifference. They were working with materials that could carry a burn, and the flower could not.
 
@@ -95,7 +95,7 @@ None of these terms is a quality grade on its own. An absolute can be badly hand
 
 The arithmetic is simple. If the genuine concentrate is limited and expensive, a producer who used it in every stick would have to charge accordingly, and most of the market would not buy. A composed floral costs a fraction and delivers a consistent, stronger impression. Consistency matters commercially: a natural material varies by harvest, while a formula does not.
 
-For a buyer, this reframes the question. The interesting issue is not "is there a floral in this stick" — there usually is — but "does the seller say so." A disclosed composition is an honest product. A composition presented as the genuine flower is the thing to walk away from.
+For a buyer, this reframes the question. The interesting issue is not "is there a floral in this stick", there usually is, but "does the seller say so." A disclosed composition is an honest product. A composition presented as the genuine flower is the thing to walk away from.
 
 ## Where the note sits in a blend
 
@@ -151,7 +151,7 @@ The signals can disagree, and the disagreement is the useful part. A cheap stick
 
 The seeds (莲子) are eaten fresh, dried or sweetened; the rhizome (莲藕) is a vegetable used in soups and stir-fries; young leaves sometimes wrap food. Ponds and parks grow the plant for its flowers. A buyer in Asia has probably met the lotus at a table or a lake long before meeting it in a stick.
 
-That familiarity does real work in the market. The name arrives with a store of pleasant associations — summer, water, cleanliness, restraint — and a product can borrow them without containing any of the plant. The borrowing is not dishonest by itself. It becomes dishonest when the association is used to imply an ingredient that is not there.
+That familiarity does real work in the market. The name arrives with a store of pleasant associations (summer, water, cleanliness, restraint) and a product can borrow them without containing any of the plant. The borrowing is not dishonest by itself. It becomes dishonest when the association is used to imply an ingredient that is not there.
 
 ## The compliance line
 
@@ -196,7 +196,7 @@ Usually not, in the sense of a flower extract. A genuine lotus concentrate is sc
 
 ### Q: What is the lotus a symbol of?
 
-The core idea is purity. 出淤泥而不染 — "emerges from the mud without being stained" — comes from Zhou Dunyi's 《爱莲说》, a Song-dynasty essay, and Buddhist art repeats the image as the lotus throne (莲座/莲台), a clean bloom above muddy water. The symbolism is cultural and religious; it is not a claim about the plant's physical effects.
+The core idea is purity. 出淤泥而不染, "emerges from the mud without being stained", comes from Zhou Dunyi's 《爱莲说》, a Song-dynasty essay, and Buddhist art repeats the image as the lotus throne (莲座/莲台), a clean bloom above muddy water. The symbolism is cultural and religious; it is not a claim about the plant's physical effects.
 
 ### Q: Is lotus a traditional Chinese incense ingredient?
 
@@ -222,12 +222,12 @@ Because you are almost certainly not smelling the flower. A burning stick adds s
 - [Lavender Incense Guide](/blog/lavender-incense/) — the other soft floral at the light end.
 - [Agarwood (沉香) Incense Guide](/blog/agarwood-incense/) — what a material-led incense actually looks like.
 
-**A natural next step:** place lotus beside the two scents it is closest to — the bright resin [frankincense](/blog/frankincense-incense/) and the soft floral [lavender](/blog/lavender-incense/) — then read [what Chinese incense is](/blog/what-is-chinese-incense/) to see why the classical canon is built from woods and resins instead.
+**A natural next step:** place lotus beside the two scents it is closest to, the bright resin [frankincense](/blog/frankincense-incense/) and the soft floral [lavender](/blog/lavender-incense/), then read [what Chinese incense is](/blog/what-is-chinese-incense/) to see why the classical canon is built from woods and resins instead.
 
 ## Summary
 
 - The sacred lotus is *Nelumbo nucifera*; the waterlily, including "blue lotus," is *Nymphaea* — different families, different plants.
 - The flower's scent is faint, sweet and watery; a genuine concentrate is scarce, so most lotus incense is a composed floral.
-- The name's power comes from symbolism — 出淤泥而不染, the lotus throne — not from a classical incense role.
+- The name's power comes from symbolism (出淤泥而不染, the lotus throne) not from a classical incense role.
 - The note works as a top or heart, with a wood or resin carrying the drydown; judge a stick by its middle and end.
 - Disclosed composition is a fair product; the only real failure is a label that implies a flower the stick does not contain.

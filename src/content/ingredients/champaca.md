@@ -15,7 +15,7 @@ related: ["jasmine", "gardenia"]
 
 <img src="/images/champaca-raw-material-800x533.webp" alt="Raw Champaca (Michelia alba (syn. Magnolia × alba)) botanical material, editorial still life" width="800" height="533" loading="lazy">
 
-> **Direct answer:** Champaca in this entry means 白兰花 (báilánhuā), the white, heavily scented blossom of *Michelia alba* — now usually placed in *Magnolia* as *Magnolia × alba* — a magnolia-family evergreen cultivated from Vietnam and Thailand through the southern Chinese provinces. The blossom is sweet and heady with a fruity edge; it is worn on the body, layered into tea, sewn into sachets, and extracted for perfume work. In incense it behaves as an accent, never as a structural base.
+> **Direct answer:** Champaca in this entry means 白兰花 (báilánhuā), the white, heavily scented blossom of *Michelia alba*, now usually placed in *Magnolia* as *Magnolia × alba*, a magnolia-family evergreen cultivated from Vietnam and Thailand through the southern Chinese provinces. The blossom is sweet and heady with a fruity edge; it is worn on the body, layered into tea, sewn into sachets, and extracted for perfume work. In incense it behaves as an accent, never as a structural base.
 
 ## Key facts
 
@@ -39,7 +39,7 @@ related: ["jasmine", "gardenia"]
 
 Start with the character. 兰 (lán) is used across Chinese plant names as an honorific for fragrance — 兰花 for orchids proper, 玉兰 for the yulan magnolia, 木兰 for the magnolia genus, 白兰花 for this flower. It signals that a plant smells good. It does not assign a botanical family. Anyone who reads 白兰花 as "white orchid" has followed the character and missed the plant: *Michelia alba* is a magnolia, a woody tree with fleshy petals and a fruity-floral chemistry nothing like an orchid's.
 
-Then the English. "Champaca" entered perfumery as the name of *Magnolia champaca*, the golden-flowered species (黄兰, huánglán), whose absolute is a recognised material in white-floral accords. 白兰花 is *Michelia alba*, the white species. The two are close relatives in the same family — often discussed as parent and hybrid — and their names have been used loosely for a century. They are not the same flower, and an oil sold as "champaca absolute" is not automatically an oil of 白兰花.
+Then the English. "Champaca" entered perfumery as the name of *Magnolia champaca*, the golden-flowered species (黄兰, huánglán), whose absolute is a recognised material in white-floral accords. 白兰花 is *Michelia alba*, the white species. The two are close relatives in the same family, often discussed as parent and hybrid, and their names have been used loosely for a century. They are not the same flower, and an oil sold as "champaca absolute" is not automatically an oil of 白兰花.
 
 That single fact reorganises how this page has to be read. Everything about the flower's cultural life in southern China belongs to 白兰花. Much of the perfumery language that surrounds the word "champaca" belongs to the golden species. A buyer who does not separate the two is specifying a mood, not a material.
 
@@ -76,7 +76,7 @@ A petal is a short-lived organ. It is thin, poorly protected against water loss,
 
 > hand-picked blossom → respiration continues, water leaves the thin petals → the edges brown and the tissue collapses → the light, fruity top notes break down first → what remains is a heavier, sweeter, slightly stewed floral
 
-This is why the flower is a same-day material in the fresh trade and why drying changes its character rather than merely preserving it. The dried flower is still pleasant — deeper, softer, closer to a dried-fruit floral — but it is no longer the scent that made the tree worth planting. Anyone who has smelled 白兰花 on a warm evening and then smelled the dried petals in a warehouse has met the difference.
+This is why the flower is a same-day material in the fresh trade and why drying changes its character rather than merely preserving it. The dried flower is still pleasant (deeper, softer, closer to a dried-fruit floral) but it is no longer the scent that made the tree worth planting. Anyone who has smelled 白兰花 on a warm evening and then smelled the dried petals in a warehouse has met the difference.
 
 The comparison with its neighbours is instructive. Gardenia reads creamy and lactonic; jasmine reads sharp and animalic-indolic at the top; ylang-ylang reads rubbery-sweet and heavy. 白兰花 sits closer to a fruit than to any of them — sweet, rounded, with a lift that reads almost like ripe pear. That is the note a formulator is buying, and it is the note most easily lost.
 
@@ -90,7 +90,7 @@ The comparison with its neighbours is instructive. Gardenia reads creamy and lac
 
 ## From tree to market
 
-> **Direct answer:** The supply chain is horticultural and perishable — hand-picked flowers moved fast — which is why this is a regional fresh-flower culture and an export trade in dried petals and extracts.
+> **Direct answer:** The supply chain is horticultural and perishable, hand-picked flowers moved fast, which is why this is a regional fresh-flower culture and an export trade in dried petals and extracts.
 
 Every aromatic material has a supply shape, and the shape explains the culture around it. Resins are traded in lumps that keep for years. Heartwoods are traded in kilograms that keep for decades. A champaca flower keeps for hours.
 
@@ -146,11 +146,11 @@ A petal is cellulose, sugar, water and a small volatile load. It contains no res
 
 > dried petal powder → little resin or gum → the char path depends entirely on the base → the volatile top releases early in the burn → the second half of the stick is the base's character, not the flower's
 
-This is why a "champaca" incense can smell wonderful in the box and thin in the room. The flower did its work before the first third was finished. It is also why the material is usually dosed as a modifier — a few percent to soften a citrus or to round a woody heart — rather than as a headline ingredient.
+This is why a "champaca" incense can smell wonderful in the box and thin in the room. The flower did its work before the first third was finished. It is also why the material is usually dosed as a modifier, a few percent to soften a citrus or to round a woody heart, rather than as a headline ingredient.
 
 The extract behaves on a different curve. A champaca absolute or oil carries far more odour per gram, and it sits higher in the burn because it is more volatile than any wood. Loaded onto a finished stick, it gives a strong opening and fades; blended into the fragrance charge with a fixative, it lasts longer. Either way, the oil is a top-to-heart material, and the base still has to be built from something else.
 
-There is a third, less discussed option: using the flower as a *theme* rather than a material. A stick can be built on a white-floral accord — a small amount of real extract plus supporting aromatics — and named for champaca without containing much dried petal at all. That is legitimate practice as long as the label does not imply otherwise. It becomes a problem only when a buyer assumes the name on the box describes the contents of the stick. The general screening logic for that assumption sits in the [substitution cross-reference](/blog/incense-substitution-cross-reference/).
+There is a third, less discussed option: using the flower as a *theme* rather than a material. A stick can be built on a white-floral accord, a small amount of real extract plus supporting aromatics, and named for champaca without containing much dried petal at all. That is legitimate practice as long as the label does not imply otherwise. It becomes a problem only when a buyer assumes the name on the box describes the contents of the stick. The general screening logic for that assumption sits in the [substitution cross-reference](/blog/incense-substitution-cross-reference/).
 
 ## What it pairs with
 
@@ -326,7 +326,7 @@ Both records support the same identification: one tree, two names, with the gene
 
 ## Summary
 
-白兰花 (*Michelia alba*, syn. *Magnolia × alba*) is a cultivated white magnolia, and its blossom is among the scents that define summer in southern China: sweet, heady, faintly fruity, and at its best within hours of picking. It goes on the body, into tea, into sachets and into the extractor, and in perfumery the word "champaca" more often names its golden relative *Magnolia champaca*. In incense it is an accent with a short arc — a floral top over a base built from something else — and in trade its difficulty is nomenclature rather than adulteration. Pin the binomial, choose the form for the job, and the material is as straightforward as it is beautiful.
+白兰花 (*Michelia alba*, syn. *Magnolia × alba*) is a cultivated white magnolia, and its blossom is among the scents that define summer in southern China: sweet, heady, faintly fruity, and at its best within hours of picking. It goes on the body, into tea, into sachets and into the extractor, and in perfumery the word "champaca" more often names its golden relative *Magnolia champaca*. In incense it is an accent with a short arc, a floral top over a base built from something else, and in trade its difficulty is nomenclature rather than adulteration. Pin the binomial, choose the form for the job, and the material is as straightforward as it is beautiful.
 
 ## Evidence status
 

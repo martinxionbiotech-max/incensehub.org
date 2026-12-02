@@ -151,7 +151,7 @@ No. There is no combustion at any point in the format — the oil evaporates fro
 
 ### Q: How long does one charge of oil last?
 
-Days to a few weeks per charge, depending on the oil and the carrier. Citrus notes are gone fastest; woods and resins linger. The bead itself does not expire — it is a reservoir that empties — so the lifetime of the object is set by the material's condition, not by the scent. A bracelet worn daily in a warm climate will need refreshing more often than one worn occasionally indoors.
+Days to a few weeks per charge, depending on the oil and the carrier. Citrus notes are gone fastest; woods and resins linger. The bead itself does not expire, it is a reservoir that empties, so the lifetime of the object is set by the material's condition, not by the scent. A bracelet worn daily in a warm climate will need refreshing more often than one worn occasionally indoors.
 
 ### Q: What material are the beads?
 
@@ -171,7 +171,7 @@ For indoor air, they avoid combustion entirely, so they produce none of the part
 
 ### Q: How is a bead different from a diffuser?
 
-A diffuser moves oil into the air actively — with a fan, a heater, or an ultrasonic plate — so it can scent a room in minutes. A bead releases passively from a small warm surface, so it scents a person. Diffusers need power and periodic cleaning; beads need neither, but they also cannot fill a space. Choose by the question you are asking: "what should the room smell like" points to a diffuser, "what should I smell like" points to a bead.
+A diffuser moves oil into the air actively (with a fan, a heater, or an ultrasonic plate) so it can scent a room in minutes. A bead releases passively from a small warm surface, so it scents a person. Diffusers need power and periodic cleaning; beads need neither, but they also cannot fill a space. Choose by the question you are asking: "what should the room smell like" points to a diffuser, "what should I smell like" points to a bead.
 
 ## Sources
 

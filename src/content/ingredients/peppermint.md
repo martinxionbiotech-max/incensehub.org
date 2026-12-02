@@ -121,7 +121,7 @@ There is a sensory trap on the other side as well. Peppermint's trigeminal cooli
 
 Peppermint rewards a written method more than a good nose. The material is strong enough that small differences in loading produce large differences in perception, and memory is a poor instrument for comparing trials separated by a week.
 
-The sequence that works is unglamorous. Weigh the peppermint rather than counting drops, because drop size varies with temperature, bottle orifice and the oil's own surface tension. Build a control batch with no peppermint and keep it labelled. Step the peppermint in small increments across several trials rather than jumping to a target. Evaluate each trial in the format it will actually be used — a stick, a cone, a loose blend — because the burning matrix changes the release profile. Record the loading, the date and a one-line verdict.
+The sequence that works is unglamorous. Weigh the peppermint rather than counting drops, because drop size varies with temperature, bottle orifice and the oil's own surface tension. Build a control batch with no peppermint and keep it labelled. Step the peppermint in small increments across several trials rather than jumping to a target. Evaluate each trial in the format it will actually be used (a stick, a cone, a loose blend) because the burning matrix changes the release profile. Record the loading, the date and a one-line verdict.
 
 The evaluation step needs its own discipline. Smell the trial cold, then burn it, then smell the room five minutes later. A note that reads well from the bottle can vanish in the burn, and a note that seems harsh cold can soften once it is carried on smoke. Judging only the bottle is the most common way to over-dose a volatile material.
 
@@ -141,7 +141,7 @@ Peppermint appears on labels in several different guises, and the words are not 
 
 The distinction that matters most is between an oil and an isolate. Menthol crystals smell like the cold half of peppermint and nothing else; they carry none of the leafy, herbal, faintly sweet body that makes the oil recognisable. A blend built on crystals alone reads thin and chemical, and adding more cooling will not repair it.
 
-The second distinction is between a fragrance and a botanical. "Peppermint fragrance" is a formula, and a formula can be built from anything. That is not dishonest — perfume has always been made this way — but it should be labelled as what it is.
+The second distinction is between a fragrance and a botanical. "Peppermint fragrance" is a formula, and a formula can be built from anything. That is not dishonest, perfume has always been made this way, but it should be labelled as what it is.
 
 ## If you must substitute
 
@@ -162,9 +162,9 @@ For a small workshop, the safest substitution protocol is to substitute by funct
 
 Peppermint oil is a concentrated aromatic material, and its safety rules are stricter than its pleasant, food-associated reputation suggests.
 
-The clearest rule concerns infants and young children. Menthol vapour close to an infant's nose and mouth can trigger laryngospasm — a reflexive closing of the airway — and breathing difficulty. Peppermint oil, menthol rubs and strongly mentholated balms should not be applied to the face, chest or pillow of an infant or young child, and the oil should never be used in a diffuser in a room with a baby. This is a well-established precaution, not a matter of dilution judgement.
+The clearest rule concerns infants and young children. Menthol vapour close to an infant's nose and mouth can trigger laryngospasm, a reflexive closing of the airway, and breathing difficulty. Peppermint oil, menthol rubs and strongly mentholated balms should not be applied to the face, chest or pillow of an infant or young child, and the oil should never be used in a diffuser in a room with a baby. This is a well-established precaution, not a matter of dilution judgement.
 
-The second rule concerns the face in general. Undiluted peppermint oil on the face — particularly near the eyes, nose and lips — causes irritation and can splash or migrate into the eye, where it stings intensely. "Not for the face" is the practical shorthand: keep the oil away from the eye area entirely, and if contact occurs, rinse thoroughly with clean water and seek advice if irritation persists.
+The second rule concerns the face in general. Undiluted peppermint oil on the face (particularly near the eyes, nose and lips) causes irritation and can splash or migrate into the eye, where it stings intensely. "Not for the face" is the practical shorthand: keep the oil away from the eye area entirely, and if contact occurs, rinse thoroughly with clean water and seek advice if irritation persists.
 
 The third rule concerns concentration. On skin, peppermint oil should be diluted in a carrier oil, and the dilution should follow qualified aromatherapy guidance rather than guesswork. Undiluted application can produce redness, burning and sensitisation, and repeated exposure raises that risk. A patch test on a small area is a sensible first step for anyone trying a new oil.
 

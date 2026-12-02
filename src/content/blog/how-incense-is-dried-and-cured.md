@@ -188,7 +188,7 @@ The line cuts both ways. It stops a buyer from asserting things about stages nob
 
 **Direct answer:** Curing improves integration, and it cannot rescue proportions, materials, or heat damage. Knowing that boundary saves buyers from expensive patience.
 
-Four failures survive any amount of resting. A blend whose chief material is too weak stays weak; the rest may smooth it, and the absence will still be audible. A material that arrived already degraded — stored damp, overheated in transit, ground too hot — does not recover, because the compounds that were lost are lost. A stick dried into a crust keeps its trapped moisture and its poor ignition. And a formula whose proportions were wrong stays wrong, only more politely so.
+Four failures survive any amount of resting. A blend whose chief material is too weak stays weak; the rest may smooth it, and the absence will still be audible. A material that arrived already degraded (stored damp, overheated in transit, ground too hot) does not recover, because the compounds that were lost are lost. A stick dried into a crust keeps its trapped moisture and its poor ignition. And a formula whose proportions were wrong stays wrong, only more politely so.
 
 The distinction matters because "it just needs time" is the most convenient explanation in the trade. Sometimes it is true: a young stick with a sharp opening genuinely softens. Sometimes it is a way of deferring a defect until the buyer has stopped asking. The test is repeatability — a stick that improves over a month is curing; a stick that starts thin and stays thin was never going to arrive.
 

@@ -81,7 +81,7 @@ There is a further distinction worth making, because it is where most expectatio
 
 ## The tea-fragrance register, mapped
 
-> **Direct answer:** 茶香 (tea-fragrance) is a real aromatic register — soft, green, leaf-like, faintly sweet — and it behaves differently from woods, resins and florals. It sits at the top of a blend, fades first, and needs a heavier material underneath to hold it.
+> **Direct answer:** 茶香 (tea-fragrance) is a real aromatic register (soft, green, leaf-like, faintly sweet) and it behaves differently from woods, resins and florals. It sits at the top of a blend, fades first, and needs a heavier material underneath to hold it.
 
 | Register | Core character | Materials that typically sit here | Behaviour in a blend |
 |---|---|---|---|
@@ -111,7 +111,7 @@ The first is over-dosing. A formulator smells the dry leaf, finds it pleasant, a
 
 The second is processing loss. **Ground leaf folded into a damp incense paste → water and heat during drying → light green volatiles driven off → the finished stick smells of binder and base wood, with the leaf barely present.** Whole or coarsely cut leaf in a dry sachet keeps far more of its character, because it is never wetted and never heated. The form and the delivery method decide the outcome before the formula does.
 
-There is an editorial judgment here that is worth stating plainly: much of the disappointment people report with "leaf" materials comes from asking a cold-register material to perform in a hot-register application. The leaf is not weak. It is being used against its grain. Change the delivery — sachet instead of stick, cool instead of lit — and the same leaf performs.
+There is an editorial judgment here that is worth stating plainly: much of the disappointment people report with "leaf" materials comes from asking a cold-register material to perform in a hot-register application. The leaf is not weak. It is being used against its grain. Change the delivery (sachet instead of stick, cool instead of lit) and the same leaf performs.
 
 ## What this leaf cannot do
 
@@ -141,7 +141,7 @@ The drying step is where most of the aromatic outcome is decided, and it is also
 
 ## A working grading frame for dried leaf
 
-> **Direct answer:** No published grading ladder exists for 桑叶, so the practical frame is a set of observable signals — leaf integrity, colour, stem load, aroma and moisture — each of which predicts how the material will behave rather than merely how it looks.
+> **Direct answer:** No published grading ladder exists for 桑叶, so the practical frame is a set of observable signals (leaf integrity, colour, stem load, aroma and moisture) each of which predicts how the material will behave rather than merely how it looks.
 
 | Signal | What good looks like | What it predicts | Failure mode it catches |
 |---|---|---|---|
@@ -253,7 +253,7 @@ Burning any plant material produces smoke and particulate matter. Burn in a well
 
 ## FAQ
 
-**What is mulberry leaf (桑叶), and is it the same as 桑葚?** The dried leaf of *Morus alba*, the white mulberry, a Moraceae tree grown across China as silkworm fodder. It carries a mild green, tea-like scent and belongs to the tea-fragrance register, which is why it appears in tea, sachets and light blends rather than as a lead incense material. 桑葚 is a different part of the same tree — the compound fruit — and 桑白皮 is the root bark. All three are separate materials with separate uses, and the *Bencao Gangmu* entry for the tree 桑 in 木之三 does not make them interchangeable.
+**What is mulberry leaf (桑叶), and is it the same as 桑葚?** The dried leaf of *Morus alba*, the white mulberry, a Moraceae tree grown across China as silkworm fodder. It carries a mild green, tea-like scent and belongs to the tea-fragrance register, which is why it appears in tea, sachets and light blends rather than as a lead incense material. 桑葚 is a different part of the same tree, the compound fruit, and 桑白皮 is the root bark. All three are separate materials with separate uses, and the *Bencao Gangmu* entry for the tree 桑 in 木之三 does not make them interchangeable.
 
 **What does mulberry leaf (桑叶) smell like?** Mild, clean and green, with a soft hay edge and a faint sweetness — closer to a green leaf tea than to a brewed cup of any named tea. The comparison is to the register, not to a specific drink. Crushed dry leaf is the strongest expression; the infusion is softer; the smoke is a different smell altogether.
 

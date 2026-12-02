@@ -33,7 +33,7 @@ related: ["tree-peony", "peony", "orris-root"]
 
 ## One tree, three products
 
-**Direct answer:** The peony group supplies at least three commercial identities — the flower 牡丹, the root bark 牡丹皮, and the herbaceous peony root 芍药 — and they are not interchangeable. Two come from the tree peony; the third comes from a different species.
+**Direct answer:** The peony group supplies at least three commercial identities (the flower 牡丹, the root bark 牡丹皮, and the herbaceous peony root 芍药) and they are not interchangeable. Two come from the tree peony; the third comes from a different species.
 
 | Product | Chinese | Source | Part | Register |
 |---|---|---|---|---|
@@ -105,7 +105,7 @@ The practical instruction is to write "root bark" in the specification, not just
 
 ## What the Bencao Gangmu records
 
-**Direct answer:** The *Bencao Gangmu* (本草纲目) treats the tree peony in 草之三, and its description of the root is compressed into four characters: "肉白皮丹", a white interior inside a red bark. It then adds a sourcing preference — "惟山中單葉花紅者，根皮入藥爲佳" — for the bark of the red single-petaled mountain form.
+**Direct answer:** The *Bencao Gangmu* (本草纲目) treats the tree peony in 草之三, and its description of the root is compressed into four characters: "肉白皮丹", a white interior inside a red bark. It then adds a sourcing preference, "惟山中單葉花紅者，根皮入藥爲佳", for the bark of the red single-petaled mountain form.
 
 The two phrases are worth reading closely. The first is a description of the root's anatomy: a pale inner tissue surrounded by a red outer layer. The second is a judgment about which form was preferred. Neither is a formula, a dose, or a clinical claim. They are the observations of a pharmacognosist describing a material and its best source.
 
@@ -315,7 +315,7 @@ What follows from this is a modest conclusion. 牡丹皮 is a well-documented me
 
 **Is 牡丹皮 the same as 芍药?** No. One is tree-peony root bark; the other is the root of *Paeonia lactiflora*, the herbaceous peony. They are different species and separate drugs, and the English word "peony" hides the difference.
 
-**Why is it called 牡丹皮?** The name is a specification: 牡丹 names the tree peony, 皮 names the bark, and 丹 evokes the reddish outer surface. The *Bencao Gangmu* describes the root as "肉白皮丹" — white flesh, red bark — which is exactly the structure the name encodes.
+**Why is it called 牡丹皮?** The name is a specification: 牡丹 names the tree peony, 皮 names the bark, and 丹 evokes the reddish outer surface. The *Bencao Gangmu* describes the root as "肉白皮丹" (white flesh, red bark) which is exactly the structure the name encodes.
 
 **Does 牡丹皮 belong in incense?** Not as a classical material. Its standing is medicinal, its scent is faint, and its dense bark burns poorly. A modern blender may experiment with a pinch for an earthy note, but that is a modern experiment, not a tradition.
 
@@ -337,4 +337,4 @@ What follows from this is a modest conclusion. 牡丹皮 is a well-documented me
 
 ## Summary
 
-Tree peony bark (牡丹皮) is the dried bark layer of *Paeonia suffruticosa* roots, a woody peony in the family Paeoniaceae. The name carries both plant and part — 牡丹 for the tree peony, 皮 for bark — and the classical record is medicinal rather than aromatic. It is neither the flower 牡丹 nor the herbaceous root 芍药. Its value is in precise part-specification and in the quality of the dried bark, not in a perfume or a censer role it never had.
+Tree peony bark (牡丹皮) is the dried bark layer of *Paeonia suffruticosa* roots, a woody peony in the family Paeoniaceae. The name carries both plant and part (牡丹 for the tree peony, 皮 for bark) and the classical record is medicinal rather than aromatic. It is neither the flower 牡丹 nor the herbaceous root 芍药. Its value is in precise part-specification and in the quality of the dried bark, not in a perfume or a censer role it never had.

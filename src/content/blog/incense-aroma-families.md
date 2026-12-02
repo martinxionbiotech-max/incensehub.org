@@ -132,7 +132,7 @@ The absent rows are as informative as the present ones. Smoky and citrus never a
 
 Add the ten counts and you get 54 memberships. That number is worth pausing on.
 
-There are 150 entities in `ingredients.json`. Fifty-four memberships across ten lists means the family lists are a **curated canon** — the materials the reference considers representative for each character — rather than a tag applied to every entity in the dataset. The distinction matters in two directions.
+There are 150 entities in `ingredients.json`. Fifty-four memberships across ten lists means the family lists are a **curated canon**, the materials the reference considers representative for each character, rather than a tag applied to every entity in the dataset. The distinction matters in two directions.
 
 First, absence from a list is not evidence of absence of character. A material missing from the woody list may still read woody; check its own `aroma` field before ruling it out. Second, presence in a list is not a ranking. The lists are not ordered by quality, price, or importance, and the count of a family is not a measure of its worth. Sweet has fourteen entries because sweetness is common, not because sweet materials are better.
 
@@ -156,7 +156,7 @@ A tag is a coordinate. Coordinates tell you where you are; they do not tell you 
 
 ## How the tags combine in a blend
 
-Classical Chinese compounding — 合香 (hexiang, blended incense) — is built on roles rather than on families, and the roles map onto the tags neatly enough to be useful.
+Classical Chinese compounding (合香 (hexiang, blended incense)) is built on roles rather than on families, and the roles map onto the tags neatly enough to be useful.
 
 **A base material → slow release → a floor that persists → lighter notes ride on it → the composition holds its shape over an hour.** That is the mechanical reason a resinous or balsamic material so often anchors a formula: not tradition alone, but the physics of evaporation. Sandalwood, agarwood, benzoin, and myrrh all do this job.
 
@@ -213,7 +213,7 @@ None of these pairs is a formula. They are demonstrations of the map's logic: pi
 
 This page is a rendering of records, not a freehand essay. Knowing the shape of those records tells you what you can check and what you cannot.
 
-`aroma.json` is published as a Schema.org `Dataset`. Inside it, each family is a `DefinedTerm` — a named concept with an identifier — and its `memberIngredients` array lists the materials that belong to it by slug. That structure is why the counts on this page are exact rather than approximate: they are the lengths of those arrays.
+`aroma.json` is published as a Schema.org `Dataset`. Inside it, each family is a `DefinedTerm`, a named concept with an identifier, and its `memberIngredients` array lists the materials that belong to it by slug. That structure is why the counts on this page are exact rather than approximate: they are the lengths of those arrays.
 
 The same tags appear a second time, on the entity side. Every ingredient record carries an `aroma` field naming the families it belongs to, and that field feeds the page's meta description and its `DefinedTerm` markup. Two places, one vocabulary — which is what keeps a family page and a material page from drifting apart.
 
@@ -247,7 +247,7 @@ Three limits are worth stating plainly.
 
 Each tag carries a Chinese gloss: 木香 for woody, 树脂香 for resinous, 甜香 for sweet, 草本香 for herbal, 辛香 for spicy, 花香 for floral, 柑橘香 for citrus, 土香 for earthy, 烟香 for smoky, 香脂香 for balsamic.
 
-The glosses are useful even if you do not read Chinese, because they show how the categories were built. 香 (xiāng) is the shared suffix — incense, fragrance, aroma — and each prefix names the source of the character: 木 wood, 树脂 resin, 甜 sweet, 草 herb, 辛 pungent, 花 blossom, 柑橘 citrus, 土 earth, 烟 smoke, 香脂 balsam. Reading down the list is reading a taxonomy of sources, which is exactly what a scent family is.
+The glosses are useful even if you do not read Chinese, because they show how the categories were built. 香 (xiāng) is the shared suffix (incense, fragrance, aroma) and each prefix names the source of the character: 木 wood, 树脂 resin, 甜 sweet, 草 herb, 辛 pungent, 花 blossom, 柑橘 citrus, 土 earth, 烟 smoke, 香脂 balsam. Reading down the list is reading a taxonomy of sources, which is exactly what a scent family is.
 
 Translation loses something here. "Balsamic" in English suggests vinegar to some readers; 香脂香 says fragrant fat or fragrant resin, which is closer to the material reality. When a tag and its gloss disagree in feel, trust the material, then the gloss, then the English word.
 
@@ -292,6 +292,6 @@ No. Tags describe character. Species, origin, resin density, age, and authentici
 
 ## Summary
 
-Ten families, one idea: group materials by the character they contribute, not by the plant they came from. That is why agarwood sits in three families, vetiver in three, patchouli in four, and why the smallest families — smoky with one member, citrus with two — are as informative as the largest.
+Ten families, one idea: group materials by the character they contribute, not by the plant they came from. That is why agarwood sits in three families, vetiver in three, patchouli in four, and why the smallest families (smoky with one member, citrus with two) are as informative as the largest.
 
 Three cautions keep the map honest. Membership is curated, not exhaustive: 54 memberships across 150 entities, with the per-entity `aroma` field as the fuller record. A tag is a coordinate, not a grade, and it never substitutes for species, origin, or inspection. And character is description, not effect — the map says what a material smells like and how it behaves in a blend, and it stops there.

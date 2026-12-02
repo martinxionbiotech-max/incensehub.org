@@ -74,7 +74,7 @@ Chinese plant names often work by analogy, and 兰 is one of the most generously
 
 The English name has the same problem in reverse. "Lily" suggests Liliaceae, and the plant was indeed filed there for a long time, but the modern placement is Asparagaceae. Neither the English nor the Chinese name is a taxonomic statement. They are garden names, stable because gardeners like them, not because botanists endorse them.
 
-The French name, muguet, is the one that matters commercially. It names the flower and, by extension, the perfumery accord built to resemble it. English folk names — "Our Lady's tears", "ladder to heaven" — belong to the same ornamental tradition and carry no incense history. None of these names appears in the classical Chinese incense literature, and none of them implies that the plant was ever dried, ground, and burned as a 香材.
+The French name, muguet, is the one that matters commercially. It names the flower and, by extension, the perfumery accord built to resemble it. English folk names ("Our Lady's tears", "ladder to heaven") belong to the same ornamental tradition and carry no incense history. None of these names appears in the classical Chinese incense literature, and none of them implies that the plant was ever dried, ground, and burned as a 香材.
 
 That absence is the point of this section. A plant can have a Chinese name, a French name, and a place in every garden centre in Europe, and still have no place in the classical incense canon. The name is a label, not a provenance.
 
@@ -210,7 +210,7 @@ Three points follow, and they are editorial judgments rather than neutral facts.
 
 **The accord is a reconstruction, and that is the honest outcome.** Muguet was never a viable natural extract: the flower's volatiles are too fleeting, the yield too small, and the plant too toxic to handle at scale. The synthetic route did not displace a working natural material; it replaced an impossibility. Perfumery is often criticised for preferring molecules to flowers, and in most cases the criticism has some force. Here it has none.
 
-**The safety separation is absolute, and it belongs before the aesthetics.** A page about a beautiful flower invites the reader to imagine the flower in a bowl or a blend. This page has to interrupt that imagining, because the plant is a cardiac-glycoside poison and the ordinary incense gestures — drying, grinding, burning — are all unsafe. The discipline generalises: every poisonous botanical in an encyclopedia needs its warning before its poetry.
+**The safety separation is absolute, and it belongs before the aesthetics.** A page about a beautiful flower invites the reader to imagine the flower in a bowl or a blend. This page has to interrupt that imagining, because the plant is a cardiac-glycoside poison and the ordinary incense gestures (drying, grinding, burning) are all unsafe. The discipline generalises: every poisonous botanical in an encyclopedia needs its warning before its poetry.
 
 **For anyone specifying a fragrance, "lily of the valley" is a note name, not a material name.** A brief that asks for muguet is asking for an accord with a green, dewy, sweet-floral profile. It is not asking for a supplier to ship flowers. A supplier who offers a "lily of the valley" botanical incense material is either confused about the material or misrepresenting it, and either answer is a reason to look elsewhere.
 

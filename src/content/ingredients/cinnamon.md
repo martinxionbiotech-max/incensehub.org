@@ -17,7 +17,7 @@ related: ["clove", "orange-peel"]
 
 **Direct answer:** In a Chinese incense workshop, "cinnamon" means cassia — the dried bark of *Cinnamomum cassia*, 桂皮 (guìpí). It is a thick, hard, reddish-brown bark with a hot sweet-spicy scent driven by cinnamaldehyde. It enters a blend as a seasoning rather than a foundation: a small proportion adds warmth and a food-adjacent top note, and a large one flattens everything around it.
 
-The material is easy to buy and easy to buy wrong. The word "cinnamon" covers at least four different things — Chinese cassia bark, Ceylon cinnamon bark, the young twig of the same tree, and a distilled oil — and they behave differently in a stick. This page separates them, describes how the bark is harvested and graded, and sets out what a buyer can actually check.
+The material is easy to buy and easy to buy wrong. The word "cinnamon" covers at least four different things (Chinese cassia bark, Ceylon cinnamon bark, the young twig of the same tree, and a distilled oil) and they behave differently in a stick. This page separates them, describes how the bark is harvested and graded, and sets out what a buyer can actually check.
 
 ## Key facts
 
@@ -93,7 +93,7 @@ The tail is where cassia differs from its relatives. Clove carries eugenol, whic
 
 The physical test is simple and needs no laboratory. Take a quill and try to snap it. Ceylon bark breaks with a light, papery crack and the edges look like layers of pastry. Cassia resists, then breaks with a woody snap, and the broken face is solid rather than laminated. Look at the end of the roll: a Ceylon quill shows concentric rings of thin bark; a cassia quill is a single thick wall.
 
-The aroma test follows. Scratch the inner surface with a fingernail and smell. Cassia gives a blunt, sweet-pungent hit that fills the nose quickly; Ceylon gives a softer, more complex smell with a floral edge and less heat. Neither is better in the abstract — they are different materials for different jobs — but a Chinese incense formula that specifies 桂皮 is not asking for the Ceylon type.
+The aroma test follows. Scratch the inner surface with a fingernail and smell. Cassia gives a blunt, sweet-pungent hit that fills the nose quickly; Ceylon gives a softer, more complex smell with a floral edge and less heat. Neither is better in the abstract, they are different materials for different jobs, but a Chinese incense formula that specifies 桂皮 is not asking for the Ceylon type.
 
 Powder removes every one of those cues. Once the bark is milled, thickness, layering, and break are gone, and a buyer has only colour and smell to work with. That is the strongest argument for buying whole bark when the species matters and milling it in-house.
 
@@ -123,7 +123,7 @@ For a reader of an incense page, the history explains a small oddity. Chinese re
 
 ## Two old words: cinnamon and cassia
 
-**Direct answer:** English inherited two separate words from the ancient spice trade — cinnamon and cassia — and then blurred them in everyday use. The etymology explains why the confusion is so durable: the words named trade goods before they named species.
+**Direct answer:** English inherited two separate words from the ancient spice trade, cinnamon and cassia, and then blurred them in everyday use. The etymology explains why the confusion is so durable: the words named trade goods before they named species.
 
 The Greek texts that European botany inherited used kinnamōmon and kasia for two barks that arrived from the east. The first is the ancestor of "cinnamon," the second of "cassia." Both words were borrowed into Latin, then into the European vernaculars, and both travelled with the spice rather than with the plant. A medieval merchant selling kasia and a modern supplier selling cassia are using a word with a very long commercial life.
 
@@ -183,7 +183,7 @@ Particle size changes the burn. A fine powder exposes more oil to the heat and r
 
 **Direct answer:** Cassia supplies warmth. In a classical compound it sits among the assistants, adding a sweet-pungent top note that makes a resinous or woody blend feel fuller and more familiar. It is rarely the chief ingredient and it should not be.
 
-The old scheme of 君臣佐使 — chief, minister, assistant, guide — is a way of describing hierarchy in a compound. Cassia is a natural assistant: it does not set the character of a blend, but it changes how the character is perceived. A sandalwood formula without spice can feel smooth to the point of dullness; a small amount of cassia gives it an edge and a beginning.
+The old scheme of 君臣佐使 (chief, minister, assistant, guide) is a way of describing hierarchy in a compound. Cassia is a natural assistant: it does not set the character of a blend, but it changes how the character is perceived. A sandalwood formula without spice can feel smooth to the point of dullness; a small amount of cassia gives it an edge and a beginning.
 
 The culinary overlap explains half its usefulness. Cassia is one of the five spices in 五香粉 (five-spice powder), alongside star anise, clove, Sichuan pepper, and fennel. A nose that has eaten Chinese braised food recognises the note instantly, which is why cassia in incense reads as "familiar" rather than "perfumed." That familiarity is an asset in a blend meant to evoke a kitchen or a temple, and a liability in one meant to smell abstract.
 
@@ -215,7 +215,7 @@ In the Middle East, baharat and similar blends use cassia or cinnamon with nutme
 
 In Europe, cassia is the baker's spice. It goes into sweet doughs, into mulled wine and cider, into gingerbread and speculaas, and into the sugar coatings on pastries. The heat of the oven drives the volatile fraction into the dough, and the sugar carries the rest. European bakers who insist on Ceylon are making a deliberate choice for a softer, more floral result; the default in most commercial baking is cassia.
 
-In Mexico, canela — usually a soft, thick cassia — goes into mole, into hot chocolate, and into spiced coffee. The Mexican preference is for a bark that is easy to break by hand and mild enough to use in quantity, which is a different selection from the hard, thick quills of the Chinese trade.
+In Mexico, canela (usually a soft, thick cassia) goes into mole, into hot chocolate, and into spiced coffee. The Mexican preference is for a bark that is easy to break by hand and mild enough to use in quantity, which is a different selection from the hard, thick quills of the Chinese trade.
 
 In Vietnam, cassia is part of the spice bag that goes into a long-simmered beef broth. The bark is toasted first, along with star anise and clove, and the broth is strained before serving. The result is a savoury use of a spice that Europeans mostly meet in sugar.
 
@@ -267,15 +267,15 @@ There is a further distinction worth making between warm spices and resinous war
 
 ## Bark oil, leaf oil, and the distillation divide
 
-**Direct answer:** Cassia yields at least two commercial oils — bark oil, dominated by cinnamaldehyde, and leaf oil, rich in eugenol — and they are different products with different uses and prices. Neither is the same thing as ground bark, and treating them as interchangeable is a formulation error.
+**Direct answer:** Cassia yields at least two commercial oils (bark oil, dominated by cinnamaldehyde, and leaf oil, rich in eugenol) and they are different products with different uses and prices. Neither is the same thing as ground bark, and treating them as interchangeable is a formulation error.
 
 Bark oil is the one that smells like the spice. Steam distillation of the dried bark gives a heavy, sweet, pungent oil with cinnamaldehyde as its main component, and it is used in flavour work and in fragrance where a warm spicy note is wanted. It is potent: a small amount carries a long way, and an over-dosed fragrance turns harsh and cloying.
 
-Leaf oil is the cheaper product and the different one. Distilled from the leaves and twigs rather than the bark, it is dominated by eugenol — the compound that gives clove its dental, numbing character — with far less cinnamaldehyde. The smell is warmer, more medicinal, and closer to clove than to cinnamon. It is used in cheaper fragrance applications and in some industrial flavour work, and it is not a substitute for bark oil in a fine composition.
+Leaf oil is the cheaper product and the different one. Distilled from the leaves and twigs rather than the bark, it is dominated by eugenol (the compound that gives clove its dental, numbing character) with far less cinnamaldehyde. The smell is warmer, more medicinal, and closer to clove than to cinnamon. It is used in cheaper fragrance applications and in some industrial flavour work, and it is not a substitute for bark oil in a fine composition.
 
 The distinction matters to an incense maker for two reasons. The first is authenticity: a product described as "cassia oil" may be leaf oil, bark oil, or a blend, and the label rarely says. The second is behaviour: leaf oil's eugenol reads cool and dental, while bark oil's aldehyde reads sweet and hot. A formula built around one will not smell right with the other.
 
-There is a third product worth knowing. Cassia buds — the unripe fruits of the tree — are sold as a spice in some markets, with a smell between bark and clove. They are a niche item and rarely reach incense, but they appear in spice catalogues and can confuse a buyer who is comparing "cassia" products by name alone.
+There is a third product worth knowing. Cassia buds, the unripe fruits of the tree, are sold as a spice in some markets, with a smell between bark and clove. They are a niche item and rarely reach incense, but they appear in spice catalogues and can confuse a buyer who is comparing "cassia" products by name alone.
 
 For a workshop, the practical position is conservative. Use bark powder when the formula calls for the spice, and use a distilled oil only when the formula is built for it and the oil's identity is documented. Do not assume that a drop of oil and a spoon of powder are the same material at different strengths. They are different fractions of the plant, and the nose can tell.
 

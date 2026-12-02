@@ -36,7 +36,7 @@ related: ["spikenard-nardostachys", "orris-root"]
 
 The taxonomy has moved more than once, which matters to anyone reading a supplier sheet. The plant has been placed in *Aucklandia*, then *Saussurea*, and is now widely treated as *Dolomiaea costus*. All three names describe the same root, and a label may legitimately carry any of them. A supplier who writes only "costus" without a binomial is not giving you identification — that is a description of a smell, not a plant.
 
-One correction worth making early: the literal reading of 木香 is "wood fragrance," and that phrase has led more than one reader to expect a heartwood chip like sandalwood. Costus is a root with a woody-smelling oil. It behaves like a root in the mortar — fibrous, slightly spongy when fresh, capable of holding grit — and it behaves like a base note in the burner, which is where the confusion starts.
+One correction worth making early: the literal reading of 木香 is "wood fragrance," and that phrase has led more than one reader to expect a heartwood chip like sandalwood. Costus is a root with a woody-smelling oil. It behaves like a root in the mortar (fibrous, slightly spongy when fresh, capable of holding grit) and it behaves like a base note in the burner, which is where the confusion starts.
 
 ## The 木香 naming trap, root by root
 
@@ -61,7 +61,7 @@ There is a second-order effect that matters for anyone reconstructing an old rec
 The drill is deliberately short, because it has to survive a busy purchasing desk.
 
 1. **Demand the binomial.** *Saussurea costus*, *Dolomiaea costus* or *Aucklandia lappa* are all acceptable answers; "木香" alone is not. If the reply is a Chinese common name with no Latin, treat the identification as unresolved.
-2. **Check the synonym chain against the invoice.** The three names above are one plant. A fourth name — *Vladimiria souliei* or any *Aristolochia* — means you are looking at a different material, whatever the Chinese label says.
+2. **Check the synonym chain against the invoice.** The three names above are one plant. A fourth name, *Vladimiria souliei* or any *Aristolochia*, means you are looking at a different material, whatever the Chinese label says.
 3. **Establish wild versus cultivated, and the paperwork behind it.** Appendix I material moves under permits; cultivated material with a documented chain is the mainstream compliant supply. An answer of "it's all the same" is a red flag, not a shortcut.
 4. **Warm a pinches-worth and smell the tail.** A good root opens earthy and woody, then leaves a musk that sits close to the skin of the scent. A thin, dusty, hay-like opening with no tail is either poor material or the wrong root.
 
@@ -73,9 +73,9 @@ Steps one and two are desk work. Steps three and four are where the difference b
 
 The opening is not pretty in the way a floral is pretty. It is the smell of a root cellar after rain, with a bitter green edge that fades within the first minutes of warming. What follows is the reason the root was traded across Asia: a dry, almost pencil-like woodiness that carries the musk rather than competing with it.
 
-The musk itself is worth describing precisely, because "musky" is used loosely in incense writing. Costus does not smell like the sweet, laundry-clean musk of modern perfumery, nor like the fecal edge of real deer musk at full strength. Its animalic quality is fur-like and slightly sour, the way a warm animal smells at a distance, and it is wrapped in a powdery sweetness that recalls iris root. That combination — earth, wood, powder, animal — is why the root reads as "old" and "quiet" rather than "bright."
+The musk itself is worth describing precisely, because "musky" is used loosely in incense writing. Costus does not smell like the sweet, laundry-clean musk of modern perfumery, nor like the fecal edge of real deer musk at full strength. Its animalic quality is fur-like and slightly sour, the way a warm animal smells at a distance, and it is wrapped in a powdery sweetness that recalls iris root. That combination (earth, wood, powder, animal) is why the root reads as "old" and "quiet" rather than "bright."
 
-Heat is the variable that decides which of those layers you get. On a low electric heater or a gently banked charcoal, the root releases its oil slowly and the musk sits in the base of the scent for a long time. Put the same chip against a live coal and the surface carbonises before the interior has warmed; the smoke note arrives first and the musk never fully opens. Traditional practice says to warm, not to burn, and the physical reason is straightforward: the aromatic oil is inside a dense root, so it needs time to migrate out, and flame destroys the outer layer that would otherwise meter the release. The oil itself is sesquiterpene-rich — the heavy end of plant volatiles — which is why it evaporates slowly and why the note sits under everything else rather than over it.
+Heat is the variable that decides which of those layers you get. On a low electric heater or a gently banked charcoal, the root releases its oil slowly and the musk sits in the base of the scent for a long time. Put the same chip against a live coal and the surface carbonises before the interior has warmed; the smoke note arrives first and the musk never fully opens. Traditional practice says to warm, not to burn, and the physical reason is straightforward: the aromatic oil is inside a dense root, so it needs time to migrate out, and flame destroys the outer layer that would otherwise meter the release. The oil itself is sesquiterpene-rich, the heavy end of plant volatiles, which is why it evaporates slowly and why the note sits under everything else rather than over it.
 
 A practical chain runs: dense root → slow heat penetration → oil migrates outward gradually → the musk arrives late and stays → the blend reads grounded rather than sharp. Run the same root hot and the chain reverses: surface char → acrid smoke → the fine musk is masked → the material is blamed for being harsh when the heat was the problem.
 
@@ -100,7 +100,7 @@ The traditional belief that costus could "stand in" for musk is therefore best r
 | 佐 (assistant) | Rounds a sharp wood or a thin resin; adds a powdery-soft middle | Over-rounding turns a bright formula muddy |
 | 使 (envoy) | Fixes volatile notes so they release more slowly | A fixative is not a carrier — it will not rescue a poorly ground powder |
 
-This is editorial judgment drawn from how the material behaves in blends, not a rule from a classical text. The logic behind it is physical: costus oil is heavy and slow to evaporate, so it sits under the formula and extends the dry-down. Materials that evaporate quickly — citrus peel, light florals, camphor — pass over it and are gone; materials with their own weight, such as sandalwood, resins or patchouli, meet it in the same register and either merge or fight.
+This is editorial judgment drawn from how the material behaves in blends, not a rule from a classical text. The logic behind it is physical: costus oil is heavy and slow to evaporate, so it sits under the formula and extends the dry-down. Materials that evaporate quickly (citrus peel, light florals, camphor) pass over it and are gone; materials with their own weight, such as sandalwood, resins or patchouli, meet it in the same register and either merge or fight.
 
 The useful test is a triangle: build the same base three times, with no costus, with a trace, and with a visibly heavy hand. The trace version usually reads "deeper" without anyone being able to name what changed. The heavy version reads "costus." That difference is the whole craft of using the root.
 
@@ -241,7 +241,7 @@ For oil, the usual caution applies with more force: it is concentrated, it is no
 
 There is a temptation to look for a single "costus replacement" and be done. The material is really three effects stacked: earth, powder and musk. Very few other aromatics carry all three, so a one-for-one swap almost always disappoints in one direction or another.
 
-A workable approach is to rebuild the stack. Use a small amount of spikenard for the animalic tail, a touch of orris for the powder, and a neutral wood or resin for the body. The result will not be costus, but it will occupy the same place in the formula, which is what a substitution is for. The alternative — dosing a louder material until the gap closes — usually trades one imbalance for another.
+A workable approach is to rebuild the stack. Use a small amount of spikenard for the animalic tail, a touch of orris for the powder, and a neutral wood or resin for the body. The result will not be costus, but it will occupy the same place in the formula, which is what a substitution is for. The alternative, dosing a louder material until the gap closes, usually trades one imbalance for another.
 
 ## Reading old formulas: what a 木香 line asks of a modern maker
 
@@ -249,7 +249,7 @@ A workable approach is to rebuild the stack. Use a small amount of spikenard for
 
 The first question is provenance. A formula compiled in Guangzhou or in the southern ports is more likely to mean the imported 广木香, the classical incense root. A formula from Sichuan is more likely to mean 川木香, which was local and cheap. A household recipe that names 青木香 is a different problem altogether, and the safe reading is that the line should not be reproduced with an *Aristolochia* root at all.
 
-The second question is function. In a formula, 木香 usually appears as a fixative or a base, which means the line can often be replaced by another base material without destroying the composition. If the line is doing something more specific — supplying a musk note in a blend that has no other animalic material — the substitute has to be chosen for that note rather than for weight. The same word in two formulas can call for two different substitutions.
+The second question is function. In a formula, 木香 usually appears as a fixative or a base, which means the line can often be replaced by another base material without destroying the composition. If the line is doing something more specific, supplying a musk note in a blend that has no other animalic material, the substitute has to be chosen for that note rather than for weight. The same word in two formulas can call for two different substitutions.
 
 The third question is proportion. Old recipes often express quantities in relative parts, and a heavy root like costus was typically used in small proportion to the chief aromatic. A modern maker who converts the parts mechanically, without adjusting for the concentration of modern materials, can end up with a blend far heavier than the original. The written ratio is a starting point, not a measurement.
 
@@ -280,7 +280,7 @@ This is editorial judgment, not a rulebook. The underlying principle is that cos
 - **Physical screen** — density, clean break, dark core, no soil, no mould, no insect damage.
 - **Warmed sample** — earth, wood, musk in sequence; a tail that persists after the room has cleared.
 
-The pattern behind the checklist is that costus fails in two different ways. It can fail as a material — light, dusty, sour, exhausted root — and it can fail as an identity, which is worse because the aroma may be perfectly pleasant while the plant is wrong. A checklist that only tests quality will miss the second failure entirely.
+The pattern behind the checklist is that costus fails in two different ways. It can fail as a material (light, dusty, sour, exhausted root) and it can fail as an identity, which is worse because the aroma may be perfectly pleasant while the plant is wrong. A checklist that only tests quality will miss the second failure entirely.
 
 ## FAQ
 
@@ -289,7 +289,7 @@ The pattern behind the checklist is that costus fails in two different ways. It 
 
 **Why does costus powder smell weaker than the whole root, and can it be burned alone?** Because the oil is locked inside dense tissue and the surface area changes what you perceive. A whole piece releases slowly and keeps its top notes; a powder releases fast and loses the volatile edge, leaving the heavy musk and the earth. The powder is not weaker, it is less layered, and it behaves differently in a stick. Burned alone, the root reads heavy and slightly sour, with no top note to lift it — which is why classical blends use it under something brighter.
 
-**Does costus actually replace musk?** It replaces the function, not the substance. The root gave historical formulators a plant-based way to add a musky, persistent base without an animal supply chain. The scent is in the same territory — warm, animalic, persistent — but no one who has smelled both would call them identical.
+**Does costus actually replace musk?** It replaces the function, not the substance. The root gave historical formulators a plant-based way to add a musky, persistent base without an animal supply chain. The scent is in the same territory (warm, animalic, persistent) but no one who has smelled both would call them identical.
 
 **Is costus legal to buy?** The species is CITES Appendix I, so international trade in wild-collected material is tightly controlled and requires permits. Cultivated material with documented origin is the practical route for most buyers. Legality depends on the specific shipment and its paperwork, not on the material's reputation.
 
@@ -297,7 +297,7 @@ The pattern behind the checklist is that costus fails in two different ways. It 
 
 ## Summary
 
-Costus is the dried root of *Saussurea costus*, a slow-growing Himalayan perennial with an earthy, woody, musky aroma that made it a classical fixative and a plant-based stand-in for musk. Its value depends on three things that have nothing to do with marketing: the species is correct, the root is dense and clean, and the origin is legal under CITES Appendix I. The shared name 木香 covers at least two other roots, one of which — 青木香, an *Aristolochia* — carries a documented toxicity concern, so identification is a safety step before it is a quality step. Traditional medicinal use is recorded history, not clinical evidence, and the material's enduring appeal is olfactory: it makes a blend feel older, deeper and quieter than it would without it.
+Costus is the dried root of *Saussurea costus*, a slow-growing Himalayan perennial with an earthy, woody, musky aroma that made it a classical fixative and a plant-based stand-in for musk. Its value depends on three things that have nothing to do with marketing: the species is correct, the root is dense and clean, and the origin is legal under CITES Appendix I. The shared name 木香 covers at least two other roots, one of which (青木香, an *Aristolochia*) carries a documented toxicity concern, so identification is a safety step before it is a quality step. Traditional medicinal use is recorded history, not clinical evidence, and the material's enduring appeal is olfactory: it makes a blend feel older, deeper and quieter than it would without it.
 
 ## Sources
 

@@ -38,7 +38,7 @@ related: ["ligusticum", "angelica", "atractylodes"]
 
 **Direct answer:** The name is a description, not a poem. 细 is "fine" or "slender"; 辛 is "acrid" or "pungent." Put together, they promise a wiry root with a hot bite — and the old literature treats that promise as a specification.
 
-Plant names in Chinese usually record a place, a season, or a likeness. This one records an experience. The first syllable describes the root — wiry, not tuberous — and the second describes what it does: 辛, the acrid, dispersing, nose-clearing quality counted among the five flavors. The label is a promise about the material before anyone opens the sack.
+Plant names in Chinese usually record a place, a season, or a likeness. This one records an experience. The first syllable describes the root (wiry, not tuberous) and the second describes what it does: 辛, the acrid, dispersing, nose-clearing quality counted among the five flavors. The label is a promise about the material before anyone opens the sack.
 
 The word is also a trap. English "pungent" leans toward flavor, while 辛 gathers a whole family of feelings: pepper's sting, camphor's cool burn, ginger's sharpness, the lift of a crushed leaf. 细辛 sits inside that family. In the hand it smells hot, rooty, faintly camphoraceous, with a peppery edge that catches high in the nose.
 
@@ -97,7 +97,7 @@ There is a second layer to the confusion. 杜衡 is itself an *Asarum*, and the 
 
 **Direct answer:** The English name "wild ginger" is a sensory nickname, not a botanical relationship. *Asarum* sits in the birthwort family; true ginger is *Zingiber officinale*, a different family with a different chemistry. The shared name describes a similar heat in the root, and it causes a predictable set of confusions.
 
-English common names are often borrowed from the sensation a plant produces. A root that bites like ginger gets called wild ginger, just as a leaf that smells of lemon gets called lemon balm. The habit is old and not unreasonable — before taxonomy, a name had to be memorable — but it becomes a problem when the nickname is treated as a category.
+English common names are often borrowed from the sensation a plant produces. A root that bites like ginger gets called wild ginger, just as a leaf that smells of lemon gets called lemon balm. The habit is old and not unreasonable (before taxonomy, a name had to be memorable) but it becomes a problem when the nickname is treated as a category.
 
 The botanical facts are not close. *Asarum sieboldii* is a low woodland herb in the Aristolochiaceae. True ginger is a rhizomatous tropical herb in the Zingiberaceae. The two are not in the same family, let alone the same genus, and their root chemistry is different. A formulation that treats one as a substitute for the other is not making a small substitution; it is changing the material.
 
@@ -173,7 +173,7 @@ There is a boundary worth stating. None of this makes a root an incense material
 
 ## From forest floor to a dry root
 
-**Direct answer:** The processing chain is short — dig, clean, dry — and most of the quality is decided before the root reaches the drying rack. Shade-grown habitat, the age of the plant, and the care taken in lifting the root all show up in the dried material.
+**Direct answer:** The processing chain is short (dig, clean, dry) and most of the quality is decided before the root reaches the drying rack. Shade-grown habitat, the age of the plant, and the care taken in lifting the root all show up in the dried material.
 
 The classical material is a dug root, not a tapped resin or a distilled oil. That means the harvest is destructive: the plant is lifted, the root and rhizome are separated, and the aromatic tissue is dried. There is no coppicing, no tapping, and no second harvest from the same plant. The supply is a function of how many plants can be found and how much labour goes into finding them.
 
@@ -183,7 +183,7 @@ fresh root lifted from the soil → water leaves the tissue during drying → th
 
 The chain is a reading of the material, not a measurement, and it has a limit. Volatiles also leave during drying, so the relationship is not a simple concentration. A slow, shaded dry preserves more of the top note; a hot, fast dry pushes the root toward a flatter, dustier smell. That is why two lots of the same species can smell different even when both are genuine.
 
-Cleaning matters for a different reason. A woodland root arrives with soil, leaf litter, and fragments of other roots. The classical quality description is a description of a cleaned root — straight, pliant, deep purple — and none of those features can be judged on a dirty bundle. A supplier who cannot show a cleaned, sorted lot is asking the buyer to grade the soil.
+Cleaning matters for a different reason. A woodland root arrives with soil, leaf litter, and fragments of other roots. The classical quality description is a description of a cleaned root (straight, pliant, deep purple) and none of those features can be judged on a dirty bundle. A supplier who cannot show a cleaned, sorted lot is asking the buyer to grade the soil.
 
 Storage follows the same logic as any aromatic root. The material is dried, so moisture is the enemy; the aroma is volatile, so heat and air are the enemies. A sealed container in a cool, dark place is the ordinary answer. The mistake to avoid is storing it beside mild materials that will take up the smell, because a pungent root does not stay in its own jar in any practical sense.
 
@@ -231,7 +231,7 @@ A final check is worth keeping separate from the others. Smell the root in the h
 
 ## A taste standard in a scent world
 
-**Direct answer:** The classical quality language for 细辛 is a taste language — "味極辛" — not a perfume language. That is not a translation problem; it tells a reader what kind of material this is and which sense the tradition used to judge it.
+**Direct answer:** The classical quality language for 细辛 is a taste language, "味極辛", not a perfume language. That is not a translation problem; it tells a reader what kind of material this is and which sense the tradition used to judge it.
 
 "Thin root and extremely pungent taste" is a compact standard. It tells a sorter to look at the root and then to bite or chew a piece. The judgment is immediate, repeatable, and does not require a laboratory. It also assumes a context in which the material was handled by people who used it as medicine, not by perfumers evaluating a top note.
 
@@ -277,7 +277,7 @@ Each element answers a different question. Together they give a reader a way to 
 
 A sensory standard is a remarkable instrument. It can be applied without a laboratory, it travels in a sentence, and it catches the failure mode that mattered most in its own time: the substitution of a stand-in. What it cannot do is measure anything. It gives a verdict on appearance and intensity, not on the condition of the tissue.
 
-Moisture is the first gap. A dried root that has taken up water is heavier, softer, and more vulnerable to mould, and the classical markers say nothing about it. The check is simple — squeeze, listen for a snap, look for dark patches — but it has to be done, because a clean-looking root can be wet inside.
+Moisture is the first gap. A dried root that has taken up water is heavier, softer, and more vulnerable to mould, and the classical markers say nothing about it. The check is simple (squeeze, listen for a snap, look for dark patches) but it has to be done, because a clean-looking root can be wet inside.
 
 Storage history is the second. A root kept in a damp room, or beside a strongly scented material, will carry the consequences in its smell. The old description assumes a clean, recently dried lot; it does not describe what happens after a year in a warm warehouse. A buyer who evaluates only the shape is evaluating the part of the history that survived.
 
@@ -368,7 +368,7 @@ Asarum (细辛) is a rootstock in the Aristolochiaceae, the birthwort family, an
 
 **What is asarum (细辛)?** The dried root and rhizome of *Asarum sieboldii*, a low woodland herb of the birthwort family native to China, Korea, and Japan. The name means "thin and pungent," and the root is slender, deep purple, and intensely acrid. It is a classical materia-medica root, not a documented incense material.
 
-**What does 细辛 mean?** 细 is "slender" and 辛 is "pungent" or "acrid." The two characters describe the root's form and its heat. The old text applies the same language to the genuine article — a fine root with a fierce taste — and records the synonyms 小辛 and 少辛.
+**What does 细辛 mean?** 细 is "slender" and 辛 is "pungent" or "acrid." The two characters describe the root's form and its heat. The old text applies the same language to the genuine article, a fine root with a fierce taste, and records the synonyms 小辛 and 少辛.
 
 **Is 细辛 the same as 杜衡?** No. *A. sieboldii* is wiry, supple, purple-black, and fierce; *A. forbesii* is pale, curved, brittle, and milder. The old text preserves the warning "杜衡亂細辛，自古已然矣" — the substitution is ancient, not a modern market trick.
 

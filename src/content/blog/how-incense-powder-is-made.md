@@ -20,7 +20,7 @@ author: "IncenseHub Editorial Team"
 <img src="/images/sandalwood-powder-wood-1200x675.webp" alt="Sandalwood shown twice: as fine powder and as solid timber." width="1200" height="675" loading="lazy">
 
 
-**Direct answer:** Incense powder begins as dried plant matter — wood, gum, blossom or spice — which is cleaned, cut down to grains, passed through one screen, and then weighed against other ingredients. In that loose state it is used on its own as [loose incense powder](/blog/incense-powder-resin/); more often it is wetted and pressed into a stick, coil or cone, the paste route described in [how incense is made](/blog/how-incense-is-made/).
+**Direct answer:** Incense powder begins as dried plant matter (wood, gum, blossom or spice) which is cleaned, cut down to grains, passed through one screen, and then weighed against other ingredients. In that loose state it is used on its own as [loose incense powder](/blog/incense-powder-resin/); more often it is wetted and pressed into a stick, coil or cone, the paste route described in [how incense is made](/blog/how-incense-is-made/).
 
 **Key facts:** A formed stick, coil or cone is ground material first; its character was settled at the cutter, long before anyone rolled it. The sieve's choice then runs through everything — binding, paste behaviour, the way the piece burns.
 
@@ -63,11 +63,11 @@ Tissue type then dictates the setup, since no single setting suits four kinds of
 | Blossom and leaf | Fragile, scatters at once, loses scent as airborne dust | Gentle speed, short bursts, collect the flour |
 | Fatty seeds and spice | Becomes a paste that jams the rotor | Very small loads; crush before reducing |
 
-How far to reduce it is a judgment, not a specification. Dense, close-grained meal packs tight, keeps the ember low and runs cool; loose, gravelly meal gives more air, burns hotter and ends sooner. The right answer depends on the destination — a heater plate, a bound stick, a scattered trail — and one micron number cannot serve all three.
+How far to reduce it is a judgment, not a specification. Dense, close-grained meal packs tight, keeps the ember low and runs cool; loose, gravelly meal gives more air, burns hotter and ends sooner. The right answer depends on the destination (a heater plate, a bound stick, a scattered trail) and one micron number cannot serve all three.
 
 ## Why resins fail in the mill
 
-**Direct answer:** Resin is the ingredient most likely to ruin a run, because the trait that gives it value — going soft when warm — is also the trait that gums the equipment.
+**Direct answer:** Resin is the ingredient most likely to ruin a run, because the trait that gives it value, going soft when warm, is also the trait that gums the equipment.
 
 The failure runs in one direction. **The chamber warms as it works → resin passes from glassy to tacky → the tacky mass coats the grinding surfaces → the chamber blocks and the batch leaves as paste.** At that point the loss is double: a spoiled lot and a machine that needs cleaning before anything else can be milled.
 
@@ -77,7 +77,7 @@ For a buyer, this yields one diagnostic and one warning. The diagnostic: a resin
 
 ## Third Stage: Screening, and Why the Spread Matters More Than the Size
 
-**Direct answer:** A sieve does not make powder finer; it makes the batch narrower. The point is to remove the outliers — chips that lag, dust that races — so the material inside a piece behaves the same from end to end.
+**Direct answer:** A sieve does not make powder finer; it makes the batch narrower. The point is to remove the outliers (chips that lag, dust that races) so the material inside a piece behaves the same from end to end.
 
 Out of the cutter comes a crowd, not a grade: flour, grit and everything between in the same tray. What matters downstream is the width of that crowd, not its midpoint. Three failures follow from a wide range:
 
@@ -98,7 +98,7 @@ A coarse lot, sieved hard, finishes quickly but evenly; an unsieved dust drags a
 
 ## Moisture and static before the mill
 
-**Direct answer:** Two invisible conditions shape a grind before the cutting starts — how much water the material holds, and how much charge it carries — and both are cheaper to fix beforehand than to correct afterwards.
+**Direct answer:** Two invisible conditions shape a grind before the cutting starts (how much water the material holds, and how much charge it carries) and both are cheaper to fix beforehand than to correct afterwards.
 
 Damp tissue behaves badly under a mill. **Water makes fibres limp → limp fibre tears rather than cuts → the chamber clogs and the meal clumps → the spread of sizes widens and the burn inherits the unevenness.** Drying the material to a crisp, brittle state before milling is the standard remedy, and it also protects the scent fraction, since heat applied later to drive off water would carry scent with it.
 
@@ -189,7 +189,7 @@ Put bluntly: buying buys convenience, milling buys control, and the two are not 
 
 ## What the maker writes down
 
-**Direct answer:** A usable batch note records six things — material, supplier, moisture, cutter setting, screen, and weight out — because without them a good result cannot be repeated and a bad one cannot be explained.
+**Direct answer:** A usable batch note records six things (material, supplier, moisture, cutter setting, screen, and weight out) because without them a good result cannot be repeated and a bad one cannot be explained.
 
 The list is short and unglamorous. **Material lot and supplier** make provenance traceable when a jar smells wrong months later. **Moisture at the start** explains why one batch ran hot and another did not. **Cutter setting and screen aperture** are the two numbers that fix the band, and therefore the burn. **Weight out against weight in** gives the yield, which is where a mill's losses become visible: fine dust that never reaches the jar, material left in the chamber, spillage during filling.
 
@@ -319,6 +319,6 @@ Sealed, dark and cool, with nothing fragrant nearby. A screw-top jar beats a fol
 
 ## Summary
 
-Powder follows a fixed order — **sort → mill → screen → combine** — and the second and third steps settle most of the finished quality. Heat is the variable no spec sheet records: friction warms the meal, warmth drives off the lightest scent compounds, and the loss only shows when the powder is warmed weeks later. Evenness is the second quiet variable; a narrow band burns smoothly, blends evenly and packs consistently, while a wide spread fails in three ways at once.
+Powder follows a fixed order, **sort → mill → screen → combine**, and the second and third steps settle most of the finished quality. Heat is the variable no spec sheet records: friction warms the meal, warmth drives off the lightest scent compounds, and the loss only shows when the powder is warmed weeks later. Evenness is the second quiet variable; a narrow band burns smoothly, blends evenly and packs consistently, while a wide spread fails in three ways at once.
 
 What a buyer needs is short: species and plant part on the label, a clear answer on whether the smell is botanical or added, a finger-and-warmth test, and a sealed jar afterward. No instruments required — only the assumption that the powder was made with equal care.

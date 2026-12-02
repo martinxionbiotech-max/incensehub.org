@@ -48,7 +48,7 @@ Where a supplier uses only the English word, the burden falls on the buyer to as
 
 ## Botany: rhizome, stem and range
 
-> **Direct answer:** The species is a herbaceous perennial that survives on an underground stem and grows in wet places, standing roughly knee-high. Its natural range is huge — China, much of monsoon Asia, and North America — which is exactly why the East Asian name was absorbed into a wider species concept.
+> **Direct answer:** The species is a herbaceous perennial that survives on an underground stem and grows in wet places, standing roughly knee-high. Its natural range is huge (China, much of monsoon Asia, and North America) which is exactly why the East Asian name was absorbed into a wider species concept.
 
 Start with the organ that explains everything else: the underground stem, or rhizome. It creeps through saturated soil, throws up shoots at intervals, and lets one plant colonise a whole ditch. Upright stems follow, standing about knee-high, with flowers from late summer into early autumn. Wet feet are no problem for it; coastal flats and upland valleys both suit it, and the altitude record runs to 3,500 m.
 
@@ -74,7 +74,7 @@ The mechanism is a chain of perception rather than thermodynamics:
 
 Because the effect is neural, it fades with exposure. A strong menthol impression is followed by a period of reduced sensitivity — the same reason a strong mint sweet feels less intense by the end of the packet. In an incense context this matters for evaluation: the first minute of a burn is not a fair sample of the note's strength, because the nose adapts quickly.
 
-The second meaning of "cooling" — the associative one — is where most fragrance writing lives. A blend can read cool because it contains green, watery or camphoraceous notes that the culture has learned to associate with freshness. No menthol is required. A formulator who wants the sensation needs the compound; a formulator who wants the impression has more options.
+The second meaning of "cooling", the associative one, is where most fragrance writing lives. A blend can read cool because it contains green, watery or camphoraceous notes that the culture has learned to associate with freshness. No menthol is required. A formulator who wants the sensation needs the compound; a formulator who wants the impression has more options.
 
 ## A top note with a short lease
 
@@ -84,7 +84,7 @@ Volatility is a physical fact, and it shapes everything the material does on hea
 
 The chain runs like this:
 
-- a burning stick develops a heat front behind the ember → volatile compounds ahead of the front vaporise first → menthol and its relatives reach the nose in the opening seconds → the compounds that need more heat — resins, woods, roots — release later → the mint note has already peaked while the base is still warming.
+- a burning stick develops a heat front behind the ember → volatile compounds ahead of the front vaporise first → menthol and its relatives reach the nose in the opening seconds → the compounds that need more heat (resins, woods, roots) release later → the mint note has already peaked while the base is still warming.
 
 Experienced blenders treat the dose as a ceiling, not a target. The right amount is the least that can be detected, not the most the recipe will bear. Push the dose and the composition collapses into toothpaste or room spray: the opening is all cold sweetness, the heavier materials never get a chance to establish themselves, and the finish feels hollow.
 
@@ -178,7 +178,7 @@ The general method for deciding whether two stocks can replace one another sits 
 
 ## Two failure modes in the mint trade
 
-> **Direct answer:** Spiking dried mint with synthetic menthol is uncommon; mislabelling the species is not, and spent leaf from the still sometimes finds its way back into the dried trade. One set of questions — species, provenance — covers both.
+> **Direct answer:** Spiking dried mint with synthetic menthol is uncommon; mislabelling the species is not, and spent leaf from the still sometimes finds its way back into the dried trade. One set of questions (species, provenance) covers both.
 
 The naming trap is structural. English collapses three plants into one word; Chinese keeps them apart. A translation layer between the two can lose the distinction entirely, and a product description written in English for an international marketplace has no obligation to name the species. The result is a market where "mint" is a category, not an identity.
 

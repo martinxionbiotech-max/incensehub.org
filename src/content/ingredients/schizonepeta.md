@@ -36,9 +36,9 @@ related: ["artemisia-annua", "agastache-rugosa", "perilla"]
 
 An annual is a different sort of commodity from a forest aromatic. It is sown, grown, and cut inside one season, and the sack that reaches a blender holds the growth of a single field in a single year. Nothing accumulates over decades. Nothing is aged into value. Two consequences follow for anyone buying it. The supply is ordinary and renewable, so scarcity stories attached to this herb deserve suspicion. Quality is a snapshot, so two lots of the same species can differ more by harvest week and drying method than by region of origin.
 
-The family habit explains the rest. Lamiaceae — the mint family — generally carries square stems, opposite leaves, and lipped flowers, and its aromatic members hold volatile oil in glands on the leaf surface. 荆芥 follows that pattern. The scent is not locked in a heartwood or exuded as a resin; it sits in a thin layer at the surface, which is why the material is fragile in a way that a wood is not.
+The family habit explains the rest. Lamiaceae, the mint family, generally carries square stems, opposite leaves, and lipped flowers, and its aromatic members hold volatile oil in glands on the leaf surface. 荆芥 follows that pattern. The scent is not locked in a heartwood or exuded as a resin; it sits in a thin layer at the surface, which is why the material is fragile in a way that a wood is not.
 
-That fragility shapes the trade. A dense wood can be shipped in a container, stored for years, and sold on a grading scale built around resin density. A dried leaf cannot. Every handling step — cutting, drying, bagging, transport, storage — either preserves the surface glands or breaks them. The buyer who understands this stops asking which mountain the herb came from and starts asking when it was cut and how it was dried.
+That fragility shapes the trade. A dense wood can be shipped in a container, stored for years, and sold on a grading scale built around resin density. A dried leaf cannot. Every handling step (cutting, drying, bagging, transport, storage) either preserves the surface glands or breaks them. The buyer who understands this stops asking which mountain the herb came from and starts asking when it was cut and how it was dried.
 
 ## The taxonomy changed; the herb did not
 
@@ -114,7 +114,7 @@ A burning stick works by heat. The ember drives off whatever is volatile ahead o
 
 What follows for a formulator is a division of labour. Use the herb where delivery is cool and slow — a sachet, a padded pillow, a dry blend in a closed drawer. Use a resin or a dense wood where delivery is heat. Trying to make the leaf do a wood's job produces a stick that opens sharply, smells hollow in the middle, and leaves nothing at the end. The reverse mistake, putting a precious resin in a sachet and expecting it to fill a room, is just as common and just as disappointing.
 
-A workable sachet is built in layers rather than around a single herb. The green note comes from 荆芥 and its relatives; a sweeter aromatic such as citrus peel gives the bag a second register; a heavier material — a woody chip or a mild resin — holds what is left after the top note leaves. The proportions are a matter of taste, but the structure is not. A bag of one dried herb is a smell with a deadline.
+A workable sachet is built in layers rather than around a single herb. The green note comes from 荆芥 and its relatives; a sweeter aromatic such as citrus peel gives the bag a second register; a heavier material, a woody chip or a mild resin, holds what is left after the top note leaves. The proportions are a matter of taste, but the structure is not. A bag of one dried herb is a smell with a deadline.
 
 ## When the herb is not available
 
@@ -167,7 +167,7 @@ Traditional use is evidence of a tradition. It tells us that people classified, 
 
 A common misconception is that an entry in a great compendium settles the question of identity. It does not. The *Bencao Gangmu* is a record of what was known, believed, and debated in its own time, and it preserves the debate rather than dissolving it. That is precisely what makes it useful to a modern reader. It shows that the people closest to the material were unsure which names belonged to which plant, and it gives us permission to be careful rather than credulous.
 
-There is a second discipline in the naming history. The compendium itself flagged that two names might cover one plant or two. That is an unusually modern gesture — an admission of uncertainty inside an authoritative text — and it gives the buyer a model. When a name has been disputed for centuries, the response is not to pick the most convenient reading. The response is to confirm the species and say which name you are using.
+There is a second discipline in the naming history. The compendium itself flagged that two names might cover one plant or two. That is an unusually modern gesture, an admission of uncertainty inside an authoritative text, and it gives the buyer a model. When a name has been disputed for centuries, the response is not to pick the most convenient reading. The response is to confirm the species and say which name you are using.
 
 The distinction matters for how the page is read. A claim that 荆芥 "is used for" a condition belongs to the history of medicine, not to the chemistry of a sachet. A claim that 荆芥 smells green and fades quickly belongs to the material, and it can be checked by anyone with a bag of the dried herb. Keeping those two kinds of statement apart is the whole editorial discipline of this entry.
 

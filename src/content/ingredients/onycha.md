@@ -15,7 +15,7 @@ related: ["musk", "ambergris"]
 
 <img src="/images/onycha-raw-material-800x533.webp" alt="A single horny gastropod operculum, the raw material behind 甲香, photographed on a plain ground" width="800" height="533" loading="lazy">
 
-> **Direct answer:** Onycha (甲香, jiǎxiāng) is the operculum — the hard lid that closes a sea snail's shell — used in classical Chinese blended incense as a fixative rather than as a fragrance in its own right. It is an animal material, not a plant, resin, or mineral. Trade in it is now negligible, and modern reconstructions of old formulas generally omit or replace it.
+> **Direct answer:** Onycha (甲香, jiǎxiāng) is the operculum, the hard lid that closes a sea snail's shell, used in classical Chinese blended incense as a fixative rather than as a fragrance in its own right. It is an animal material, not a plant, resin, or mineral. Trade in it is now negligible, and modern reconstructions of old formulas generally omit or replace it.
 
 The entry treats onycha as history. That is not a downgrade. A material can be historically important and commercially dead at the same time, and the second fact is part of what a reader needs to know. The page explains what the object is, what the old formulas asked it to do, why the request made sense within the technology of the time, and why the same request is hard to satisfy today.
 
@@ -61,7 +61,7 @@ The Chinese name is descriptive and slightly misleading. 甲香 labels the objec
 
 The English name is older and stranger. Greek *onyx* names a fingernail, a claw, and a banded gemstone — the common thread being a hard, curved, translucent-looking object. Latin took the word, and European incense and pharmacology inherited it. The same term appears in the list of incense ingredients in Exodus 30:34, where it is often identified with an operculum; the identification is scholarly tradition rather than a chemical demonstration.
 
-Two names, two metaphors — shell and claw — and neither is a botanical description. That is appropriate for a material that was never a plant.
+Two names, two metaphors, shell and claw, and neither is a botanical description. That is appropriate for a material that was never a plant.
 
 ## The fixative claim, examined
 
@@ -88,7 +88,7 @@ That chain is a reconstruction of why the material was used. It is not a lab res
 
 ## 法制: the treatment step
 
-> **Direct answer:** Every classical formula that calls for 甲香 specifies 法制 — "treated" — before use. The raw operculum was not added as it came off the animal; it was cleaned and processed first.
+> **Direct answer:** Every classical formula that calls for 甲香 specifies 法制, "treated", before use. The raw operculum was not added as it came off the animal; it was cleaned and processed first.
 
 The word 法制 is a marker of a prepared material. In Chinese technical writing it signals that the substance requires handling before it can enter a formula: washing, soaking, heating, or combining with another material to correct an unwanted property.
 

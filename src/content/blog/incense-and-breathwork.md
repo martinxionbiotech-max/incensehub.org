@@ -46,7 +46,7 @@ Two things follow from that definition. The first is that the technique matters 
 
 The chain runs like this: attention drifts off the breath → the drift goes unnoticed for a while → a fixed cue is noticed as soon as attention touches it → noticing is the return → each return is one repetition of the practice. Shorten the second step and you get more repetitions in the same ten minutes. That is the entire mechanism, and it is a mechanism of attention rather than of physiology.
 
-This is why a cue should be *boring in the right way*. Something that changes constantly — a video, a conversation, a song with lyrics — gives attention fresh material and quietly turns the session into entertainment. A stick of incense changes almost imperceptibly: the scent sits at a near-constant level, and the smoke moves slowly enough that watching it is nearly the same as watching nothing. That near-nothingness is the feature.
+This is why a cue should be *boring in the right way*. Something that changes constantly (a video, a conversation, a song with lyrics) gives attention fresh material and quietly turns the session into entertainment. A stick of incense changes almost imperceptibly: the scent sits at a near-constant level, and the smoke moves slowly enough that watching it is nearly the same as watching nothing. That near-nothingness is the feature.
 
 ---
 
@@ -176,7 +176,7 @@ That third column is where the practices separate in practice. A meditation sess
 
 Three families behave well in a practice room. **Sandalwood** is warm, steady, and slow to fatigue. **Cedar** is drier and a little sharper, useful when sandalwood feels too sweet. **Frankincense** is brighter and works for morning sessions or for anyone who finds warm woods sleepy. A plain citrus note can serve as a light anchor, though it fades faster than a resin.
 
-Three families behave badly, at least for this purpose. Heavy sweet florals, sharp spices such as clove, and anything with a strong synthetic top note all announce themselves continuously. That is not a defect in those materials — a bold bakhoor is made for a different occasion — but a practice cue should be nearly forgettable between returns.
+Three families behave badly, at least for this purpose. Heavy sweet florals, sharp spices such as clove, and anything with a strong synthetic top note all announce themselves continuously. That is not a defect in those materials, a bold bakhoor is made for a different occasion, but a practice cue should be nearly forgettable between returns.
 
 Format follows the same logic. A thin coreless stick gives a low plume and a modest scent throw; resin on an electric heater gives the least smoke of all; a cone gives the most smoke per minute and the shortest burn. The [format comparison](/blog/which-incense-format/) sets out burn times and smoke volumes side by side.
 

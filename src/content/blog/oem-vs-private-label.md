@@ -34,17 +34,17 @@ The test is counterfactual. If the product would exist whether or not you ever c
 
 The incense trade uses "OEM" and "private label" loosely, sometimes for the same transaction. That looseness is expensive, because the two names describe contracts with different obligations, different risks, and different exit costs.
 
-**OEM** — original equipment manufacturing — is a build-to-specification arrangement. You arrive with a brief: a scent family, a burn behaviour, a stick dimension, a packaging concept, a price target. The factory translates that into a formula, produces samples, and iterates with you until the sample matches the brief closely enough to scale. You direct the development; the factory supplies process knowledge and capacity. Whether you end up owning the formula is a separate question, settled in writing, and not implied by the letters OEM.
+**OEM**, original equipment manufacturing, is a build-to-specification arrangement. You arrive with a brief: a scent family, a burn behaviour, a stick dimension, a packaging concept, a price target. The factory translates that into a formula, produces samples, and iterates with you until the sample matches the brief closely enough to scale. You direct the development; the factory supplies process knowledge and capacity. Whether you end up owning the formula is a separate question, settled in writing, and not implied by the letters OEM.
 
 **Private label** is a selection arrangement. The factory has a catalogue, or at least a set of proven products. You choose one, specify the label and the box, and take delivery. No formulation happens, because the formulation already exists. You are buying a product plus a branding service.
 
-The counterfactual test is the cleanest way to tell them apart in a conversation where a supplier is using the words interchangeably. Ask: *if I had never approached this factory, would this exact product still be in its catalogue?* A yes means private label. A no — because the product is being built around your brief — means OEM, whatever the invoice calls it.
+The counterfactual test is the cleanest way to tell them apart in a conversation where a supplier is using the words interchangeably. Ask: *if I had never approached this factory, would this exact product still be in its catalogue?* A yes means private label. A no, because the product is being built around your brief, means OEM, whatever the invoice calls it.
 
 The commercial consequence is worth stating plainly. In private label, your brand is the only thing that distinguishes the offer, because the product behind it is available to anyone else who asks. In OEM, the product itself can carry some of the distinction, if the formula is genuinely yours or genuinely exclusive.
 
 ## The four burdens, and who carries each
 
-Both routes distribute the same four burdens — development, tooling, inventory, and documentation — but they distribute them differently. Seeing where each burden lands explains most of the day-to-day difference between the two experiences.
+Both routes distribute the same four burdens (development, tooling, inventory, and documentation) but they distribute them differently. Seeing where each burden lands explains most of the day-to-day difference between the two experiences.
 
 | Burden | OEM | Private label |
 |---|---|---|
@@ -61,7 +61,7 @@ The table is the real cost comparison. A private-label quote often looks cheaper
 
 There is no price list in this industry, and a supplier who offers one is either quoting a single standard item or guessing. A quotation is assembled from a handful of cost drivers, and knowing them tells you which levers are worth pulling.
 
-**Material grade.** The aromatic load is the largest variable in a stick. A stick built around a natural resin or a wood powder behaves and costs differently from one built on a fragrance compound. Grade is not a moral category — a well-made compound stick can be excellent — but the quotation should say which it is.
+**Material grade.** The aromatic load is the largest variable in a stick. A stick built around a natural resin or a wood powder behaves and costs differently from one built on a fragrance compound. Grade is not a moral category, a well-made compound stick can be excellent, but the quotation should say which it is.
 
 **Format and dimension.** Diameter, length, core type, and coating thickness all change the machine settings and the cycle time. A bamboo-core stick and a coreless extruded stick are different production lines in miniature.
 
@@ -131,13 +131,13 @@ Ownership is the part of the deal that feels abstract until it matters. Four ass
 
 The pattern is consistent: the things a buyer assumes are included are exactly the things that are not. A brand is not a formula. Paying for a run is not buying the mould. Approving a sample is not owning the standard.
 
-For an OEM buyer, the formula question is the one that decides whether the investment is real. If the factory owns the recipe and merely licenses it to you, you have bought a private label with extra steps and a longer lead time. If you own it, you can move production, defend the product against copies, and treat the formula as an asset on a balance sheet. The [合香 blending system](/blog/hexiang-blending-system/) is useful here because it gives a vocabulary for what "the formula" actually consists of — base, supporting materials, accents, and the proportions between them — which makes the assignment clause specific instead of vague.
+For an OEM buyer, the formula question is the one that decides whether the investment is real. If the factory owns the recipe and merely licenses it to you, you have bought a private label with extra steps and a longer lead time. If you own it, you can move production, defend the product against copies, and treat the formula as an asset on a balance sheet. The [合香 blending system](/blog/hexiang-blending-system/) is useful here because it gives a vocabulary for what "the formula" actually consists of (base, supporting materials, accents, and the proportions between them) which makes the assignment clause specific instead of vague.
 
 ## Where private label turns into a trap
 
 Private label is a legitimate route, and for many sellers it is the correct one. The trap is not the route; it is entering it without noticing what it cannot do.
 
-The first limit is sameness. If the product is in the factory's catalogue, it is available to every other buyer who asks. Your differentiation has to come from brand, packaging, channel, and service, because it cannot come from the product. That is a viable business — many successful house brands are built exactly this way — but it is a marketing business, not a product business.
+The first limit is sameness. If the product is in the factory's catalogue, it is available to every other buyer who asks. Your differentiation has to come from brand, packaging, channel, and service, because it cannot come from the product. That is a viable business, many successful house brands are built exactly this way, but it is a marketing business, not a product business.
 
 The second limit is price compression. When several sellers offer the same item, the market converges on price, and the seller with the lowest overhead wins. A brand that has invested in positioning can hold a premium for a while; a brand that has invested only in a logo cannot.
 
@@ -261,7 +261,7 @@ The route question is easier when you start from what you actually have rather t
 | A retail chain and a price point | Private label, then OEM | Launch fast, learn the category, then differentiate | The upgrade path and the term of the supply agreement |
 | A single hero SKU with a story | OEM | The story has to be true of the product | Exclusive rights and the documentation behind the claims |
 
-The last row is the one buyers underestimate. A brand built on a story — a single-origin material, a traditional blend, a specific making method — needs a product that can substantiate the story. Private label can supply a good product, but it cannot supply a product that is uniquely yours, and a story that any competitor can also tell is not a moat.
+The last row is the one buyers underestimate. A brand built on a story (a single-origin material, a traditional blend, a specific making method) needs a product that can substantiate the story. Private label can supply a good product, but it cannot supply a product that is uniquely yours, and a story that any competitor can also tell is not a moat.
 
 ## Scoring a Sample: A Review Rubric
 
@@ -317,7 +317,7 @@ None of these require hostility to check. They require asking once, in writing, 
 
 **Position:** The route question is usually answered before the first email, by whether the buyer has a product or only a brand.
 
-**Reasoning:** Every practical difference between the routes — the sample loop, the minimum, the ownership clause, the differentiation — is downstream of that one fact. A buyer with a brief is buying development, whether or not they use the word OEM. A buyer with only a brand is buying a catalogue item, whether or not they admit it. Naming the situation correctly is most of the work.
+**Reasoning:** Every practical difference between the routes (the sample loop, the minimum, the ownership clause, the differentiation) is downstream of that one fact. A buyer with a brief is buying development, whether or not they use the word OEM. A buyer with only a brand is buying a catalogue item, whether or not they admit it. Naming the situation correctly is most of the work.
 
 **Boundary:** This is a framework for choosing, not a claim that one route produces better incense. A private-label product from a disciplined factory will outperform a badly briefed OEM product every time. The route sets the ceiling on differentiation, not the floor on quality.
 
@@ -339,7 +339,7 @@ OEM is a build-to-specification contract: the factory makes a product around a b
 
 ### Q: Is private label cheaper than OEM?
 
-Usually at the point of purchase, because the development and tooling costs were absorbed by whoever created the product first. That does not make it cheaper overall. Private label buys a product that competitors can also buy, and the savings are partly paid for in differentiation and in the absence of an owned recipe. OEM costs more up front and can produce an asset — a formula, a format, a defensible position — that private label cannot.
+Usually at the point of purchase, because the development and tooling costs were absorbed by whoever created the product first. That does not make it cheaper overall. Private label buys a product that competitors can also buy, and the savings are partly paid for in differentiation and in the absence of an owned recipe. OEM costs more up front and can produce an asset (a formula, a format, a defensible position) that private label cannot.
 
 ### Q: Can I start with private label and move to OEM later?
 
@@ -351,7 +351,7 @@ In private label, the factory owns the formula by default and you own the brand 
 
 ### Q: How long does each route take?
 
-Private label is production plus packaging and very little else, so scheduling and freight dominate its timeline. OEM adds a development loop — brief, sample, revision, production sample — and that loop is usually the longest part of the project. Neither has a universal duration, and any supplier who quotes one without knowing your specification is guessing. Ask for the timeline for your product, in writing, with the assumptions listed.
+Private label is production plus packaging and very little else, so scheduling and freight dominate its timeline. OEM adds a development loop (brief, sample, revision, production sample) and that loop is usually the longest part of the project. Neither has a universal duration, and any supplier who quotes one without knowing your specification is guessing. Ask for the timeline for your product, in writing, with the assumptions listed.
 
 ### Q: What should be in the first brief to a factory?
 

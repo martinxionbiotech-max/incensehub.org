@@ -16,7 +16,7 @@ author: "IncenseHub Editorial Team"
 
 <img src="/images/boshan-censer-bronze-han-1200x675.webp" alt="Ancient Chinese Boshan bronze mountain censer with smoke rising" width="1200" height="675" loading="lazy">
 
-**Scope:** The mountain is not scenery. It stands for the isles of the immortals — 蓬莱, 方丈, 瀛洲 — and for the Daoist hope of transcending death that ran through Han court culture. This is a page of cultural history, not a wellness claim.
+**Scope:** The mountain is not scenery. It stands for the isles of the immortals (蓬莱, 方丈, 瀛洲) and for the Daoist hope of transcending death that ran through Han court culture. This is a page of cultural history, not a wellness claim.
 
 ---
 
@@ -41,7 +41,7 @@ author: "IncenseHub Editorial Team"
 | Bowl (炉身) | Holds the burning aromatic material |
 | Lid (炉盖) | Cast as layered peaks, pierced so smoke escapes through the mountain |
 
-The base is the least discussed part and the most structural. A stemmed dish lifts the bowl clear of the surface beneath it and gives the vessel a silhouette that reads as an object, not a pot. Figure bases — a crouching animal or a human figure supporting the bowl — turn the support into part of the story, so the mountain appears to rest on a living bearer. The bowl is the working chamber, and its depth sets how much material can burn and how long the session lasts. The lid is where the craft becomes theatre.
+The base is the least discussed part and the most structural. A stemmed dish lifts the bowl clear of the surface beneath it and gives the vessel a silhouette that reads as an object, not a pot. Figure bases, a crouching animal or a human figure supporting the bowl, turn the support into part of the story, so the mountain appears to rest on a living bearer. The bowl is the working chamber, and its depth sets how much material can burn and how long the session lasts. The lid is where the craft becomes theatre.
 
 The lid is not a cover with holes punched for safety. Its peaks, figures, and animals are cast in relief, and the openings are placed among the ridges so the smoke has to negotiate the terrain on its way out. That placement is why the effect works: a hole in a flat lid produces a jet; a hole tucked behind a ridge produces a curl.
 
@@ -57,11 +57,11 @@ The same chain explains why the design is fragile in practice. A draught in the 
 
 ## What went into the bowl
 
-**Direct answer:** Han practice used raw aromatic material — resins, woods, dried herbs — placed loose in the bowl, not the pressed sticks and cones of later centuries.
+**Direct answer:** Han practice used raw aromatic material (resins, woods, dried herbs) placed loose in the bowl, not the pressed sticks and cones of later centuries.
 
 That difference changes what the object is for. A modern stick is engineered to burn evenly and cleanly, with smoke treated as something to minimise. Loose material in a Han bowl burned unevenly and smoked freely, and the smoke was the point. The vessel did not tolerate the smoke; it staged it.
 
-The reversal came later. 隔火焚香 — warming material over buried charcoal, with a mica or metal plate between fire and aromatic — deliberately suppressed combustion. Heat rose through the plate, the wood or resin gave off scent without burning, and the smoke dropped to almost nothing. The reward was a cleaner, more detailed scent and a longer session. The cost was the visible plume.
+The reversal came later. 隔火焚香 (warming material over buried charcoal, with a mica or metal plate between fire and aromatic) deliberately suppressed combustion. Heat rose through the plate, the wood or resin gave off scent without burning, and the smoke dropped to almost nothing. The reward was a cleaner, more detailed scent and a longer session. The cost was the visible plume.
 
 Set the two methods side by side and the history of the object becomes legible: a form built to display smoke lost its purpose when the culture decided smoke was a defect. The pierced mountain lid did not become ugly; it became irrelevant to the new goal.
 
@@ -69,7 +69,7 @@ Set the two methods side by side and the history of the object becomes legible: 
 
 **Direct answer:** The lid depicts the isles of the immortals, and that makes the burner a small model of a sacred geography rather than a decorated container.
 
-The three isles — 蓬莱, 方丈, 瀛洲 — belonged to a traditional belief about immortals living beyond the reach of ordinary life. Han court culture was saturated with the pursuit of longevity, and the burner translated that pursuit into an object small enough for a desk. Lighting it was a daily act of placing oneself in view of that imagined world.
+The three isles (蓬莱, 方丈, 瀛洲) belonged to a traditional belief about immortals living beyond the reach of ordinary life. Han court culture was saturated with the pursuit of longevity, and the burner translated that pursuit into an object small enough for a desk. Lighting it was a daily act of placing oneself in view of that imagined world.
 
 Read this way, the object's scale is part of its argument. A mountain range that fills a horizon has been reduced to something you can lift in two hands, and the smoke that would be weather on a real peak becomes a thread you can watch from a chair. The miniaturisation is not a convenience; it is the point. The sacred distance is collapsed into a room.
 
@@ -112,7 +112,7 @@ Patina and casting are reading aids, not a certificate. Layered, uneven surface 
 
 **Direct answer:** "博山" points at the mountain programme, not at a hole pattern, and a modern reproduction shares the look without inheriting the original's context.
 
-The common misconception is that any burner with a pierced mountain lid is a 博山炉. The name describes a specific Han conception — a sacred island range rendered as a vessel lid — and a later or modern object can copy the silhouette without the cosmology. For a buyer, that is not a reason to avoid reproductions; it is a reason to know which purchase you are making. A reproduction is a display object or, if properly made, a usable burner. An antique is a document of the Han. The two markets share a shape and almost nothing else.
+The common misconception is that any burner with a pierced mountain lid is a 博山炉. The name describes a specific Han conception, a sacred island range rendered as a vessel lid, and a later or modern object can copy the silhouette without the cosmology. For a buyer, that is not a reason to avoid reproductions; it is a reason to know which purchase you are making. A reproduction is a display object or, if properly made, a usable burner. An antique is a document of the Han. The two markets share a shape and almost nothing else.
 
 A second misconception concerns use. A decorative cast in resin or thin alloy will soften or scorch if lit. A bronze or lined ceramic reproduction with open piercings can hold a small coal or loose aromatic, provided the base is stable and the surface beneath is protected. Check the material before the first burn, not after. *Editorial view, not a verified fact.*
 
@@ -122,7 +122,7 @@ A second misconception concerns use. A decorative cast in resin or thin alloy wi
 The 博山炉 is the Han-dynasty bronze incense burner whose lid is cast as a miniature mountain range. Smoke rising from the bowl passes through piercings in the peaks and reads as mist over a sacred landscape. The effect is deliberate stagecraft, and the vessel is understood as a cosmological object rather than a simple container.
 
 ### Q: Where does the name 博山 come from?
-It translates roughly as "broad mountain" or "universal mountain." The name refers to the mountain form of the lid and, more deeply, to the isles of the immortals — 蓬莱, 方丈, 瀛洲 — that the peaks represent. The mountain is a sacred geography in miniature, not a generic landscape.
+It translates roughly as "broad mountain" or "universal mountain." The name refers to the mountain form of the lid and, more deeply, to the isles of the immortals (蓬莱, 方丈, 瀛洲) that the peaks represent. The mountain is a sacred geography in miniature, not a generic landscape.
 
 ### Q: What fuel went into the bowl?
 Raw aromatic materials: resins, woods, and dried herbs placed loose in the bowl. Pressed sticks and cones belong to later practice. Because the fuel burned directly, the smoke was abundant, and the pierced lid turned that abundance into the visual effect the object was designed around.
@@ -137,7 +137,7 @@ No. It shares the silhouette and can share the function if it is made of metal o
 
 ## Evidence status
 
-The material record here is archaeological and art-historical: surviving bronze vessels, their casting, and a mountain iconography read against Han culture. The period, the three-part form, and the link to the isles of the immortals rest on that record and on traditional belief, not on experiment. The page reports no measured burn test, and it makes no health claim about smoke. Statements about how to read a piece — programme before patina — are editorial guidance, not an authentication method. A claimed antiquity still needs expert examination, because handling and surface study cannot be replaced by a checklist.
+The material record here is archaeological and art-historical: surviving bronze vessels, their casting, and a mountain iconography read against Han culture. The period, the three-part form, and the link to the isles of the immortals rest on that record and on traditional belief, not on experiment. The page reports no measured burn test, and it makes no health claim about smoke. Statements about how to read a piece, programme before patina, are editorial guidance, not an authentication method. A claimed antiquity still needs expert examination, because handling and surface study cannot be replaced by a checklist.
 
 ## Sources
 

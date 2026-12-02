@@ -35,7 +35,7 @@ related: ["borneol", "borneol-oil", "camphor"]
 
 ## What the name covers
 
-> **Direct answer:** 艾纳香 names the plant and, by extension, the material harvested from it. It does not name the compound. The crystal sold as 艾片 is a product of that plant, and the two words — plant and product — are routinely used as if they were interchangeable.
+> **Direct answer:** 艾纳香 names the plant and, by extension, the material harvested from it. It does not name the compound. The crystal sold as 艾片 is a product of that plant, and the two words, plant and product, are routinely used as if they were interchangeable.
 
 This is the first thing to untangle, because almost every downstream confusion follows from it. 艾纳香 is a shrub. 艾片 is a crystalline solid obtained by distilling the shrub's leaves. One is agriculture, the other is processing, and they sit at different points in a supply chain with different economics.
 
@@ -74,7 +74,7 @@ Isomer matters because the natural sources do not give the same one. Tree-resin 
 
 A useful test is to imagine two sacks on a loading dock, both marked 冰片. One holds crystals distilled from leaves in a growing region with a long history of the craft. The other holds an industrial crystalline solid made in a chemical plant. Both are "borneol" in the sense that both contain the compound. Neither is a substitute for the other in a formula where the trace aromatics of the natural distillate are part of the effect.
 
-This is not snobbery about natural materials. It is a statement about information. Natural distillation carries a suite of minor components — other terpenes and their oxidation products — that shape how the material smells and how it behaves when heated. A purified or synthesised crystal carries far fewer. If your formula was built around the natural material, a pure crystal will read as thinner and more one-dimensional, and no amount of adjusting the dose fixes a difference in composition.
+This is not snobbery about natural materials. It is a statement about information. Natural distillation carries a suite of minor components, other terpenes and their oxidation products, that shape how the material smells and how it behaves when heated. A purified or synthesised crystal carries far fewer. If your formula was built around the natural material, a pure crystal will read as thinner and more one-dimensional, and no amount of adjusting the dose fixes a difference in composition.
 
 The same logic explains why price spreads are so wide and why they are not automatically a red flag. Leaf-distilled crystal and manufactured crystal sit at genuinely different cost structures. What should raise a question is a natural-source claim at a manufactured-source price, or a specification that lists "borneol" with no source, no isomer, and no form.
 
@@ -157,7 +157,7 @@ Cone and coil shapes sit between the two, weighted by density and by how tightly
 
 ## The classical record: 和合诸香 and 聚其烟
 
-> **Direct answer:** 本草纲目 (Bencao Gangmu), in the herb section 草之三, records 艾纳香 and quotes the 广志: 艾纳出西国，似细艾 — it came from the western regions and resembled fine mugwort — adding that it 可以和合诸香，烧之能聚其烟, can harmonise the many aromatics and, burned, gathers its smoke.
+> **Direct answer:** 本草纲目 (Bencao Gangmu), in the herb section 草之三, records 艾纳香 and quotes the 广志: 艾纳出西国，似细艾, it came from the western regions and resembled fine mugwort, adding that it 可以和合诸香，烧之能聚其烟, can harmonise the many aromatics and, burned, gathers its smoke.
 
 The quotation is short and it carries two separate claims. The first is geographical and botanical: a material from the west, resembling fine mugwort. That description is a period observation by someone handling dried leaf, and it explains the name — 艾 (mugwort) plus 纳 (to receive or take in) plus 香 (aromatic). The second claim is functional: it harmonises blends and it gathers smoke.
 
@@ -209,7 +209,7 @@ Price is the last signal and the one buyers reach for first. Wide spreads usuall
 
 The mugwort confusion is the most consequential because the two materials are used differently. Mugwort is burned as moxa, as a smudge, and in some regional incense traditions; its smoke is dense and its smell is green, sharp, and herbal. 艾纳香 is used in small doses as an aromatic component, and its value is the borneol it contains. Substituting one for the other because the names look alike produces a completely different product.
 
-The 冰片 confusion runs the other way. 冰片 is a trade term for the refined crystal and does not name a plant, so a packet labelled 冰片 could hold tree-resin material, leaf material, or manufactured material. 艾片 is the narrower term and names the leaf route specifically. If the distinction matters to your formula — and for a natural-source claim it does — ask for 艾片 and expect the answer to name *Blumea*.
+The 冰片 confusion runs the other way. 冰片 is a trade term for the refined crystal and does not name a plant, so a packet labelled 冰片 could hold tree-resin material, leaf material, or manufactured material. 艾片 is the narrower term and names the leaf route specifically. If the distinction matters to your formula, and for a natural-source claim it does, ask for 艾片 and expect the answer to name *Blumea*.
 
 ## Safety boundaries
 
@@ -229,7 +229,7 @@ For finished incense, the safety question is the ordinary one about smoke. Burni
 
 **Can I burn the dried leaves directly as incense?** You can, and it will smell camphoraceous and green, but you are burning leaf rather than using the aromatic the leaf is grown for. Direct burning gives a smoky, uneven result; distillation concentrates the volatile fraction and removes the leaf bulk that produces most of the smoke.
 
-**Why does 艾片 smell like camphor if it is not camphor?** Because borneol and camphor are closely related molecules — an alcohol and its corresponding ketone — and the nose reads them as similar. The cooling sensation comes from the same kind of trigeminal response in both. Similar smell is not the same compound.
+**Why does 艾片 smell like camphor if it is not camphor?** Because borneol and camphor are closely related molecules, an alcohol and its corresponding ketone, and the nose reads them as similar. The cooling sensation comes from the same kind of trigeminal response in both. Similar smell is not the same compound.
 
 **Is 冰片 the same as 艾片?** 冰片 is a general trade name for refined borneol crystal and does not specify a source. 艾片 is the leaf-distilled material from *Blumea balsamifera*. A 冰片 label could be tree-resin, leaf, or manufactured material, so the narrower word is the more useful one on a purchase order.
 
@@ -264,7 +264,7 @@ The botanical and historical claims on this page rest on three references: two f
 
 > **Direct answer:** The compound, the intermediate oil, camphor, and mugwort all have their own entries and are the natural next reads.
 
-The compound-level entry is [borneol](/ingredients/borneol/), and the intermediate oil has its own page at [borneol oil](/ingredients/borneol-oil/). Camphor — the material most often mistaken for borneol — is covered at [camphor](/ingredients/camphor/). For the family contrast that this page keeps returning to, see [mugwort](/ingredients/mugwort/). New readers may want the [scent guide](/blog/scent-guide/) for the vocabulary of camphoraceous and cooling notes, and [how the 合香 blending system works](/blog/hexiang-blending-system/) for the role structure that makes a harmoniser meaningful.
+The compound-level entry is [borneol](/ingredients/borneol/), and the intermediate oil has its own page at [borneol oil](/ingredients/borneol-oil/). Camphor, the material most often mistaken for borneol, is covered at [camphor](/ingredients/camphor/). For the family contrast that this page keeps returning to, see [mugwort](/ingredients/mugwort/). New readers may want the [scent guide](/blog/scent-guide/) for the vocabulary of camphoraceous and cooling notes, and [how the 合香 blending system works](/blog/hexiang-blending-system/) for the role structure that makes a harmoniser meaningful.
 
 ## Summary
 

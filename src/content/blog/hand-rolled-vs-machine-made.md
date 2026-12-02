@@ -55,7 +55,7 @@ Quality does not descend a single column. A pressed coreless stick sits nearer a
 
 **Direct answer:** A person shaping by hand adjusts binder, water and pressure by feel from batch to batch; a die freezes those variables and lets mechanical pressure do the forming.
 
-Binder is the quiet variable. Makko — powdered bark of *Machilus*, standard in Japanese-style work — holds the powder together and keeps the rod from shedding; gum binders do similar work elsewhere. The trade-off is blunt: more binder gives a forgiving dough, a slower burn and a duller scent, while less gives a brighter scent and more breakage.
+Binder is the quiet variable. Makko (powdered bark of *Machilus*, standard in Japanese-style work) holds the powder together and keeps the rod from shedding; gum binders do similar work elsewhere. The trade-off is blunt: more binder gives a forgiving dough, a slower burn and a duller scent, while less gives a brighter scent and more breakage.
 
 Hand work needs a forgiving dough. A roller cannot drive a lean, crumbly mix at production speed, so a hand recipe usually carries a higher binder share than the same aroma formula pushed through a die. The result is denser, slower and less sharp.
 
@@ -108,7 +108,7 @@ Imagine three sticks on one shelf. The first is cheap, perfectly even, smells st
 
 Now move one variable. Suppose the second stick costs as much as the third. Nothing about the object changed, so the price is now evidence of a positioning decision rather than a material one. Suppose instead the first stick is priced like the third: the buyer is paying for a story, because the object's tell-tales have not moved.
 
-Reading the shelf this way — object first, price second — is the habit that protects a buyer. Price is a claim about the object; the object itself is the evidence.
+Reading the shelf this way (object first, price second) is the habit that protects a buyer. Price is a claim about the object; the object itself is the evidence.
 
 ## Misconceptions that cost money
 
@@ -127,7 +127,7 @@ Reading the shelf this way — object first, price second — is the habit that 
 
 **Direct answer:** The forming route sets how tight a specification can honestly be, and machine tolerances written against hand work describe a product that cannot exist.
 
-The chain runs: forming route → process capability → honest tolerance → inspection plan. Hand work has a wider natural spread, so its specification is written as a band — diameter within a range, weight within a range, burn time within a range — with a stated sampling plan and accept/reject rule. A line has a narrow spread, so the same attributes can be pinned to tight numbers without turning each shipment into an argument.
+The chain runs: forming route → process capability → honest tolerance → inspection plan. Hand work has a wider natural spread, so its specification is written as a band (diameter within a range, weight within a range, burn time within a range) with a stated sampling plan and accept/reject rule. A line has a narrow spread, so the same attributes can be pinned to tight numbers without turning each shipment into an argument.
 
 | Attribute | Honest wording for hand work | Honest wording for a line |
 |---|---|---|
@@ -154,7 +154,7 @@ What follows is unglamorous: burn less, burn where air moves, keep flame away fr
 
 **Reasoning:**
 - The route explains irregularity, price floor and the shape of a tolerance band. It explains almost nothing about ingredients.
-- The material question has its own evidence — cold smell, label honesty, the way the room smells an hour later — and it does not care which bench shaped the rod.
+- The material question has its own evidence (cold smell, label honesty, the way the room smells an hour later) and it does not care which bench shaped the rod.
 - The two questions get conflated because the same two words are used for both in marketing copy. Separating them costs nothing and prevents most expensive mistakes.
 
 ## FAQ
@@ -172,7 +172,7 @@ No. Evenness signals process, not contents. A smooth wall means a die or a coati
 It does not. Burn rate responds to diameter, density, moisture, binder share and airflow, and any of those can slow a machine-made rod. A dense extruded stick can easily outlast a loosely wound one. Record burn time as a specification value; it is not a provenance test, and treating it as one rewards exactly the products built to game it.
 
 ### Q: Where does 合香 fit?
-合香 (hé xiāng) is a composing framework, and 君臣佐使 — chief, minister, assistant, guide — is traditional belief about how materials should be balanced rather than a laboratory method. It sits on the material axis: a 合香 formula can be wound by hand or run through a die. Reading it as proof of hand work is a category error.
+合香 (hé xiāng) is a composing framework, and 君臣佐使 (chief, minister, assistant, guide) is traditional belief about how materials should be balanced rather than a laboratory method. It sits on the material axis: a 合香 formula can be wound by hand or run through a die. Reading it as proof of hand work is a category error.
 
 ## Sources
 
@@ -192,7 +192,7 @@ It does not. Burn rate responds to diameter, density, moisture, binder share and
 ## Summary
 
 - The label answers a bench question; it does not answer an ingredient question.
-- Four families share the shelf — wound *masala*, pressed coreless, extruded botanical, dipped blank — and three axes separate them better than price does.
+- Four families share the shelf (wound *masala*, pressed coreless, extruded botanical, dipped blank) and three axes separate them better than price does.
 - Hand work needs forgiving dough, so binder and water run higher; a die runs leaner and steadier. That is the source of the burn difference.
 - Surface, cold smell, the snap and one burnt stick are cheap evidence. A badge is not.
 - Write the method into a bulk specification first; the tolerance band follows.

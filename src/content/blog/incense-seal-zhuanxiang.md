@@ -35,7 +35,7 @@ The timer claim rests on recorded practice rather than on a measured burn-rate s
 
 **Direct answer:** A 香篆 is a raised line of incense powder sitting on a flat bed of ash, held in a shape only by the care of the hand that laid it.
 
-A metal plate with the design cut clean through it — the 香篆模, or 香印 — rests on sieved ash. Powder goes into the channels, the plate lifts straight up, and what remains is a thin ridge tracing a character, a spiral, or a seal-script motif. Touch a flame to one end and the ember crawls the whole line.
+A metal plate with the design cut clean through it (the 香篆模, or 香印) rests on sieved ash. Powder goes into the channels, the plate lifts straight up, and what remains is a thin ridge tracing a character, a spiral, or a seal-script motif. Touch a flame to one end and the ember crawls the whole line.
 
 The design is always a single connected path. That is not an aesthetic preference; it is the operating condition. A break in the line is a break in the burn, which makes the whole format a test of continuity — and explains why the practice rewards a slow hand more than an expensive mould.
 
@@ -51,7 +51,7 @@ A common mistake is to treat the pattern as decoration with a pleasant smell att
 
 ## Five steps, two of them hard
 
-**Direct answer:** The sequence is short — level the ash, set the mould, fill it, lift it, light one end — but almost all of the risk lives in the fill and the lift.
+**Direct answer:** The sequence is short (level the ash, set the mould, fill it, lift it, light one end) but almost all of the risk lives in the fill and the lift.
 
 1. Sieve ash into the censer and level it.
 2. Rest the mould flat on the ash.
@@ -132,7 +132,7 @@ The terms are not interchangeable, and conflating them is the first confusion fo
 
 **Direct answer:** 香篆 makes the process visible, and visible process is what separates a ritual from a purchase.
 
-A stick asks nothing but a match. A seal asks for ten minutes of careful work before there is any scent at all, and that investment changes the experience: the burn feels earned, and the line collapsing into ash is a feedback loop no pre-made stick can offer. The distinction is between consuming incense and making it. Neither is superior — they answer different wants — but this format is built for the second want. *The author's view, not a verified fact.*
+A stick asks nothing but a match. A seal asks for ten minutes of careful work before there is any scent at all, and that investment changes the experience: the burn feels earned, and the line collapsing into ash is a feedback loop no pre-made stick can offer. The distinction is between consuming incense and making it. Neither is superior, they answer different wants, but this format is built for the second want. *The author's view, not a verified fact.*
 
 ## Summary
 

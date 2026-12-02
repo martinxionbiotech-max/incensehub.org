@@ -24,23 +24,23 @@ This hub carries seven of those formulas, from a court blend needing two agarwoo
 
 ## What a 香方 Actually Is
 
-**Direct answer:** A 香方 is a recipe in the kitchen sense — materials, quantities, method — and that unit, repeated hundreds of times, is what the classical canon consists of.
+**Direct answer:** A 香方 is a recipe in the kitchen sense (materials, quantities, method) and that unit, repeated hundreds of times, is what the classical canon consists of.
 
 The word divides cleanly: 香 (xiāng) is fragrance, 方 (fāng) is a formula or prescription. Put the two together and you get an instruction set — what goes in, how much of each, and what to do with it. Grind, steam, soak, age, form, burn: the verbs belong to the formula, not to commentary around it.
 
-The three canonical collections — 陈氏香谱, 洪芻香谱, and 香乘 — are recipe books first. Hundreds of entries, each one a working formula. They kept the craft alive precisely by recording procedure instead of an impression of how something smells.
+The three canonical collections (陈氏香谱, 洪芻香谱, and 香乘) are recipe books first. Hundreds of entries, each one a working formula. They kept the craft alive precisely by recording procedure instead of an impression of how something smells.
 
 Three words get conflated in English writing on the subject, and separating them prevents most confusion. 香谱 names the book — a catalogue of formulas, not one recipe. 香方 names a single formula inside it. 合香 names the practice of building a compound incense from several materials. A manual holds formulas; a formula describes a blend; the blend is the craft. Keeping the three apart makes the rest of this page easier to follow.
 
 What the English-language web tends to miss is the genre itself. Ask a search engine for a Chinese incense recipe and the results are modern blends and essential-oil projects; the canon does not surface. These pages are a narrow, careful bridge across that gap.
 
-**Why the form matters:** a formula is reproducible knowledge — you can hold it in your hand and attempt it — while a scent description is merely an opinion about a finished product. A craft survives a thousand years when its procedures are written down, and dies with its practitioners when only impressions are left.
+**Why the form matters:** a formula is reproducible knowledge, you can hold it in your hand and attempt it, while a scent description is merely an opinion about a finished product. A craft survives a thousand years when its procedures are written down, and dies with its practitioners when only impressions are left.
 
 ---
 
 ## The seven formulas in this cluster
 
-**Direct answer:** Seven recipes are translated here, spanning the full social range — an opulent court blend at one end, a roasted tree seed at the other — plus one contemporary revival written in the old idiom.
+**Direct answer:** Seven recipes are translated here, spanning the full social range (an opulent court blend at one end, a roasted tree seed at the other) plus one contemporary revival written in the old idiom.
 
 | Formula | Attribution | What defines it |
 |---|---|---|
@@ -54,7 +54,7 @@ What the English-language web tends to miss is the genre itself. Ask a search en
 
 Set the seven side by side and the tradition's breadth shows at once: 柏子香 asks for nothing but a seed, 花蕊夫人衙香 asks for musk and two grades of agarwood, and 江南李主帐中香 asks for a fruit. One corpus, three social registers.
 
-For a first read, take them by complexity rather than by date. 柏子香, built on a single roasted seed, shows the skeleton with nothing to hide behind. 雪中春信 comes next, where one signature note — camphor — has to hold its own against a warm wood base. A court blend such as 花蕊夫人衙香 belongs last, because it multiplies the roles: two agarwood grades, musk, and a binder, which only makes sense once the simpler structures are familiar. An hour in that order removes most of the initial intimidation.
+For a first read, take them by complexity rather than by date. 柏子香, built on a single roasted seed, shows the skeleton with nothing to hide behind. 雪中春信 comes next, where one signature note, camphor, has to hold its own against a warm wood base. A court blend such as 花蕊夫人衙香 belongs last, because it multiplies the roles: two agarwood grades, musk, and a binder, which only makes sense once the simpler structures are familiar. An hour in that order removes most of the initial intimidation.
 
 ---
 
@@ -90,28 +90,28 @@ The logic compresses to one line: a page that smooths over uncertainty is tellin
 | 钱 (qián) | 1/10 | roughly 3.7 g |
 | 分 (fēn) | 1/100 | roughly 0.37 g |
 
-Two other counting habits appear beyond those three units. Some entries tally individual pieces (枚) — one writes 一百枚白梅, a hundred white plums — which sidesteps the weight problem entirely. Others decline to count at all: 不计多少, "in whatever amount", is how 柏子香 puts it. And 二苏旧局, being contemporary, fixes no ratio worth the name.
+Two other counting habits appear beyond those three units. Some entries tally individual pieces (枚) (one writes 一百枚白梅, a hundred white plums) which sidesteps the weight problem entirely. Others decline to count at all: 不计多少, "in whatever amount", is how 柏子香 puts it. And 二苏旧局, being contemporary, fixes no ratio worth the name.
 
-Reproduction usually stalls right here. A 两 was not a fixed mass; over the centuries its gram equivalent wandered between roughly 31 and 41, and regional practice moved it further. Converting to grams therefore buys false precision. What survives is the proportion: when a formula sets 一两沉香 against 一钱檀香, the useful statement is a ten-to-one split between the woods, and that relation — not any number in grams — is the content. Each recipe page here follows the same rule, recording quantities as given or marking them unverified where the text is silent.
+Reproduction usually stalls right here. A 两 was not a fixed mass; over the centuries its gram equivalent wandered between roughly 31 and 41, and regional practice moved it further. Converting to grams therefore buys false precision. What survives is the proportion: when a formula sets 一两沉香 against 一钱檀香, the useful statement is a ten-to-one split between the woods, and that relation, not any number in grams, is the content. Each recipe page here follows the same rule, recording quantities as given or marking them unverified where the text is silent.
 
 ---
 
 ## The 君臣佐使 Skeleton, in Four Questions
 
-**Direct answer:** Any 合香 formula can be unpacked into four roles — chief, minister, assistant, guide — by asking four questions in order.
+**Direct answer:** Any 合香 formula can be unpacked into four roles (chief, minister, assistant, guide) by asking four questions in order.
 
 - **What carries the blend?** The chief — nearly always a wood, agarwood or sandalwood in most of these formulas.
 - **What rounds it off?** The minister — a lesser wood or a resin standing behind the chief.
 - **What gives it its name?** The assistant — the note the blend is known by.
 - **What holds it together?** The guide — a binder or a step, honey or steaming being the usual suspects.
 
-Treat the four questions as a diagnostic, not a form to fill in from a chart. A formula can leave the minister's seat empty (柏子香) or hand the assistant role to two ingredients pulling in opposite directions (二苏旧局 and its frankincense–amber pairing). The test is whether the structure stands — a dominant carrier, a support, a signature, a finish — regardless of how many items occupy each seat. The [合香 blending system](/blog/hexiang-blending-system/) sets out the full framework.
+Treat the four questions as a diagnostic, not a form to fill in from a chart. A formula can leave the minister's seat empty (柏子香) or hand the assistant role to two ingredients pulling in opposite directions (二苏旧局 and its frankincense–amber pairing). The test is whether the structure stands (a dominant carrier, a support, a signature, a finish) regardless of how many items occupy each seat. The [合香 blending system](/blog/hexiang-blending-system/) sets out the full framework.
 
 Seats are relational, not intrinsic. A wood that carries one blend can merely support the next, and a resin that lifts one formula can settle another. Reading a 香方 therefore means asking what each item does *here*, not what it is in the abstract. *That relational reading is an editorial interpretation of the classical roles, not a rule stated in the manuals.*
 
 A beginner can find the skeleton in about a minute without converting a single gram: locate the largest quantity (the chief), locate the smallest (usually the signature), then locate the binder or the process step. Those three moves give the structure of almost any formula in the collection.
 
-柏子香 makes the method concrete, and it is the awkward case worth working through. One material, roasted, measured 不计多少: the seed holds the chief's seat by default, the roasting step does the guide's work by fixing how the material releases, and the minister and assistant seats stay empty. The formula still passes the test — a carrier, a finish, nothing else — which is why a reader who can read 柏子香 can read the court blends too. Structure does not require four ingredients; it requires that a structure exist.
+柏子香 makes the method concrete, and it is the awkward case worth working through. One material, roasted, measured 不计多少: the seed holds the chief's seat by default, the roasting step does the guide's work by fixing how the material releases, and the minister and assistant seats stay empty. The formula still passes the test (a carrier, a finish, nothing else) which is why a reader who can read 柏子香 can read the court blends too. Structure does not require four ingredients; it requires that a structure exist.
 
 ---
 
@@ -153,7 +153,7 @@ The mismatch explains most misreadings. A classical formula was written by a pra
 
 ## The Register: What the Ingredient List Already Says
 
-**Direct answer:** You can place almost any classical incense on the tradition's social ladder by looking at one thing — how costly its chief material is — before reading a single proportion.
+**Direct answer:** You can place almost any classical incense on the tradition's social ladder by looking at one thing, how costly its chief material is, before reading a single proportion.
 
 | Band | Representative | Chief material | What the register signals |
 |---|---|---|---|
@@ -183,7 +183,7 @@ Put two versions side by side and the durable content separates from the noise. 
 
 ## Why study a formula you cannot make
 
-**Direct answer:** Even when a 香方 cannot be reproduced — the musk unavailable, the agarwood grade unaffordable, the units uncertain — the structure it teaches transfers to any blend you can actually make.
+**Direct answer:** Even when a 香方 cannot be reproduced (the musk unavailable, the agarwood grade unaffordable, the units uncertain) the structure it teaches transfers to any blend you can actually make.
 
 A sceptic may ask what a recipe is worth when the materials are out of reach. The answer is that the formula's lesson is the skeleton, not the finished incense:
 
@@ -191,7 +191,7 @@ read the chief → you learn what a dominant carrier looks like → read the ass
 
 The 君臣佐使 logic, the ratio discipline, and the four processing verbs are portable skills. A modern maker who cannot source the original materials can still borrow the architecture and the dosing habits, which is worth more than any single formula's gram count. The recipe teaches blending; the incense itself is the example, not the point.
 
-The boundary deserves stating plainly, because the wider web does not keep it. Search for Chinese incense and wellness language arrives within a screen or two. The 香谱 canon is a technical and cultural record — materials, proportions, processing — with no promised outcome attached. These pages stay on that side of the line: the formula is craft and history, attribution is flagged as legend, quantities are read as proportions, and nothing here asserts a health effect. That restraint separates a translation from a retelling with an agenda.
+The boundary deserves stating plainly, because the wider web does not keep it. Search for Chinese incense and wellness language arrives within a screen or two. The 香谱 canon is a technical and cultural record (materials, proportions, processing) with no promised outcome attached. These pages stay on that side of the line: the formula is craft and history, attribution is flagged as legend, quantities are read as proportions, and nothing here asserts a health effect. That restraint separates a translation from a retelling with an agenda.
 
 ---
 
@@ -211,7 +211,7 @@ Yes in principle, though not as a shopping list. Because the 两 drifted, the wo
 
 ### Q: Why has nobody translated these?
 
-The labour is large and the market is small. The entries sit across 陈氏香谱, 洪芻香谱 and 香乘, written in a terse classical register and full of terms — 合香, 奇楠, 沉水 — whose English equivalents were never standardized. Translating that takes a specialist's time and earns none of the traffic a product page earns, so commercial sites skip it. What an English reader finds instead is the modern layer: oils, blanks, and blends invented last year.
+The labour is large and the market is small. The entries sit across 陈氏香谱, 洪芻香谱 and 香乘, written in a terse classical register and full of terms (合香, 奇楠, 沉水) whose English equivalents were never standardized. Translating that takes a specialist's time and earns none of the traffic a product page earns, so commercial sites skip it. What an English reader finds instead is the modern layer: oils, blanks, and blends invented last year.
 
 ### Q: Why do some recipes count pieces instead of weighing?
 
@@ -219,7 +219,7 @@ Because a piece count sidesteps the gram problem. A weight in 两 or 钱 can onl
 
 ### Q: How do I tell an ancient formula from a modern one?
 
-Look at the manual it cites. An entry traced to 香乘 or a Song 香谱 is classical, with attribution flagged and proportions in 两 or 钱. An entry traced to 陈云君's contemporary 燕居香语 — 二苏旧局 is the example here — is a modern composition wearing the old idiom, and its proportions tend to be loose rather than fixed. The marker is the manual, not the style, because a modern author can write convincingly in the classical manner.
+Look at the manual it cites. An entry traced to 香乘 or a Song 香谱 is classical, with attribution flagged and proportions in 两 or 钱. An entry traced to 陈云君's contemporary 燕居香语, 二苏旧局 is the example here, is a modern composition wearing the old idiom, and its proportions tend to be loose rather than fixed. The marker is the manual, not the style, because a modern author can write convincingly in the classical manner.
 
 ---
 
@@ -243,7 +243,7 @@ Look at the manual it cites. An entry traced to 香乘 or a Song 香谱 is class
 
 ## Summary
 
-- A 香方 is a working formula — materials, proportions, procedure — not a description of a smell.
+- A 香方 is a working formula (materials, proportions, procedure) not a description of a smell.
 - The canonical handbooks (陈氏香谱, 洪芻香谱, 香乘) are recipe collections hundreds of entries deep, with almost nothing translated.
 - Read the name as legend, the quantity as a proportion, and some entries (二苏旧局) as twentieth-century work.
 - The 君臣佐使 structure unpacks through four questions: what carries, rounds, names, and binds.

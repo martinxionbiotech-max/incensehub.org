@@ -12,7 +12,7 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-**Direct answer:** A stick and a cone are the same dough shaped two ways, and the shape — not the recipe — sets the clock. A long narrow rod runs roughly twenty to sixty minutes; a squat pyramid runs roughly ten to fifteen. Neither is the upgrade of the other: the pick follows session length, smoke, and whether you want something to watch.
+**Direct answer:** A stick and a cone are the same dough shaped two ways, and the shape, not the recipe, sets the clock. A long narrow rod runs roughly twenty to sixty minutes; a squat pyramid runs roughly ten to fifteen. Neither is the upgrade of the other: the pick follows session length, smoke, and whether you want something to watch.
 
 ## Key facts
 
@@ -48,7 +48,7 @@ The travel path matters as much as the speed. A rod's ember walks a long flat li
 
 Build shifts the figure. A fine coreless Japanese rod lands near the short edge, about twenty-five to thirty minutes; a fat bamboo-cored one sits near the long edge, forty-five to sixty. Pyramids move the same way with their bulk and how hard they were pressed. Put both beside coils and resin in the [burn-time matrix](/blog/incense-burn-time-format-matrix/).
 
-The tidy rule — rod long, cone short — describes typical retail sizes, not a law. Burn time is mass multiplied by consumption rate, so a hefty cone and a skinny rod can meet. **"A cone is shorter" does not mean every cone finishes before every rod.** A large, tightly pressed cone can outlast a short, thin rod.
+The tidy rule (rod long, cone short) describes typical retail sizes, not a law. Burn time is mass multiplied by consumption rate, so a hefty cone and a skinny rod can meet. **"A cone is shorter" does not mean every cone finishes before every rod.** A large, tightly pressed cone can outlast a short, thin rod.
 
 What follows is a rule about planning, not about products: fit the burn to the session. A half-hour meditation wants a rod; a five-minute accent wants a cone. You can snuff either one early, but you cannot make a cone smoulder like a rod, because the geometry was fixed at the forming stage — before anyone struck a match. When the exact minute matters, the maker's stated time beats the shape's reputation.
 
@@ -87,7 +87,7 @@ The matrix exposes a quiet truth: the rod is the generalist, the cone the specia
 
 ## When each fits
 
-**Direct answer:** Take a rod for anything timed and unhurried — meditation, desk work, scent that should simply persist — and a cone for a brief burst or a visual flourish.
+**Direct answer:** Take a rod for anything timed and unhurried (meditation, desk work, scent that should simply persist) and a cone for a brief burst or a visual flourish.
 
 - **Stick** — twenty to sixty predictable minutes make it the default wherever scent must hold unattended. Constructions and holders are covered in [incense sticks](/blog/incense-sticks/).
 - **Cone** — ten to fifteen minutes suits a brief ritual, a quick room refresh, or a moment that does not need half an hour.
@@ -99,7 +99,7 @@ There is no right format in the abstract. A rod carrying a material you dislike 
 
 ## The Backflow Cone: A Visual Purchase
 
-**Direct answer:** A backflow cone is still a cone — same paste, same ten-to-fifteen-minute span — with a hollow channel that sends the smoke downward. The channel is a visual feature, not a scent or burn-time upgrade.
+**Direct answer:** A backflow cone is still a cone (same paste, same ten-to-fifteen-minute span) with a hollow channel that sends the smoke downward. The channel is a visual feature, not a scent or burn-time upgrade.
 
 The core is the entire trick. Lit normally, the enclosed channel cools and thickens the smoke → the denser smoke sinks and spills through a hole at the base → it cascades over a purpose-built burner with a matching opening. On a flat dish nothing forms, because the smoke has nowhere to descend.
 
@@ -109,7 +109,7 @@ So the deal involves two objects, and the denser output asks more of the room th
 
 ## Reading a cone before you light it
 
-**Direct answer:** Two visible checks — an even base and an intact, centred point — predict most of what a cone will do before a match is struck.
+**Direct answer:** Two visible checks (an even base and an intact, centred point) predict most of what a cone will do before a match is struck.
 
 What sets the burn also advertises the faults. Level foot, centred apex: the press was even → expect a steady ring. Broken apex or tilted foot: the press ran off-centre or the paste dried too far → ignition wanders → the burn leans or dies early. Nothing can be adjusted after the match; the silhouette is the outcome.
 
@@ -129,7 +129,7 @@ The hollow-centre case is the subtle one. A cone pressed too fast forms a hard o
 
 ## A Quality-Grading Table for Both Formats
 
-**Direct answer:** Both shapes can be graded by the same three physical checks — evenness, dryness, alignment — though the failure each check catches differs by geometry.
+**Direct answer:** Both shapes can be graded by the same three physical checks (evenness, dryness, alignment) though the failure each check catches differs by geometry.
 
 | Check | Stick | Cone |
 |---|---|---|
@@ -172,7 +172,7 @@ Set thickness from the space and the sitting: slender in a small shut room, stou
 
 **"Coreless" is an advantage for air quality, not for burn performance.** A coreless rod sheds no bamboo smoke and burns a touch cleaner, which matters in a small or sealed room. A bamboo-core rod stays straighter over a long burn and is less likely to sag or snap, which matters for a long, steady session in a draft.
 
-Pick the core by your priority — cleaner air or a sturdier burn — and stop treating coreless as an unconditional upgrade. The logic does not transfer to cones, which have no core to remove.
+Pick the core by your priority, cleaner air or a sturdier burn, and stop treating coreless as an unconditional upgrade. The logic does not transfer to cones, which have no core to remove.
 
 ---
 

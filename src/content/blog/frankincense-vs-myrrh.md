@@ -39,7 +39,7 @@ What the two genera share is the mechanism of production. A tree or shrub is sco
 
 ## What each material actually is
 
-**Direct answer:** Both are gum-resins — plant exudates that combine a resin fraction with a water-soluble gum fraction — collected as hardened tears from scored bark. Frankincense tears run pale, from milky white to amber; myrrh tears run reddish-brown to near black.
+**Direct answer:** Both are gum-resins, plant exudates that combine a resin fraction with a water-soluble gum fraction, collected as hardened tears from scored bark. Frankincense tears run pale, from milky white to amber; myrrh tears run reddish-brown to near black.
 
 A gum-resin is not a wood and not a flower. It is a secretion, which is why the trade treats it as its own material class alongside heartwood, peel, bud and bark. The gum fraction is what makes the raw material slightly sticky and water-dispersible; the resin fraction holds the aromatic compounds that vaporize when warmed.
 
@@ -131,7 +131,7 @@ Boswellic acids have been the subject of laboratory work on inflammatory pathway
 
 ## Grade is read by eye, before the match is struck
 
-**Direct answer:** Trade grading rests on four visible things — tear size, colour, clarity and cleanliness — and the eye test settles most of what a buyer needs to know before purchase. No laboratory is required to spot a dusty lot.
+**Direct answer:** Trade grading rests on four visible things (tear size, colour, clarity and cleanliness) and the eye test settles most of what a buyer needs to know before purchase. No laboratory is required to spot a dusty lot.
 
 The sorting logic is consistent across both resins:
 
@@ -213,7 +213,7 @@ What follows from this is a useful question to ask: how many passes did this lot
 
 Frankincense was burned in temples and churches across the Mediterranean and Near East, and its grade and origin were commercial concerns long before they were botanical ones. Myrrh carries a funerary and embalming record in the same region, alongside a medicinal reputation that made it a standard item in materia medica.
 
-In Chinese sources the two are habitually named together, and traditional formulas assign them complementary roles: one moving, one settling. That is a note on method — practitioners balancing materials inside a formula — not a statement about physiology.
+In Chinese sources the two are habitually named together, and traditional formulas assign them complementary roles: one moving, one settling. That is a note on method, practitioners balancing materials inside a formula, not a statement about physiology.
 
 Modern laboratory work exists on both. Boswellic acids from frankincense have been studied for activity on inflammatory pathways, and myrrh has been examined in small studies including oral-care applications. This page reports that such research exists and stops there. Preliminary or laboratory findings are not clinical evidence, and an incense article is the wrong place to stretch them.
 
@@ -285,7 +285,7 @@ Together each covers the other's failure mode: the citrus top gives the heavy ba
 | Creamy | Soft, dairy-adjacent roundness under the top notes | *B. sacra* more than *B. serrata* |
 | Smoky | Char rather than incense smoke | A sign of too much heat |
 
-Use these words in a fixed order — first impression, middle, tail — and a description becomes comparable between people. "Bitter and medicinal, then balsamic, no terpenic opening" is a usable report on a myrrh sample. "Nice" is not.
+Use these words in a fixed order (first impression, middle, tail) and a description becomes comparable between people. "Bitter and medicinal, then balsamic, no terpenic opening" is a usable report on a myrrh sample. "Nice" is not.
 
 The lexicon also exposes a common disagreement. Someone calling myrrh "sweet" usually means the balsamic middle; someone calling it "harsh" usually means the first thirty seconds at too much heat. Both report accurately on different parts of one arc.
 
@@ -305,13 +305,13 @@ Keep the notes. A page of dated observations about the same two materials across
 
 ## Where the material actually comes from
 
-**Direct answer:** A handful of named origins supply most commercial lots, and knowing them turns a vague continent into a predictable aroma. Frankincense from Dhofar — the southern governorate of Oman, centred on Salalah — is the classic *B. sacra* terroir, cool and green-citrus. Somali lots move through Berbera and Bosaso, where *B. carterii* dominates and the profile turns sharper and more lemon. *B. papyrifera* comes from dry woodland in northern Ethiopia and Eritrea and reads sweeter and piney. Myrrh shares the Somali and Ethiopian belt; Yemeni material from Hadramawt appears in smaller volumes and varies more lot to lot.
+**Direct answer:** A handful of named origins supply most commercial lots, and knowing them turns a vague continent into a predictable aroma. Frankincense from Dhofar (the southern governorate of Oman, centred on Salalah) is the classic *B. sacra* terroir, cool and green-citrus. Somali lots move through Berbera and Bosaso, where *B. carterii* dominates and the profile turns sharper and more lemon. *B. papyrifera* comes from dry woodland in northern Ethiopia and Eritrea and reads sweeter and piney. Myrrh shares the Somali and Ethiopian belt; Yemeni material from Hadramawt appears in smaller volumes and varies more lot to lot.
 
 ## Paperwork, packaging, and the moisture problem
 
 **Direct answer:** The documents attached to a lot answer narrower questions than buyers assume, and the packaging tells you more about how the material was handled than any certificate does.
 
-A supplier's sheet usually carries a product name, an origin, a harvest window, a lot number and a weight. Some lots travel with an analysis report, most often for distilled oil rather than raw resin. That report describes a volatile profile — which compounds are present and in what proportion — and it is genuinely useful for catching a mislabelled oil. It does not establish species identity for a bag of tears, because a chromatogram of a solid resin is a different exercise and few sellers commission one.
+A supplier's sheet usually carries a product name, an origin, a harvest window, a lot number and a weight. Some lots travel with an analysis report, most often for distilled oil rather than raw resin. That report describes a volatile profile, which compounds are present and in what proportion, and it is genuinely useful for catching a mislabelled oil. It does not establish species identity for a bag of tears, because a chromatogram of a solid resin is a different exercise and few sellers commission one.
 
 What the paperwork can do is make a lot traceable. A number that links the bag to a harvest window and a named origin lets you compare two purchases years apart, which is the only way to learn whether a supplier's "first grade" is stable or improvised. Keep those numbers. A buyer with three years of lot numbers and tasting notes knows more about a supply chain than a buyer with a certificate and no history.
 
@@ -325,7 +325,7 @@ A clumped bag is not proof of fraud. It is proof of a warm, damp journey, and th
 
 ## What price is actually tracking
 
-**Direct answer:** Price differences between two lots of the same named resin usually track species, harvest labour and distance — in that order — and grade comes fourth. A buyer who compares on grade alone is often comparing two different materials.
+**Direct answer:** Price differences between two lots of the same named resin usually track species, harvest labour and distance, in that order, and grade comes fourth. A buyer who compares on grade alone is often comparing two different materials.
 
 Species sets the floor. A *B. sacra* lot from a smallholding in Dhofar and a *B. serrata* lot from central India do not share a cost base, and no amount of sorting closes the gap. Harvest labour sets the next step: tapping is manual, seasonal and skilled, and a lot that took more passes to collect carries that cost. Distance and handling add the rest, with small consignments paying proportionally more per kilo than container loads.
 

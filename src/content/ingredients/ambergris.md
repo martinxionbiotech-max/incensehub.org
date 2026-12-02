@@ -13,7 +13,7 @@ last_reviewed: "2026-09-27"
 related: ["sandalwood", "agarwood"]
 ---
 
-> **Direct answer:** Ambergris — 龙涎香, lóngxiánxiāng — begins as a fatty mass inside the sperm whale and becomes the perfumer's amber only after years at sea. It is an animal secretion, not a plant or a mineral, and the sweet, salty, waxy smell people pay for is the result of oxidation rather than of anything the living whale produces.
+> **Direct answer:** Ambergris (龙涎香, lóngxiánxiāng) begins as a fatty mass inside the sperm whale and becomes the perfumer's amber only after years at sea. It is an animal secretion, not a plant or a mineral, and the sweet, salty, waxy smell people pay for is the result of oxidation rather than of anything the living whale produces.
 
 ## The short version
 
@@ -144,7 +144,7 @@ For a reader, the useful question is not "is this natural or synthetic" in the a
 
 CITES is the convention that regulates international trade in endangered species. A listing does not make the animal illegal everywhere; it makes cross-border trade subject to permits and controls. For a buyer, the practical questions are where the material came from, where it is now, and where it is going. A piece that is legal to possess in one country may be illegal to import into another.
 
-The law is also not a certificate of authenticity. A permit can accompany a fake, and a genuine piece can lack paperwork. The two questions — is it real, is it legal — run on separate tracks. A seller who answers one and not the other has not answered the buyer's problem.
+The law is also not a certificate of authenticity. A permit can accompany a fake, and a genuine piece can lack paperwork. The two questions (is it real, is it legal) run on separate tracks. A seller who answers one and not the other has not answered the buyer's problem.
 
 For this page, the legal frame is part of the subject, not a disclaimer bolted on at the end. Ambergris is a historical material whose trade is constrained because its source is a protected marine mammal. That constraint is one reason the synthetic dominates, and one reason a collector should treat natural pieces as documented objects rather than casual purchases.
 
@@ -212,7 +212,7 @@ Finally, write down what you do not know. If you cannot tell whether the lump is
 
 > **Direct answer:** A collected piece is only as good as its paperwork. Give it a lot number, keep the original label, record every transfer and store it away from heat and light. A documented ordinary piece is worth more than an undocumented exceptional one.
 
-The first administrative act is to assign an identifier. A short code with the year and a sequence — for example, a two-letter location code, the year and a number — is enough. Write it on the bag, not on the piece. A label written directly on a waxy surface will smudge or flake, and the number will be lost.
+The first administrative act is to assign an identifier. A short code with the year and a sequence (for example, a two-letter location code, the year and a number) is enough. Write it on the bag, not on the piece. A label written directly on a waxy surface will smudge or flake, and the number will be lost.
 
 Keep the original packaging. The bag, the tape, the handwritten note from the finder and the photograph taken at the beach are all part of the object's history. If the piece is later offered for sale, those small items are the difference between a story and a trail. Store them together in a larger box, with a copy of the notes kept separately.
 
@@ -278,7 +278,7 @@ That history explains a confusion that persists on labels. The words are cousins
 
 The trade routes themselves shaped the reputation. Ambergris moved with the same monsoon and coastal shipping that carried spices, resins and textiles. It was small, light and valuable, which made it easy to carry and easy to tax. It appeared in ports far from any sperm whale, which added to its mystery: the material arrived, but the animal did not. A substance that could not be traced to a local source invited stories, and the dragon story is one of them.
 
-The Chinese name took a different route. 龙涎香 does not borrow the Arabic term; it describes the material as dragon saliva. The two naming traditions agree on the essentials — sea-borne, fragrant, rare — and disagree on the origin. That disagreement is useful to a reader. It shows that the material was explained before it was understood, in more than one culture, and that the explanations were poetic rather than empirical.
+The Chinese name took a different route. 龙涎香 does not borrow the Arabic term; it describes the material as dragon saliva. The two naming traditions agree on the essentials (sea-borne, fragrant, rare) and disagree on the origin. That disagreement is useful to a reader. It shows that the material was explained before it was understood, in more than one culture, and that the explanations were poetic rather than empirical.
 
 The modern word has drifted again. In perfumery, "ambergris" often names a note rather than a substance. In jewellery, "amber" names a fossil resin. In older texts, both words can appear in the same paragraph without a clear distinction. Reading historical sources therefore requires a pause: which amber is meant, and which trade is speaking.
 

@@ -36,7 +36,7 @@ related: ["rosemary", "sage", "bay-leaf"]
 
 **Direct answer:** *Thymus vulgaris* is a small evergreen subshrub, not a soft annual herb. It keeps a woody framework through the year, pushes soft flowering stems each season, and carries tiny opposite leaves whose oil glands sit near the surface.
 
-The plant belongs to a Mediterranean pattern: dry summers, rocky or thin soils, strong light, and a long history of human disturbance. Those conditions favour a compact shrub that invests in volatile chemistry rather than in large soft leaves. The result is a plant that looks modest — a low mound of small, grey-green leaves — and smells far larger than it looks. Gardeners know it as a border herb; cooks know it as a savory leaf; the fragrance trade knows it as a source of an oil whose chemistry is unusually variable.
+The plant belongs to a Mediterranean pattern: dry summers, rocky or thin soils, strong light, and a long history of human disturbance. Those conditions favour a compact shrub that invests in volatile chemistry rather than in large soft leaves. The result is a plant that looks modest (a low mound of small, grey-green leaves) and smells far larger than it looks. Gardeners know it as a border herb; cooks know it as a savory leaf; the fragrance trade knows it as a source of an oil whose chemistry is unusually variable.
 
 The leaf is the part that matters. Each leaf is small, lance-shaped to oval, often slightly rolled at the edge, and dotted with glands that release scent when the surface is bruised. The glands are the reason a handful of thyme can perfume a room while a whole bunch of parsley cannot. The chemistry is stored at the surface, ready to evaporate, which is also the reason thyme loses its top notes faster than a resin or a wood.
 

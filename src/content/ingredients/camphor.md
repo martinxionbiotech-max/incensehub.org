@@ -336,13 +336,13 @@ The third is the nose's own adaptation. Camphor is a strong stimulus and the rec
 
 What follows from this is a division of labour. Use the nose to confirm identity and catch contamination, use the break and the paper test to judge condition, and use a burn to judge the only thing that finally matters to an incense maker: how the note sits in the timeline of a stick. None of the three replaces another, and the last cannot be done in a shop.
 
-The editorial judgment behind that division is simple. A material is bought for a job, and the job is a burn, a chest or a sachet. Judge it in the application it will serve, and accept that some questions a buyer wants answered — origin, for one — are settled by paperwork rather than by the senses.
+The editorial judgment behind that division is simple. A material is bought for a job, and the job is a burn, a chest or a sachet. Judge it in the application it will serve, and accept that some questions a buyer wants answered (origin, for one) are settled by paperwork rather than by the senses.
 
 ## FAQ
 
 **Is camphor the same as camphor wood?** No. 樟木 is the aromatic wood, used for carving, chests and chips; 樟脑 is the white crystal distilled from that wood. They come from the same tree but are different commercial materials with different strengths, doses and uses.
 
-**What is the difference between camphor and borneol?** They are separate materials with separate sources. 樟脑 is the distillate of *Cinnamomum camphora* wood; 龙脑 is obtained from *Dryobalanops aromatica* or *Blumea balsamifera*. The resemblance is sensory — both read cool and piercing — and it is no licence to swap one for the other in a formula.
+**What is the difference between camphor and borneol?** They are separate materials with separate sources. 樟脑 is the distillate of *Cinnamomum camphora* wood; 龙脑 is obtained from *Dryobalanops aromatica* or *Blumea balsamifera*. The resemblance is sensory, both read cool and piercing, and it is no licence to swap one for the other in a formula.
 
 **Does camphor make incense last longer?** No. It is one of the most volatile materials in the blend, so it leaves early. A camphor note is an opening, not a fixative. A blend that needs longevity should look to resins and slower-releasing woods.
 

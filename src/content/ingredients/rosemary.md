@@ -55,7 +55,7 @@ Rosemary's native range runs across the Mediterranean — southern Europe, North
 
 The quotations are worth reading closely because they show what kind of object rosemary was in third-century China. 广志 says 出西域, "from the Western Regions". 魏略 says 出大秦国 — 大秦 being the Chinese name for the Roman sphere, the eastern Mediterranean world reached through Parthian and Central Asian intermediaries. Both statements are about origin, not about technique.
 
-The plant was impressive enough to be moved. The record notes that it was transplanted to the imperial court in the 魏文帝 period, and the phrase attached to it — 可佩服，令人衣香 — describes something worn about the person so that the clothes carry its scent. That is a sachet use, or a sprig tucked into clothing, not a censer use. The Wei court also produced a rhapsody on the plant (迷迭香赋), which tells you it was treated as a cultivated curiosity worthy of literary attention.
+The plant was impressive enough to be moved. The record notes that it was transplanted to the imperial court in the 魏文帝 period, and the phrase attached to it, 可佩服，令人衣香, describes something worn about the person so that the clothes carry its scent. That is a sachet use, or a sprig tucked into clothing, not a censer use. The Wei court also produced a rhapsody on the plant (迷迭香赋), which tells you it was treated as a cultivated curiosity worthy of literary attention.
 
 What the record does not contain is just as informative. There is no proportion, no preparation method, no instruction to grind it with sandalwood or to seal it in a jar. A material that had entered the recipe canon would leave traces of that kind. Rosemary left a name, an origin story, and a court anecdote.
 
@@ -63,7 +63,7 @@ The honest reading, then, is that rosemary is **documented but not adopted**. Pr
 
 ## Why it never entered the recipe canon
 
-**Direct answer:** The classical Chinese incense canon is organised around materials that smoulder and hold heat — agarwood, sandalwood, frankincense, myrrh, benzoin, borneol — with a supporting cast of roots and aromatics such as 甘松 and 藿香. Rosemary had no trade network, no religious use, and no processing tradition behind it, so it stayed a curiosity.
+**Direct answer:** The classical Chinese incense canon is organised around materials that smoulder and hold heat (agarwood, sandalwood, frankincense, myrrh, benzoin, borneol) with a supporting cast of roots and aromatics such as 甘松 and 藿香. Rosemary had no trade network, no religious use, and no processing tradition behind it, so it stayed a curiosity.
 
 The canon's structure explains the exclusion. A classical blend is built like a small administration: a chief material that carries the composition, ministers that support it, an assistant that modifies a facet, and a guide that pushes the scent outward. That grammar works with materials that release slowly and predictably. A thin leaf that gives up its oil in one burst does not fit the role of a chief, and it is too loud to be a quiet assistant.
 
@@ -157,7 +157,7 @@ The mechanism is the same one that governs every aromatic plant material, and it
 - **Oil on the surface.** A dipped or sprayed stick → the oil sits as a film → the warm zone volatilises it early → rosemary peaks in the first minutes → the rest of the stick is base and smoke.
 - **Oil in the core.** Oil mixed into the damp mass → binder and wood insulate it → release is slower and cooler → the note lasts longer but loses its sharpness.
 
-A sachet avoids the problem entirely. At room temperature the oil evaporates slowly, and camphor — a solid volatile — sublimes gradually, so a linen bag keeps a clean herbal smell for months. The same chemistry that makes the leaf a poor solo burn makes it an excellent cold-air material.
+A sachet avoids the problem entirely. At room temperature the oil evaporates slowly, and camphor, a solid volatile, sublimes gradually, so a linen bag keeps a clean herbal smell for months. The same chemistry that makes the leaf a poor solo burn makes it an excellent cold-air material.
 
 There is a middle route, too. 隔火熏香, the indirect method in which material is warmed over a mica plate or a bed of ash rather than ignited, keeps the temperature below the pyrolysis range. Rosemary responds well to it: the cineole and camphor come off cleanly, and the harsh smoke note never develops.
 
@@ -174,7 +174,7 @@ There is a middle route, too. 隔火熏香, the indirect method in which materia
 | Powder | Free-flowing, aromatic when disturbed | Damp, dull, smells of cardboard |
 | Oil | Stated chemotype, batch analysis, clear origin | "Pure rosemary oil" with no further detail |
 
-Rosemary has no formal grading ladder, and it does not need one. It is an abundant crop, not a scarce one, so the meaningful distinctions are freshness, cleanliness, and — for the oil — chemotype. A beautiful leaf with no smell is worse than a plain leaf that fills the room when crushed.
+Rosemary has no formal grading ladder, and it does not need one. It is an abundant crop, not a scarce one, so the meaningful distinctions are freshness, cleanliness, and, for the oil, chemotype. A beautiful leaf with no smell is worse than a plain leaf that fills the room when crushed.
 
 One confusion is worth clearing. The name change from *Rosmarinus* to *Salvia* is taxonomy, not quality. A supplier selling "Rosmarinus officinalis oil" is not selling an older or better material; they are using an older synonym. Judge the batch, not the label's vintage.
 

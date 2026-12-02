@@ -15,7 +15,7 @@ related: ["turmeric", "zedoary"]
 
 <img src="/images/aromatic-turmeric-raw-material-800x533.webp" alt="Raw Aromatic Turmeric (Curcuma aromatica) material, editorial still life" width="800" height="533" loading="lazy">
 
-**Direct answer:** 郁金 (yùjīn) — aromatic turmeric, sometimes sold as wild turmeric — is the dried underground stem of *Curcuma aromatica*, a Zingiberaceae perennial whose range runs through South and Southeast Asia and into cultivation in southern China. The aroma is warm, earthy and camphoraceous with a bitter finish, and that aroma, not colour, is what the material is bought for. Two other *Curcuma* rhizomes trade under adjacent names, so identification comes before evaluation.
+**Direct answer:** 郁金 (yùjīn) (aromatic turmeric, sometimes sold as wild turmeric) is the dried underground stem of *Curcuma aromatica*, a Zingiberaceae perennial whose range runs through South and Southeast Asia and into cultivation in southern China. The aroma is warm, earthy and camphoraceous with a bitter finish, and that aroma, not colour, is what the material is bought for. Two other *Curcuma* rhizomes trade under adjacent names, so identification comes before evaluation.
 
 ## Key facts
 
@@ -44,7 +44,7 @@ There is a second fork inside the same name. Three *Curcuma* rhizomes circulate 
 - **郁金** (*Curcuma aromatica*) — this entry, the aromatic rhizome called "wild turmeric" in English.
 - **莪术** — the zedoary group (*Curcuma zedoaria* and *C. phaeocaulis*), treated in tradition as the most strongly medicinal of the three.
 
-All three are warm, earthy, camphoraceous rhizomes of one genus. Sliced and dried, they can read as variations on a single material. Appearance therefore settles very little: the species has to be established from the paperwork and a cross-section before anyone judges the lot. The neighbouring entries — [turmeric](/ingredients/turmeric/) and [zedoary](/ingredients/zedoary/) — carry the other two identifications.
+All three are warm, earthy, camphoraceous rhizomes of one genus. Sliced and dried, they can read as variations on a single material. Appearance therefore settles very little: the species has to be established from the paperwork and a cross-section before anyone judges the lot. The neighbouring entries, [turmeric](/ingredients/turmeric/) and [zedoary](/ingredients/zedoary/), carry the other two identifications.
 
 ### Reading a label
 
@@ -64,7 +64,7 @@ The table is a screening aid, not a laboratory method. It exists because most �
 
 The genus *Curcuma* sits inside Zingiberaceae, the same family that supplies galangal (高良姜), sand ginger (山柰), cardamom and common ginger. Family membership explains the shared warmth: these plants store aromatic material in underground stems, and the chemistry of that storage gives the whole group its recognisable ginger-family signature. *Curcuma* narrows the register further, toward earth and camphor rather than citrus.
 
-Botanical descriptions place *C. aromatica* among the large-leaved *Curcuma* herbs, with a branched rhizome and upright foliage that is broad rather than the narrow blade of common ginger. Commercial interest stops at the underground stem: it is lifted, cleaned and dried, and every downstream form — slice, powder, oil — begins there.
+Botanical descriptions place *C. aromatica* among the large-leaved *Curcuma* herbs, with a branched rhizome and upright foliage that is broad rather than the narrow blade of common ginger. Commercial interest stops at the underground stem: it is lifted, cleaned and dried, and every downstream form (slice, powder, oil) begins there.
 
 The species name is the practical anchor. "Wild turmeric" is a trade nickname, and nicknames travel badly: the same English phrase has been applied to more than one *Curcuma* in different markets. *Curcuma aromatica* is a stable, checkable identity in a way that "wild turmeric" is not. The [Flora of China entry](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200028365) is the reference to hold against a supplier's claim, together with the [GBIF record](https://www.gbif.org/species/2757544).
 
@@ -76,7 +76,7 @@ Scent descriptions of this rhizome cluster around four words: earthy, camphorace
 
 That sequence is why the material is so often described as "medicinal." The word is a sensory description, not a therapeutic claim. Camphor-like notes read as sharp, cooling and clinical in most noses, and a rhizome that leads with them will always sound more like a pharmacy than a spice rack. Turmeric, by contrast, leads with warmth and a slightly harsh, mustardy earth, and its colour reinforces the culinary association before the nose has finished.
 
-For blending, the practical consequence is that 郁金 does not behave like a soft earthy powder. It has a top-note gesture — a brief lift — and then a grounded body. A formulator who expects the material to sit flat and warm from the first second will over-dose it; the lift arrives early and then retreats.
+For blending, the practical consequence is that 郁金 does not behave like a soft earthy powder. It has a top-note gesture, a brief lift, and then a grounded body. A formulator who expects the material to sit flat and warm from the first second will over-dose it; the lift arrives early and then retreats.
 
 > **Editorial view:** the "medicinal" reading of 郁金 is a description of its camphor fraction, not evidence of potency. We treat it as a sensory category and make no health claim of any kind.
 
@@ -185,7 +185,7 @@ A second practical point concerns grinding. A coarser powder releases its volati
 
 > **Direct answer:** Burning incense releases smoke and airborne particulate, and grinding the rhizome raises dust. Ventilation, distance and dust control are the practical precautions.
 
-Burning incense releases smoke and airborne particulate; grinding the rhizome releases dust. Both call for ventilation — a mask and an extractor at the mill, an open window or a fan at the burner — and neither belongs in a sealed room. Keep lit material and loose powder away from children and pets, and store the rhizome dry, because dampness brings mould long before it brings a change in scent. Treat the page as reference material for selecting and handling a botanical, not as clinical guidance. The [safety guide](/safety/) covers the precautions that apply to every combustible incense material.
+Burning incense releases smoke and airborne particulate; grinding the rhizome releases dust. Both call for ventilation (a mask and an extractor at the mill, an open window or a fan at the burner) and neither belongs in a sealed room. Keep lit material and loose powder away from children and pets, and store the rhizome dry, because dampness brings mould long before it brings a change in scent. Treat the page as reference material for selecting and handling a botanical, not as clinical guidance. The [safety guide](/safety/) covers the precautions that apply to every combustible incense material.
 
 ## The 君臣佐使 frame, and what it does not decide
 
@@ -193,7 +193,7 @@ Burning incense releases smoke and airborne particulate; grinding the rhizome re
 
 The four roles describe what a material is doing in a formula. The sovereign (君) sets the character a user would name if asked what the blend smells of. The minister (臣) supports that character and gives it body. The assistant (佐) moderates — softening an edge, cutting sweetness, adding contrast. The guide (使) carries the whole thing, often a lighter or more mobile note that opens the composition. The vocabulary comes from classical formula writing, and incense makers borrowed it because it describes a real problem: a blend of eight aromatics still has to have one identity.
 
-Where does an aromatic rhizome like 郁金 sit? In most readings it is an assistant or a minister, never the sovereign. It has character — camphor, earth, bitterness — but that character is a modifier rather than a subject. A blend built around 郁金 would have to answer the question "what does it smell of?" with a material that most users cannot name by nose, which is a commercial as well as an aesthetic problem.
+Where does an aromatic rhizome like 郁金 sit? In most readings it is an assistant or a minister, never the sovereign. It has character (camphor, earth, bitterness) but that character is a modifier rather than a subject. A blend built around 郁金 would have to answer the question "what does it smell of?" with a material that most users cannot name by nose, which is a commercial as well as an aesthetic problem.
 
 The frame's limit is that it ranks roles, not quantities. Knowing that a material is an assistant tells you nothing about how much of it belongs in the bowl. Two blenders can agree completely on the hierarchy and still produce very different sticks, because the hierarchy is qualitative. That gap is where sampling, not philosophy, has to do the work.
 
@@ -264,7 +264,7 @@ There is a formulation reason to keep the distinction sharp. The oil carries the
 ## FAQ
 
 **Is 郁金 the same as the tulip 郁金香?**
-No. The rhizome carries 郁金; the ornamental tulip carries 郁金香. Both names flatter their owner with the same phrase — "aromatic gold" — yet the plants sit in different families and share nothing beyond the characters. A purchase order that confuses them is a purchase order for the wrong kingdom of material.
+No. The rhizome carries 郁金; the ornamental tulip carries 郁金香. Both names flatter their owner with the same phrase, "aromatic gold", yet the plants sit in different families and share nothing beyond the characters. A purchase order that confuses them is a purchase order for the wrong kingdom of material.
 
 **Can I substitute culinary turmeric for 郁金 in a blend?**
 Only with clear-eyed acceptance of what changes. Turmeric brings warmth and colour but a different top note and a much stronger pigment load. If the formula depends on a camphoraceous lift, turmeric will not supply it. If the material is a quiet background warmth, the swap can work — but the blend will look different and smell less medicinal.
@@ -273,7 +273,7 @@ Only with clear-eyed acceptance of what changes. Turmeric brings warmth and colo
 Because volatile aromatics leave the powder over time. Grinding multiplies surface area, and every exposed surface is a route out for the camphor fraction. Whole rhizome stored dry and milled close to use keeps its lift far longer than a bag of powder opened repeatedly.
 
 **Is 郁金 a wood or a resin?**
-Neither. It is a rhizome — an underground stem — that has been dried. That distinction matters in blending because rhizome powders behave like starches and fibres, not like resin tears or wood dust: they absorb binder differently and burn differently.
+Neither. It is a rhizome, an underground stem, that has been dried. That distinction matters in blending because rhizome powders behave like starches and fibres, not like resin tears or wood dust: they absorb binder differently and burn differently.
 
 **What part of the plant is used?**
 The rhizome. The aerial stems and leaves are not the traded material, and the aromatic oil recorded in the *Xiangcheng* is distilled from the rhizome, not from the leaf.

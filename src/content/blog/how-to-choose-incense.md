@@ -16,7 +16,7 @@ author: "IncenseHub Editorial Team"
 
 ## Key facts
 
-No product is ranked or sold here. What follows is a sequence — purpose, shape, contents, smoke — plus a way to tell which label claims can survive a check.
+No product is ranked or sold here. What follows is a sequence (purpose, shape, contents, smoke) plus a way to tell which label claims can survive a check.
 
 <img src="/images/incense-quality-indicators-closeup-1200x675.webp" alt="Close view of a well-coated incense stick with pale, even ash" width="1200" height="675" loading="lazy">
 
@@ -50,7 +50,7 @@ The boundary: the map serves someone who does not yet know their taste; it is no
 
 ## Format sets the clock and the smoke
 
-**Direct answer:** Format is two decisions disguised as one — it fixes how long the scent runs and how much smoke it produces — so match both to the session before considering the scent.
+**Direct answer:** Format is two decisions disguised as one, it fixes how long the scent runs and how much smoke it produces, so match both to the session before considering the scent.
 
 | Format | Usual burn | Smoke | Where it fits |
 |---|---|---|---|
@@ -173,7 +173,7 @@ The practical habit is to burn one stick on arrival, write a short note, then re
 
 ## What storage does to what you bought
 
-**Direct answer:** Incense is hygroscopic — it trades moisture with the air — so where a box sits changes how it lights, how strongly it throws, and how long it keeps its scent.
+**Direct answer:** Incense is hygroscopic, it trades moisture with the air, so where a box sits changes how it lights, how strongly it throws, and how long it keeps its scent.
 
 A dry room pulls water out of the stick, leaving it brittle and quick to light. A damp room pushes water in, and the flame spends its first minutes driving that water off instead of releasing aroma. The result is a stick that seems weak or uneven although nothing in the recipe changed. Sealing the box, keeping it away from a radiator or a window, and adding a desiccant sachet in humid weather removes most of that variable.
 
@@ -227,7 +227,7 @@ Behind all five sits the same swap: a shortcut standing in for the thing being b
 ## FAQ
 
 ### Q: What is a sensible first incense purchase?
-Treat the first buy as a calibration rather than a collection. Decide the job — desk work, winding down, filling a room, sitting practice — and let that narrow the family. Sticks demand the least equipment and are easy to time. Buy one real material in modest quantity, ideally a sandalwood stick, burn it with a window open, and note the aroma, the smoke, and the duration. Those notes become your baseline.
+Treat the first buy as a calibration rather than a collection. Decide the job (desk work, winding down, filling a room, sitting practice) and let that narrow the family. Sticks demand the least equipment and are easy to time. Buy one real material in modest quantity, ideally a sandalwood stick, burn it with a window open, and note the aroma, the smoke, and the duration. Those notes become your baseline.
 
 ### Q: Which label details actually help?
 The ingredient line does most of the work. A named plant or resin gives you something to check; "natural fragrance" gives you a phrase with no fixed meaning. Confirm that the shape and stated burn suit your session, and ask whether the product is plant material or a scent on a neutral base. Price is a rough clue; the ingredient line is the stronger evidence. A box that hides its contents has already answered the question.

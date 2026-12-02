@@ -37,7 +37,7 @@ author: "IncenseHub Editorial Team"
 
 ## What the package is actually doing
 
-**Direct answer:** Incense packaging has three simultaneous jobs — protect a fragile product, hold aroma inside the pack, and carry the labelling your market requires — and the three pull against each other more often than buyers expect.
+**Direct answer:** Incense packaging has three simultaneous jobs (protect a fragile product, hold aroma inside the pack, and carry the labelling your market requires) and the three pull against each other more often than buyers expect.
 
 | Job | In incense terms | Failure if skipped |
 |---|---|---|
@@ -47,7 +47,7 @@ author: "IncenseHub Editorial Team"
 
 The conflict is structural rather than a matter of carelessness. A windowed retail carton displays the goods and, in doing so, interrupts the barrier at the one place a buyer will look. A double-wall shipper survives a rough pallet and then charges for its cube on the freight invoice. A foil pouch holds aroma beautifully and reads as packaging for spare parts on a shelf. Picking a pack means deciding which job leads for that channel, then checking that the loser is not damaged beyond repair.
 
-Four questions settle most of it before a production run starts: whether the channel wants bulk or shelf-ready units, which barrier the material actually needs, what text the destination market requires on the pack, and how much breakage the buyer will accept as normal. A supplier who answers those in writing has given you something to inspect against. The post-arrival half of the problem — how long the product holds once opened — belongs with [incense storage and longevity](/blog/incense-storage-longevity/).
+Four questions settle most of it before a production run starts: whether the channel wants bulk or shelf-ready units, which barrier the material actually needs, what text the destination market requires on the pack, and how much breakage the buyer will accept as normal. A supplier who answers those in writing has given you something to inspect against. The post-arrival half of the problem, how long the product holds once opened, belongs with [incense storage and longevity](/blog/incense-storage-longevity/).
 
 ## The Moisture Path: How Scent Leaves a Carton
 
@@ -61,7 +61,7 @@ There is a second-order effect worth naming. A carton that sits in a hot contain
 
 ## Matching Package to Product: A Grading Table
 
-**Direct answer:** The right pack follows from two product properties — how fragile the shape is and how quickly it loses aroma — and the table below maps the combinations that actually occur.
+**Direct answer:** The right pack follows from two product properties, how fragile the shape is and how quickly it loses aroma, and the table below maps the combinations that actually occur.
 
 | Product form | Main physical risk | Aroma sensitivity | Package that usually fits | What to check |
 |---|---|---|---|---|
@@ -72,13 +72,13 @@ There is a second-order effect worth naming. A carton that sits in a hot contain
 | Loose powder | Spillage and moisture pickup | High | Sealed jar or foil pouch inside a carton | Closure integrity after drop |
 | Resin and chips | Drying, surface oxidation, sticking | High | Foil or vacuum pouch, jar | Seal quality at the zip or weld |
 
-Read the table as a set of trade-offs rather than a menu. The coreless stick is the clearest case: it is thin, it has no bamboo core to hold it straight, and it is usually the most aromatic product in the range. That combination means the pack has to be rigid and sealed at the same time, and the cheap solution — a paper bag inside a box — fails on both counts. A coil is the opposite: flat, tolerant of stacking, and forgiving of a simple sealed bag, so money spent on foam cradles there buys nothing.
+Read the table as a set of trade-offs rather than a menu. The coreless stick is the clearest case: it is thin, it has no bamboo core to hold it straight, and it is usually the most aromatic product in the range. That combination means the pack has to be rigid and sealed at the same time, and the cheap solution, a paper bag inside a box, fails on both counts. A coil is the opposite: flat, tolerant of stacking, and forgiving of a simple sealed bag, so money spent on foam cradles there buys nothing.
 
 Fragility also decides how much of the breakage problem is solved by packaging and how much should be solved by accepting an allowance. A product that chips at the edge will chip at some rate no matter how it is packed; the honest move is to agree the rate in the purchase terms rather than to keep adding foam.
 
 ## Incoterms: Where Risk Moves, Not Just Who Pays
 
-**Direct answer:** An Incoterm is a three-letter contract term that fixes two things at once — which costs each side bears and the exact point where risk in the goods passes from seller to buyer — and it must be agreed in writing before the shipment moves.
+**Direct answer:** An Incoterm is a three-letter contract term that fixes two things at once, which costs each side bears and the exact point where risk in the goods passes from seller to buyer, and it must be agreed in writing before the shipment moves.
 
 | Term | Seller pays as far as | Risk moves to buyer | Buyer then handles |
 |---|---|---|---|
@@ -98,7 +98,7 @@ The ICC publishes the authoritative definitions, and the current edition is the 
 
 **Direct answer:** Duty and admissibility both hang on one code. The harmonized system classification decides what the goods are for customs purposes, which sets the rate and any control that applies; choosing it by analogy is the error that costs the most in this trade.
 
-Work through four moves in sequence. Begin with the heading: preparations burned for their scent occupy particular HS positions, and the correct one follows from composition and shape, not from the trade name on the carton. Next align the declaration with the invoice and the payment record — value, production country, quantity — because mismatch here is what pulls an entry into review. Then screen every material, since agarwood and several sandalwoods carry CITES-style controls and may need a permit before loading, as the [agarwood guide](/blog/agarwood-incense/) sets out. Finish with the paperwork: invoice, packing list, and destination certificates all consistent.
+Work through four moves in sequence. Begin with the heading: preparations burned for their scent occupy particular HS positions, and the correct one follows from composition and shape, not from the trade name on the carton. Next align the declaration with the invoice and the payment record (value, production country, quantity) because mismatch here is what pulls an entry into review. Then screen every material, since agarwood and several sandalwoods carry CITES-style controls and may need a permit before loading, as the [agarwood guide](/blog/agarwood-incense/) sets out. Finish with the paperwork: invoice, packing list, and destination certificates all consistent.
 
 The failure chain is worth spelling out because it is entirely avoidable. A wrong classification means the wrong duty is assessed or the wrong restriction applies → the discrepancy surfaces at the border, not at the desk → the shipment is held for examination while storage accrues → the correction happens after the fact, with broker fees, demurrage, and a delivery date that has already slipped. Nothing about that sequence is exotic. It is paperwork, and paperwork is cheaper to fix before departure than after arrival.
 
@@ -127,13 +127,13 @@ Layers add in sequence: goods value, then freight (incense is bulky for its mass
 
 ## Destination rules lead the shipment
 
-**Direct answer:** Destination requirements — duties, restricted materials, labelling, and origin marking — must be checked before the goods move, because none of them can be fixed in transit.
+**Direct answer:** Destination requirements (duties, restricted materials, labelling, and origin marking) must be checked before the goods move, because none of them can be fixed in transit.
 
 Start with the material list rather than the product name. A blend sold as "sandalwood incense" may contain a species that is controlled in one market and unrestricted in another, and the restriction attaches to the species, not to the trade name. Agarwood and certain sandalwoods are the usual examples, and the permit question belongs to the exporter's compliance file, not to the buyer's optimism.
 
 Labelling follows the same logic. Ingredient disclosure, country-of-origin marking, and any warning text are destination-specific, and a label designed for one market is frequently non-compliant in another. Retail-ready packaging raises the stakes, because a mislabeled retail unit cannot be relabeled at the warehouse without destroying the presentation that justified the packaging spend.
 
-The broader compliance layer — CITES, documentation, and the restrictions that differ by market — is unpacked in [incense export considerations](/blog/incense-export-considerations/). Buyers who are still choosing a supplier will find the audit side in the [factory vetting guide](/blog/factory-vetting-guide/), which covers what to verify before a packaging specification is even meaningful.
+The broader compliance layer (CITES, documentation, and the restrictions that differ by market) is unpacked in [incense export considerations](/blog/incense-export-considerations/). Buyers who are still choosing a supplier will find the audit side in the [factory vetting guide](/blog/factory-vetting-guide/), which covers what to verify before a packaging specification is even meaningful.
 
 ## Pre-Shipment Checks
 
@@ -160,7 +160,7 @@ The same reasoning explains why the classification should be confirmed by the su
 
 The failure people discuss is breakage. The one that quietly erodes margin is overbuilding. Packaging has an optimum, not a maximum: a triple-wall carton around a flat coil, or a foam cradle around a dense resin, buys protection the product does not need and then charges for it twice, because freight is billed on weight and cube.
 
-The misconception to correct is "more protection means a better shipment." It does not. A pack needs to survive the handling it will actually receive and the transit it will actually make. Beyond that point, every extra layer is cost with no corresponding benefit, and it can even work against the product by adding handling steps. Specify against the real threat — drop, crush, moisture — for the specific form, and let the freight math set the ceiling.
+The misconception to correct is "more protection means a better shipment." It does not. A pack needs to survive the handling it will actually receive and the transit it will actually make. Beyond that point, every extra layer is cost with no corresponding benefit, and it can even work against the product by adding handling steps. Specify against the real threat (drop, crush, moisture) for the specific form, and let the freight math set the ceiling.
 
 *This is the author's view, not a verified fact.*
 
@@ -209,9 +209,9 @@ Buyers comparing supply routes can start from the [wholesale](/wholesale/) overv
 
 ## Summary
 
-- One carton, three duties — intact goods, retained scent, lawful label — and the channel decides which one leads.
+- One carton, three duties (intact goods, retained scent, lawful label) and the channel decides which one leads.
 - Scent escapes through air exchange, so film and closure carry the specification; a desiccant only supplements them.
 - Cost and risk move at different moments, and CIF is the term most often mistaken for seller-carried risk.
 - The heading fixes duty and admissibility; settling it early costs far less than defending it later.
 - Customs reads the file across pages, so agreement outranks volume.
-- Destination rules — materials, label text, origin marks — belong in the pre-booking check, since transit repairs nothing.
+- Destination rules (materials, label text, origin marks) belong in the pre-booking check, since transit repairs nothing.

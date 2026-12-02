@@ -40,13 +40,13 @@ For the older timeline behind 隔火焚香, see the [history of Chinese incense]
 
 ## The Verb Is "Listen"
 
-Two verbs sit behind the practice. 聞く (kiku) means to hear or listen; 嗅ぐ (kagu) means to smell. Kōdō takes the first, and 聞香 (monkō) — "listening to incense" — names the whole discipline. The word choice is the method compressed.
+Two verbs sit behind the practice. 聞く (kiku) means to hear or listen; 嗅ぐ (kagu) means to smell. Kōdō takes the first, and 聞香 (monkō), "listening to incense", names the whole discipline. The word choice is the method compressed.
 
 Smelling settles a single question: what is this? Listening opens a sequence: how does it arrive, what happens in the middle, where does it go, how long does the arc run? Naming is one act; attending is another. Only the second is trained, which explains why an hour can pass over three slivers of wood.
 
 Anyone practising outside Japan meets the distinction immediately. Light something, sniff once, and you have used incense, not done kōdō. The practice starts when you remain with the piece through its changes. Agarwood rewards that patience: a sharp or resinous opening, a rounder middle, a woody and sometimes bitter close. Listening is noticing that arc rather than missing it.
 
-The less flattering consequence: sustained attention is easy to prescribe and hard to supply. Wandering thoughts do not ruin a session — the tradition assumes them and uses the return as part of the work — but a session conducted over a phone is not the practice.
+The less flattering consequence: sustained attention is easy to prescribe and hard to supply. Wandering thoughts do not ruin a session, the tradition assumes them and uses the return as part of the work, but a session conducted over a phone is not the practice.
 
 ## Setting the Heat: The Chain That Makes Kōdō Possible
 
@@ -76,7 +76,7 @@ Notice what is not on the list: the quality of the wood. Beginners tend to blame
 
 ## Rikkoku Gomi: A Language, Not a Map
 
-Two labels travel together when a practitioner describes a piece: where it is said to come from, and how it tastes. Six origin names are in use — kyara, rakoku, manaka, manaban, sasora, sumotara — matched against five taste words: sweet, spicy, sour, salty and bitter. The result is shorthand another practitioner can follow without seeing the wood.
+Two labels travel together when a practitioner describes a piece: where it is said to come from, and how it tastes. Six origin names are in use (kyara, rakoku, manaka, manaban, sasora, sumotara) matched against five taste words: sweet, spicy, sour, salty and bitter. The result is shorthand another practitioner can follow without seeing the wood.
 
 The names do not correspond to modern borders. Manaban marks a trade direction ("southern barbarian") rather than a nation; Sasora's placement is argued over; kyara says more about grade and behaviour than about origin. Nothing here certifies where a piece was cut. The scheme exists so that two samples can be judged side by side on the same afternoon.
 
@@ -110,7 +110,7 @@ The number of ways to partition five distinct items is fifty-two. The count is n
 
 Add those and the total is 52. That is exactly the number of named answer patterns in the classical game, each conventionally attached to a chapter of *The Tale of Genji*. The tale has fifty-four chapters, and the convention leaves two aside, which is why the count lands where it does.
 
-Seeing the arithmetic changes how the game reads. It is not a mystical exercise with an occult answer key; it is a discrimination test with a complete, finite answer space. The player is not guessing at hidden meanings but placing an observation into one of fifty-two possible groupings. That is a very Japanese kind of elegance — a formal constraint that makes an aesthetic judgment comparable between people — and it explains why the game survived as a teaching tool. A practice without a right answer cannot be taught; a practice with fifty-two right answers can be examined.
+Seeing the arithmetic changes how the game reads. It is not a mystical exercise with an occult answer key; it is a discrimination test with a complete, finite answer space. The player is not guessing at hidden meanings but placing an observation into one of fifty-two possible groupings. That is a very Japanese kind of elegance, a formal constraint that makes an aesthetic judgment comparable between people, and it explains why the game survived as a teaching tool. A practice without a right answer cannot be taught; a practice with fifty-two right answers can be examined.
 
 ## The two schools
 
@@ -140,13 +140,13 @@ Kōdō's minimalism is usually described as an aesthetic choice. It is also an e
 
 Agarwood forms only when a tree responds to injury or infection over years, and the resin-rich portions are a small fraction of the wood. Kyara-grade material is rarer still. The result is a material whose price per gram can exceed that of precious metals, which shapes the practice in visible ways: tiny pieces, careful handling, tweezers rather than fingers, and a ritual that treats a fragment as sufficient for an hour. A tradition that burned agarwood by the bundle could not have sustained itself; one that heats a sliver can. That is why kōdō remained a court and warrior practice rather than a popular one, and why it is less widespread than tea ceremony, whose central material is affordable and renewable. The austerity that reads as spiritual discipline is therefore also rationing — not a debunking, since tea ceremony's aesthetics are equally tied to the economics of tea, but a reminder that entry is expensive because the material is scarce.
 
-Lessons add a second cost. Fees are set by the lineage rather than by a market, and a teacher's time is the visible part. The invisible part is the wood, because practice consumes material, and a single session's sliver at kyara grade can cost more than a month of lessons. That imbalance shapes the pedagogy: early training uses cheaper wood and concentrates on procedure — the ash bed, the plate's placement, the timing of the wait, the order of gestures — while discrimination training waits until the student can be trusted not to waste the piece. A student with a generous budget progresses faster in the material-heavy parts; a student without one progresses more slowly, but the tradition has always had practitioners who owned very little and practised carefully.
+Lessons add a second cost. Fees are set by the lineage rather than by a market, and a teacher's time is the visible part. The invisible part is the wood, because practice consumes material, and a single session's sliver at kyara grade can cost more than a month of lessons. That imbalance shapes the pedagogy: early training uses cheaper wood and concentrates on procedure (the ash bed, the plate's placement, the timing of the wait, the order of gestures) while discrimination training waits until the student can be trusted not to waste the piece. A student with a generous budget progresses faster in the material-heavy parts; a student without one progresses more slowly, but the tradition has always had practitioners who owned very little and practised carefully.
 
-For a reader outside Japan, the translation is simple. Spend on technique first — a modest censer, plenty of ash, a reliable charcoal, a mica plate — and spend on wood last. The kit is reusable; the wood is not. A person who learns the ash bed on sandalwood will handle kyara better than a person who owns kyara and has never built a bed.
+For a reader outside Japan, the translation is simple. Spend on technique first (a modest censer, plenty of ash, a reliable charcoal, a mica plate) and spend on wood last. The kit is reusable; the wood is not. A person who learns the ash bed on sandalwood will handle kyara better than a person who owns kyara and has never built a bed.
 
 ## Trying it without a lineage
 
-A reader outside Japan cannot join a school easily, but the physical practice can be approximated. What cannot be approximated is the correction — the teacher who adjusts your ash cone — so treat the following as an introduction to the mechanics rather than as kōdō proper.
+A reader outside Japan cannot join a school easily, but the physical practice can be approximated. What cannot be approximated is the correction, the teacher who adjusts your ash cone, so treat the following as an introduction to the mechanics rather than as kōdō proper.
 
 **What you need.** A small censer with a wide mouth, fine white ash, good-quality charcoal, a mica plate, long tweezers, and a few small pieces of agarwood. An electric heater is a legitimate substitute for the charcoal and removes most of the difficulty, at the cost of the ritual's charcoal stage.
 
@@ -241,7 +241,7 @@ The permit system also explains a phrase that circulates in the trade: "wild" ve
 
 Three habits reduce friction. Ask for the species name rather than a trade name, because permits and restrictions attach to species. Ask for the harvest or plantation documentation before payment, not after. And keep the paperwork with the shipment, since a customs officer will not accept a screenshot from a chat.
 
-None of this is specific to kōdō — the same rules apply to any agarwood buyer — but kōdō's material is exactly the kind of high-value, restricted wood that attracts scrutiny. A practitioner who buys a few grams at a time may never encounter a permit requirement; a collector shipping a hundred grams across a border will.
+None of this is specific to kōdō, the same rules apply to any agarwood buyer, but kōdō's material is exactly the kind of high-value, restricted wood that attracts scrutiny. A practitioner who buys a few grams at a time may never encounter a permit requirement; a collector shipping a hundred grams across a border will.
 
 ## Kōdō and the tea room
 
@@ -263,7 +263,7 @@ The working method is simple. Keep pieces in a small wooden box or a glass jar w
 
 Do not refrigerate. Condensation cycles are worse than room temperature, and the aroma will suffer for it. Do not seal damp wood in plastic; if a piece feels cool and heavy from humidity, let it dry in a shaded, ventilated space first.
 
-Travel is the other risk. A piece carried in a coat pocket for a week absorbs whatever the coat contains — tobacco, perfume, cooking fat — and the contamination cannot be washed out. Wrap it in paper or a cloth pouch, keep it away from toiletries, and unpack it at the destination before the smell has time to settle.
+Travel is the other risk. A piece carried in a coat pocket for a week absorbs whatever the coat contains (tobacco, perfume, cooking fat) and the contamination cannot be washed out. Wrap it in paper or a cloth pouch, keep it away from toiletries, and unpack it at the destination before the smell has time to settle.
 
 A small collection kept this way will outlast the packaging it arrived in by decades. The wood is stable; the handling is what varies.
 
@@ -303,11 +303,11 @@ Not in any useful sense. A shared name and a common ancestor do not make one met
 
 ### Q: What does "listening to incense" actually mean?
 
-It describes a duration, not a metaphor. You stay with the piece long enough to hear it change — opening, body, tail — instead of taking one sniff and naming it. Anyone can do this on the first attempt with modest wood; the skill that takes years is describing what you heard in words another practitioner accepts.
+It describes a duration, not a metaphor. You stay with the piece long enough to hear it change (opening, body, tail) instead of taking one sniff and naming it. Anyone can do this on the first attempt with modest wood; the skill that takes years is describing what you heard in words another practitioner accepts.
 
 ### Q: Can it be learned without a teacher?
 
-The mechanics can: the ash bed, the buried coal, the plate, the waiting. What a teacher supplies is correction — of your cone, your timing, your vocabulary — and correction is the part that written instructions cannot deliver. Self-teaching is a reasonable preparation for study and a poor substitute for it.
+The mechanics can: the ash bed, the buried coal, the plate, the waiting. What a teacher supplies is correction (of your cone, your timing, your vocabulary) and correction is the part that written instructions cannot deliver. Self-teaching is a reasonable preparation for study and a poor substitute for it.
 
 ### Q: Is there a religious requirement?
 

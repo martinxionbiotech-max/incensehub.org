@@ -48,11 +48,11 @@ Size is modest. Flowers run 1.5–4 cm across — large enough to be seen on a b
 
 > **Direct answer:** *Chimonanthus praecox* is a deciduous, occasionally persistent-leaved shrub or small tree recorded at 3–13 m tall. It flowers on wood produced the previous season, generally before the leaves emerge, and it holds its bloom through the coldest part of the year.
 
-The habit is worth knowing because it shapes how the plant is used in a garden and how flowers are picked. A 3–13 m shrub can be trained as a specimen, grown against a wall, or cut back hard and kept low; the flowering wood is always last year's growth, so pruning that removes it removes the coming winter's bloom. That single rule — prune after flowering, never before — is the most common practical mistake made with the plant.
+The habit is worth knowing because it shapes how the plant is used in a garden and how flowers are picked. A 3–13 m shrub can be trained as a specimen, grown against a wall, or cut back hard and kept low; the flowering wood is always last year's growth, so pruning that removes it removes the coming winter's bloom. That single rule (prune after flowering, never before) is the most common practical mistake made with the plant.
 
 The leaves are opposite and entire, and they appear after the flowers in the normal sequence. Flowering before leafing is an old strategy among early-season trees and shrubs: the blooms are visible and accessible while nothing obscures them, and the plant does not spend resources on foliage before the reproductive event. For a gardener, the effect is a bare grey-brown branch line studded with small yellow flowers, which is a far more striking sight in February than the same flowers would be inside a canopy.
 
-The species sits in Calycanthaceae, a small family with a scattered distribution — east Asia and North America — and a set of shared traits that includes aromatic bark and a floral structure built from tepals rather than differentiated petals. That family placement is the whole answer to the plum question, and it is the one piece of taxonomy a buyer should carry.
+The species sits in Calycanthaceae, a small family with a scattered distribution, east Asia and North America, and a set of shared traits that includes aromatic bark and a floral structure built from tepals rather than differentiated petals. That family placement is the whole answer to the plum question, and it is the one piece of taxonomy a buyer should carry.
 
 ## Why it blooms in deep winter
 
@@ -97,7 +97,7 @@ For a buyer, the reliable identifier is the species name on the paperwork. For a
 
 ## What it smells like
 
-> **Direct answer:** Sweet and honeyed, with a thick, almost creamy floral body and a waxy undertone. Set against plum blossom it feels heavier, warmer, and less airy — a honey-floral rather than a fresh green one — and in composition it reads as a soft winter bloom rather than a bright spring bouquet.
+> **Direct answer:** Sweet and honeyed, with a thick, almost creamy floral body and a waxy undertone. Set against plum blossom it feels heavier, warmer, and less airy, a honey-floral rather than a fresh green one, and in composition it reads as a soft winter bloom rather than a bright spring bouquet.
 
 The word "waxy" in the aroma description is not a chemical statement. It describes a texture in the smell — a certain opacity, a sense of a scent that has body rather than sparkle. Honeyed florals such as osmanthus share part of that quality; so do some honeysuckle accords. What distinguishes wintersweet is the combination: the honey sweetness sits on top of a faintly resinous, almost sappy base, so the flower never reads as purely sugary.
 
@@ -127,7 +127,7 @@ The mismatch has a predictable result in the market. A fragrance house that want
 
 The practical sequence for a small grower runs roughly like this: choose branches with flowers at or just past opening, cut in the morning while the air is cool, keep the cut ends in water if the flowers are to be used within a day, and strip the blooms gently when they are needed rather than in advance. Flowers picked in the heat of the afternoon have already spent part of their volatile load and will read flatter.
 
-Drying is the difficult step. A thin, moist tepal dried fast in heat goes brown and papery; dried slowly in moving air it keeps a pale colour and a muted honey note. Either way, the waxy top note — the part that makes the flower recognisable — is the first thing lost. That is not a failure of technique but a property of the material: the chemicals that produce the waxy impression are the most volatile fraction, and drying removes them.
+Drying is the difficult step. A thin, moist tepal dried fast in heat goes brown and papery; dried slowly in moving air it keeps a pale colour and a muted honey note. Either way, the waxy top note, the part that makes the flower recognisable, is the first thing lost. That is not a failure of technique but a property of the material: the chemicals that produce the waxy impression are the most volatile fraction, and drying removes them.
 
 Storage follows the same logic. Dried blooms go into a sealed jar away from light, and they are used within a season. They will not improve with age, and a musty jar of last year's flowers is a common disappointment for anyone who treats them like a dried herb with a long shelf life.
 
@@ -145,7 +145,7 @@ One caution belongs here rather than in the safety section, because it is a gard
 
 ## Forms, and what each one is actually good for
 
-> **Direct answer:** Wintersweet reaches users as fresh flowers, as small lots of dried bloom, as a specialist extract or tincture, and — most often — as a reconstructed fragrance accord. Each form carries a different claim, and the accord is the form most people actually encounter without knowing it.
+> **Direct answer:** Wintersweet reaches users as fresh flowers, as small lots of dried bloom, as a specialist extract or tincture, and, most often, as a reconstructed fragrance accord. Each form carries a different claim, and the accord is the form most people actually encounter without knowing it.
 
 | Form | What it is | Best use | Honest limitation |
 |---|---|---|---|
@@ -224,7 +224,7 @@ Read across the rows and a working rule appears: wintersweet pairs most naturall
 
 The garden role is the primary one, and it is worth describing accurately rather than inflating. A shrub that flowers in January and February, on bare wood, with a scent that carries across a courtyard, is a plant that earns its place in a small garden. It is planted near a window, beside a path, or against a south-facing wall where the winter sun reaches it. The flowers are cut as branches and brought indoors for the New Year period, where they sit in a vase as a seasonal marker rather than as a luxury.
 
-That custom — cut branches for the New Year display, part of the broader tradition of 岁朝清供 (suìzhāo qīnggòng, "pure offerings for the New Year") — is the plant's most durable cultural use. It is domestic, inexpensive, and repeated annually. The flower is not rare and is not treated as rare; its value is timing.
+That custom (cut branches for the New Year display, part of the broader tradition of 岁朝清供 (suìzhāo qīnggòng, "pure offerings for the New Year")) is the plant's most durable cultural use. It is domestic, inexpensive, and repeated annually. The flower is not rare and is not treated as rare; its value is timing.
 
 Poetry and painting took the plant up on the same terms. Winter-flowering subjects gave painters a way to represent endurance and quiet, and the yellow bloom on bare branches is a natural subject for that kind of image. The cultural weight is real, and it is the weight of a seasonal emblem rather than of a precious substance.
 
@@ -234,7 +234,7 @@ Poetry and painting took the plant up on the same terms. Winter-flowering subjec
 
 This is the misconception most worth correcting on this page, because it is repeated in good faith by people who know the plant well. The confusion runs through the shared character 梅, through the shared season, and through the fact that both plants are described in English as "plum" something. The trio's plum is the true plum, the one that fruits, the one in Rosaceae.
 
-The correction matters beyond pedantry. The 岁寒三友 emblem carries specific associations — resilience, integrity, the scholar's character — that attach to the plum in that trio. Wintersweet carries different associations: domestic winter, the New Year, the garden. Merging the two dilutes both, and it produces the kind of writing where a plant is credited with a symbolism it never held.
+The correction matters beyond pedantry. The 岁寒三友 emblem carries specific associations (resilience, integrity, the scholar's character) that attach to the plum in that trio. Wintersweet carries different associations: domestic winter, the New Year, the garden. Merging the two dilutes both, and it produces the kind of writing where a plant is credited with a symbolism it never held.
 
 For an incense writer, the practical version of the correction is simple. If a formula or a description invokes the 岁寒三友, the material being invoked is 梅花. Wintersweet can be present in a winter blend on its own terms, and those terms are garden warmth rather than scholar's emblem.
 

@@ -15,7 +15,7 @@ related: ["spikenard-nardostachys", "galangal"]
 
 <img src="/images/licorice-raw-material-800x533.webp" alt="Dried licorice root and rhizome on a plain ground, studio photograph" width="800" height="533" loading="lazy">
 
-> **Direct answer:** 甘草 (gāncǎo), licorice, is the dried underground portion — root and rhizome together — of *Glycyrrhiza uralensis*, a perennial in the pea family whose native ground is the dry grassland belt running from northern China through Mongolia into Siberia. A saponin glycoside called glycyrrhizin gives the root a sweetness reported at many times that of sucrose. Chinese incense uses it for the opposite of a sweet note: small measured additions soften sharper materials and make a compound blend cohere.
+> **Direct answer:** 甘草 (gāncǎo), licorice, is the dried underground portion, root and rhizome together, of *Glycyrrhiza uralensis*, a perennial in the pea family whose native ground is the dry grassland belt running from northern China through Mongolia into Siberia. A saponin glycoside called glycyrrhizin gives the root a sweetness reported at many times that of sucrose. Chinese incense uses it for the opposite of a sweet note: small measured additions soften sharper materials and make a compound blend cohere.
 
 ## Key facts
 
@@ -62,7 +62,7 @@ The classical phrase attached to the material makes the same point in formula la
 
 ## The preparation list is a workflow, not a scent family
 
-> **Direct answer:** When the *Xiangcheng* groups 甘草 with agastache (藿香) and 零陵香, it is grouping materials that share a handling instruction — pick clean, sun-dry, crumble — not materials that share an aroma. Reading that list as a fragrance family is one of the easiest mistakes to make with classical incense texts.
+> **Direct answer:** When the *Xiangcheng* groups 甘草 with agastache (藿香) and 零陵香, it is grouping materials that share a handling instruction (pick clean, sun-dry, crumble) not materials that share an aroma. Reading that list as a fragrance family is one of the easiest mistakes to make with classical incense texts.
 
 Look at what the three materials have in common physically. Agastache is a leafy herb; 零陵香 is a leafy aromatic; licorice is a woody root. They do not smell alike, they do not burn alike, and they occupy different places in a formula. What they share is that all three arrive from the field carrying stems, weeds, grit, and uneven moisture, and all three tolerate the same gentle preparation: clean, sun-dry, crumble.
 
@@ -80,7 +80,7 @@ Set a pinch of licorice powder on a warm plate and the first impression is disap
 
 That gap between taste and smell is the key to understanding the material, and it is a chemical gap rather than a poetic one. The sweetness comes from glycyrrhizin, a large, polar saponin glycoside. Molecules of that size and polarity do not evaporate into a smoke stream the way small aromatic terpenes do. Heat lifts the volatile fraction of a botanical; it does not lift the glycoside. So the sweet taste stays in the ash and in the root, while the nose receives only the modest volatile fraction.
 
-What the nose does receive is a soft, dry woodiness. In a blend, that softness is doing work out of proportion to its intensity. Sharp aromatic materials — camphoraceous roots, pungent spices, some resins — announce themselves at the front of the burn. Licorice's contribution arrives alongside them, and the contrast lowers the perceived sharpness of the whole. The sharp material has not changed. The way it is heard has.
+What the nose does receive is a soft, dry woodiness. In a blend, that softness is doing work out of proportion to its intensity. Sharp aromatic materials (camphoraceous roots, pungent spices, some resins) announce themselves at the front of the burn. Licorice's contribution arrives alongside them, and the contrast lowers the perceived sharpness of the whole. The sharp material has not changed. The way it is heard has.
 
 There is a second, physical contribution that has nothing to do with scent. A fine root powder fills the small voids between coarser particles in a stick or cone. The burn front then advances through a more even matrix, and the smoke delivered from minute to minute varies less. This is a working model, not a measured result from our own bench: we have not run smoke chemistry on licorice-bearing sticks, and we would not present a guess as data. Treated as a model, it explains a common observation — that small amounts of fine powders make a stick behave more predictably.
 
@@ -88,7 +88,7 @@ The mechanism chain, stated plainly: non-volatile glycyrrhizin stays in the ash 
 
 ## Dosing: the qian-against-liang signal
 
-> **Direct answer:** The classical proportion — a few qian beside liang of the chief aromatics — encodes a supporting role. The tier is the useful information; the gram figure is not.
+> **Direct answer:** The classical proportion, a few qian beside liang of the chief aromatics, encodes a supporting role. The tier is the useful information; the gram figure is not.
 
 Section by section, the Ming *Xiangcheng* (香乘) names the powdered root 甘草末, and the quantities it gives are small — a few *qian* set beside *liang* of the chief aromatics. As a recipe the passage is a historical curiosity; as a ratio it is a specification.
 
@@ -104,7 +104,7 @@ The failure mode of overdosing is worth naming, because it is not what people ex
 
 A modern reader who converts a Ming *liang* to grams and then scales the recipe to a hundred sticks is performing arithmetic on a unit that was never fixed. The conversion looks precise and is not. Two rules keep the reading honest. Compare a material's weight only against the other materials in the same formula, never against a weight from a different text or a different century. And when a translation prints grams without naming the standard it used, treat the number as indicative of proportion rather than as a measurement.
 
-A third rule concerns batch size. Classical incense formulas typically describe a batch, not a single stick, and the batch is then formed, cut, or pressed. The per-unit dose a modern maker cares about is therefore derived — divided out of a total — and any small error in the batch total is multiplied across every unit. This is why classical proportions are best read as a shape: a large weight for the chief, smaller weights for the supporters, a small weight for the harmonizer, and a trace for anything potent.
+A third rule concerns batch size. Classical incense formulas typically describe a batch, not a single stick, and the batch is then formed, cut, or pressed. The per-unit dose a modern maker cares about is therefore derived, divided out of a total, and any small error in the batch total is multiplied across every unit. This is why classical proportions are best read as a shape: a large weight for the chief, smaller weights for the supporters, a small weight for the harmonizer, and a trace for anything potent.
 
 That shape is what makes the licorice figure legible. A few qian set beside liang is not a number to reproduce; it is a statement that the material belongs to the smallest tier of the formula. Get the tier right and the exact figure can be tuned on the bench. Get the tier wrong and no amount of precision will rescue the blend.
 
@@ -118,7 +118,7 @@ The trouble starts at the bottom of the table. Take a material at half a percent
 
 What follows is a chain worth memorizing: small batch → trace weight approaches scale resolution → the relative weighing error grows → the harmonizer's dose drifts between batches → the softening effect varies → the blend reads inconsistent even though the formula never changed. The fault looks like a material problem and is actually an arithmetic-and-equipment problem.
 
-The standard fix is geometric pre-dilution. Blend the trace material thoroughly with a weighed portion of one of the major powders — typically the chief, since it will be in the batch anyway — to make a premix of known strength, then weigh the premix instead of the pure trace material. A premix turns a tenth-of-a-gram weighing into a ten-gram weighing, and the relative error collapses.
+The standard fix is geometric pre-dilution. Blend the trace material thoroughly with a weighed portion of one of the major powders (typically the chief, since it will be in the batch anyway) to make a premix of known strength, then weigh the premix instead of the pure trace material. A premix turns a tenth-of-a-gram weighing into a ten-gram weighing, and the relative error collapses.
 
 Two conditions make the technique honest. The premix must be recorded as its own lot, with the ratio and the date, or the batch record becomes unreadable. And it must be genuinely uniform: a coarse trace powder folded into a fine chief powder will separate in the jar, so sieve both to a comparable fraction first. A premix that separates is worse than no premix, because it looks like a solution.
 
@@ -130,7 +130,7 @@ For a workshop producing sample sets and full batches from one formula, the prem
 
 Chinese formula theory reads a composition through four roles: 君 (chief), 臣 (minister), 佐 (assistant), and 使 (guide). The labels describe hierarchy and function, not price or prestige. A chief carries the composition's identity; a minister supports or extends it; an assistant corrects or modulates; a guide reconciles the parts and directs them.
 
-甘草 is normally read as an assistant or guide — 佐 or 使 — and that reading fits everything the material does. It does not carry the blend. It does not extend the chief's aroma. It reconciles: it softens the edges where two strong materials meet, and it gives the composition a smoother surface. The classical phrase 调和诸药 is a formula-theory statement of exactly this role.
+甘草 is normally read as an assistant or guide, 佐 or 使, and that reading fits everything the material does. It does not carry the blend. It does not extend the chief's aroma. It reconciles: it softens the edges where two strong materials meet, and it gives the composition a smoother surface. The classical phrase 调和诸药 is a formula-theory statement of exactly this role.
 
 One caution about the frame. Calling a material a 使 does not mean it is a lesser material, and it does not mean it can be swapped for any other 使. The four roles describe different jobs, and a job is not a rank. A blend with no guide can still smell fine; it will simply be harder to keep balanced as the formula grows, because nothing is damping the friction between strong notes. That is a judgment about structure, not a claim about quality.
 
@@ -146,7 +146,7 @@ The *Xiangcheng* gives the classical preparation in one line: pick the material 
 
 Slicing usually comes before grinding. Cross-sections dry evenly, show the interior colour, and let a buyer inspect for rot or soil before committing to powder. A slicer also feeds the mill more uniformly, which matters because a mill grinds mixed sizes unevenly.
 
-Grinding introduces the variables that a formulator actually feels. Particle size distribution sets how the powder packs, how much air the matrix holds, and how fast the stick takes up moisture from the air. A very fine powder increases surface area and speeds both aroma loss and moisture pickup; a coarse powder packs loosely and can leave a stick friable. Moisture content changes how the powder behaves in the mill, how it blends with the binder, and how the formed stick dries. There is no universal target — the correct figure depends on the formula, the binder, and the production line — which is why a specification copied from another factory is a starting point, not an answer.
+Grinding introduces the variables that a formulator actually feels. Particle size distribution sets how the powder packs, how much air the matrix holds, and how fast the stick takes up moisture from the air. A very fine powder increases surface area and speeds both aroma loss and moisture pickup; a coarse powder packs loosely and can leave a stick friable. Moisture content changes how the powder behaves in the mill, how it blends with the binder, and how the formed stick dries. There is no universal target (the correct figure depends on the formula, the binder, and the production line) which is why a specification copied from another factory is a starting point, not an answer.
 
 For the wider mechanics of turning botanical material into a burnable powder, see [how incense powder is made](/blog/how-incense-powder-is-made/). Licorice is an easy material to grind and an easy one to ruin by storing the result badly.
 
@@ -196,7 +196,7 @@ This is also where a common buying mistake lives. A buyer who evaluates licorice
 
 ## Grading: six checks, and what each one cannot tell you
 
-> **Direct answer:** Six checks — species, taste, warmed smell, cut surface, moisture, and sieve behaviour — work as a set, because each one is blind to something another catches.
+> **Direct answer:** Six checks (species, taste, warmed smell, cut surface, moisture, and sieve behaviour) work as a set, because each one is blind to something another catches.
 
 There is no formal grading scale for incense-grade licorice. What exists is a set of practical checks, each of which catches something and misses something else. Treating any single check as decisive is the common error.
 
@@ -233,7 +233,7 @@ There is a second trap in the word "pure." A powder can be free of added starch 
 
 ## Pairing: where licorice helps, and where it fights
 
-> **Direct answer:** Licorice helps most beside materials with a hard or sharp edge — pungent roots, resinous notes, warm spices — and helps least beside materials that are already soft, sweet, or low-contrast. It is a corrective, so it has no useful relationship with a blend that needs no correction.
+> **Direct answer:** Licorice helps most beside materials with a hard or sharp edge (pungent roots, resinous notes, warm spices) and helps least beside materials that are already soft, sweet, or low-contrast. It is a corrective, so it has no useful relationship with a blend that needs no correction.
 
 | Partner type | Example materials | What licorice changes | Risk if overdosed |
 |---|---|---|---|
@@ -278,7 +278,7 @@ Storage rules follow from the material: sealed containers, out of light, away fr
 
 Any burning aromatic produces smoke and airborne particulate, and that is the exposure that matters at the brazier. Work in moving air, keep your face out of the plume, and store both raw material and finished sticks where children and animals cannot reach them. Milling adds a second exposure: root dust hangs in the air long after the grinder stops, so a fitted mask and extraction at the mill belong to normal workshop practice rather than to exceptional caution. What follows is editorial knowledge content, offered as material guidance rather than medical advice; the site's [safety guide](/safety/) sets out the general case.
 
-Licorice carries one caution that most incense botanicals do not, and it needs to be stated precisely because it is so often stated badly. Glycyrrhizin is the same compound that gives the root its sweetness, and large, sustained intake by mouth — confectionery, tea, chewed root, concentrated extracts — is associated with raised blood pressure and lowered potassium in some people. The mechanism is established pharmacology: glycyrrhetinic acid, the aglycone formed in the gut, inhibits 11β-hydroxysteroid dehydrogenase type 2 in the kidney, so cortisol acts on mineralocorticoid receptors unchecked, producing sodium retention and potassium loss.
+Licorice carries one caution that most incense botanicals do not, and it needs to be stated precisely because it is so often stated badly. Glycyrrhizin is the same compound that gives the root its sweetness, and large, sustained intake by mouth (confectionery, tea, chewed root, concentrated extracts) is associated with raised blood pressure and lowered potassium in some people. The mechanism is established pharmacology: glycyrrhetinic acid, the aglycone formed in the gut, inhibits 11β-hydroxysteroid dehydrogenase type 2 in the kidney, so cortisol acts on mineralocorticoid receptors unchecked, producing sodium retention and potassium loss.
 
 Two boundaries keep that fact in its proper place. First, it is a finding about ingestion, not about smoke. Burning a stick is a different route of exposure, and transplanting an oral-dose caution onto incense would be inaccurate in both directions — it would overstate the risk of burning and understate the ordinary smoke hazard that applies to every incense. Second, the caution does not make licorice dangerous in a formula; it makes dose and route the questions that matter. For a workshop, the practical rule is simple: treat the root as a material, not a chew, and keep concentrated extracts out of the blending room.
 
@@ -292,11 +292,11 @@ The documented facts about licorice in incense are narrow and solid. It is a roo
 
 The medicinal reputation of 甘草 is a separate body of material. It belongs to traditional materia-medica vocabulary, framed in formula theory, and it is not modern clinical evidence. This page does not present it as such, and no claim of treatment or prevention is made anywhere in this entry. The interesting question for a reader is not whether the old texts said something; it is what kind of statement they were making. 调和诸药 is a statement about how a compound preparation is put together. That is a coherent idea inside formula theory, and it is the idea this material's incense role actually borrows.
 
-That borrowing is the honest bridge between the two literatures. Licorice was not drafted into incense because someone proved a medical effect. It was drafted in because the same relational property that made it useful in a compound decoction — the ability to soften and reconcile strong materials — is useful in a compound fragrance. The transfer is structural, not pharmacological.
+That borrowing is the honest bridge between the two literatures. Licorice was not drafted into incense because someone proved a medical effect. It was drafted in because the same relational property that made it useful in a compound decoction, the ability to soften and reconcile strong materials, is useful in a compound fragrance. The transfer is structural, not pharmacological.
 
 ## FAQ
 
-**What is licorice (甘草) in incense terms?** The underground material of *Glycyrrhiza uralensis* — root and rhizome harvested as one — from the dry belt of northern Asia. Within a 合香 formula it is a low-intensity sweet-woody corrective, measured in small amounts to soften and reconcile stronger aromatics. It is not a material that leads a blend.
+**What is licorice (甘草) in incense terms?** The underground material of *Glycyrrhiza uralensis*, root and rhizome harvested as one, from the dry belt of northern Asia. Within a 合香 formula it is a low-intensity sweet-woody corrective, measured in small amounts to soften and reconcile stronger aromatics. It is not a material that leads a blend.
 
 **Does licorice make incense smoke smell sweet?** Not in the way the root tastes. The sweetness comes from glycyrrhizin, a large, polar saponin glycoside that does not volatilize into smoke the way aromatic terpenes do. What reaches the nose is the root's mild woody-earthy fraction, and what the blend gains is softness rather than a sugar note.
 
@@ -304,7 +304,7 @@ That borrowing is the honest bridge between the two literatures. Licorice was no
 
 **Is Chinese licorice the same as Mediterranean licorice?** No. The Chinese plant is *G. uralensis*; the Mediterranean one is *G. glabra*. Different species, different native ranges — and the pharmacopoeial category 甘草 admits a third, *G. inflata*. All three carry glycyrrhizin, which is exactly why the binomial, not the common name, is the specification worth writing on a purchase order.
 
-**Can I use licorice extract or syrup instead of powder?** Not as an equivalent. Extracts and syrups are made for ingestion and flavour work; they carry sugars and water, they are sticky, and their strength is not expressed like a dry powder's. The classical formulas list 甘草末 — powder — and that remains the form a blender can control.
+**Can I use licorice extract or syrup instead of powder?** Not as an equivalent. Extracts and syrups are made for ingestion and flavour work; they carry sugars and water, they are sticky, and their strength is not expressed like a dry powder's. The classical formulas list 甘草末, powder, and that remains the form a blender can control.
 
 **Can you burn licorice on its own?** It makes poor incense by itself — a stick of the pure root gives a thin, flat, faintly woody smoke. Its value appears in company, where a small fraction changes how the stronger materials are perceived.
 

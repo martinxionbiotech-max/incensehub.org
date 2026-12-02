@@ -44,15 +44,15 @@ a ritual need creates demand for "the incense that brings the true ones down" �
 
 No single step in that chain requires bad faith. Each step is locally reasonable, and the cumulative result is a name that has outlived its plant.
 
-**Editorial judgment:** the lazy conclusion — that everything sold as 降真香 is a fraud — overstates the case. A trade-wide change of referent is not the same as a lie in each transaction. What a reader needs is not outrage but a working definition: "genuine" has two possible anchors here, the classical plant and the modern pharmacopoeial wood, and a seller who names neither has told you nothing.
+**Editorial judgment:** the lazy conclusion, that everything sold as 降真香 is a fraud, overstates the case. A trade-wide change of referent is not the same as a lie in each transaction. What a reader needs is not outrage but a working definition: "genuine" has two possible anchors here, the classical plant and the modern pharmacopoeial wood, and a seller who names neither has told you nothing.
 
 ## How the name travelled through the record
 
 > **Direct answer:** The name survives in three layers: a Song anthology that collects older citations, a Ming compendium that fixes the aliases and the ritual description, and a modern pharmacopoeia that attaches 降香 to a different plant. Each layer is authoritative inside its own frame, and none of them is a species determination.
 
-The Song *Xiangpu* (香譜) treats 降真香 in its second scroll and cites 《南州記》 and 《海藥本草》 — a geographical record and a medical materia medica — which tells you the compilers were aggregating older sources rather than describing a specimen they had collected. That is normal practice for Chinese materia medica, and it has a practical consequence: the further back a description reaches, the more likely it is describing a material and a use rather than a plant.
+The Song *Xiangpu* (香譜) treats 降真香 in its second scroll and cites 《南州記》 and 《海藥本草》, a geographical record and a medical materia medica, which tells you the compilers were aggregating older sources rather than describing a specimen they had collected. That is normal practice for Chinese materia medica, and it has a practical consequence: the further back a description reaches, the more likely it is describing a material and a use rather than a plant.
 
-The Ming *Xiangcheng* (香乘) adds a different kind of information. It records the descriptive aliases 紫藤香 and 鸡骨香, the blending observation 得诸香和之则特美, and the altar line about smoke rising straight. These are craft observations — what the wood looks like, how it behaves in a mixture, what happens when it burns — and craft observations survive changes of trade better than botanical ones do, because they are tied to the object rather than to the name of the tree.
+The Ming *Xiangcheng* (香乘) adds a different kind of information. It records the descriptive aliases 紫藤香 and 鸡骨香, the blending observation 得诸香和之则特美, and the altar line about smoke rising straight. These are craft observations (what the wood looks like, how it behaves in a mixture, what happens when it burns) and craft observations survive changes of trade better than botanical ones do, because they are tied to the object rather than to the name of the tree.
 
 The modern layer is different in kind. A pharmacopoeia needs a defined drug that can be supplied in consistent quantity, and 降香 was pinned to a plant that could meet that requirement: *Dalbergia odorifera*. Once the pin was set, the two names ran in parallel — the ritual name carried the prestige, the pharmacopoeial name carried the definition, and commerce used whichever was convenient at the moment of sale.
 
@@ -70,7 +70,7 @@ an anthology cites older sources → the description stays at the level of mater
 
 *Dalbergia odorifera* belongs to a completely different family. Its fragrant wood is the 降香 of the modern Chinese pharmacopoeia, and the same species also circulates in the rosewood furniture trade under separate names — a second commercial identity that puts additional pressure on the wood supply and gives sellers a reason to blur which material is being sold.
 
-The Ming *Xiangcheng* (香乘) gives an anatomical description rather than a poetic one: 树心也 — "the heart of the tree" — beneath 外白皮厚八九寸, an outer white bark several inches thick. That is a description of a thick-barked timber tree with a distinct heartwood, and it fits the citrus-family species. It does not describe a legume, and no reading of the passage turns 降香黄檀 into the plant the classical authors had in hand.
+The Ming *Xiangcheng* (香乘) gives an anatomical description rather than a poetic one: 树心也, "the heart of the tree", beneath 外白皮厚八九寸, an outer white bark several inches thick. That is a description of a thick-barked timber tree with a distinct heartwood, and it fits the citrus-family species. It does not describe a legume, and no reading of the passage turns 降香黄檀 into the plant the classical authors had in hand.
 
 **Where the confusion becomes consequential:** a blender who orders "降真香" for a reconstruction of a Song or Ming recipe believes they are buying one material and receives another. The recipe still burns. The result is not the recipe.
 
@@ -92,9 +92,9 @@ The pattern in that table is simple: the names that describe appearance or ritua
 
 ## What "resinous heartwood" means in the tree
 
-> **Direct answer:** Heartwood is the inner wood that has stopped conducting water. As the living cells in it die, the tree deposits extractives into the tissue, and the wood turns darker, denser, less permeable and — in a minority of species — fragrant. The sapwood outside it does none of that.
+> **Direct answer:** Heartwood is the inner wood that has stopped conducting water. As the living cells in it die, the tree deposits extractives into the tissue, and the wood turns darker, denser, less permeable and, in a minority of species, fragrant. The sapwood outside it does none of that.
 
-A growing trunk is a plumbing system with a disposal problem. The outer ring, the sapwood, conducts water upward and stores starch; it is pale, permeable and chemically unremarkable. As the stem thickens, the inner wood is abandoned. Parenchyma cells die, and before they do they deposit extractives — resins, gums, tannins, coloured compounds — into the cell lumens and walls. Those deposits are what stop water movement, harden the tissue and, in some species, carry the aromatic material that makes the wood worth burning.
+A growing trunk is a plumbing system with a disposal problem. The outer ring, the sapwood, conducts water upward and stores starch; it is pale, permeable and chemically unremarkable. As the stem thickens, the inner wood is abandoned. Parenchyma cells die, and before they do they deposit extractives (resins, gums, tannins, coloured compounds) into the cell lumens and walls. Those deposits are what stop water movement, harden the tissue and, in some species, carry the aromatic material that makes the wood worth burning.
 
 Two consequences follow for anyone buying the material.
 
@@ -112,7 +112,7 @@ parenchyma cells age and die → extractives are deposited in walls and lumens �
 
 > **Direct answer:** A trade name establishes nothing about species. Only a binomial plus its family, ideally backed by a voucher or an independent wood-anatomy check, narrows a lot to a plant — and only lot-level paperwork keeps that identification true when the shipment scales up.
 
-Processed heartwood is a hard identification problem by construction. The diagnostic organs — leaves, fruit, flowers, bark — are gone by the time the material reaches a buyer. What remains is dense, resinous wood with colour and figure that vary within a species and overlap between species. A photograph cannot settle it; a smell test cannot settle it; a density reading narrows the field without naming the plant.
+Processed heartwood is a hard identification problem by construction. The diagnostic organs (leaves, fruit, flowers, bark) are gone by the time the material reaches a buyer. What remains is dense, resinous wood with colour and figure that vary within a species and overlap between species. A photograph cannot settle it; a smell test cannot settle it; a density reading narrows the field without naming the plant.
 
 What can settle it is a chain of documentation. The table below is an editorial framework for reading that chain, not an industry standard.
 
@@ -151,7 +151,7 @@ That chain explains both the classical report and its failures. Temple rooms wer
 
 > **Direct answer:** The classical lines record what the smoke was meant to do, not how to produce it. Fuel bed, burner shape, charge size, room air and timing are all unstated, and those are the variables that decide whether a column of smoke rises or wanders.
 
-A rite is a procedure, and procedures fail when their parameters stay implicit. From the surviving text you can recover intent — smoke climbing straight, in the company of other aromatics (伴和诸香), and a ranking, 烧此香妙为第一, "burning this incense is the finest" — but you cannot recover the apparatus. Was the burner a bronze censer with a pierced lid, or an open brazier? Was the fuel a charcoal bed, a live coal, or a heated plate? Was the charge one piece or a heap? Was the setting an enclosed hall or an open terrace, and at what hour?
+A rite is a procedure, and procedures fail when their parameters stay implicit. From the surviving text you can recover intent (smoke climbing straight, in the company of other aromatics (伴和诸香), and a ranking, 烧此香妙为第一, "burning this incense is the finest") but you cannot recover the apparatus. Was the burner a bronze censer with a pierced lid, or an open brazier? Was the fuel a charcoal bed, a live coal, or a heated plate? Was the charge one piece or a heap? Was the setting an enclosed hall or an open terrace, and at what hour?
 
 | Variable | What the record gives you | Why it changes the result | How to control it in a trial |
 |---|---|---|---|
@@ -169,13 +169,13 @@ This is where most "it doesn't work" reports come from. A reader lights a chip o
 
 ## Aroma: the quiet wood that carries a blend
 
-> **Direct answer:** The classical record is unusually candid about weakness. 烧之初不甚香 — "not very fragrant at first burning" — and then 得诸香和之则特美, "it becomes especially fine when the other aromatics harmonise with it." Its smoke was called 气劲而远, powerful and far-carrying.
+> **Direct answer:** The classical record is unusually candid about weakness. 烧之初不甚香, "not very fragrant at first burning", and then 得诸香和之则特美, "it becomes especially fine when the other aromatics harmonise with it." Its smoke was called 气劲而远, powerful and far-carrying.
 
 Three clauses, three different behaviours, and they are worth separating because buyers routinely collapse them into one marketing sentence.
 
 The first clause is about time. A resinous heartwood holds much of its aromatic material in a form that releases slowly; the opening minutes of a burn read as thin, and the character accumulates rather than announcing itself. That is an interpretation of the classical wording, and it matches the ordinary behaviour of dense resinous woods on a heat source — but the texts do not measure it, and no figure should be attached to it.
 
-The second clause is about company. This is the load-bearing claim in the whole record: 降真香 was valued as a component, not as a solo. In 合香 (hé xiāng), the blended-incense tradition, materials are assigned roles in a hierarchy borrowed from statecraft — 君 chief, 臣 minister, 佐 assistant, 使 guide — and a quiet resinous wood fits the structural end of that hierarchy rather than the top. The framework is described in our guide to the [hexiang blending system](/blog/hexiang-blending-system/). Assigning a material to a role is a design decision, not a chemical measurement, and it is best treated as craft knowledge.
+The second clause is about company. This is the load-bearing claim in the whole record: 降真香 was valued as a component, not as a solo. In 合香 (hé xiāng), the blended-incense tradition, materials are assigned roles in a hierarchy borrowed from statecraft (君 chief, 臣 minister, 佐 assistant, 使 guide) and a quiet resinous wood fits the structural end of that hierarchy rather than the top. The framework is described in our guide to the [hexiang blending system](/blog/hexiang-blending-system/). Assigning a material to a role is a design decision, not a chemical measurement, and it is best treated as craft knowledge.
 
 The third clause is about reach. 气劲而远 describes smoke that travels — a quality of the plume, not of the scent in the bottle. It is the same observation that made the wood suitable for large altars and courtyards, where a subtle note at the burner still has to register at the far end of the space.
 
@@ -187,7 +187,7 @@ Whether that counts as "fixing" a blend is a matter of vocabulary. What can be s
 
 ## Grades: what actually varies inside a lot
 
-> **Direct answer:** There is no standardized grading ladder for 降真香 in open trade. What varies between lots is documentation, resin density, the proportion of sapwood and bark, piece uniformity, moisture, and — for powder — fineness and fines content.
+> **Direct answer:** There is no standardized grading ladder for 降真香 in open trade. What varies between lots is documentation, resin density, the proportion of sapwood and bark, piece uniformity, moisture, and, for powder, fineness and fines content.
 
 Because no ladder exists, sellers invent vocabulary, and invented vocabulary is where money is lost. The table below sorts the attributes that can actually be observed or asked about, and says what each one changes at the burner. It is an editorial framework built for comparison, not a trade standard, and the "high end" column describes a direction rather than a grade name.
 
@@ -262,7 +262,7 @@ Specifications are not bureaucracy; they are what turns a seller's claim into so
 
 A specification sheet earns its name when a contradiction on it is visible. If the binomial is *Acronychia pedunculata* and the family is listed as Fabaceae, one of the two is wrong, and the sheet has done its job before the wood is even opened. If the mesh is quoted without saying which sieve series was used, the number is decorative.
 
-The physical fields need a baseline as well as a value. Moisture quoted as a percentage means little without knowing when it was measured — at dispatch, at packing, or on the day the sample was taken — because the number drifts with the weather and the container. Ask for the stage, and treat a sheet that does not name it as a sheet with a missing column.
+The physical fields need a baseline as well as a value. Moisture quoted as a percentage means little without knowing when it was measured (at dispatch, at packing, or on the day the sample was taken) because the number drifts with the weather and the container. Ask for the stage, and treat a sheet that does not name it as a sheet with a missing column.
 
 **A practical reading order:** binomial and family first, because those cannot be fixed later; then part and form, because they decide what the material can be used for; then mesh and moisture, because they decide how it behaves; then lot reference, because it decides whether any of the above applies to what you received. A buyer who starts with aroma has started at the end.
 
@@ -293,7 +293,7 @@ Set the trial up before you light anything. Weigh equal masses — volume is a p
 
 Score four things, in this order. First, the time to the first clear note, counted from the moment the material reaches temperature. Second, the character of the opening minute. Third, the middle of the burn, when the resin is fully engaged. Fourth, the tail — what remains on the vessel after the visible smoke stops, which is often where a weak lot gives itself away. Write the scores down as you go; memory for scent is short and strongly influenced by the last thing smelled.
 
-Three habits make the result more trustworthy. Burn a blank between samples — an empty vessel on the same heat — to reset the room. Keep the descriptions plain: "resinous, slightly sweet, thin at the start" carries more information than "deep, ancient, temple-like", and the second phrasing will bias whoever reads your notes later. Repeat the pair on a second day, in the reverse order, because the first sample of a session is judged differently from the second.
+Three habits make the result more trustworthy. Burn a blank between samples, an empty vessel on the same heat, to reset the room. Keep the descriptions plain: "resinous, slightly sweet, thin at the start" carries more information than "deep, ancient, temple-like", and the second phrasing will bias whoever reads your notes later. Repeat the pair on a second day, in the reverse order, because the first sample of a session is judged differently from the second.
 
 What the trial cannot do is tell you which plant you have. Two different species can behave similarly on a heat bed, and the same species can behave differently depending on resin density and moisture. Treat the result as a behavioural fingerprint of the lot, not as an identification. Pair it with the paperwork described above, and the two together answer different halves of the same question.
 
@@ -334,11 +334,11 @@ The comparison is useful because it separates three verification problems that g
 
 **Is 降真香 the same thing as 降香?** No. 降真香 is the classical name for the heartwood of *Acronychia pedunculata*, a citrus-family tree. 降香 in the modern pharmacopoeia is *Dalbergia odorifera*, a legume. The names have been used as if they were interchangeable, and that conflation is the single most important thing to check when sourcing.
 
-**What does it actually smell like?** Woody, sweet and resinous, with the sweetness sitting closer to dried wood than to flowers. Burned alone it is faint at first — 烧之初不甚香 in the classical wording — and it develops rather than opens. In a blend it reads as body and continuity rather than as a top note.
+**What does it actually smell like?** Woody, sweet and resinous, with the sweetness sitting closer to dried wood than to flowers. Burned alone it is faint at first, 烧之初不甚香 in the classical wording, and it develops rather than opens. In a blend it reads as body and continuity rather than as a top note.
 
 **Why is it tied to Daoism?** Because the name is a liturgical instruction. 降真 means the descent of the "true ones," and the classical record describes burning it in altar rites so the smoke rose straight and drew cranes and stars down (伴和诸香烧烟直上感引鹤降醮星辰). That is a record of ritual practice, and it is the reason the material's reputation is religious before it is aromatic.
 
-**Is it a wood or a resin?** A wood. Specifically a resinous heartwood — the inner, resin-bearing part of the trunk — not an exudate like frankincense and not a bark. The *Xiangcheng* describes the heartwood (树心也) sitting under a thick white outer bark. Anything sold as an oil or a flowing resin is a different product made by a different process.
+**Is it a wood or a resin?** A wood. Specifically a resinous heartwood (the inner, resin-bearing part of the trunk) not an exudate like frankincense and not a bark. The *Xiangcheng* describes the heartwood (树心也) sitting under a thick white outer bark. Anything sold as an oil or a flowing resin is a different product made by a different process.
 
 **Can I swap 降真香 powder for sandalwood powder in a stick formula?** Not one for one. The two powders differ in density, resin content and burn behaviour, so a direct substitution changes how the stick compacts, how fast it burns and how the blend balances. Trial the swap in small steps — replace a fraction of the sandalwood, burn the result, and judge the stick rather than the powder. A blend built around sandalwood's creamy top note will not be improved by a quiet resinous base at the same percentage.
 
@@ -379,7 +379,7 @@ Every incense wood, burned, emits smoke and particles, and the room's air exchan
 - [Acronychia pedunculata in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200012420)
 - [Acronychia pedunculata on GBIF](https://www.gbif.org/species/3836457)
 
-*The two links above are the botanical backbone of this page. Everything quoted in Chinese — the aliases, the blend line, the altar passage — comes from the Song *Xiangpu* (香譜) and the Ming *Xiangcheng* (香乘). The overlap between 降真香 and 降香 is treated as a pattern in modern supply, not as a revision of either name. Old medicinal and fumigation customs are recorded as tradition; none of them is presented as clinical fact, and this page is editorial knowledge rather than medical advice.*
+*The two links above are the botanical backbone of this page. Everything quoted in Chinese (the aliases, the blend line, the altar passage) comes from the Song *Xiangpu* (香譜) and the Ming *Xiangcheng* (香乘). The overlap between 降真香 and 降香 is treated as a pattern in modern supply, not as a revision of either name. Old medicinal and fumigation customs are recorded as tradition; none of them is presented as clinical fact, and this page is editorial knowledge rather than medical advice.*
 
 ## Related Resources
 

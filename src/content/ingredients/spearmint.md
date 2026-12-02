@@ -125,7 +125,7 @@ The flavour trade adds another layer that most buyers never see. Commercial spea
 
 **Direct answer:** Commercial spearmint oil is usually recovered by steam distillation, a process that concentrates the volatile fraction and leaves the water-soluble and heat-sensitive parts behind. That is why an oil smells like a concentrated idea of the leaf rather than like the leaf itself.
 
-The still is simple in principle. Steam is passed through a packed bed of herb; the volatile compounds vaporise with the steam; the mixture is condensed; the oil separates from the water because the two do not mix. What remains is a hydrosol — the aromatic water — and what is drawn off is the essential oil. Nothing is added and nothing is chemically transformed, but the balance of the material changes, because only the volatile fraction makes the journey.
+The still is simple in principle. Steam is passed through a packed bed of herb; the volatile compounds vaporise with the steam; the mixture is condensed; the oil separates from the water because the two do not mix. What remains is a hydrosol, the aromatic water, and what is drawn off is the essential oil. Nothing is added and nothing is chemically transformed, but the balance of the material changes, because only the volatile fraction makes the journey.
 
 That selection explains a common disappointment. A perfumer who loves the smell of crushed fresh leaf and orders the oil expecting the same will find a sweeter, heavier, less green material. The green top notes are the most fragile part of the leaf, and some are lost in drying, in the still, or in the bottle. The oil is not a failure of the process; it is the process working as designed, concentrating what survives.
 
@@ -179,7 +179,7 @@ There is a boundary worth stating. When a client asks for the cooling sensation 
 | Resins and incense woods | The mint vanishes before the resin speaks | A large gap in volatility | Bridge with a mid-note or accept a split opening |
 | Vanilla, benzoin, sweet balsams | Candy, very quickly | Sweetness added to sweetness | Use a trace, or avoid |
 
-The resin row is the one that surprises people. A formulator adds spearmint to a frankincense blend expecting a fresh lift and finds that the first minute is mint and the next hour is resin, with nothing in between. The materials are not incompatible; they are simply scheduled at different times. A blend needs a middle note — a soft floral, a light spice, a mild wood — to carry the ear from one to the other.
+The resin row is the one that surprises people. A formulator adds spearmint to a frankincense blend expecting a fresh lift and finds that the first minute is mint and the next hour is resin, with nothing in between. The materials are not incompatible; they are simply scheduled at different times. A blend needs a middle note (a soft floral, a light spice, a mild wood) to carry the ear from one to the other.
 
 The sweet row is the opposite failure. Carvone already reads sweet, and a sweet base doubles the effect until the composition tastes of confectionery rather than smells of mint. This is a boundary worth marking: spearmint is not a "fresh" ingredient in every context. Put it beside sugar and it becomes candy; put it beside citrus and green herbs and it stays herbal.
 
@@ -234,9 +234,9 @@ There is a practical significance for anyone blending at home. The first bottle 
 
 **Direct answer:** Spearmint has no recorded place in the classical Chinese 香材 canon, and this page does not invent one. Its use is a modern, European-influenced crossover from cooking and perfumery, and that is a sufficient identity on its own.
 
-The absence is easy to state and easy to blur. A reader who sees a mint-family herb in a Chinese encyclopedia may assume an old pedigree, and a marketer may be happy to encourage the assumption. The record does not support it. The classical Chinese aromatic tradition worked with other materials — resins, woods, and a defined set of herbs — and 留兰香 as a named fragrance material belongs to a later, imported culinary culture.
+The absence is easy to state and easy to blur. A reader who sees a mint-family herb in a Chinese encyclopedia may assume an old pedigree, and a marketer may be happy to encourage the assumption. The record does not support it. The classical Chinese aromatic tradition worked with other materials (resins, woods, and a defined set of herbs) and 留兰香 as a named fragrance material belongs to a later, imported culinary culture.
 
-Does that make it a lesser material? No. It makes it a different one. A modern herb can be specified, tested, and blended with the same rigour as an old one, and it carries no obligation to borrow a history it does not have. The honest description — sweet, carvone-led, modern, culinary — is also the most useful description, because it tells a formulator what the material will actually do.
+Does that make it a lesser material? No. It makes it a different one. A modern herb can be specified, tested, and blended with the same rigour as an old one, and it carries no obligation to borrow a history it does not have. The honest description (sweet, carvone-led, modern, culinary) is also the most useful description, because it tells a formulator what the material will actually do.
 
 A common misconception runs in the other direction: that a plant with no classical record must be a recent invention. *Mentha spicata* is an old species with a wide natural range. What is modern is its use as a named fragrance and incense material, not the plant itself. Keeping those two facts apart is the discipline this page asks of its reader.
 
@@ -268,7 +268,7 @@ Essential oil is concentrated and should be kept tightly closed and out of reach
 
 ## Summary
 
-留兰香 is *Mentha spicata*, a rhizomatous perennial mint with a sweet, green, carvone-led scent. It sits between 薄荷 and peppermint in the encyclopedia's mint trio: sweeter than the East Asian mint, far softer than the menthol-heavy hybrid. Its forms behave differently — leaf fades, oil concentrates, accord is designed — and its place in incense is a modern fragrance note rather than a classical material. The practical lesson is that "mint" is a category, while carvone, menthol, and the species name are specifications. A buyer who names the molecule and the form gets the material they intended; a buyer who orders "mint" gets whatever the word happens to mean that week.
+留兰香 is *Mentha spicata*, a rhizomatous perennial mint with a sweet, green, carvone-led scent. It sits between 薄荷 and peppermint in the encyclopedia's mint trio: sweeter than the East Asian mint, far softer than the menthol-heavy hybrid. Its forms behave differently (leaf fades, oil concentrates, accord is designed) and its place in incense is a modern fragrance note rather than a classical material. The practical lesson is that "mint" is a category, while carvone, menthol, and the species name are specifications. A buyer who names the molecule and the form gets the material they intended; a buyer who orders "mint" gets whatever the word happens to mean that week.
 
 ## Sources
 

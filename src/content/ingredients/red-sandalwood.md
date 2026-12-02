@@ -47,13 +47,13 @@ This is not a detail. Most confusion about "quality" in 紫檀 comes from mixing
 
 One trade's reject is another's raw material: the crooked log a cabinetmaker refuses may mill perfectly, and the shavings a joiner sweeps up are exactly what a dyer wants. So "grade" without a stated use says nothing. Ask what the grade is for before arguing about what it is worth.
 
-The three markets also explain why the material's reputation is unstable. Furniture buyers drove one set of preferences — size, figure, darkness — and those preferences leaked into incense writing, where colour and density became shorthand for aromatic quality. The shorthand is useful but not exact, because the aromatic fraction and the pigment fraction are not the same thing.
+The three markets also explain why the material's reputation is unstable. Furniture buyers drove one set of preferences (size, figure, darkness) and those preferences leaked into incense writing, where colour and density became shorthand for aromatic quality. The shorthand is useful but not exact, because the aromatic fraction and the pigment fraction are not the same thing.
 
 ## What the material is, physically
 
-> **Direct answer:** It is heartwood — the dead inner core of the stem — and nothing else on the tree is traded. The pale outer band is waste.
+> **Direct answer:** It is heartwood, the dead inner core of the stem, and nothing else on the tree is traded. The pale outer band is waste.
 
-A heartwood is the dead, inner wood of a mature stem. As a tree ages, the inner wood fills with extractives — compounds the living tree deposits into the already-conducted xylem — and those deposits change its colour, density, and resistance to decay. In *Pterocarpus santalinus* the extractive load is heavy and intensely red, and the resulting wood is hard enough to be worked like a fine furniture timber rather than a soft aromatic chip.
+A heartwood is the dead, inner wood of a mature stem. As a tree ages, the inner wood fills with extractives, compounds the living tree deposits into the already-conducted xylem, and those deposits change its colour, density, and resistance to decay. In *Pterocarpus santalinus* the extractive load is heavy and intensely red, and the resulting wood is hard enough to be worked like a fine furniture timber rather than a soft aromatic chip.
 
 Downstream, everything follows from that density. Water penetrates slowly, polish sits high, shapes hold, and grinding takes patience. Combustion is sluggish for the same reason. As for the colour, it is carried through the tissue rather than painted on, so a genuine block stays red where it is cut while a stained imitation reveals pale fibre beneath a scratch.
 
@@ -61,7 +61,7 @@ Downstream, everything follows from that density. Water penetrates slowly, polis
 
 > **Direct answer:** The red pigment and the aromatic volatiles are two different fractions of the same wood. A deep red piece is not automatically more fragrant, and a fragrant piece is not automatically dark. Grading that treats colour as a proxy for scent is grading the wrong variable.
 
-This is the single most useful distinction on the page, and it is the one most often collapsed in sales language. The pigment — santalin — is a relatively heavy, non-volatile extractive. It stays in the wood and in the powder. The aromatic impression comes from volatile compounds that escape when the wood is warmed. The two can be correlated in a good batch because both accumulate in old, well-developed heartwood, but the correlation is not a law.
+This is the single most useful distinction on the page, and it is the one most often collapsed in sales language. The pigment, santalin, is a relatively heavy, non-volatile extractive. It stays in the wood and in the powder. The aromatic impression comes from volatile compounds that escape when the wood is warmed. The two can be correlated in a good batch because both accumulate in old, well-developed heartwood, but the correlation is not a law.
 
 Practical consequence: when a supplier says "very red, very fragrant," ask which property is being specified. If the answer is colour, the material may be excellent for colour work and ordinary for scent. If the answer is scent, the piece may be a lighter, younger heartwood that smells fine and looks brown. Neither is fraud. Treating one number as a proxy for the other is where buyers get hurt.
 
@@ -70,7 +70,7 @@ Mechanism, in the simplest form:
 - **Old heartwood → more extractive deposition → deeper colour and higher density → slower, steadier burn.**
 - **Young or sapwood-contaminated material → less deposition → paler colour, lower density → faster, harsher burn with more of the "wood smoke" note.**
 
-That chain explains why the traditional grading instinct — heavy, dark, close-grained — is not mere aesthetics. It is a proxy for age and extractive load.
+That chain explains why the traditional grading instinct (heavy, dark, close-grained) is not mere aesthetics. It is a proxy for age and extractive load.
 
 ## Reading colour without a laboratory
 
@@ -106,9 +106,9 @@ So describe the piece, not just the plant. "Heartwood only, air-dried, even crim
 
 > **Direct answer:** A clean end-grain face shows the anatomy that a side face hides: the band of pale sapwood, the density of pores, the pattern of rays, and the width of growth rings. For a dense hardwood, that face is the most informative surface in the sample.
 
-Wood is a bundle of longitudinal cells. In hardwoods, some of those cells are wide vessels — the pores that carry water in the living tree — and their size and arrangement differ between species. A fresh end-grain cut, planed or scraped sharp, shows those pores as pinpricks or as lines. It also shows rays, the radial ribbons of tissue that appear as flecks on a quarter-sawn face.
+Wood is a bundle of longitudinal cells. In hardwoods, some of those cells are wide vessels, the pores that carry water in the living tree, and their size and arrangement differ between species. A fresh end-grain cut, planed or scraped sharp, shows those pores as pinpricks or as lines. It also shows rays, the radial ribbons of tissue that appear as flecks on a quarter-sawn face.
 
-For 紫檀, the useful readings are comparative rather than absolute. A dense, slow-grown heartwood shows closely packed tissue with fine pores and narrow rings. A faster-grown piece shows wider rings and a more open texture. Neither reading identifies the species on its own — that requires botanical work — but both tell you whether the piece is the kind of material the seller claims.
+For 紫檀, the useful readings are comparative rather than absolute. A dense, slow-grown heartwood shows closely packed tissue with fine pores and narrow rings. A faster-grown piece shows wider rings and a more open texture. Neither reading identifies the species on its own, that requires botanical work, but both tell you whether the piece is the kind of material the seller claims.
 
 The sapwood band is the easiest thing to see and the most useful. On a genuine heartwood block, the pale outer band is clearly demarcated and can be trimmed away. On a block that has been stained to look uniform, the boundary may be blurred, or the pale wood may appear in the middle of a sawn face where a stain could not reach.
 
@@ -146,7 +146,7 @@ This is why a formula developed with chips cannot be transferred gram-for-gram t
 
 Everything starts with one character. 檀 signals prestige in the old aromatic vocabulary; it never signalled kinship. *Santalum album* wears it, 紫檀 wears it, and 降真香 is discussed in the same breath, yet the three plants belong to different lineages. When English rendered 紫檀 as "red sandalwood," it carried the prestige across and left the botany behind, planting the idea that one is a tinted version of the other. Family, continent, anatomy, and chemistry all say otherwise.
 
-Inside Chinese usage the looseness runs the other way. Historical texts used 紫檀 for dark, dense, red-purple hardwood generally, and several *Dalbergia* rosewoods — the material of fine Ming and Qing furniture — sit inside that usage. A classical reference to 紫檀 may therefore be pointing at a class of timbers rather than at *Pterocarpus santalinus* specifically. That is not a translation problem. It is a historical naming habit, and it means a label alone cannot settle identity.
+Inside Chinese usage the looseness runs the other way. Historical texts used 紫檀 for dark, dense, red-purple hardwood generally, and several *Dalbergia* rosewoods, the material of fine Ming and Qing furniture, sit inside that usage. A classical reference to 紫檀 may therefore be pointing at a class of timbers rather than at *Pterocarpus santalinus* specifically. That is not a translation problem. It is a historical naming habit, and it means a label alone cannot settle identity.
 
 For this encyclopedia, the entry is fixed: **紫檀 = *Pterocarpus santalinus***. That is a deliberate editorial decision, stated so the reader can calibrate every claim on the page. When a seller uses 紫檀, the word is a claim to be checked against species and origin, not a fact that arrives with the shipment. The wider discipline is set out in the [incense authentication database](/blog/incense-authentication-database/), and the specific English-language trap is unpacked in [sandalwood vs red sandalwood](/blog/sandalwood-vs-red-sandalwood/).
 
@@ -174,11 +174,11 @@ The last point matters because buyers often use documentation as a proxy for qua
 
 ## How the dye market changed, and what it left behind
 
-> **Direct answer:** 紫檀 was a colour material before it was an incense material in Western trade. The rise of synthetic red dyes in the nineteenth century removed most of the industrial demand for natural red pigments, and the wood's commercial identity shifted toward timber, carving, and — for a smaller audience — aroma.
+> **Direct answer:** 紫檀 was a colour material before it was an incense material in Western trade. The rise of synthetic red dyes in the nineteenth century removed most of the industrial demand for natural red pigments, and the wood's commercial identity shifted toward timber, carving, and, for a smaller audience, aroma.
 
 The history is a useful antidote to the assumption that this wood has always been valued for scent. For centuries, a red wood that yielded a strong, light-fast colour was valuable for reasons that had nothing to do with a censer. Textiles, lacquer, manuscript decoration, and later European dye houses all had uses for a stable red.
 
-Synthetic chemistry changed that. From the mid-nineteenth century onward, coal-tar dyes offered consistent colour at a fraction of the cost of extracting it from wood. The craft uses survived in niches — restorers, traditional lacquer workers, small-scale textile dyers — while the bulk trade moved elsewhere. What remained was the timber trade and a specialised aromatic use.
+Synthetic chemistry changed that. From the mid-nineteenth century onward, coal-tar dyes offered consistent colour at a fraction of the cost of extracting it from wood. The craft uses survived in niches (restorers, traditional lacquer workers, small-scale textile dyers) while the bulk trade moved elsewhere. What remained was the timber trade and a specialised aromatic use.
 
 This is why old descriptions of 紫檀 often emphasise colour and working qualities rather than scent. The writers were describing the material's main market. A modern reader who encounters those descriptions and assumes they are tasting notes is reading a dye specification as if it were a perfume review.
 
@@ -202,7 +202,7 @@ The vocabulary is not dishonest. It is simply compressed, and compression always
 
 ## The furniture vocabulary behind the name
 
-> **Direct answer:** In the furniture trade the same wood travels as *zitan*, and the surrounding vocabulary — hongmu, huanghuali, rosewood — is a set of trade categories rather than botanical ones. Knowing the vocabulary prevents a label from being mistaken for a species.
+> **Direct answer:** In the furniture trade the same wood travels as *zitan*, and the surrounding vocabulary (hongmu, huanghuali, rosewood) is a set of trade categories rather than botanical ones. Knowing the vocabulary prevents a label from being mistaken for a species.
 
 "Zitan" is the older romanisation of 紫檀 and remains the standard term in writing on Chinese furniture. It sits inside a wider vocabulary that English-speaking collectors often treat as if it were taxonomy:
 
@@ -237,7 +237,7 @@ There is a cultural layer on top of the chemistry. In the classical register, th
 
 ## Seals, beads, and small carvings
 
-> **Direct answer:** Much of the historical 紫檀 that survives is small: seal knobs, beads, boxes, brush rests, and Buddhist implements. Those objects show what the wood does over time — how it wears, how it polishes, how it responds to handling — better than any fresh block can.
+> **Direct answer:** Much of the historical 紫檀 that survives is small: seal knobs, beads, boxes, brush rests, and Buddhist implements. Those objects show what the wood does over time (how it wears, how it polishes, how it responds to handling) better than any fresh block can.
 
 A seal is a small carved block used to stamp a name or a phrase. 紫檀 was favoured for seal knobs and for the seals themselves because it holds a fine edge and takes a high polish without a finish. A bead is simpler: a drilled sphere, turned and polished, strung into a mala or a rosary. The wood's density makes a bead feel cool and heavy in the hand, and its colour deepens with skin contact.
 
@@ -277,7 +277,7 @@ The same properties that make the wood a pleasure to finish make it a nuisance t
 
 > **Direct answer:** Dense wood holds water stubbornly and moves as it dries. A block that feels dry on the surface may still be wet inside, and a powder that looks free-running may be carrying enough moisture to clump, mould, or burn badly.
 
-Wood is hygroscopic: it exchanges water with the air until it reaches an equilibrium. In a humid room it takes water up and swells; in a dry one it gives water off and shrinks. Because shrinkage is uneven — tangential movement exceeds radial movement — drying sets up internal stress. That stress is what produces checks, cup, and case-hardening.
+Wood is hygroscopic: it exchanges water with the air until it reaches an equilibrium. In a humid room it takes water up and swells; in a dry one it gives water off and shrinks. Because shrinkage is uneven, tangential movement exceeds radial movement, drying sets up internal stress. That stress is what produces checks, cup, and case-hardening.
 
 For a buyer, the practical tests are simple. Weigh a sample, leave it in the intended storage conditions for a period, and weigh it again. A stable weight suggests the piece has settled; a falling weight means it is still drying. A moisture meter gives a number, but the meter's calibration and the wood's density affect the reading, so the weight-change method is a useful cross-check.
 

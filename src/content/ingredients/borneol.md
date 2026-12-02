@@ -15,7 +15,7 @@ related: ["sweetgum", "pine-resin"]
 
 <img src="/images/borneol-raw-material-800x533.webp" alt="Translucent white borneol crystals in a dark ceramic dish." width="800" height="533" loading="lazy">
 
-**Direct answer:** Borneol (龙脑, lóngnǎo) is a crystalline monoterpene alcohol — bornan-2-ol — with a cold, camphoraceous, piercing scent, and it is the material Chinese 合香 reaches for when a heavy blend needs to open. It is not a wood, not a resin, and not one commodity: the name covers a resin-derived crystal from Borneo, a leaf-distilled crystal from southern China, and a synthetic isomer mix sold by the tonne.
+**Direct answer:** Borneol (龙脑, lóngnǎo) is a crystalline monoterpene alcohol, bornan-2-ol, with a cold, camphoraceous, piercing scent, and it is the material Chinese 合香 reaches for when a heavy blend needs to open. It is not a wood, not a resin, and not one commodity: the name covers a resin-derived crystal from Borneo, a leaf-distilled crystal from southern China, and a synthetic isomer mix sold by the tonne.
 
 ## Key facts
 
@@ -47,7 +47,7 @@ related: ["sweetgum", "pine-resin"]
 
 **Direct answer:** Borneol is a small bicyclic alcohol with the formula C₁₀H₁₈O, built on the bornane skeleton with a hydroxyl group at carbon 2. That single structural detail explains most of its behaviour: it is a solid at room temperature, it sublimes, it oxidizes toward camphor, and it is close enough to camphor that the two are confused in trade.
 
-The bornane skeleton is a bicyclic cage — two fused rings sharing three carbons — carrying three methyl groups. Borneol adds a hydroxyl to carbon 2. Because that carbon already carries a hydrogen and two ring carbons, the alcohol is **secondary**, and secondary alcohols sitting next to a ring carbon are exactly the ones that oxidize easily. Take two hydrogen atoms away and the hydroxyl becomes a ketone. The ketone on that skeleton is camphor.
+The bornane skeleton is a bicyclic cage, two fused rings sharing three carbons, carrying three methyl groups. Borneol adds a hydroxyl to carbon 2. Because that carbon already carries a hydrogen and two ring carbons, the alcohol is **secondary**, and secondary alcohols sitting next to a ring carbon are exactly the ones that oxidize easily. Take two hydrogen atoms away and the hydroxyl becomes a ketone. The ketone on that skeleton is camphor.
 
 Camphor and borneol are therefore not "similar" in the loose sense that two resins might be similar. They are the same skeleton with one functional group changed — an alcohol against a ketone. This is why a poorly stored jar of borneol eventually smells sharper and more medicinal: the top surface of the crystal is slowly converting to the ketone, and the ketone is the more aggressive smell.
 
@@ -98,7 +98,7 @@ The vocabulary is a small map of the trade:
 
 Two of these terms are forms and two are origins, which is why the vocabulary does not sort cleanly. 冰片 can be natural or synthetic. 龙脑 can mean the historical resin crystal or, loosely, any borneol. A label reading "天然冰片" (natural ice slice) is making an origin claim that the bench cannot verify and only a laboratory can.
 
-The practical significance is simple. When a formula, a classical recipe, or an older pharmacopoeia says 冰片, it is naming a sensory role — the cold opener — more reliably than it is naming a supply chain. The reader who needs a repeatable result has to translate the role into a specific material and then keep that material constant.
+The practical significance is simple. When a formula, a classical recipe, or an older pharmacopoeia says 冰片, it is naming a sensory role, the cold opener, more reliably than it is naming a supply chain. The reader who needs a repeatable result has to translate the role into a specific material and then keep that material constant.
 
 ## Why the nose reads cold
 
@@ -117,7 +117,7 @@ The catch is that a receptor effect is easy to over-interpret. A cooling sensati
 
 ## What the crystal does in a burning stick
 
-**Direct answer:** Borneol melts near 208 °C and sublimes readily, so in a burning stick it leaves the coal zone earlier than the wood and resin around it. That physical timing — not a stylistic decision — is why it functions as a top note.
+**Direct answer:** Borneol melts near 208 °C and sublimes readily, so in a burning stick it leaves the coal zone earlier than the wood and resin around it. That physical timing, not a stylistic decision, is why it functions as a top note.
 
 Follow the sequence. A stick is lit at one end; the coal front advances slowly, heating the material just ahead of it. Borneol's melting point sits far below the temperature of the coal, and its vapour pressure is high for a solid. The crystal therefore does not wait for the flame to reach it in any simple sense: it volatilizes from the heated zone ahead of the front and travels in the smoke stream.
 
@@ -260,7 +260,7 @@ Two judgments sit behind the table.
 
 Two biological facts make plantation supply slow to develop. Dipterocarps are famously irregular in flowering, with long intervals between mass-flowering years, which makes seed supply and nursery planning difficult. And the trees are large, slow-growing hardwoods; an orchard planted for resin cavities is a multi-decade proposition, not a five-year crop.
 
-The result is a market structure that has held for a long time: a small, expensive, variable supply of resin-derived crystal; a larger agricultural supply of leaf-distilled l-borneol; and a dominant synthetic volume. When a page or a shop advertises "Borneo camphor" at a modest price, the question to ask is not whether the smell is pleasant — it usually is — but which of those three supplies the material actually came from.
+The result is a market structure that has held for a long time: a small, expensive, variable supply of resin-derived crystal; a larger agricultural supply of leaf-distilled l-borneol; and a dominant synthetic volume. When a page or a shop advertises "Borneo camphor" at a modest price, the question to ask is not whether the smell is pleasant, it usually is, but which of those three supplies the material actually came from.
 
 For a reader rather than a buyer, the interesting part is how a scarcity shaped a reputation. A material that arrives through felled trees, in limited quantity, from distant forests, accumulates prestige that outruns its sensory role. Borneol is genuinely useful in a blend. It is not rare because it is uniquely powerful; it is rare because of how it is obtained.
 
@@ -283,7 +283,7 @@ What a bench can do is narrow the field. What it cannot do is prove origin. A se
 
 **Direct answer:** 冰片 has a long record in Chinese materia medica, where it is described as opening the orifices (开窍) and as a guide that carries other ingredients. Those are traditional categories, and we treat them as traditional belief rather than clinical fact.
 
-The classical vocabulary is worth knowing because it explains how the material was used, even for a reader who makes no therapeutic claims. 开窍 — "opening the orifices" — is a traditional category for aromatic materials described as clearing a blocked or clouded state. 冰片's reputation as a carrier, a material that helps others penetrate, is the other half of the same picture.
+The classical vocabulary is worth knowing because it explains how the material was used, even for a reader who makes no therapeutic claims. 开窍, "opening the orifices", is a traditional category for aromatic materials described as clearing a blocked or clouded state. 冰片's reputation as a carrier, a material that helps others penetrate, is the other half of the same picture.
 
 Modern pharmaceutical writing has taken an interest in borneol as a penetration enhancer in topical formulations. That literature exists, and it is not the same thing as a demonstration that burning borneol does anything in particular to a person sitting in a room. We do not extend either claim into advice. Traditional use is historically documented; health claims are not established. Both statements can be true at once, and keeping them apart is the whole job.
 
@@ -305,7 +305,7 @@ None of this is medical advice, and none of it is a claim that a given exposure 
 
 **Is borneol the same as camphor?** No. They share the bornane skeleton, but borneol is the alcohol (bornan-2-ol) and camphor is the ketone (bornan-2-one). That difference is enough to change the smell: borneol reads cold, minty, and slightly woody, while camphor reads sharper and more pungent, with a medicinal edge. The two are linked in practice because borneol oxidizes toward camphor as it ages, so an old jar can drift in the camphor direction. They are also linked in trade, because camphor-tree leaves yield both materials and separation is never perfect. See [camphor](/ingredients/camphor/) for the other side of the comparison, or the side-by-side [borneol vs camphor](/blog/borneol-vs-camphor/) page.
 
-**Is 冰片 the same as 龙脑?** Not exactly, though the two are used loosely. 龙脑 is the broad name for the material, with a history that reaches back to the resin crystal of Borneo. 冰片 names the refined crystal by its appearance — "ice slice" — and in modern usage it is the everyday word for borneol in shops and formulas. Both words can refer to natural or synthetic material, so neither settles the sourcing question. If the distinction matters to your formula, the label needs to name the origin (resin, leaf, or synthetic), not just the Chinese term.
+**Is 冰片 the same as 龙脑?** Not exactly, though the two are used loosely. 龙脑 is the broad name for the material, with a history that reaches back to the resin crystal of Borneo. 冰片 names the refined crystal by its appearance, "ice slice", and in modern usage it is the everyday word for borneol in shops and formulas. Both words can refer to natural or synthetic material, so neither settles the sourcing question. If the distinction matters to your formula, the label needs to name the origin (resin, leaf, or synthetic), not just the Chinese term.
 
 **Why does borneol feel cold?** Because it activates TRPM8, the cold-sensing ion channel that menthol also activates. The channel sends a cold signal to the brain without any change in temperature, which is why a burning stick can deliver a cooling sensation. Borneol's effect is weaker than menthol's, and it is a sensory phenomenon rather than a therapeutic one. It is also the most robustly documented thing about the material — the part of its reputation that does not depend on tradition.
 
@@ -319,14 +319,14 @@ For the neighbouring materials, start with [camphor](/ingredients/camphor/) and 
 
 ## Summary
 
-Borneol (龙脑 / 冰片) is a crystalline monoterpene alcohol, C₁₀H₁₈O, not a wood or a resin. It reaches the market from three directions — resin crystals from *Dryobalanops aromatica*, leaf-distilled l-borneol from *Blumea balsamifera*, and synthetic material from turpentine or camphor — and the label rarely says which. Its cold, camphoraceous note is the classic opener in Chinese 合香, sitting in the 使 role, and its cooling sensation is a documented TRPM8 effect rather than a temperature change. In a burning stick it behaves as a top note for physical reasons: it sublimes early and leaves before the base has finished. Quality turns on purity and isomer identity, which means the bench can screen but only a laboratory can confirm. The material is potent, should be dosed small and stored sealed, and the smoke it produces belongs in a ventilated room like any other.
+Borneol (龙脑 / 冰片) is a crystalline monoterpene alcohol, C₁₀H₁₈O, not a wood or a resin. It reaches the market from three directions (resin crystals from *Dryobalanops aromatica*, leaf-distilled l-borneol from *Blumea balsamifera*, and synthetic material from turpentine or camphor) and the label rarely says which. Its cold, camphoraceous note is the classic opener in Chinese 合香, sitting in the 使 role, and its cooling sensation is a documented TRPM8 effect rather than a temperature change. In a burning stick it behaves as a top note for physical reasons: it sublimes early and leaves before the base has finished. Quality turns on purity and isomer identity, which means the bench can screen but only a laboratory can confirm. The material is potent, should be dosed small and stored sealed, and the smoke it produces belongs in a ventilated room like any other.
 
 ## Sources
 
 - [Blumea balsamifera in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200023545) — the botanical entry for the shrub whose leaves yield l-borneol (艾片), used here for the leaf-distillation side of the source map.
 - [Dryobalanops aromatica on GBIF](https://www.gbif.org/species/3189690) — taxonomic and distribution record for the dipterocarp behind the historical resin crystal.
 
-*Botanical identity follows the two records above. The chemistry described here — bornane skeleton, the alcohol/ketone relationship with camphor, the epimer isoborneol — is standard organic chemistry. Traditional Chinese use is reported as tradition. No health claim is made, and this is editorial knowledge content, not medical advice.*
+*Botanical identity follows the two records above. The chemistry described here (bornane skeleton, the alcohol/ketone relationship with camphor, the epimer isoborneol) is standard organic chemistry. Traditional Chinese use is reported as tradition. No health claim is made, and this is editorial knowledge content, not medical advice.*
 
 ## Related Resources
 

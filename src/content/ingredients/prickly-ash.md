@@ -66,7 +66,7 @@ There is also a seasonal dimension. Fresh husks from the current harvest smell a
 
 The passage is short and often quoted: 秦漢已前未聞惟稱蘭蕙椒桂而已 — "before the Qin and Han, only 兰蕙椒桂 were spoken of." The four are orchid (兰), melilot (蕙), pepper (椒), and cinnamon (桂). Whatever the botanical details of the first two, the last two are clear enough: 椒 and 桂 are the two warm spices of the early Chinese aromatic repertoire.
 
-The 椒 in that pair is *Zanthoxylum*, the prickly ash. It is a native tree of the Sichuan basin and adjacent uplands, and its fruit husk was used as a spice and as an aromatic material long before the black pepper vine reached China. Black pepper, when it did arrive, was named 胡椒 — "foreign pepper" — with the 胡 prefix that Chinese has used for centuries for things that came from outside. The naming system did the disambiguation without a footnote.
+The 椒 in that pair is *Zanthoxylum*, the prickly ash. It is a native tree of the Sichuan basin and adjacent uplands, and its fruit husk was used as a spice and as an aromatic material long before the black pepper vine reached China. Black pepper, when it did arrive, was named 胡椒, "foreign pepper", with the 胡 prefix that Chinese has used for centuries for things that came from outside. The naming system did the disambiguation without a footnote.
 
 This is worth stating plainly because a lot of popular writing assumes that "pepper in ancient China" means black pepper. It does not. The classical 椒 is the native tree; the imported vine is the later arrival with a name that announces its foreignness. A reader who remembers that one rule can sort a surprising number of old recipes correctly.
 
@@ -206,7 +206,7 @@ For a buyer, the practical check is simple. Look at the shape: 蜀椒 husks are 
 | Culinary use | Documented | Long-standing use in Sichuan cooking |
 | Medical claims | Not established | No clinical evidence is presented here |
 
-The distinction between "documented use" and "proven effect" matters. That 蜀椒 was used as an aromatic and a spice is a historical fact. That it does anything to health is a separate question, and this page does not answer it. Traditional associations — warmth, fertility, the auspicious 椒房 — are recorded as traditional belief, not as medical evidence.
+The distinction between "documented use" and "proven effect" matters. That 蜀椒 was used as an aromatic and a spice is a historical fact. That it does anything to health is a separate question, and this page does not answer it. Traditional associations (warmth, fertility, the auspicious 椒房) are recorded as traditional belief, not as medical evidence.
 
 The botanical identification is the firmest layer. *Zanthoxylum bungeanum* is a well-described species with a stable place in Rutaceae. The classical identification is also firm, though it depends on a single surviving passage and on the ordinary meaning of 椒 in early texts. The chemistry of the tingling is established in the sensory literature; the exact experience varies from person to person, as all tactile sensations do.
 

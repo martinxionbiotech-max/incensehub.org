@@ -58,17 +58,17 @@ The naming problem starts with the word "neroli" itself. In strict trade usage i
 
 The absolute is a different material, not a grade of the same one. Solvent extraction pulls in waxes and heavier compounds that steam cannot carry, so the absolute reads fuller and longer, with more of the honeyed, almost grape-like undertone that gives orange blossom its reputation. A formulator who substitutes absolute for oil at the same dose will usually find the blend heavier and slightly darker than intended.
 
-Petitgrain is the quiet trap. It comes from the same tree, costs far less, and carries a green, woody-citrus profile that can pass for neroli in a rough sniff. Extended neroli — genuine flower oil cut with leaf oil — is one of the oldest adulteration patterns in the citrus trade, and it is not detectable by nose alone at low percentages.
+Petitgrain is the quiet trap. It comes from the same tree, costs far less, and carries a green, woody-citrus profile that can pass for neroli in a rough sniff. Extended neroli, genuine flower oil cut with leaf oil, is one of the oldest adulteration patterns in the citrus trade, and it is not detectable by nose alone at low percentages.
 
 ## The scent, broken into layers
 
-> **Direct answer:** Neroli reads as three things at once — a citrus top, a soft floral heart, and a honeyed-animalic base — and the balance between them is what separates a good oil from a thin one.
+> **Direct answer:** Neroli reads as three things at once (a citrus top, a soft floral heart, and a honeyed-animalic base) and the balance between them is what separates a good oil from a thin one.
 
 The citrus impression comes mostly from limonene and other terpenes, the same family of molecules that gives peel oil its sharpness, but present at a fraction of the concentration. That is why neroli smells of orange without smelling of orange peel: the terpenes are a seasoning, not the dish.
 
 The floral heart is linalool and linalyl acetate, the pair that also underpins lavender and bergamot. Their presence explains the strange familiarity of neroli — it is chemically adjacent to several materials the nose already knows from soap, cologne and tea. A perfumer would say neroli has a "clean" facet not because cleanliness is a molecule, but because European consumer products spent a century teaching noses that this accord means clean.
 
-The base is where orange blossom becomes distinctive. Methyl anthranilate supplies a sweet, grape-like, faintly medicinal honey note. Indole — the same molecule that makes jasmine animalic — sits underneath in traces. Here is a real mechanism worth understanding:
+The base is where orange blossom becomes distinctive. Methyl anthranilate supplies a sweet, grape-like, faintly medicinal honey note. Indole, the same molecule that makes jasmine animalic, sits underneath in traces. Here is a real mechanism worth understanding:
 
 > indole at trace dose → reads as honey and warmth → at higher dose it reads as animal → pushed further it reads as decay
 
@@ -131,11 +131,11 @@ A burning incense stick is a small, moving combustion front. Behind the ember, c
 
 > ember at the tip → heat conducts up the stick → the zone ahead of the ember warms → volatile oils distil and diffuse → the lightest molecules arrive first → the ember follows and burns what is left
 
-Neroli's signature esters are among the lightest materials in a typical blend. They distil early, diffuse fast, and are gone within the first minute of a burn. What a person smells at minute five is the base — sandalwood, resin, the binder — not the neroli. This is not a defect of the oil; it is physics, and it explains why floral top notes in incense are so often disappointing.
+Neroli's signature esters are among the lightest materials in a typical blend. They distil early, diffuse fast, and are gone within the first minute of a burn. What a person smells at minute five is the base (sandalwood, resin, the binder) not the neroli. This is not a defect of the oil; it is physics, and it explains why floral top notes in incense are so often disappointing.
 
 The practical responses are limited and worth knowing:
 
-- **Fix it with a base.** Heavy, low-volatility materials — sandalwood, orris, benzoin, labdanum — slow the diffusion of the top note and give it something to cling to. A floral note with no fixative is a spark, not a flame.
+- **Fix it with a base.** Heavy, low-volatility materials (sandalwood, orris, benzoin, labdanum) slow the diffusion of the top note and give it something to cling to. A floral note with no fixative is a spark, not a flame.
 - **Apply at the surface.** A small amount of oil brushed or dipped onto a finished stick, rather than kneaded into the paste, puts the note where the heat reaches it first, briefly and at full strength. The trade-off is a shorter, brighter effect.
 - **Do not burn it at all.** For evaluation, a heated plate or an electric warmer at low temperature gives a truer reading of the oil than combustion does. Burning tests the blend, not the material.
 
@@ -155,7 +155,7 @@ A formulator who writes "橙花" into a heart-note position without a fixative a
 
 For a buyer, the questions that actually resolve ambiguity are short. Which species, which part, which process, which country, which batch. A supplier who can answer all five is selling a material; one who answers in adjectives is selling a mood. The batch document matters more than the certificate of the brand, because oils are blended by lot and a good relationship does not fix a bad drum.
 
-Two screening tools are worth naming because they are standard in the trade rather than exotic. Gas chromatography with mass spectrometry gives a profile that shows whether the expected flower constituents are present in plausible proportions. Chiral analysis can distinguish naturally derived linalool from synthetic material, which is a common extender. Neither test tells you the oil smells good — that still takes a nose — but both tell you whether the material is what the label says.
+Two screening tools are worth naming because they are standard in the trade rather than exotic. Gas chromatography with mass spectrometry gives a profile that shows whether the expected flower constituents are present in plausible proportions. Chiral analysis can distinguish naturally derived linalool from synthetic material, which is a common extender. Neither test tells you the oil smells good, that still takes a nose, but both tell you whether the material is what the label says.
 
 In practice, the cheapest reliable screen is arithmetic. Neroli is a low-yield flower oil; a price far below the market for a "pure" oil is evidence about the contents, not a bargain. This is one of the few places where suspicion is a technical skill.
 
@@ -187,7 +187,7 @@ One distinction earns its place here because it is routinely muddled. Expressed 
 
 Neroli is the cleanest illustration in this encyclopedia of a rule that applies everywhere else. One tree gives flower oil, leaf oil and peel oil, and the three are not interchangeable in scent, in cost or in tradition. A purchase order that says "bitter orange" has not specified anything. A purchase order that says "neroli, *Citrus aurantium*, flower, steam-distilled, batch X" has specified a material.
 
-The second editorial point is about provenance honesty. Neroli has no classical Chinese incense record, and saying so costs nothing commercially while protecting everything editorially. The alternative — borrowing a pedigree — produces content that cannot be defended and a product story that collapses the first time a knowledgeable reader asks which text. A modern material with a clear modern identity is a stronger position than a fake classical one.
+The second editorial point is about provenance honesty. Neroli has no classical Chinese incense record, and saying so costs nothing commercially while protecting everything editorially. The alternative, borrowing a pedigree, produces content that cannot be defended and a product story that collapses the first time a knowledgeable reader asks which text. A modern material with a clear modern identity is a stronger position than a fake classical one.
 
 The third point is for the reader who cooks, blends or collects: orange blossom is one of the few aromas that crosses from the perfume bottle to the kitchen without changing its character. Orange flower water in pastries and in savoury dishes across North Africa and the Levant is the same blossom, at a dilution where the honeyed indole reads as sweetness rather than as flowers. Tasting it is a useful calibration for the nose — it teaches the difference between the flower's sugar and its perfume, which is exactly the difference between a good neroli blend and a cloying one.
 
@@ -205,7 +205,7 @@ Neroli (橙花) is the steam-distilled flower oil of *Citrus aurantium*, the bit
 
 **Why does neroli vanish so quickly in a burning incense stick?** Because its characteristic esters are among the most volatile materials in the blend. Heat ahead of the ember distils them first, they diffuse away within the first minute, and what remains at minute five is the base rather than the flower.
 
-**Is 玳玳花 the same as neroli?** The plant is close — both are bitter-orange flowers — but the product is not. 玳玳花 is used fresh to scent tea by adsorption, while neroli is a distilled essential oil. Same flower family, different process, different material.
+**Is 玳玳花 the same as neroli?** The plant is close, both are bitter-orange flowers, but the product is not. 玳玳花 is used fresh to scent tea by adsorption, while neroli is a distilled essential oil. Same flower family, different process, different material.
 
 **What other products come from the bitter orange tree?** Five, in commercial terms: neroli oil and orange flower absolute from the flower, orange flower water as the distillation hydrosol, petitgrain from leaf and twig, and bigarade oil from the peel. Naming the part is the only way to know which one is being sold.
 

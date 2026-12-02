@@ -225,7 +225,7 @@ A sample can be read in the hand as well as in the nose. The visible faults are 
 | Soft, clammy feel | Under-dried, or stored in humid conditions | Will mould in a sealed bag; dry it or reject it |
 | Fine dust through the weave | Crushed material sold as whole needle | Faster opening burst, much shorter working life |
 
-This is a diagnostic, not a grade. Two lots can look equally brown for different reasons — one old, one overheated — and both will disappoint, though the overheated lot may still carry a trace of resinous warmth where the old one rarely does. That distinction matters when a buyer is deciding whether to return a lot or simply use it faster.
+This is a diagnostic, not a grade. Two lots can look equally brown for different reasons (one old, one overheated) and both will disappoint, though the overheated lot may still carry a trace of resinous warmth where the old one rarely does. That distinction matters when a buyer is deciding whether to return a lot or simply use it faster.
 
 ## What the classical record says
 
@@ -239,7 +239,7 @@ The pine also carries a symbolic load that has nothing to do with scent. As an e
 
 ## Safety: know the tree before you trust the needle
 
-> **Direct answer:** The first safety issue with pine needles is botanical misidentification — not every evergreen needle belongs to a safe pine — and the second is smoke from combustion. Neither is dramatic if handled sensibly, and both are easy to ignore until they matter.
+> **Direct answer:** The first safety issue with pine needles is botanical misidentification, not every evergreen needle belongs to a safe pine, and the second is smoke from combustion. Neither is dramatic if handled sensibly, and both are easy to ignore until they matter.
 
 Pines hold their needles in fascicles of two, three, or five, wrapped at the base by a small papery sheath. That bundle is the single most useful field character, because it separates *Pinus* from the conifers that do not bundle their needles. Yew (*Taxus*) is the one to know: its needles are flat, soft, single, and arranged along the twig rather than clustered in a bundle, and the plant is seriously toxic. A sachet made from a misidentified evergreen is not a minor error.
 

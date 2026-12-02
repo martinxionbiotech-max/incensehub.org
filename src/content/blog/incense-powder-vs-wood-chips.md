@@ -31,7 +31,7 @@ A mill turns one block into many small bodies, and every fresh face lets scent l
 
 ## Two ways to buy the same tree
 
-**Direct answer:** Aromatic wood reaches a buyer by two routes — through a mill or through a saw — and the route determines what the buyer can check, how the material behaves, and what it costs to be wrong.
+**Direct answer:** Aromatic wood reaches a buyer by two routes, through a mill or through a saw, and the route determines what the buyer can check, how the material behaves, and what it costs to be wrong.
 
 Take a single log of sandalwood. One buyer wants it for a production line that extrudes sticks, so the log goes to a mill, through a screen, and into bags of grains with a stated range. Another buyer wants to sit with the material and smell it, so the log is cut into shavings and lumps, sorted by size, and sold by the piece. Both buyers receive the same species from the same tree, and neither receives what the other bought.
 
@@ -45,7 +45,7 @@ For resin, the same fork appears. Frankincense and myrrh arrive as tears, which 
 
 Imagine a sandalwood billet with a clean outer face, a knot at one end and a section of pale sapwood along one edge. The cutting buyer takes it to a bench, saws away the sapwood, splits the clean section into shavings, and grades the result by thickness. The knot end becomes scrap or a low grade. What remains is a small lot of pieces that show well: visible grain, a clean break, enough size to fill a heater cup.
 
-The milling buyer takes the same billet — including the sapwood and the knot — and sends it through a mill. The output is a bag of grains with a stated screen range. The sapwood is still in there, averaged into the batch. So is the knot, unless someone sorted it out first. Nothing dishonest has happened: the specification describes the particle range, not the resin content, and the buyer knew that when they ordered.
+The milling buyer takes the same billet, including the sapwood and the knot, and sends it through a mill. The output is a bag of grains with a stated screen range. The sapwood is still in there, averaged into the batch. So is the knot, unless someone sorted it out first. Nothing dishonest has happened: the specification describes the particle range, not the resin content, and the buyer knew that when they ordered.
 
 The lesson is not that one channel is cleaner. It is that the two channels select for different things. Cutting selects for appearance because appearance is what the buyer can see. Milling selects for homogeneity because homogeneity is what a production line needs. A buyer who expects milled stock to carry the same evidence as cut stock is asking the mill to do something it cannot do.
 
@@ -65,7 +65,7 @@ None of this is visible in a photograph. It is visible in a specification and in
 
 ## The milling chain, stage by stage
 
-**Direct answer:** Milling is not a single act but a sequence — clean, dry, grind, screen, blend, store — and every stage changes the material in a way the buyer eventually smells.
+**Direct answer:** Milling is not a single act but a sequence (clean, dry, grind, screen, blend, store) and every stage changes the material in a way the buyer eventually smells.
 
 **Cleaning.** Wood arrives with bark, grit and sometimes foreign matter. A mill removes what it can before grinding, because a stone in the hopper damages the screen and a piece of bark adds a note nobody ordered. The thoroughness of this stage is invisible in the finished bag, which is why a supplier's process description matters more than the adjective on the label.
 
@@ -89,7 +89,7 @@ A piece has an outside and an inside. Heat arrives at the outside first, so the 
 
 The piece also preserves evidence. Resin distribution follows the grain; sapwood sits where the tree put it; rot shows as soft or discoloured patches. A buyer can look at a piece and form a view before spending anything. Milled stock removes that view, and with it the cheapest check available.
 
-There is a cost to the buyer in the other direction. A whole piece may be uneven — rich at one end, poor at the other — and the buyer carries that variance. Milled stock averages it out. For a production line, averaging is a feature. For someone tasting a single tree, averaging is the loss of the very thing they wanted to taste.
+There is a cost to the buyer in the other direction. A whole piece may be uneven (rich at one end, poor at the other) and the buyer carries that variance. Milled stock averages it out. For a production line, averaging is a feature. For someone tasting a single tree, averaging is the loss of the very thing they wanted to taste.
 
 ## The buying decision, in order
 
@@ -130,7 +130,7 @@ Heat is the final check. Warm a sliver rather than a chunk, note how long the fi
 
 ## A grading heuristic for pieces
 
-**Direct answer:** A three-band reading — resin-rich, mixed, sapwood-heavy — is a faster first filter than a single glance at colour, and it is a working heuristic rather than an industry standard.
+**Direct answer:** A three-band reading (resin-rich, mixed, sapwood-heavy) is a faster first filter than a single glance at colour, and it is a working heuristic rather than an industry standard.
 
 | Band | Surface evidence | What it promises |
 |---|---|---|
@@ -185,7 +185,7 @@ The break test: snap a small piece and smell the freshly exposed face. Interior 
 
 The warm test: put a sliver on a heater at a moderate setting and time three moments — first scent, peak, and what remains after cooling. Write the three observations next to the size band. After a few pieces you will have a personal reference table, which is more useful than a generic grade because it matches your equipment and your nose.
 
-The cold test: smell the piece at room temperature before it goes anywhere near heat. A good piece announces itself faintly but clearly; a poor one smells of dry wood or nothing. The cold reading is not a substitute for warming — some material only opens with heat — but it is a useful baseline, because a piece that smells of nothing cold rarely becomes generous warm.
+The cold test: smell the piece at room temperature before it goes anywhere near heat. A good piece announces itself faintly but clearly; a poor one smells of dry wood or nothing. The cold reading is not a substitute for warming, some material only opens with heat, but it is a useful baseline, because a piece that smells of nothing cold rarely becomes generous warm.
 
 The paired test: warm two pieces side by side, one you know and one you are judging. Comparison is easier than absolute judgment, because the nose is better at telling two things apart than at assigning a score. Keep the known piece as a reference across purchases and the exercise becomes repeatable.
 
@@ -264,7 +264,7 @@ English adds ambiguity of its own. "Powder" can mean raw milled wood or a finish
 
 **Direct answer:** A retail label is a starting filter, not a specification: it usually names the category and the weight, and almost never names the things that decide how the product behaves.
 
-Most labels state the product type, the net weight, an ingredient list, a country of origin and a caution about burning. Some state a species. Very few state a screen range, a moisture figure, a lot number, a harvest year or a resin assessment. Those omissions are not necessarily evasive — retail packaging has limited space and a different audience — but they mean the label cannot answer the questions a serious buyer asks.
+Most labels state the product type, the net weight, an ingredient list, a country of origin and a caution about burning. Some state a species. Very few state a screen range, a moisture figure, a lot number, a harvest year or a resin assessment. Those omissions are not necessarily evasive, retail packaging has limited space and a different audience, but they mean the label cannot answer the questions a serious buyer asks.
 
 Certain phrases deserve a second look. "Natural" describes a source, not a purity level. "Agarwood" without a species or a region is a genus-level word that covers a wide range of material. "Handmade" describes a process, not a grade. "Premium" has no agreed meaning at all. None of these words is a lie on its own; each becomes misleading when it is the only information offered.
 
@@ -300,7 +300,7 @@ There is a practical boundary: session counting only works if you control the he
 
 ### Q: Are the two products the same material?
 
-In the ordinary case, yes. Both are aromatic wood — sandalwood, agarwood or another species — and the difference is preparation. One is milled and screened; the other is sawn or split and left in pieces. A single log can supply both, and often does: the showable pieces become cut stock and the rest goes to the mill. Resins follow the same pattern, sold as tears or as ground material.
+In the ordinary case, yes. Both are aromatic wood (sandalwood, agarwood or another species) and the difference is preparation. One is milled and screened; the other is sawn or split and left in pieces. A single log can supply both, and often does: the showable pieces become cut stock and the rest goes to the mill. Resins follow the same pattern, sold as tears or as ground material.
 
 ### Q: Does one form last longer than the other?
 

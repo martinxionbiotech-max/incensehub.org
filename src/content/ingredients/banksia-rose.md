@@ -44,7 +44,7 @@ The botanical problem follows right behind it. *Rosa banksiae* is a single speci
 
 The plant belongs to the rose family, Rosaceae, and the Flora of China account fixes its measurements precisely. It is an **evergreen climbing shrub reaching 6 m**, the older wood armed with large rigid prickles. Each leaf divides into **3–5 leaflets, seven in occasional specimens**, elliptic-ovate to oblong-lanceolate, **2–5 cm by 0.8–1.8 cm**, leathery to the touch. The blooms sit **4–15 to a cluster, in simple umbels or corymbs, each 1.5–2.5 cm across**, the petals five, semi-double, or double, coloured **white or yellow** — and here the source attaches the decisive phrase "fragrant or not." The fruit is an orange or black-brown hip, globose or ovoid, 5–7 mm. Blooming spans **April–May**, fruiting August–October. See [Rosa banksiae in Flora of China](http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200011215) and [Rosa banksiae on GBIF](https://www.gbif.org/species/3004247).
 
-The line that actually governs this material as a scent is a formal key inside the same source: **"flowers double or semi-double, not fragrant; flowers single, fragrant or not."** That one clause turns fragrance from a matter of opinion into a matter of morphology. The double white and yellow forms — the yellow one is the familiar "Lady Banks' rose" of gardens and seed catalogues — are not fragrant at all. Only the single-flowered wild form may be.
+The line that actually governs this material as a scent is a formal key inside the same source: **"flowers double or semi-double, not fragrant; flowers single, fragrant or not."** That one clause turns fragrance from a matter of opinion into a matter of morphology. The double white and yellow forms, the yellow one is the familiar "Lady Banks' rose" of gardens and seed catalogues, are not fragrant at all. Only the single-flowered wild form may be.
 
 ## Why the famous form is scentless
 
@@ -56,7 +56,7 @@ That biology becomes a sourcing rule. A label saying "木香花" or "Banksia ros
 
 ## Aroma profile
 
-> **Direct answer:** 木香花 is a sweet, gentle rose-family floral — honeyed with a green edge — carrying none of jasmine's indolic weight or a dried bud's spice. It sits near a light, clear rose register rather than the opulent white florals, and it functions in a blend as a soft top note.
+> **Direct answer:** 木香花 is a sweet, gentle rose-family floral, honeyed with a green edge, carrying none of jasmine's indolic weight or a dried bud's spice. It sits near a light, clear rose register rather than the opulent white florals, and it functions in a blend as a soft top note.
 
 木香花 reads as sweet, honeyed, and lightly green: a clear floral, restrained rather than rich. It carries none of jasmine's heavy indole and none of the peppery snap of a dried bud, which places it in the lighter end of the floral spectrum. What sets it apart from a generic "rose" impression is the honeyed character — a faint nectar sweetness backed by a fresh green edge that stops it tipping into cloying.
 
@@ -79,13 +79,13 @@ The aromatic cabinet is ordered by weight and register, and 木香花 belongs on
 | Jasmine | Indolic, heady white floral | Heart | Dense and narcotic; 木香花 has none of that weight |
 | Osmanthus | Fruity-apricot floral | Heart | Sweeter and rounder; 木香花 is greener and lighter |
 
-Sandalwood and agarwood anchor a blend from the base and give it staying power. Borneol and camphor are cool, sharp top notes that slice through whatever surrounds them. Frankincense is a resin with a bright, balsamic lift. The three florals — rose, jasmine, osmanthus — are the nearest relatives, but each is heavier: rose rounded, jasmine narcotic, osmanthus fruity. 木香花 is the lightest member of that family, a honeyed green floral that behaves like a fine mist over the top of a blend rather than a heart-note body.
+Sandalwood and agarwood anchor a blend from the base and give it staying power. Borneol and camphor are cool, sharp top notes that slice through whatever surrounds them. Frankincense is a resin with a bright, balsamic lift. The three florals (rose, jasmine, osmanthus) are the nearest relatives, but each is heavier: rose rounded, jasmine narcotic, osmanthus fruity. 木香花 is the lightest member of that family, a honeyed green floral that behaves like a fine mist over the top of a blend rather than a heart-note body.
 
 That placement carries a real consequence. A blend built on sandalwood or agarwood can absorb 木香花 as a brightening top note without strain. A blend built around borneol or camphor will flatten it, because those sharp notes overwhelm a pale floral. And set against the heavier florals, 木香花 works as a dry, green counterpoint — a way to lift rose or osmanthus without piling on more sweetness. Its value, in short, is contrast: it brightens what is heavy and greens what is sweet.
 
 ## Role inside a 合香 (héxiāng) blend
 
-> **Direct answer:** Within the classical Chinese blending framework of 君臣佐使 — chief, minister, assistant, and guide — 木香花 functions as a guide or a top-level assistant, never the chief. It shapes the opening and smooths the transition, but it does not carry the formula.
+> **Direct answer:** Within the classical Chinese blending framework of 君臣佐使 (chief, minister, assistant, and guide) 木香花 functions as a guide or a top-level assistant, never the chief. It shapes the opening and smooths the transition, but it does not carry the formula.
 
 The traditional 合香 system assigns each ingredient a structural role: the 君 (chief) sets the theme, the 臣 (minister) reinforces it, the 佐 (assistant) corrects and harmonizes, and the 使 (guide) leads the blend and clears the way. A light floral top note like 木香花 naturally lands in the 使 or upper-佐 position — it opens the composition, lends a honeyed lift, and hands off to the heavier materials, but it is too thin to stand as 君.
 
@@ -93,7 +93,7 @@ That placement explains why 木香花 appears in recipes as a supporting flower 
 
 ## Sourcing and geography
 
-> **Direct answer:** Sourcing 木香花 as a scent material means sourcing a particular flower form from a particular region, not a commodity rose. The aromatic material is the wild or single-flowered bloom of the native range, and the garden double form — abundant and famous as it is — is an ornamental that has to be screened out.
+> **Direct answer:** Sourcing 木香花 as a scent material means sourcing a particular flower form from a particular region, not a commodity rose. The aromatic material is the wild or single-flowered bloom of the native range, and the garden double form, abundant and famous as it is, is an ornamental that has to be screened out.
 
 The wild range is central and western China: **Gansu, Guizhou, Henan, Hubei, Jiangsu, Sichuan, and Yunnan**, in thickets, scrub, valleys, stream sides, and roadsides at **500–2,200 m**, where the plant is widely cultivated. The export history is the instructive part: what reached Western gardens as the "Lady Banks' rose" was overwhelmingly the showy, thornless, double-flowered kind — bred for abundance and appearance, not scent. The fragrant single form stayed behind in its wild, native populations.
 
@@ -105,11 +105,11 @@ That geographic-plus-form divide produces a working rule. An order for "Banksia 
 
 The economics follow directly from the form problem. Ornamental *Rosa banksiae* is produced at nursery scale for landscaping, so the raw flower supply is large and cheap — but scentless. The aromatic single-flowered material is a much smaller, wilder crop, gathered from scattered native stands or grown by specialists who cultivate the single form on purpose. The outcome is a two-tier market: a large, inexpensive tier of decorative double blooms, and a small, provenance-sensitive tier of fragrant single blooms.
 
-That structure has predictable consequences. Aromatic 木香花 is priced on identity and form verification rather than weight, because a kilo of double blooms and a kilo of single blooms look alike and smell nothing alike. The buyer who pays for the aromatic form is paying for the sorting and verification that separates it from the cheap ornamental tier. Batch sizes are small, turnover is irregular, and the material tends to move through specialist channels rather than commodity flower markets. None of this makes it costly in absolute terms — it is a light floral, not agarwood — but the aromatic form does carry a premium over the garden form, and that premium is the price of disambiguation.
+That structure has predictable consequences. Aromatic 木香花 is priced on identity and form verification rather than weight, because a kilo of double blooms and a kilo of single blooms look alike and smell nothing alike. The buyer who pays for the aromatic form is paying for the sorting and verification that separates it from the cheap ornamental tier. Batch sizes are small, turnover is irregular, and the material tends to move through specialist channels rather than commodity flower markets. None of this makes it costly in absolute terms (it is a light floral, not agarwood) but the aromatic form does carry a premium over the garden form, and that premium is the price of disambiguation.
 
 ## Adulteration and substitution patterns
 
-> **Direct answer:** The realistic risks for 木香花 are substitution rather than adulteration — a double-form flower passed off as the single, or a different rose bloom sold under the name — because the material is cheap enough that sophisticated fakery is rarely worth the effort. The buyer's job is to catch the wrong flower form or the wrong species, not to detect a counterfeit resin.
+> **Direct answer:** The realistic risks for 木香花 are substitution rather than adulteration (a double-form flower passed off as the single, or a different rose bloom sold under the name) because the material is cheap enough that sophisticated fakery is rarely worth the effort. The buyer's job is to catch the wrong flower form or the wrong species, not to detect a counterfeit resin.
 
 The substitution patterns follow the two traps already described. The first is form-level: a seller holding a warehouse of double "Lady Banks" blooms has every incentive to label them 木香花 and let the buyer assume fragrance, since the flowers are visually identical to the single form and cost far less to source. The second is name-level: the shared 木香 characters invite a mix-up with the root costus, where an abbreviated label collapses flower and root into one line and the wrong material ships.
 
@@ -117,7 +117,7 @@ A third, quieter risk is species-level substitution, where another pale climbing
 
 ## Storage and shelf life
 
-> **Direct answer:** 木香花 is a delicate dried flower whose light, honeyed note fades with time and exposure, so storage is about slowing that fade — airtight, dry, cool, and dark — and the material should be used while fresh rather than stockpiled.
+> **Direct answer:** 木香花 is a delicate dried flower whose light, honeyed note fades with time and exposure, so storage is about slowing that fade (airtight, dry, cool, and dark) and the material should be used while fresh rather than stockpiled.
 
 The note is volatile and fragile. A floral top note is made of light scent compounds that evaporate readily, which is exactly why 木香花 opens a blend and then recedes. That same volatility makes it a poor keeper: **exposure to air → gradual loss of the light scent compounds → a note that flattens toward hay → a flower that is botanically intact but aromatically spent.** Storage exists to slow that sequence.
 
@@ -125,7 +125,7 @@ The rules are the standard dried-floral rules, enforced tightly. Seal the materi
 
 ## Quality-control checklist
 
-> **Direct answer:** Quality control for 木香花 is a short, gated list — identity, form, aroma, condition — and a lot that fails any single check should be rejected, because the checks are not independent: a correctly named but scentless double form is worthless no matter how clean it looks.
+> **Direct answer:** Quality control for 木香花 is a short, gated list (identity, form, aroma, condition) and a lot that fails any single check should be rejected, because the checks are not independent: a correctly named but scentless double form is worthless no matter how clean it looks.
 
 The checks, in the order they should be run:
 
@@ -148,7 +148,7 @@ A second, comparative step sharpens the result. Set the material beside a known 
 
 ## A buying decision framework
 
-> **Direct answer:** The buying decision for 木香花 reduces to two sequential questions — is it the flower and not the root, and is it the single form and not the double — followed by a fresh-aroma check and a realistic role assignment as a top note, not a base.
+> **Direct answer:** The buying decision for 木香花 reduces to two sequential questions (is it the flower and not the root, and is it the single form and not the double) followed by a fresh-aroma check and a realistic role assignment as a top note, not a base.
 
 A blender or sourcing buyer can run the decision as a short gate sequence:
 
@@ -161,7 +161,7 @@ The framework's value is that it blocks the two classic buying errors at once: o
 
 ## The causal chains, laid out
 
-> **Direct answer:** Two causal chains explain everything a buyer needs to know about 木香花 — one for why the famous form is scentless, and one for why the name keeps colliding with a root — and each chain ends in a sourcing or identification rule.
+> **Direct answer:** Two causal chains explain everything a buyer needs to know about 木香花 (one for why the famous form is scentless, and one for why the name keeps colliding with a root) and each chain ends in a sourcing or identification rule.
 
 The first chain is botanical. A rose becomes double when breeders convert stamens into petals: **selection for fuller flowers → stamens converted to petals → loss of scent-emitting structures → a showy but scentless flower → an ornamental that must be screened out of any aromatic supply.** The double "Lady Banks' rose" is the visible end of this chain, and the single-flowered wild form is the material that escaped it.
 
@@ -169,17 +169,17 @@ The second chain is lexical. Two different plants share two characters: **the fl
 
 ## The Banksia name and a third collision
 
-> **Direct answer:** The epithet "banksiae" is a commemoration, and it opens a third naming snag. The flower is named for Lady Banks — Dorothea Banks, wife of the botanist Sir Joseph Banks — while "Banksia" is also the name of a genus of Australian shrubs in the family Proteaceae, named for the same Sir Joseph Banks. "Banksia rose" and "Banksia" are homonyms with one namesake and no botanical link.
+> **Direct answer:** The epithet "banksiae" is a commemoration, and it opens a third naming snag. The flower is named for Lady Banks (Dorothea Banks, wife of the botanist Sir Joseph Banks) while "Banksia" is also the name of a genus of Australian shrubs in the family Proteaceae, named for the same Sir Joseph Banks. "Banksia rose" and "Banksia" are homonyms with one namesake and no botanical link.
 
-The name deserves a closer look because it hides a commemoration inside a collision. *Rosa banksiae* honors Lady Banks, the wife of the English botanist Sir Joseph Banks. Separately, the plant genus *Banksia* — a group of woody Australian shrubs and trees in the family Proteaceae — carries the name of the same Sir Joseph Banks. So "Banksia rose" and "Banksia" share a namesake and a spelling but nothing botanical: one is a Chinese climbing rose in Rosaceae, the other an Australian protead.
+The name deserves a closer look because it hides a commemoration inside a collision. *Rosa banksiae* honors Lady Banks, the wife of the English botanist Sir Joseph Banks. Separately, the plant genus *Banksia*, a group of woody Australian shrubs and trees in the family Proteaceae, carries the name of the same Sir Joseph Banks. So "Banksia rose" and "Banksia" share a namesake and a spelling but nothing botanical: one is a Chinese climbing rose in Rosaceae, the other an Australian protead.
 
 The result is a third layer of disambiguation stacked on the two already described. A reader must resolve 木香花 from 木香 (flower from root), single from double (fragrant from scentless), and the rose's "Banksia" epithet from the Australian genus. Three separate collisions stand between a bare label and the actual material, and each has to be cleared before the name means anything precise.
 
 ## Cultivar and form notes
 
-> **Direct answer:** The cultivated kinds of *Rosa banksiae* sort into a small set — the single white wild type, the double white, and the double yellow "Lady Banks" form — and the split between single and double maps directly onto fragrance, which is why form, not species, is the specification that matters.
+> **Direct answer:** The cultivated kinds of *Rosa banksiae* sort into a small set (the single white wild type, the double white, and the double yellow "Lady Banks" form) and the split between single and double maps directly onto fragrance, which is why form, not species, is the specification that matters.
 
-The forms are few and easy to keep straight. The wild type is single-flowered and white. The double white form and the double yellow form — the yellow double being the classic "Lady Banks' rose" — are the ornamental standards, both scentless, and both largely thornless, which is part of what made them popular garden climbers. The single form is the least cultivated of the three and the only one with aromatic relevance.
+The forms are few and easy to keep straight. The wild type is single-flowered and white. The double white form and the double yellow form, the yellow double being the classic "Lady Banks' rose", are the ornamental standards, both scentless, and both largely thornless, which is part of what made them popular garden climbers. The single form is the least cultivated of the three and the only one with aromatic relevance.
 
 That small roster is why the form question is so clean. "Single versus double" is a real morphological category here, not a subtle gradient, and it lines up exactly with "fragrant versus scentless." A buyer who can state the form has, in effect, stated whether the material is an aromatic or a decoration. The species name, by contrast, spans all three forms and guarantees nothing.
 
@@ -187,9 +187,9 @@ That small roster is why the form question is so clean. "Single versus double" i
 
 > **Direct answer:** On a heat source, 木香花 behaves as a top note in physical terms too — its light honeyed-green volatiles are released quickly at gentle warmth and spent fast, so the material suits low-temperature heating, not direct combustion in a stick.
 
-The physical behaviour mirrors the aromatic role. A dried flower laid on a low-temperature heater — a mica plate over charcoal, or an electric burner set well below combustion — gives up its light volatiles in the first moments of gentle warming, because the honeyed-green compounds are the most volatile fraction of the material and evaporate first. After that brief opening, the flower is largely spent. Burned directly in a stick, it contributes little of its own scent, since the combustion of a light floral top note is lost to the smoke while the base materials dominate the burn.
+The physical behaviour mirrors the aromatic role. A dried flower laid on a low-temperature heater (a mica plate over charcoal, or an electric burner set well below combustion) gives up its light volatiles in the first moments of gentle warming, because the honeyed-green compounds are the most volatile fraction of the material and evaporate first. After that brief opening, the flower is largely spent. Burned directly in a stick, it contributes little of its own scent, since the combustion of a light floral top note is lost to the smoke while the base materials dominate the burn.
 
-The practical conclusion follows. 木香花 is a gentle-warmth ingredient, not a combustion ingredient. A blender should think of it as a short opening whisper — best on a heater, or as a top dressing in a stick blend where the heavier materials do the real burning — and should not expect it to hold the line across a long session.
+The practical conclusion follows. 木香花 is a gentle-warmth ingredient, not a combustion ingredient. A blender should think of it as a short opening whisper (best on a heater, or as a top dressing in a stick blend where the heavier materials do the real burning) and should not expect it to hold the line across a long session.
 
 ## Across incense traditions
 
@@ -224,19 +224,19 @@ The classification also clears up the costus confusion at a glance. 木香花 si
 
 The pale climbing roses of China form a crowd, and 木香花 is only one member. 野蔷薇 (*Rosa multiflora*, the multiflora rose) is a sprawling wild rose with small white flowers in large clusters, sweet and common in hedgerows. 金樱子 (*Rosa laevigata*, the Cherokee rose) is another white single climber with large, hooked prickles and a single fragrant bloom. 月季 (*Rosa chinensis*, the China rose) is the repeat-flowering ancestor of most garden roses, usually pink to red but occasionally pale. None of these is 木香花, and none should be accepted as a substitute on the strength of a shared "pale rose" appearance.
 
-The identification value is real. A supplier's lot of "Banksia rose" could, in a careless chain, be any pale climber from the same region. The way to pin it down is the species and the form — *Rosa banksiae*, single-flowered — rather than a loose description like "white wild rose." The species name is the specification, and everything short of it is a guess.
+The identification value is real. A supplier's lot of "Banksia rose" could, in a careless chain, be any pale climber from the same region. The way to pin it down is the species and the form (*Rosa banksiae*, single-flowered) rather than a loose description like "white wild rose." The species name is the specification, and everything short of it is a guess.
 
 ## A working blend sketch
 
 > **Direct answer:** A simple illustrative formula shows where 木香花 belongs: a small portion of the flower at the top of a blend built on a wood base and a resin heart, where it contributes a honeyed opening without competing with the base.
 
-As an illustration — not a prescription — consider a classic vertical stack: a sandalwood base for warmth and persistence, a small resin heart such as frankincense for body, and a pinch of 木香花 at the top for a honeyed, green lift. The flower would be a minor fraction, because its job is to open the blend and then step back. The base carries the burn; the flower only brightens the first impression.
+As an illustration, not a prescription, consider a classic vertical stack: a sandalwood base for warmth and persistence, a small resin heart such as frankincense for body, and a pinch of 木香花 at the top for a honeyed, green lift. The flower would be a minor fraction, because its job is to open the blend and then step back. The base carries the burn; the flower only brightens the first impression.
 
-The sketch is useful because it makes the role concrete. A blend that leads with 木香花 — making it the largest share — would be thin and short-lived, because a light floral cannot sustain a burn. A blend that uses it as a small top dressing gets the honeyed lift and loses nothing. The proportion, in other words, is the lesson: small at the top, never large at the base.
+The sketch is useful because it makes the role concrete. A blend that leads with 木香花, making it the largest share, would be thin and short-lived, because a light floral cannot sustain a burn. A blend that uses it as a small top dressing gets the honeyed lift and loses nothing. The proportion, in other words, is the lesson: small at the top, never large at the base.
 
 ## Questions to put to a supplier
 
-> **Direct answer:** A buyer should press a supplier on three concrete points — plant part, flower form, and freshness — because the answers to those three questions decide whether the material is an aromatic or a decoration.
+> **Direct answer:** A buyer should press a supplier on three concrete points (plant part, flower form, and freshness) because the answers to those three questions decide whether the material is an aromatic or a decoration.
 
 The three questions, and the answers that matter:
 
@@ -248,7 +248,7 @@ A supplier who answers all three precisely is selling an incense material. A sup
 
 ## The classical context: scenting garments
 
-> **Direct answer:** The 香乘 entry that records 木香花 is a recipe for scenting imperial clothing — 宣庙御衣攒香 — which places the flower in the tradition of 熏衣 (scenting garments) and 香囊 (scent sachets), where flowers and aromatics were used to perfume textiles rather than simply to burn.
+> **Direct answer:** The 香乘 entry that records 木香花 is a recipe for scenting imperial clothing, 宣庙御衣攒香, which places the flower in the tradition of 熏衣 (scenting garments) and 香囊 (scent sachets), where flowers and aromatics were used to perfume textiles rather than simply to burn.
 
 The recipe name 宣庙御衣攒香 points to a specific classical practice: 御衣 is imperial clothing, and 攒香 is an assembled or blended incense, so the formula was a blend meant to scent garments. This sits within the broader tradition of 熏衣 (xūn yī), scenting clothes with incense smoke, and 香囊 (xiāng náng), the small sachets of aromatics worn or stored with garments. In that context, a light floral like 木香花 makes complete sense: a honeyed, green blossom is exactly the kind of clean, fresh note one would want on fabric, rather than a heavy resin or a dense wood.
 
@@ -258,7 +258,7 @@ That context explains the flower's classical role more precisely than "a floral 
 
 > **Direct answer:** The characteristic rose scent is assembled from a small set of terpenoid and phenylpropanoid compounds — geraniol, citronellol, nerol, and 2-phenylethanol among them, with traces of rose oxide and damascones adding the signature character. The double forms of *Rosa banksiae* lack this chemistry because they lack the tissue that makes it.
 
-Across the rose genus, the familiar scent is built from monoterpene alcohols — geraniol, citronellol, and nerol — together with the phenylpropanoid alcohol 2-phenylethanol, and smaller amounts of rose oxide and damascones such as β-damascenone that round out the rose impression. This is the chemical foundation of the light, clear rose register that 木香花 approaches.
+Across the rose genus, the familiar scent is built from monoterpene alcohols (geraniol, citronellol, and nerol) together with the phenylpropanoid alcohol 2-phenylethanol, and smaller amounts of rose oxide and damascones such as β-damascenone that round out the rose impression. This is the chemical foundation of the light, clear rose register that 木香花 approaches.
 
 The connection to the double-flower problem is direct. The scent compounds are produced in specialized tissue, and when a breeder converts that tissue into extra petals, the chemistry has nowhere to be made: **loss of scent-producing tissue → loss of the terpenoid and phenylpropanoid output → a bloom that is morphologically full but chemically silent.** The single-flowered form keeps the tissue and, with it, the possibility of the rose scent. This is the chemical reading of Flora of China's "fragrant or not" key.
 
@@ -282,7 +282,7 @@ The harvest and the form question are one problem. A harvester working an orname
 
 ## Other floral top notes in the classical repertoire
 
-> **Direct answer:** 木香花 belongs to a family of classical floral notes — 茉莉 (jasmine), 桂花 (osmanthus), 梅花 (plum blossom), and 白兰花 (*Michelia alba*) — and it is among the lightest of them, a honeyed-green top note beside more assertive blooms.
+> **Direct answer:** 木香花 belongs to a family of classical floral notes (茉莉 (jasmine), 桂花 (osmanthus), 梅花 (plum blossom), and 白兰花 (*Michelia alba*)) and it is among the lightest of them, a honeyed-green top note beside more assertive blooms.
 
 The classical floral palette runs from the indolic 茉莉 (jasmine) and the apricot-sweet 桂花 (osmanthus) to the cool 梅花 (plum blossom) and the creamy 白兰花 (*Michelia alba*). 木香花 sits at the lightest end of that range: greener and thinner than osmanthus, far less indolic than jasmine, cleaner than the creamy white magnolia relative.
 

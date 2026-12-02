@@ -11,13 +11,13 @@ brand: "\"IncenseHub\""
 author: "IncenseHub Editorial Team"
 ---
 
-> **Direct answer:** Match the holder to the form you burn — a stick, cone, backflow cone, coil, or resin each need different geometry — and the job stays the same in every case: catch the ash and keep a live ember off anything that can burn.
+> **Direct answer:** Match the holder to the form you burn (a stick, cone, backflow cone, coil, or resin each need different geometry) and the job stays the same in every case: catch the ash and keep a live ember off anything that can burn.
 
 <img src="/images/incense-safety-holder-1200x675.webp" alt="A ceramic incense holder on a heatproof tray beside a window" width="1200" height="675" loading="lazy">
 
 ## Key facts
 
-- **Safety before decoration:** two properties decide whether a holder works — heat resistance at the contact point and stability against tipping — and both have to hold at once, on a level surface, clear of drafts and anything combustible.
+- **Safety before decoration:** two properties decide whether a holder works, heat resistance at the contact point and stability against tipping, and both have to hold at once, on a level surface, clear of drafts and anything combustible.
 - **Qualifying materials:** ceramic, glass, metal, and stone can serve; plastic and bare wood cannot, whatever shape they are sold in.
 - **Form sets the requirement:** one piece cannot serve sticks, cones, backflow cones, coils, and resin equally well.
 - **Two separate tests:** heatproof covers burn-through; stable covers tip-over.
@@ -27,7 +27,7 @@ author: "IncenseHub Editorial Team"
 
 ## The format decides the holder
 
-**Direct answer:** Each incense form behaves differently — a stick stands, a cone sits, a coil sprawls, resin melts into charcoal — and the holder has to match that behaviour rather than the other way round.
+**Direct answer:** Each incense form behaves differently (a stick stands, a cone sits, a coil sprawls, resin melts into charcoal) and the holder has to match that behaviour rather than the other way round.
 
 | Form | The holder's job | Failure without it |
 |---|---|---|
@@ -172,7 +172,7 @@ Thermal shock, almost always. A disc heats one small area of the ceramic much fa
 
 ## Evidence status
 
-The safety line here is precaution rather than test result: keeping a live ember off wood, cloth, and paper follows from what those materials do when heated, and it holds whatever the holder costs or looks like. The physical accounts — thermal shock opening a crack from the contact point, an ash bed spreading heat, a hole and chamber turning a smoke column downward — are reasoning from heat transfer and airflow, not measurements taken on a bench. The museum references for the 博山炉 and 宣德炉 are cultural history, and the material ladder is editorial guidance on matching a surface to the temperature it will meet. No product was tested for this page, and nothing here is a health claim.
+The safety line here is precaution rather than test result: keeping a live ember off wood, cloth, and paper follows from what those materials do when heated, and it holds whatever the holder costs or looks like. The physical accounts (thermal shock opening a crack from the contact point, an ash bed spreading heat, a hole and chamber turning a smoke column downward) are reasoning from heat transfer and airflow, not measurements taken on a bench. The museum references for the 博山炉 and 宣德炉 are cultural history, and the material ladder is editorial guidance on matching a surface to the temperature it will meet. No product was tested for this page, and nothing here is a health claim.
 
 ## Sources
 

@@ -58,7 +58,7 @@ The same passage ranks the two within the flower world: 牡丹 first, 芍药 sec
 | Aroma reputation | Soft, rosy, variable by cultivar | Also variable; often described as lighter and greener |
 | What "peony" on a label may mean | Either species, or the bark | Either species, or a root product |
 
-The practical consequence is blunt. A supplier list that says "peony" has told you almost nothing. You need the species, the part, and — for a flower — the cultivar or at least the lot. Three questions, three different products.
+The practical consequence is blunt. A supplier list that says "peony" has told you almost nothing. You need the species, the part, and, for a flower, the cultivar or at least the lot. Three questions, three different products.
 
 The woody frame also explains the garden economics. A tree peony is slow to build into a specimen, and a mature plant is expensive because it represents years of growth. The herbaceous peony is faster and cheaper to multiply. That price gap is one reason the two get blurred in casual trade: the cheaper plant borrows the prestige of the more expensive name.
 
@@ -185,7 +185,7 @@ The order matters. Identity failure makes the other two meaningless. A crush tes
 Three conditions would move tree peony from minor accent to a material worth designing around.
 
 - **A reliably scented cultivar.** Garden selection has favoured form and colour for centuries, so scent is unevenly distributed across named plants. A grower who selected for aroma, and could demonstrate consistency across seasons, would create something the trade does not currently have. Until then, "tree peony" describes a species, not an olfactory specification.
-- **A supply chain built for combustion.** Ornamental flowers are grown to be looked at. A lot grown with burning in mind — known treatments, clean drying, controlled storage — would remove the residue question that currently limits the material's use indoors.
+- **A supply chain built for combustion.** Ornamental flowers are grown to be looked at. A lot grown with burning in mind (known treatments, clean drying, controlled storage) would remove the residue question that currently limits the material's use indoors.
 - **A method that keeps the top notes.** The green edge is the first thing lost in drying. A gentler capture method would preserve the quality that makes the flower interesting rather than the sweetness that makes it ordinary. Whether such a material exists commercially is a question for a supplier, not an assumption for a page.
 
 Note what is not on the list: more fame, better photography, a prettier story. Those change demand, not the material. This is the editorial judgment of the page, and it is offered as judgment rather than fact: the flower's problem is not reputation, it is reproducibility.

@@ -19,7 +19,7 @@ author: "IncenseHub Editorial Team"
 Citrus is a cluster of opening notes rather than one substance. 陈皮 (chénpí) carries the historical Chinese thread, while most of what the modern trade sells is pressed or distilled oil, or a compounded scent, sitting on something slower.
 
 - **One label, several materials:** sweet orange, mandarin, bergamot, yuzu, lemon, lime.
-- **陈皮 (chénpí)** — mandarin rind dried and matured — is the branch with Chinese roots; Xinhui in Guangdong is its best-known district.
+- **陈皮 (chénpí)**, mandarin rind dried and matured, is the branch with Chinese roots; Xinhui in Guangdong is its best-known district.
 - **A limonene-rich terpene load** is the reason the opening is short: small molecules quit a warm surface fast.
 - **Staying power comes from below:** the layer beneath the fruit, or a fixative doing the work.
 - **"Energizing" and "focusing"** describe an aroma impression, never a bodily effect.
@@ -48,7 +48,7 @@ The shared trait is brightness — a clean lift rather than a weight. That quali
 
 ## The volatility clock
 
-**Direct answer:** Citrus oil is built from small, lightly bound molecules — limonene above all — and small molecules leave a warm surface in a hurry, which puts a short clock on the note.
+**Direct answer:** Citrus oil is built from small, lightly bound molecules, limonene above all, and small molecules leave a warm surface in a hurry, which puts a short clock on the note.
 
 The chain is short and complete: limonene-class molecules are small and weakly held → heat gives them enough energy to escape almost immediately → the first moments of a burn carry nearly the whole citrus load → once that fraction is gone, the oil has nothing left to release → everything after that is the base.
 
@@ -209,7 +209,7 @@ The checklist will not tell you whether you will enjoy the scent. It will tell y
 The first impression is zesty and clean, lifted, with a warm smoky edge arriving from the burning base. Orange and mandarin read round and soft; bergamot supplies a floral edge; yuzu turns greener and sharper; lemon and lime are thin, almost piercing. 陈皮 brings a dried, faintly earthy sweetness that fresh rind lacks. Fruit dominates the opening moments, then yields to whichever wood or resin carries the burn.
 
 ### Q: What is 陈皮 (chénpí), and why does it matter here?
-陈皮 begins as mandarin peel — fruit of *Citrus reticulata* — which is dried and then left to mature. Time is the active ingredient: the fresh rind is thin and sharp, while year-on-year storage concentrates the aromatic oils and rounds their edges toward a sweet, faintly herbal depth. Xinhui, a district in Guangdong, is the name most often attached to the aged form. What the material does for this page is give citrus a Chinese lineage without borrowing a Western floral to supply one. Material notes for it live in the [orange peel reference](/ingredients/orange-peel/).
+陈皮 begins as mandarin peel, fruit of *Citrus reticulata*, which is dried and then left to mature. Time is the active ingredient: the fresh rind is thin and sharp, while year-on-year storage concentrates the aromatic oils and rounds their edges toward a sweet, faintly herbal depth. Xinhui, a district in Guangdong, is the name most often attached to the aged form. What the material does for this page is give citrus a Chinese lineage without borrowing a Western floral to supply one. Material notes for it live in the [orange peel reference](/ingredients/orange-peel/).
 
 ### Q: Why is the fruit note gone so soon after lighting?
 Because citrus oil is made of small, light molecules, chiefly limonene and related terpenes, that leave a hot surface almost immediately. Heat drives off the volatile fraction in the opening moments, and once it is gone the oil has nothing left to release. The rest of the burn belongs to the base. This is also why a citrus stick smells different unlit than burning: the cold stick shows you the whole oil, the ember shows you only its fastest part.
@@ -224,7 +224,7 @@ Keep them sealed, cool, and out of direct light. Citrus oils oxidise with air, h
 
 ## Evidence status
 
-Two kinds of statement share this page and should not be read as one. The volatility account — citrus peel oil is limonene-rich, small molecules leave a warm surface quickly — is drawn from essential-oil literature and is measurable in principle. The 陈皮 material culture, including the standing of Xinhui and the effect of long storage on aroma, is recorded tradition and trade practice, not a laboratory standard. Scent descriptors stay qualitative throughout: "bright", "sharp", and "round" name an impression, not a value. No therapeutic, cognitive, or health effect is asserted here.
+Two kinds of statement share this page and should not be read as one. The volatility account (citrus peel oil is limonene-rich, small molecules leave a warm surface quickly) is drawn from essential-oil literature and is measurable in principle. The 陈皮 material culture, including the standing of Xinhui and the effect of long storage on aroma, is recorded tradition and trade practice, not a laboratory standard. Scent descriptors stay qualitative throughout: "bright", "sharp", and "round" name an impression, not a value. No therapeutic, cognitive, or health effect is asserted here.
 
 ## Sources
 
@@ -249,4 +249,4 @@ Traditional attributions on this page are labelled as traditional belief. Scent 
 
 ## Summary
 
-Citrus sits at the fast end of the incense map for a chemical reason: the light terpene load quits a hot ember early, so the fruit arrives in a rush and thins just as quickly. What remains is the wood or resin below, which makes blending the normal solution rather than an admission of weakness. 陈皮 carries the Chinese branch, matured into something earthier than fresh rind. Buying well comes down to three constructions — ground peel, oil, compounded scent — and to reading how gracefully the top hands over to the base.
+Citrus sits at the fast end of the incense map for a chemical reason: the light terpene load quits a hot ember early, so the fruit arrives in a rush and thins just as quickly. What remains is the wood or resin below, which makes blending the normal solution rather than an admission of weakness. 陈皮 carries the Chinese branch, matured into something earthier than fresh rind. Buying well comes down to three constructions (ground peel, oil, compounded scent) and to reading how gracefully the top hands over to the base.

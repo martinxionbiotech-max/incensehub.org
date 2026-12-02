@@ -61,7 +61,7 @@ The plant is native to Mexico. It reached European cultivation in the early mode
 
 That route explains everything else about its status in Chinese. The name is modern. There is no entry in the *Bencao Gangmu*, no line in 香乘, no place in the classical 香材 canon. It is grown in China today as a garden bulb and a cut flower, and it appears in modern Chinese fragrance work through the Western perfumery vocabulary. Saying so is not a slight. It is the accurate provenance, and accuracy is more useful than a borrowed pedigree.
 
-There is a wider pattern here worth naming. The Columbian exchange moved plants between continents on a scale no earlier trade network matched, and the plants that arrived in China after it — maize, potato, chilli, tobacco, and a long list of ornamentals — entered through trade and horticulture, not through the classical pharmacopoeia. Some were later absorbed into Chinese foodways so thoroughly that their foreign origin is forgotten. Tuberose has not been absorbed that way. It remains a garden and floristry flower with a Western perfume identity, and the record should say so.
+There is a wider pattern here worth naming. The Columbian exchange moved plants between continents on a scale no earlier trade network matched, and the plants that arrived in China after it (maize, potato, chilli, tobacco, and a long list of ornamentals) entered through trade and horticulture, not through the classical pharmacopoeia. Some were later absorbed into Chinese foodways so thoroughly that their foreign origin is forgotten. Tuberose has not been absorbed that way. It remains a garden and floristry flower with a Western perfume identity, and the record should say so.
 
 ## The scent, and why night changes it
 

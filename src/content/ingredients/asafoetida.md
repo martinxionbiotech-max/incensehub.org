@@ -41,7 +41,7 @@ related: ["galangal", "frankincense", "costus"]
 
 The raw material arrives as dark, dull lumps with an uneven surface. The smell is not subtle. Sulfur comes first, then garlic, then onion, with a fermented edge underneath and a resinous tail that lingers on the fingers long after the lump is back in its jar. In a tradition built on sweet woods, clean resins, and flowers, this registers as a fault rather than a feature.
 
-That first impression is misleading, and the reason is practical rather than poetic. Asafoetida is almost never used cold. In South Asian cooking the resin — known there as hing — is bloomed in hot fat before it meets the dish, because the raw material would overwhelm the food and the heated material gives it a savory backbone. The same logic holds in a burner or a charcoal disc. The note the material contributes is created by heat, not merely released by it.
+That first impression is misleading, and the reason is practical rather than poetic. Asafoetida is almost never used cold. In South Asian cooking the resin, known there as hing, is bloomed in hot fat before it meets the dish, because the raw material would overwhelm the food and the heated material gives it a savory backbone. The same logic holds in a burner or a charcoal disc. The note the material contributes is created by heat, not merely released by it.
 
 What follows from this is an inversion worth stating plainly. Most aromatics are at their best in the jar: citrus peel, rose, jasmine, and the lighter woods all lose definition when they burn. Asafoetida is the reverse. Its cold state is a liability, and its value appears only after the temperature rises. A formulator who judges it by the cold smell will reject a material that would have worked, and a buyer who judges it by the cold smell will pay for the wrong thing.
 
@@ -79,7 +79,7 @@ Chinese materia medica also recognizes a native relative. 新疆阿魏, *Ferula 
 
 ## The name is a travel document
 
-**Direct answer:** 阿魏 is a transliteration, so the word preserves the material's foreignness instead of describing the plant. That single fact places it among the 香药 — aromatics that arrived through trade — rather than in the native 香材 canon.
+**Direct answer:** 阿魏 is a transliteration, so the word preserves the material's foreignness instead of describing the plant. That single fact places it among the 香药, aromatics that arrived through trade, rather than in the native 香材 canon.
 
 Chinese material names usually describe something. 细辛 means "thin and pungent." 沉香 means "sinking fragrance." A loanword does different work: it records a route. 阿魏 is generally traced to a Persian or Central Asian source word for the resin, and the exact philological path is a question for linguists rather than perfumers. What survives in the name is the direction of travel.
 
@@ -101,7 +101,7 @@ Because the material is a wound response, its quality begins with the condition 
 
 An exudate dries from the outside in. The surface meets the air first, hardens first, and darkens first; the interior stays softer for longer and holds more of the volatile fraction. Break a tear and the fresh face usually smells sharper than the weathered skin. That is a useful sampling trick and also a warning: a seller who lets you smell only the outside is showing you the least informative surface of the material.
 
-Nothing later in the chain refines the gum. What reaches the buyer is hardened resin, ground or dissolved to suit the formula, and any further treatment is a decision made downstream rather than at the point of harvest. For incense work that is an advantage — nothing has been added — and a responsibility, because nothing has been standardized either.
+Nothing later in the chain refines the gum. What reaches the buyer is hardened resin, ground or dissolved to suit the formula, and any further treatment is a decision made downstream rather than at the point of harvest. For incense work that is an advantage, nothing has been added, and a responsibility, because nothing has been standardized either.
 
 ## The forms on the market
 
@@ -235,7 +235,7 @@ The second is a labelling problem with a safety dimension. Two species under one
 
 阿魏 appears in the 本草綱目, in the 木部 section, and it appears in the incense literature as one of the 香药. Those are two different kinds of record. The incense record is about behaviour in a blend: pungency, penetration, fixative hold. The materia-medica record is about a system of correspondences and uses that belongs to its own intellectual world.
 
-The descriptive language in the medical record — warming, penetrating, dispersing — is a category language, not a diagnosis. It tells a reader how the material was classified, not what it does in a body. This page keeps that distinction explicit and does not translate traditional categories into modern medical claims.
+The descriptive language in the medical record (warming, penetrating, dispersing) is a category language, not a diagnosis. It tells a reader how the material was classified, not what it does in a body. This page keeps that distinction explicit and does not translate traditional categories into modern medical claims.
 
 | Layer | Status | What it rests on |
 |---|---|---|
@@ -285,7 +285,7 @@ The material is a root-derived gum-resin from *Ferula assa-foetida*, a tall umbe
 
 **What is asafoetida (阿魏)?** A gum-resin collected from the root crown of *Ferula assa-foetida*, an umbellifer of the Central Asian steppe and the Iranian plateau. Cold, it is sharply sulfurous and garlicky; heated, it turns savory and deep. Chinese records list it as an imported aromatic and as a materia-medica substance.
 
-**Why does asafoetida smell of garlic if it is not a garlic?** Sulfur compounds in the resin — disulfides among them — produce the note; the plant has no *Allium* chemistry. The nose files sulfur under garlic because that is the closest familiar match. The plant is a *Ferula* in the carrot family, and its behaviour in a blend is a resin's behaviour, not a bulb's.
+**Why does asafoetida smell of garlic if it is not a garlic?** Sulfur compounds in the resin, disulfides among them, produce the note; the plant has no *Allium* chemistry. The nose files sulfur under garlic because that is the closest familiar match. The plant is a *Ferula* in the carrot family, and its behaviour in a blend is a resin's behaviour, not a bulb's.
 
 **Is 阿魏 the same as 新疆阿魏?** No. The first is the imported resin of *Ferula assa-foetida*; the second is *Ferula sinkiangensis*, a Xinjiang native sold as a regional source. Related species, shared name layer, different plants — a supplier should be able to say which one is in the bag.
 

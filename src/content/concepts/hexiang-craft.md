@@ -60,7 +60,7 @@ Take 柏子香, the scholar's cypress-seed incense. The classical entry gives no
 
 That example is useful because it removes the distraction of rarity. The seed is common. What makes the incense is the scald, which drives off the raw green edge; the wine, which carries aroma compounds into the kernel; the honey, which coats and holds volatiles; and the shade dry, which removes water without cooking the surface. Change the honey rest to two days and the result is sharper and shorter. Skip the scald and it smells like a hedge.
 
-The same logic runs through the more expensive materials. 甘松 (spikenard) is pungent enough to dominate a blend if it goes in raw; roasting tames it. 檀香 is marked 不见火 in some formulas — "does not see fire" — while the surrounding method tells you to roast everything else. The text is not perfectly consistent, and a maker has to decide whether that means "no direct flame" or "no heat at all." The decision changes the top note. A roasted sandalwood reads drier and more resinous; an unroasted one keeps more of its creamy lift.
+The same logic runs through the more expensive materials. 甘松 (spikenard) is pungent enough to dominate a blend if it goes in raw; roasting tames it. 檀香 is marked 不见火 in some formulas, "does not see fire", while the surrounding method tells you to roast everything else. The text is not perfectly consistent, and a maker has to decide whether that means "no direct flame" or "no heat at all." The decision changes the top note. A roasted sandalwood reads drier and more resinous; an unroasted one keeps more of its creamy lift.
 
 This is where the craft gets interesting and where most English-language guides get vague. They describe materials as if the aroma were a fixed property. It is not. It is a range, and processing selects a point inside that range.
 
@@ -178,7 +178,7 @@ The limit is important because the market romanticises ageing. "Aged" is easy to
 
 ## From Formula to Batch: The Loss Terms
 
-**Direct answer:** Scaling a 香方 is not multiplication. A batch has at least five loss or gain terms — moisture, binder, process loss, trim loss, and yield — and each one changes the denominator.
+**Direct answer:** Scaling a 香方 is not multiplication. A batch has at least five loss or gain terms (moisture, binder, process loss, trim loss, and yield) and each one changes the denominator.
 
 The naive calculation: multiply every dry weight by the batch factor, mix, add water, form. The realistic calculation starts with the limiting material and works backwards. Suppose a formula calls for 2% of a resin and you have 40 grams of it. The maximum dry batch is 2,000 grams before any loss. If the process loses 6% to dust and trim, and the finished stick retains 8% moisture, the saleable mass is not 2,000 grams.
 

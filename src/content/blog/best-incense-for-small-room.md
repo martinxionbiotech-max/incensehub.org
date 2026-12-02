@@ -18,7 +18,7 @@ author: "IncenseHub Editorial Team"
 
 ## Key facts
 
-Two numbers decide the outcome — how many particles a format releases per minute and how long it keeps releasing them — and a small room shrinks the body of air those particles divide into, so both matter more here, not less. Anything thick, slow, or continuous spends the room's air long before it finishes.
+Two numbers decide the outcome, how many particles a format releases per minute and how long it keeps releasing them, and a small room shrinks the body of air those particles divide into, so both matter more here, not less. Anything thick, slow, or continuous spends the room's air long before it finishes.
 
 - **Concentration is particles divided by air.** Shrink the denominator and the same stick reads stronger and smokier without changing at all.
 - **Load is rate times minutes.** A mild coil run all evening can cost more air than a strong stick that stops after ten minutes.
@@ -30,7 +30,7 @@ Two numbers decide the outcome — how many particles a format releases per minu
 
 ## Evidence status
 
-The dose table on this page is a practice-based starting point, not a measured standard: no chamber test was run for it, and ventilation, humidity, and a format's own output all move the number. The general claim — that indoor combustion adds fine particulate to the air, and that smaller volumes concentrate it — is the one supported by the public-health sources cited below. Room areas are planning aids for scaling a session, not safety thresholds, and nothing here is a medical claim.
+The dose table on this page is a practice-based starting point, not a measured standard: no chamber test was run for it, and ventilation, humidity, and a format's own output all move the number. The general claim (that indoor combustion adds fine particulate to the air, and that smaller volumes concentrate it) is the one supported by the public-health sources cited below. Room areas are planning aids for scaling a session, not safety thresholds, and nothing here is a medical claim.
 
 ---
 
@@ -149,11 +149,11 @@ The fix is a reset, not a stronger stick. Step into another room for a minute, t
 
 ## Geometry, humidity, and temperature
 
-**Direct answer:** Floor area is a poor proxy for air volume — ceiling height and opening placement change how smoke pools — and warmth and humidity change how long the plume hangs.
+**Direct answer:** Floor area is a poor proxy for air volume, ceiling height and opening placement change how smoke pools, and warmth and humidity change how long the plume hangs.
 
 Smoke rises and fills a room from the top down. A low ceiling puts the top of that fill close to your head; a tall room of the same footprint holds far more air above the plume. Door and window placement then decide the exit: a single opening traps smoke, while opposite openings let it move through. The chain runs: burn releases particles → they rise into the upper air → ceiling height sets how much room they have → openings set how fast they leave → a low, single-opening room pools smoke at head height while a tall cross-ventilated one of identical floor size stays clear.
 
-Temperature and humidity act as multipliers. Warm air keeps fragrance volatiles airborne longer, so a note reads sharper in a heated bathroom than in a cool hall. High humidity gives fine particles something to cling to, so smoke hangs instead of settling. A small room reaches both states with almost no effort — a hot shower does it — which is why the same stick can behave like a larger burn in a bathroom and like nothing in a dry closet.
+Temperature and humidity act as multipliers. Warm air keeps fragrance volatiles airborne longer, so a note reads sharper in a heated bathroom than in a cool hall. High humidity gives fine particles something to cling to, so smoke hangs instead of settling. A small room reaches both states with almost no effort, a hot shower does it, which is why the same stick can behave like a larger burn in a bathroom and like nothing in a dry closet.
 
 ---
 

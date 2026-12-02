@@ -20,7 +20,7 @@ author: "IncenseHub Editorial Team"
 ## Key facts
 
 - **Name and plant:** 荷香, 莲花, 荷花 — all point to *Nelumbo nucifera*, the sacred lotus, a water plant rather than a true lily.
-- **The classical formula:** 芙药衣香 in the 香乘 is a garment scent built from six materials — three at a full liǎng, two at half, one at two fēn — with musk and borneol in trace amounts. No lotus appears in the list.
+- **The classical formula:** 芙药衣香 in the 香乘 is a garment scent built from six materials (three at a full liǎng, two at half, one at two fēn) with musk and borneol in trace amounts. No lotus appears in the list.
 - **Its stated result:** 其香如新开莲花 — "its scent is like a newly opened lotus."
 - **The modern exception:** 燕居香语 by 陈云君 uses fresh lotus petals with saffron, agarwood and dendrobium juice, and gives no fixed weights.
 - **The unit scale:** one 两 ran roughly 31–41 g across dynasties, near 37 g in the Song–Ming period; ten 钱 to the 两, ten 分 to the 钱.
@@ -31,7 +31,7 @@ author: "IncenseHub Editorial Team"
 
 The distinction is not pedantic. It decides what you should expect from the smoke, how you judge a formula, and whether the word on a label is a description of contents or a description of an effect. In the 香乘, a lotus entry can be a clothes perfume built from clove and sandalwood; in a contemporary manual, a lotus entry can call for half-dried petals rolled around saffron. Both are legitimate. They are not the same object.
 
-What unites them is a target rather than an ingredient. The name announces an impression — clean, cool, faintly green, newly opened — and each era reached that impression with the materials it trusted. This is the naming trap of floral incense in its purest form: the flower supplies the vocabulary, and the formula supplies the smell.
+What unites them is a target rather than an ingredient. The name announces an impression (clean, cool, faintly green, newly opened) and each era reached that impression with the materials it trusted. This is the naming trap of floral incense in its purest form: the flower supplies the vocabulary, and the formula supplies the smell.
 
 ## The 芙药衣香 Formula
 
@@ -74,11 +74,11 @@ The contrast is the point. A warm floor alone is plain sandalwood; a cool top al
 
 ## The modern version with real petals
 
-**Direct answer:** A present-day manual, 燕居香语 by 陈云君, does build a lotus blend around the flower itself — petals, saffron, agarwood and dendrobium — yet it belongs to modern practice, not to the classical 香谱, and it gives a procedure instead of a ratio.
+**Direct answer:** A present-day manual, 燕居香语 by 陈云君, does build a lotus blend around the flower itself (petals, saffron, agarwood and dendrobium) yet it belongs to modern practice, not to the classical 香谱, and it gives a procedure instead of a ratio.
 
 Its line reads 荷花、西红花、沉香、石斛. The saffron goes inside petals that have dried halfway, the parcel is pressed, and dendrobium juice fixes it to agarwood slices. Petals are now the substance of the scent rather than a reference, and the old role pattern still applies: agarwood carries the 君 load, the flower takes the 臣 seat, saffron acts as 佐, and the juice serves as 使 — the binding agent in the most literal sense.
 
-Proportion is where the record stops. The source describes a procedure — roll, press, bind — without a fixed 两 or 钱 figure, so no measured ratio should be asserted for this recipe. A reader who wants to reproduce it is reconstructing from a method, and should say so.
+Proportion is where the record stops. The source describes a procedure (roll, press, bind) without a fixed 两 or 钱 figure, so no measured ratio should be asserted for this recipe. A reader who wants to reproduce it is reconstructing from a method, and should say so.
 
 ## Accord or Material: A Reading Table
 
@@ -105,7 +105,7 @@ So the format and the formula shape each other. Judging a clothes incense by how
 
 ## Symbol before scent
 
-**Direct answer:** 出淤泥而不染 — "it grows from the mud yet is unstained" — gives the lotus its moral weight, and the classical accord turns that idea into something a room can smell.
+**Direct answer:** 出淤泥而不染, "it grows from the mud yet is unstained", gives the lotus its moral weight, and the classical accord turns that idea into something a room can smell.
 
 The image is ethical before it is botanical. Something that emerges clean from muddy water became a sign of integrity in Chinese and Buddhist thought, and the incense tradition took the sign along with the word. What a "lotus" blend offered was purity as an impression; the smell was assembled to fit that meaning, not the reverse.
 
@@ -124,14 +124,14 @@ My editorial position is that this is the clearest case in the whole tradition o
 | Rounded body beneath | 檀香 sandalwood or 沉香 agarwood | The warm floor that makes the floral legible |
 | Binding across the seam | 麝香 musk in the classical record | A held contrast that does not separate |
 
-No row is the lotus by itself. The flower is the relationship among the rows, which is why a maker can reach the same impression by different routes and why the classical formula reads as a composition rather than a single note. The manual gives no weight for musk or borneol — 少许 is the entire instruction — so any modern reconstruction treats those two as a variable, not a fixed dose.
+No row is the lotus by itself. The flower is the relationship among the rows, which is why a maker can reach the same impression by different routes and why the classical formula reads as a composition rather than a single note. The manual gives no weight for musk or borneol, 少许 is the entire instruction, so any modern reconstruction treats those two as a variable, not a fixed dose.
 
 ## Four Checks Before You Trust a "Lotus" Label
 
-**Direct answer:** The word lotus settles nothing on its own; four checks — era, contents, format, and weights — separate a classical accord from a modern petal blend and a sourced recipe from a mood.
+**Direct answer:** The word lotus settles nothing on its own; four checks (era, contents, format, and weights) separate a classical accord from a modern petal blend and a sourced recipe from a mood.
 
 1. **Era.** Does the page name a text, or does it gesture at "ancient China"? A recipe built on fresh petals and presented as a 香谱 original is mislabelled, because the manuals that use petals are modern.
-2. **Contents.** If petals appear, expect a method. If they do not, ask which materials carry the floral register — peony bark, tonka, or something else — and whether the answer matches the style of the blend.
+2. **Contents.** If petals appear, expect a method. If they do not, ask which materials carry the floral register (peony bark, tonka, or something else) and whether the answer matches the style of the blend.
 3. **Format.** A 衣香 is judged on cloth, a burner on the room. Applying the wrong test makes a correct formula look weak or a smoky one look generous.
 4. **Weights.** A formula with 两 and 分 can be reconstructed; a method-only recipe cannot, and should be presented as a starting point rather than a reproduction.
 
@@ -173,7 +173,7 @@ A 衣香 is made to perfume garments rather than fill a room with smoke. That pu
 
 ### Q: How should a modern maker handle the musk and borneol?
 
-With caution and with honesty about status. The manual says only 少许 — "a little" — so there is no weight to reproduce, and a modern version is an interpretation rather than a copy. Musk in particular carries sourcing questions that the Ming text could not have addressed. The defensible approach is to treat both as variables, record what you actually used, and avoid presenting a reconstruction as the historical formula.
+With caution and with honesty about status. The manual says only 少许, "a little", so there is no weight to reproduce, and a modern version is an interpretation rather than a copy. Musk in particular carries sourcing questions that the Ming text could not have addressed. The defensible approach is to treat both as variables, record what you actually used, and avoid presenting a reconstruction as the historical formula.
 
 ## Sources
 

@@ -122,7 +122,7 @@ This matters for search as much as for chemistry. A reader looking for 香榧 ma
 
 **Direct answer:** The torreya harvest is the end of a two-year reproductive cycle, and the processing that follows is culinary: collect the mature seed, remove the fleshy aril, remove the hard shell, dry, and roast. There is no classical incense-processing step because there is no classical incense use.
 
-The cycle begins with pollination in April. The pollen reaches the ovule, but fertilization and seed growth follow on their own schedule; the seed develops through the first season, overwinters on the tree, and matures in September–November of the second year. That is why a grove can carry two cohorts at once — small green seeds from this year's pollination and mature seeds from last year's — and why the harvest is a careful selective pick rather than a single shake of the tree.
+The cycle begins with pollination in April. The pollen reaches the ovule, but fertilization and seed growth follow on their own schedule; the seed develops through the first season, overwinters on the tree, and matures in September–November of the second year. That is why a grove can carry two cohorts at once, small green seeds from this year's pollination and mature seeds from last year's, and why the harvest is a careful selective pick rather than a single shake of the tree.
 
 The harvest window matters. A seed picked before maturity has a thinner kernel and a less developed oil; a seed left too long may drop, crack, or be taken by animals. The picker is looking for the colour and feel of the aril, and the judgement is made seed by seed on a tree that carries more than one age class. This is skilled work, and it is one reason the nut is expensive relative to more mechanised crops.
 
@@ -157,7 +157,7 @@ The grade language of the nut trade is not the grade language of incense. There 
 
 ## What form is on offer
 
-**Direct answer:** Torreya reaches buyers in four practical forms — in the shell, shelled raw, roasted in the shell, and roasted shelled — and each form carries a different freshness risk. For most buyers the form matters more than the size grade.
+**Direct answer:** Torreya reaches buyers in four practical forms (in the shell, shelled raw, roasted in the shell, and roasted shelled) and each form carries a different freshness risk. For most buyers the form matters more than the size grade.
 
 | Form | What it is | Advantage | Risk | Best use |
 |---|---|---|---|---|
@@ -188,7 +188,7 @@ Origin marketing can mislead without lying: a famous county can describe a blend
 
 ## A buyer's checklist
 
-**Direct answer:** Eight checks cover most of the risk — species, form, fill, colour, aroma, moisture, shell condition, and lot age — and the order matters, because a later check cannot rescue a failure at an earlier one.
+**Direct answer:** Eight checks cover most of the risk (species, form, fill, colour, aroma, moisture, shell condition, and lot age) and the order matters, because a later check cannot rescue a failure at an earlier one.
 
 | Order | Check | Pass | Fail | Why it comes here |
 |---|---|---|---|---|
@@ -294,4 +294,4 @@ For the nearest comparisons, see [ginkgo nut (银杏)](/ingredients/ginkgo/), [c
 
 ## Summary
 
-Torreya (香榧) is the large, oily kernel of *Torreya grandis*, a yew-family conifer cultivated in eastern China. Its classical standing comes from the materia medica — 榧实 and 玉山果 in the *Bencao Gangmu*, with Su Dongpo's poem and Li Shizhen's etymology — and its aroma is the quiet, roasted, woody smell of an oil-rich nut. It is food, not incense; it is not a substitute for cypress seed; and its page exists to keep those distinctions clear.
+Torreya (香榧) is the large, oily kernel of *Torreya grandis*, a yew-family conifer cultivated in eastern China. Its classical standing comes from the materia medica (榧实 and 玉山果 in the *Bencao Gangmu*, with Su Dongpo's poem and Li Shizhen's etymology) and its aroma is the quiet, roasted, woody smell of an oil-rich nut. It is food, not incense; it is not a substitute for cypress seed; and its page exists to keep those distinctions clear.

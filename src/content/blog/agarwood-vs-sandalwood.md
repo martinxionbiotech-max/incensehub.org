@@ -35,14 +35,14 @@ Agarwood is heartwood changed by resin inside the *Aquilaria* genus (Thymelaeace
 
 These two materials occupy opposite ends of the question "how does a tree become aromatic":
 
-- **沉香 (agarwood)** is a *condition*, not a species. Undamaged *Aquilaria* heartwood is pale, light, and close to odorless. The fragrance appears only after the tree is hurt — by burrowing insects, storm damage, or a deliberate cut — and answers with resin. The causal sequence: bark breached → the tree secretes resin as a defence → the resin seeps into nearby heartwood → over years or decades the timber darkens, densifies, and turns aromatic → "agarwood" names that altered tissue, not the tree that made it. The botanical background sits on the [agarwood entity page](/ingredients/agarwood/).
-- **檀香 (sandalwood)** is fragrant *heartwood* in a living tree. The scent is already present in the mature core of *Santalum*, with no wounding step. The tree is **hemiparasitic** — it attaches to host-plant roots to feed — which partly explains its slow growth and the high cost of establishing it. Species detail for the other wood is on the [sandalwood entity page](/ingredients/sandalwood/).
+- **沉香 (agarwood)** is a *condition*, not a species. Undamaged *Aquilaria* heartwood is pale, light, and close to odorless. The fragrance appears only after the tree is hurt (by burrowing insects, storm damage, or a deliberate cut) and answers with resin. The causal sequence: bark breached → the tree secretes resin as a defence → the resin seeps into nearby heartwood → over years or decades the timber darkens, densifies, and turns aromatic → "agarwood" names that altered tissue, not the tree that made it. The botanical background sits on the [agarwood entity page](/ingredients/agarwood/).
+- **檀香 (sandalwood)** is fragrant *heartwood* in a living tree. The scent is already present in the mature core of *Santalum*, with no wounding step. The tree is **hemiparasitic**, it attaches to host-plant roots to feed, which partly explains its slow growth and the high cost of establishing it. Species detail for the other wood is on the [sandalwood entity page](/ingredients/sandalwood/).
 
 That single contrast explains nearly everything downstream. Grading, pricing, and the two separate counterfeiting channels all trace back to "scar product" versus "born-scented core."
 
 ## What the names reveal
 
-**Direct answer:** Each Chinese name encodes the wood's defining trait — agarwood is "sinking fragrance" (a density hint), sandalwood is "sandalwood fragrance" — and one of them hides a naming trap.
+**Direct answer:** Each Chinese name encodes the wood's defining trait (agarwood is "sinking fragrance" (a density hint), sandalwood is "sandalwood fragrance") and one of them hides a naming trap.
 
 - **沉香 (chénxiāng)** — "sinking fragrance." The name points at the density screen: top-grade agarwood is dense enough to sink in water, the traditional first filter for resin content.
 - **檀香 (tánxiāng)** — "sandalwood fragrance," a plain label for the wood.
@@ -67,14 +67,14 @@ Botanically the two sources part cleanly:
 
 Because both live in the base register, they work as **partners rather than rivals**. Sandalwood's smoothness gives brighter notes a platform, while agarwood supplies the darker, rarer depth underneath. Classical 合香 blends often pair the two woods as a single twin anchor.
 
-My editorial read: the "which is better" framing most people bring to this comparison is the wrong question. The right one is "which register do I need right now — depth or smoothness — and which one is more likely to be fake in the form I'm buying?"
+My editorial read: the "which is better" framing most people bring to this comparison is the wrong question. The right one is "which register do I need right now, depth or smoothness, and which one is more likely to be fake in the form I'm buying?"
 
 ## Warm It; Do Not Flame It
 
 **Direct answer:** Both woods want gentle heat rather than open flame, but for opposite reasons — agarwood to avoid burning off its staged top notes, sandalwood to let its slow cooked note surface gradually.
 
 - **Agarwood** is traditionally warmed over indirect heat (隔火焚香), chips resting on a plate above charcoal buried in ash so the aroma releases without combusting. A direct flame burns off the delicate top notes before they reach the nose.
-- **Sandalwood** smolders steadily on its own — it *can* burn as a wood, unlike a resin — but still rewards slow heat over a harsh flame, which draws out a long, deep, slightly cooked wood character.
+- **Sandalwood** smolders steadily on its own (it *can* burn as a wood, unlike a resin) but still rewards slow heat over a harsh flame, which draws out a long, deep, slightly cooked wood character.
 
 The mechanism behind the difference is structural. Sandalwood's fibres hold together under a slow burn → its volatile oils escape gradually → the scent stays even across the session. Agarwood's value is concentrated in volatiles destroyed at flame temperature → overheating collapses the aroma into char → the staged experience never happens. That is why the two are warmed for opposite-seeming reasons that both resolve to "keep the heat low."
 
@@ -128,7 +128,7 @@ The failure mode arrives with modern adulteration. Because the test reads weight
 
 ## The substitution matrix
 
-**Direct answer:** If you cannot get — or cannot afford — one of these woods, the swap you reach for depends on which wood's *job* you are trying to fill, and the wrong swap fails in a specific, predictable way.
+**Direct answer:** If you cannot get, or cannot afford, one of these woods, the swap you reach for depends on which wood's *job* you are trying to fill, and the wrong swap fails in a specific, predictable way.
 
 | You wanted | Common stand-in | Does it work? | Why it falls short |
 |---|---|---|---|
@@ -142,7 +142,7 @@ The table's takeaway is that "substitute" is not one category. There are legitim
 
 ## Reading the form before you buy
 
-**Direct answer:** The physical form you buy — whole chip, powder, or oil — changes what you can verify at home, so the form itself is part of the purchase decision, not just a packaging detail.
+**Direct answer:** The physical form you buy (whole chip, powder, or oil) changes what you can verify at home, so the form itself is part of the purchase decision, not just a packaging detail.
 
 Agarwood is sold mainly as chips, powder, and occasionally oil; sandalwood as chips, powder, sticks, and oil. Each form hands the buyer a different set of signals:
 
@@ -191,7 +191,7 @@ A buyer who asks only "is it real agarwood" is asking a question that a genus-le
 
 In Chinese agarwood trade, Hainan and Vietnam have long carried the strongest aromatic reputation, with Cambodian material close behind in some periods of the market. Malay and Indonesian material supplies the bulk of commercial volume, and much of it reaches buyers through consolidation rather than direct farm supply. The reputation attached to a place is a social fact built up over generations of buying; it is not a chemical property, and a well-made plantation lot from a less glamorous district can outperform a poorly handled "famous" one.
 
-Legal status is harder edged. Species listed on the CITES appendices require export permits, and the requirement attaches to the species, not to the reputation. A consignment described as "Vietnamese" tells you nothing about which *Aquilaria* it is, and the permit question follows the species. That is why a serious purchase file carries both facts — district and species — rather than treating one as a proxy for the other.
+Legal status is harder edged. Species listed on the CITES appendices require export permits, and the requirement attaches to the species, not to the reputation. A consignment described as "Vietnamese" tells you nothing about which *Aquilaria* it is, and the permit question follows the species. That is why a serious purchase file carries both facts, district and species, rather than treating one as a proxy for the other.
 
 Sandalwood's geography is simpler and more heavily regulated. Indian *S. album* has been restricted for years, which is why Australian *S. spicatum* and Pacific island species carry so much of the legal trade. A seller who names "Indian sandalwood" without a species and a harvest basis is describing an aspiration rather than a supply.
 
@@ -237,7 +237,7 @@ The first thing to give up is size, not authenticity. A small quantity of verifi
 
 For sandalwood, the honest compromise is species substitution with a clear label. Australian *S. spicatum* is a legitimate material with its own character; buying it as itself costs less than buying it as *S. album*, and the difference in the nose is smaller than the difference in the price. What is not a compromise is synthetic fragrance sold as wood, because that is not a lower tier of the same thing.
 
-The pattern across both woods is the same. Spend the budget on verification first — a small verified lot, a second sample from another seller, a laboratory check on a high-value purchase — and let quantity follow later. Buyers who reverse that order end up with a cupboard of material they cannot use and cannot sell.
+The pattern across both woods is the same. Spend the budget on verification first (a small verified lot, a second sample from another seller, a laboratory check on a high-value purchase) and let quantity follow later. Buyers who reverse that order end up with a cupboard of material they cannot use and cannot sell.
 
 
 ## Reading the grain before you trust the name
@@ -290,7 +290,7 @@ For comparison work, the electric heater is the honest instrument, because two l
 
 ## Collecting, using, and the cost of the habit
 
-**Direct answer:** The two woods reward different behaviours — agarwood rewards patience and documentation, sandalwood rewards steady use — and buying against your own habit is how collections fill with material nobody touches.
+**Direct answer:** The two woods reward different behaviours (agarwood rewards patience and documentation, sandalwood rewards steady use) and buying against your own habit is how collections fill with material nobody touches.
 
 Agarwood tends to attract accumulators. Pieces are small, the grades are many, and each lot has a story about where it came from. The habit that makes a collection useful is record keeping: a note of species, district, band, and date on every bag, kept with a sealed reference portion. Without that, a drawer of chips becomes a drawer of anonymous brown wood within a few years.
 
@@ -301,7 +301,7 @@ The economics differ accordingly. A collector's cost sits in the material and is
 
 ## Storage, humidity, and the slow drift of aroma
 
-**Direct answer:** Both woods lose character in storage, but they lose it differently — agarwood to oxidation and drying, sandalwood to oil migration and surface loss — and the container matters more than the shelf.
+**Direct answer:** Both woods lose character in storage, but they lose it differently (agarwood to oxidation and drying, sandalwood to oil migration and surface loss) and the container matters more than the shelf.
 
 Agarwood's aromatic content sits in resin that is chemically stable but physically exposed once the wood is cut or milled. A chip kept in a sealed jar in a cool, dark place will hold its character for years. The same chip left on an open dish in a dry room will slowly lose the lighter fractions, and the first thing to go is exactly the top note that makes a good piece interesting. Powder is far more vulnerable than chips because the exposed surface is so much larger.
 
@@ -397,7 +397,7 @@ Three practical consequences follow. The first is that documentation becomes loa
 | Small production | Repeatability within a band | Some loss of peak character |
 | Larger production | Predictable supply and cost | Substitution within an agreed band |
 
-The trade is visible in every growing incense business: the thing that made the early products distinctive is often the thing that cannot be bought twice. Planning for that transition early — keeping records from the first purchase, not the tenth — is what lets a maker move from one good batch to a line.
+The trade is visible in every growing incense business: the thing that made the early products distinctive is often the thing that cannot be bought twice. Planning for that transition early (keeping records from the first purchase, not the tenth) is what lets a maker move from one good batch to a line.
 
 
 ## Judging a seller, not just a sample
@@ -432,7 +432,7 @@ The order matters. Buying small first is not caution for its own sake; it is the
 
 **Direct answer:** Both woods belong to the resin-and-wood family rather than to the floral or citrus families, but they occupy different corners of it — agarwood at the dark, animalic edge, sandalwood at the creamy, balsamic one.
 
-Mapping the two against the wider aroma wheel is useful because it tells a blender what will sit beside them. Agarwood pairs naturally with other deep materials — ambergris-like notes, dark resins, dry woods — and it overwhelms light florals if used heavily. Sandalwood sits closer to the centre of the wheel: it bridges florals and resins, which is why it appears in formulas that would otherwise have a gap between the top and the base.
+Mapping the two against the wider aroma wheel is useful because it tells a blender what will sit beside them. Agarwood pairs naturally with other deep materials (ambergris-like notes, dark resins, dry woods) and it overwhelms light florals if used heavily. Sandalwood sits closer to the centre of the wheel: it bridges florals and resins, which is why it appears in formulas that would otherwise have a gap between the top and the base.
 
 | Family | Members it sits near | Relationship to the two woods |
 |---|---|---|
@@ -445,7 +445,7 @@ The practical reading is about proportion. A formula can carry a lot of sandalwo
 
 ## Shipping, permits, and the border
 
-**Direct answer:** The two materials carry different legal baggage — agarwood follows CITES species listings, sandalwood follows national export rules — and a purchase that ignores either becomes a warehouse problem rather than an aroma problem.
+**Direct answer:** The two materials carry different legal baggage (agarwood follows CITES species listings, sandalwood follows national export rules) and a purchase that ignores either becomes a warehouse problem rather than an aroma problem.
 
 Agarwood's regulatory position attaches to the species. *Aquilaria malaccensis* and several relatives appear on the CITES appendices, which means an export permit must exist before the consignment travels, issued against a quota and tied to a specific shipment. A permit that names a different quantity, species, or consignee is not a substitute, and border inspectors are employed to notice precisely that.
 
@@ -495,7 +495,7 @@ Answering them in that order prevents the most common error, which is starting w
 
 ## Traditional use and context
 
-**Direct answer:** Both woods appear in classical materia medica as well as in incense — sandalwood the creamy staple, agarwood the deeper, rarer premium — but that language is traditional, not clinical.
+**Direct answer:** Both woods appear in classical materia medica as well as in incense (sandalwood the creamy staple, agarwood the deeper, rarer premium) but that language is traditional, not clinical.
 
 - **Agarwood** appears in classical texts for "moving qi" — traditional language, not clinical evidence, and this page does not treat it as a treatment.
 - **Sandalwood** appears as a standard aromatic wood in sticks, blended incense, and temple ritual.

@@ -17,7 +17,7 @@ related: ["camphor", "rosemary", "pine-needles"]
 
 Eucalyptus is the smell of a leaf that was built for a dry continent. Crush a fresh leaf of *Eucalyptus globulus* and the air fills with something cool, sharp and faintly medicinal — a vapour that reads as clean without being sweet, and that disappears from a room almost as quickly as it arrives. That combination of intensity and brevity is not an accident of fashion. It is the behaviour of a small, volatile molecule held in glands, released when the tissue is broken, and gone once the air moves.
 
-This page is about 桉叶 (ānyè) in the specific sense: the leaf of *E. globulus*, the blue gum, and the oil distilled from it. It states plainly what the material is, where it comes from, why it behaves the way it does on a burner, and — because the safety profile is sharper than the aroma suggests — exactly where the boundaries sit.
+This page is about 桉叶 (ānyè) in the specific sense: the leaf of *E. globulus*, the blue gum, and the oil distilled from it. It states plainly what the material is, where it comes from, why it behaves the way it does on a burner, and, because the safety profile is sharper than the aroma suggests, exactly where the boundaries sit.
 
 ## Key facts
 
@@ -39,7 +39,7 @@ This page is about 桉叶 (ānyè) in the specific sense: the leaf of *E. globul
 
 > **Direct answer:** 桉叶 names the leaf, not the tree. The tree is 蓝桉, and the oil is 桉叶油. Behind those three words sits a genus of hundreds of species whose leaves do not all smell alike, so a label that says only "eucalyptus" has named a category rather than a material.
 
-The Chinese is unusually precise about plant parts. 桉 is the eucalyptus genus; 叶 is a leaf; so 桉叶 is leaf material, the part that carries the oil glands. The tree itself is 蓝桉 — "blue gum" — named for the grey-blue bark that peels in long strips. 桉树 is the general word for eucalyptus trees in forestry and land-management writing, and it usually means pulpwood, not fragrance.
+The Chinese is unusually precise about plant parts. 桉 is the eucalyptus genus; 叶 is a leaf; so 桉叶 is leaf material, the part that carries the oil glands. The tree itself is 蓝桉, "blue gum", named for the grey-blue bark that peels in long strips. 桉树 is the general word for eucalyptus trees in forestry and land-management writing, and it usually means pulpwood, not fragrance.
 
 That part-precision is worth holding onto, because eucalyptus in China is a forestry crop first. Plantations across Guangxi, Yunnan, Guangdong and Fujian exist for pulp, poles, fuelwood and windbreaks. The leaf is a by-product of that industry or a small dedicated harvest, not the reason the tree was planted. A buyer who orders 桉叶 is asking for the aromatic part and should say so explicitly, because the same species also yields timber, and the two streams have different quality logic.
 
@@ -49,17 +49,17 @@ The species question is larger than the language question. "Eucalyptus" in a fra
 
 > **Direct answer:** *Eucalyptus globulus* is a tall evergreen of the myrtle family, native to southeastern Australia and Tasmania, with smooth peeling bark, two distinct leaf forms, and oil glands visible on both leaf surfaces. Flora of China records it as cultivated across eight Chinese provinces.
 
-The botanical description is worth reading closely, because it explains why the leaf is the aromatic organ. Flora of China describes a large tree with smooth, exfoliating grey-blue bark. Young leaves are opposite and sessile — stalkless, held flat against the stem — ovate and glaucescent, meaning they carry a waxy bloom that gives them a dusty blue-green cast. Mature leaves are alternate, lanceolate, falcate (sickle-shaped), 15–30 cm long and 1–2 cm wide, leathery, with glandular surfaces on both sides.
+The botanical description is worth reading closely, because it explains why the leaf is the aromatic organ. Flora of China describes a large tree with smooth, exfoliating grey-blue bark. Young leaves are opposite and sessile (stalkless, held flat against the stem) ovate and glaucescent, meaning they carry a waxy bloom that gives them a dusty blue-green cast. Mature leaves are alternate, lanceolate, falcate (sickle-shaped), 15–30 cm long and 1–2 cm wide, leathery, with glandular surfaces on both sides.
 
 Those glands are the point. Hold a mature leaf to the light and you can see them as translucent dots: small cavities in the mesophyll where the plant stores a volatile mixture. The sickle shape and the leathery texture are adaptations to sun and dry air; the oil is part of the same package, a set of compounds that evaporate readily and fill the space around the tree.
 
-The reproductive structure is equally distinctive. Eucalyptus flowers begin as buds capped by an operculum — a lid formed from fused petals and sepals — which lifts away as the flower opens, leaving a brush of stamens. The woody fruit that follows is a capsule, often called a gum nut. None of this is directly relevant to the incense bench, and all of it is relevant to identification: a supplier who cannot say whether the material is leaf, bud or capsule is describing something other than 桉叶.
+The reproductive structure is equally distinctive. Eucalyptus flowers begin as buds capped by an operculum, a lid formed from fused petals and sepals, which lifts away as the flower opens, leaving a brush of stamens. The woody fruit that follows is a capsule, often called a gum nut. None of this is directly relevant to the incense bench, and all of it is relevant to identification: a supplier who cannot say whether the material is leaf, bud or capsule is describing something other than 桉叶.
 
 Flora of China records the species as cultivated in Fujian, Guangxi, Guizhou, Jiangxi, Sichuan, Taiwan, Yunnan and Zhejiang. The wording matters. Cultivated means planted and managed, not native and not naturalised in the sense of a wild population. Eucalyptus is an introduced tree in China, and the aromatic material follows from that status.
 
 ## A modern material, labelled as modern
 
-> **Direct answer:** Eucalyptus has no classical Chinese incense record. It reached China as a plantation tree in the nineteenth century, and its fragrance use is a modern Western tradition that arrived later still. This page says so plainly because the alternative — dressing a modern material in classical language — is a form of fabrication.
+> **Direct answer:** Eucalyptus has no classical Chinese incense record. It reached China as a plantation tree in the nineteenth century, and its fragrance use is a modern Western tradition that arrived later still. This page says so plainly because the alternative, dressing a modern material in classical language, is a form of fabrication.
 
 The classical Chinese aromatic canon was assembled from materials that were traded, cultivated or gathered within a very different botanical world: agarwood, sandalwood, resins, barks, flowers, and a long list of herbs with documented medicinal roles. Eucalyptus was not part of it. The tree was described scientifically from Australian material, and its spread into cultivation followed European colonial forestry, not the incense trade.
 
@@ -79,9 +79,9 @@ That chain is not a criticism of the material. It is a description of how most t
 
 ## The molecule that carries the note
 
-> **Direct answer:** 1,8-Cineole — eucalyptol — is a cyclic ether built from terpene units, and it supplies most of what the nose recognises as "eucalyptus". It is volatile, penetrating, and detectable at very low concentration, which is why a small amount reads as a large one.
+> **Direct answer:** 1,8-Cineole, eucalyptol, is a cyclic ether built from terpene units, and it supplies most of what the nose recognises as "eucalyptus". It is volatile, penetrating, and detectable at very low concentration, which is why a small amount reads as a large one.
 
-Cineole belongs to the oxygenated fraction of a leaf oil, the part that carries much of the aromatic character. Around it sit smaller amounts of hydrocarbons — α-pinene, limonene, p-cymene — and heavier sesquiterpenes such as aromadendrene, which add a green, woody shadow. The exact balance shifts with species, season, leaf age, soil and distillation practice, which is why two bottles labelled "eucalyptus oil" can smell noticeably different while both being genuine.
+Cineole belongs to the oxygenated fraction of a leaf oil, the part that carries much of the aromatic character. Around it sit smaller amounts of hydrocarbons (α-pinene, limonene, p-cymene) and heavier sesquiterpenes such as aromadendrene, which add a green, woody shadow. The exact balance shifts with species, season, leaf age, soil and distillation practice, which is why two bottles labelled "eucalyptus oil" can smell noticeably different while both being genuine.
 
 The physical behaviour of cineole explains the sensory impression. It evaporates readily at room temperature, so an open bottle perfumes a room without heat. It is only slightly soluble in water but mixes freely with alcohol, fixed oils and other essential oils. It has a sharp, slightly sweet, cooling taste and smell, and the cooling is a sensory effect rather than a measured drop in temperature — the same trick mint plays with a different molecule.
 
@@ -95,7 +95,7 @@ The chain matters for quality. A gentle distillation preserves the lighter, soft
 
 ## Why "camphoraceous" is a chemistry word
 
-> **Direct answer:** "Camphoraceous" describes a register — cool, sharp, penetrating, slightly medicinal — not a plant. Eucalyptus, camphor, borneol and menthol all sit somewhere in that register, and all four come from different families and different plant parts.
+> **Direct answer:** "Camphoraceous" describes a register (cool, sharp, penetrating, slightly medicinal) not a plant. Eucalyptus, camphor, borneol and menthol all sit somewhere in that register, and all four come from different families and different plant parts.
 
 | | Eucalyptus (桉叶) | Camphor (樟脑) | Borneol (龙脑) | Menthol (薄荷脑) |
 |---|---|---|---|---|
@@ -136,7 +136,7 @@ For a formulator, the practical rule is short. Name the species, name the chemot
 
 Harvest practice varies with the operation. Small distilleries may use leaf from pruning or from trees felled for timber; larger ones manage coppiced stands cut on a rotation so that the leaf regrows. Fresh leaf gives a livelier oil; leaf that has dried a little gives a higher yield per weight because the water has already gone. Both are normal, and the difference shows up in the top notes rather than in the cineole figure.
 
-Distillation is conventional in design. Steam is passed through a packed charge of leaf, the volatile fraction leaves with the steam, and the mixture is condensed and separated. The oil floats or sinks depending on its density relative to water, and the aqueous phase — the hydrosol — carries a faint aromatic charge of its own. A well-run still avoids scorching the charge, because burnt leaf notes carry over into the oil and cannot be removed afterwards.
+Distillation is conventional in design. Steam is passed through a packed charge of leaf, the volatile fraction leaves with the steam, and the mixture is condensed and separated. The oil floats or sinks depending on its density relative to water, and the aqueous phase, the hydrosol, carries a faint aromatic charge of its own. A well-run still avoids scorching the charge, because burnt leaf notes carry over into the oil and cannot be removed afterwards.
 
 Rectification is the second step that separates commodity oil from a specified product. The raw oil is fractionated, and the cineole-rich cut is collected and blended back to a target. That is how oils with a consistent cineole figure are made from variable feedstock. The trade-off is character: heavy rectification strips some of the green, resinous notes that make a leaf oil smell like a leaf.
 
@@ -177,7 +177,7 @@ The accord deserves a frank note. Modern fragrance houses build eucalyptus notes
 
 > **Direct answer:** The leaf oil is a by-product of a forestry industry, and that origin shapes everything about supply: volume, price, species choice and the occasional mismatch between what a fragrance buyer wants and what a pulp planter planted.
 
-Eucalyptus planting in China has been driven by timber and pulp demand, not by aromatics. The tree grows fast, coppices readily — cut a stem and several new shoots rise from the stump — and tolerates poor soils, which makes it attractive for pulpwood, poles, fuel and shelterbelts. A coppiced stand can be cut on a rotation and harvested repeatedly without replanting, and the leafy tops and branches that are useless to a sawmill are exactly what a distiller can use.
+Eucalyptus planting in China has been driven by timber and pulp demand, not by aromatics. The tree grows fast, coppices readily, cut a stem and several new shoots rise from the stump, and tolerates poor soils, which makes it attractive for pulpwood, poles, fuel and shelterbelts. A coppiced stand can be cut on a rotation and harvested repeatedly without replanting, and the leafy tops and branches that are useless to a sawmill are exactly what a distiller can use.
 
 That by-product logic explains the market's shape. Oil supply rises when forestry activity rises and falls when it pauses, and the species being distilled is often the species that was planted for wood. A fragrance buyer who wants a specific cineole profile may find that the local feedstock was chosen for growth rate rather than for chemistry. Imported oil, or oil from a dedicated aromatic planting, fills the gap — at a price.
 
@@ -202,7 +202,7 @@ Pharmacopoeial monographs exist for eucalyptus oil, and they set a minimum conte
 
 Gas chromatography is the tool behind most certificates of analysis, and it can distinguish a genuine leaf oil from a blend of isolates. The chromatogram shows the minor components as well as the cineole peak, and those minors are the fingerprint. A certificate that reports only the cineole percentage has reported the easiest number to fake.
 
-Adulteration in this market takes three common shapes. Oil from a cheaper species is sold under a premium name. Rectified or synthetic cineole is added to lift a weak batch. A little of another oil — rosemary, tea tree, or a turpentine-derived fraction — is blended in to stretch volume. None of these is detectable by smell alone at low levels, and all of them are visible in a proper analysis.
+Adulteration in this market takes three common shapes. Oil from a cheaper species is sold under a premium name. Rectified or synthetic cineole is added to lift a weak batch. A little of another oil (rosemary, tea tree, or a turpentine-derived fraction) is blended in to stretch volume. None of these is detectable by smell alone at low levels, and all of them are visible in a proper analysis.
 
 For a small buyer, the workable compromise is a retained sample plus one full analysis per supplier, checked against the smell of each delivery. The analysis establishes identity; the nose catches drift.
 
@@ -276,7 +276,7 @@ The practical consequences are consistent. Species is the real specification, be
 
 **Is eucalyptus a classical Chinese incense material?** No. It is native to Australia and Tasmania and reached China as a plantation tree in the nineteenth century. The classical 香材 canon was formed before that, and it does not include eucalyptus. Modern blends may use it, and there is nothing wrong with that, but a product that calls it classical is mislabelling its own history.
 
-**Why does my eucalyptus incense smell strong for a minute and then vanish?** Because cineole is one of the most volatile materials in the blend. The ember drives it off first, so the opening is loud and the middle is quiet. Adding more oil makes the opening louder, not the middle longer. A fixative — a resin, orris, or a heavier wood — spreads the release over a longer window.
+**Why does my eucalyptus incense smell strong for a minute and then vanish?** Because cineole is one of the most volatile materials in the blend. The ember drives it off first, so the opening is loud and the middle is quiet. Adding more oil makes the opening louder, not the middle longer. A fixative (a resin, orris, or a heavier wood) spreads the release over a longer window.
 
 **Can eucalyptus oil be swallowed for a cold?** No. Eucalyptus oil is toxic if swallowed and can cause serious harm, especially to children. There is no safe home internal dose, and the practice should not be attempted. If someone has swallowed oil, contact a poison centre or emergency service at once and do not induce vomiting.
 

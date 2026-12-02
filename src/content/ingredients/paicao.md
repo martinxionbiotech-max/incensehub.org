@@ -46,7 +46,7 @@ Two consequences follow for anyone handling the dried material.
 
 The first is that the plant is small and soft, so the dried herb is light and bulky. A kilogram of 排草 occupies far more space than a kilogram of sandalwood, and it compresses over time in storage. That bulk is one reason the material has always been a blender: it takes up volume in a formula without adding much weight.
 
-The second is that the whole plant is aromatic, not just one organ. There is no resin duct to tap and no heartwood to separate. What you buy is what grew, dried — leaves, stems and all — which makes the leaf-to-stem ratio a real quality variable rather than a cosmetic one.
+The second is that the whole plant is aromatic, not just one organ. There is no resin duct to tap and no heartwood to separate. What you buy is what grew, dried (leaves, stems and all) which makes the leaf-to-stem ratio a real quality variable rather than a cosmetic one.
 
 That last point is where the classical record diverges, and the divergence is worth taking seriously.
 
@@ -58,7 +58,7 @@ The passage is short and specific enough to quote:
 
 > "排草出交址，今岭南亦或莳之，草根也，白色，状如细柳根，人多伪杂之。淮海志云：排草香状如白茅香，芬烈如茅香。白茅香、排草香、瓶香、耕香当是一类。"
 
-Plainly: the plant came from Jiaozhi and was by then also grown in Lingnan; the part used was a root; the root was white and fine like willow; and the trade in it was already mixed with other things. A second source quoted inside the entry, the *Huaihai Zhi*, compares 排草香 to 白茅香 for appearance and to 茅香 for strength of scent, then places all four names — 白茅香, 排草香, 瓶香, 耕香 — in a single category.
+Plainly: the plant came from Jiaozhi and was by then also grown in Lingnan; the part used was a root; the root was white and fine like willow; and the trade in it was already mixed with other things. A second source quoted inside the entry, the *Huaihai Zhi*, compares 排草香 to 白茅香 for appearance and to 茅香 for strength of scent, then places all four names (白茅香, 排草香, 瓶香, 耕香) in a single category.
 
 Three things in that passage deserve attention.
 
@@ -99,7 +99,7 @@ The confusion is easy to understand and hard to excuse. Same family, same genus,
 
 The table is not a grading. It is a reminder that the two columns answer different questions. A formulator who needs the rounder, heavier sweetness of 零陵香 will not get it from 排草, and a maker who wants the lighter, greener hay note will find 零陵香 too dense. The [linglingxiang entry](/ingredients/linglingxiang/) covers the other side of the pair.
 
-There is a commercial dimension too. 零陵香 is the more famous name, which means the substitution pressure runs in one direction: lesser-known material sold under the better-known label. That is not a modern invention — the *Xiangcheng* was already complaining about adulteration in the Ming — but it does mean that a buyer who orders by reputation rather than by species is buying into an old problem.
+There is a commercial dimension too. 零陵香 is the more famous name, which means the substitution pressure runs in one direction: lesser-known material sold under the better-known label. That is not a modern invention, the *Xiangcheng* was already complaining about adulteration in the Ming, but it does mean that a buyer who orders by reputation rather than by species is buying into an old problem.
 
 ## Why the smell reads as hay, and sometimes as curry
 
@@ -127,7 +127,7 @@ That chain explains the most common failure with 排草. It is a good material f
 
 The *Xiangcheng* record shows the material in actual use, and the formula is short enough to read closely: "甲香制过一钱五分，广排草须一两，花露一两" — processed murex at one-and-a-half qian, Guangdong paicao at one liang, flower dew at one liang. The proportions are worth noticing: the paicao is the largest single component by weight, the murex is a small and powerfully animalic fixative, and the flower dew is a liquid aromatic. That is a formula built around a soft, sweet, slightly animalic middle, with 排草 doing the bulk of the filling.
 
-The name in that formula is 广排草 — "Guangdong paicao" — and the qualifier matters. It marks the material by origin, the same way 广零陵香 marks Lingnan-grown 零陵香. Origin qualifiers in classical formulas are not decoration; they are specifications, and their presence tells you that the classical trade already distinguished regional grades of the same name.
+The name in that formula is 广排草, "Guangdong paicao", and the qualifier matters. It marks the material by origin, the same way 广零陵香 marks Lingnan-grown 零陵香. Origin qualifiers in classical formulas are not decoration; they are specifications, and their presence tells you that the classical trade already distinguished regional grades of the same name.
 
 ## Pairing: what 排草 flatters and what it smothers
 
@@ -156,7 +156,7 @@ That is the failure mode in slow motion, and it is worth recognising because eac
 
 ## Processing: the wine soak and the dry fry
 
-**Direct answer:** A single line in the *Xiangcheng* gives the classical method — half a day in wine, then dry-fried — and it changes the herb in a specific direction: rounder, less green, more cooked. Modern handling is less interventionist, and for most blends it is the better default.
+**Direct answer:** A single line in the *Xiangcheng* gives the classical method (half a day in wine, then dry-fried) and it changes the herb in a specific direction: rounder, less green, more cooked. Modern handling is less interventionist, and for most blends it is the better default.
 
 "排草酒浸半日，炒干" is a compact instruction with several effects folded into it.
 
@@ -202,7 +202,7 @@ There is a limit worth stating plainly. This is a scenting practice, not a pest-
 
 ## Why the note fades: volatility in a soft herb
 
-**Direct answer:** 排草 has no resin and no dense wood to hold its aroma, so its volatiles leave whenever air moves past the leaf. Every handling decision — drying, cutting, bagging, storage — is therefore a decision about how much of the note survives to the censer.
+**Direct answer:** 排草 has no resin and no dense wood to hold its aroma, so its volatiles leave whenever air moves past the leaf. Every handling decision (drying, cutting, bagging, storage) is therefore a decision about how much of the note survives to the censer.
 
 A resin holds its aromatic compounds in a matrix that gives them up slowly. A wood holds them in oil-bearing cells behind a hard surface. A dried leaf holds them in thin tissue with a large surface-to-volume ratio, which is excellent for releasing scent and terrible for keeping it.
 
@@ -247,7 +247,7 @@ Adulteration in a sweet herb usually takes one of three forms: a cheaper *Lysima
 
 ## A bench protocol for a new lot
 
-**Direct answer:** Test a new lot in four steps — look, break, warm, burn a pinch — and record what each step shows. The sequence costs a few minutes and catches the faults that photographs and certificates both miss.
+**Direct answer:** Test a new lot in four steps (look, break, warm, burn a pinch) and record what each step shows. The sequence costs a few minutes and catches the faults that photographs and certificates both miss.
 
 Most sourcing advice stops at "check the aroma". That instruction is true and nearly useless, because it does not say what to do first or what a normal result looks like. A fixed sequence is more practical.
 
@@ -280,11 +280,11 @@ The protocol is deliberately crude. It is meant to be repeatable by anyone in a 
 | How dried? | Shade or low-temperature, stated | Unknown, or "quick" |
 | May I sample? | Yes, with a warmed-smell check | Photographs only |
 
-The part-of-plant question is the one buyers forget, because the modern trade assumes whole herb while the classical text describes a root. If a supplier is offering root material labelled 排草, that is not necessarily fraud — it may be a deliberate classical interpretation — but it is a different commodity with different behaviour, and the price should reflect which one is in the bag.
+The part-of-plant question is the one buyers forget, because the modern trade assumes whole herb while the classical text describes a root. If a supplier is offering root material labelled 排草, that is not necessarily fraud, it may be a deliberate classical interpretation, but it is a different commodity with different behaviour, and the price should reflect which one is in the bag.
 
 Origin is a weaker signal than part. The species grows across a wide band of southern and eastern China, and the same province can produce good and poor material depending on the season and the drying. A named mountain is a story; a warm pinch in the hand is evidence.
 
-For the wider sourcing logic — how to compare quotes across suppliers when the names are not standardised — the site's [material comparison matrix](/blog/incense-material-comparison-matrix/) and [bulk ingredient sourcing](/blog/bulk-incense-ingredient-sourcing/) guides cover the structure. The 排草 case adds one wrinkle of its own: the name itself is ambiguous, so species and part have to be fixed before price is even comparable.
+For the wider sourcing logic, how to compare quotes across suppliers when the names are not standardised, the site's [material comparison matrix](/blog/incense-material-comparison-matrix/) and [bulk ingredient sourcing](/blog/bulk-incense-ingredient-sourcing/) guides cover the structure. The 排草 case adds one wrinkle of its own: the name itself is ambiguous, so species and part have to be fixed before price is even comparable.
 
 ## Safety, storage and the limits of a traditional claim
 

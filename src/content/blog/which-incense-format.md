@@ -12,7 +12,7 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-**Direct answer:** The shelf holds six shapes — **sticks**, **cones**, **backflow cones**, **coils**, **powder & resin**, **beads** — and the choice turns on three dials you set before you smell anything: run time, smoke, and whether there is anything to watch.
+**Direct answer:** The shelf holds six shapes (**sticks**, **cones**, **backflow cones**, **coils**, **powder & resin**, **beads**) and the choice turns on three dials you set before you smell anything: run time, smoke, and whether there is anything to watch.
 
 ## Key facts
 
@@ -43,7 +43,7 @@ Resin and beads carry no burn time at all, and that gap is the hinge the next se
 
 ## Burn, Warm, or Wear: Three Release Families
 
-**Direct answer:** The six shapes fall into three release families — burn, warm, wear — and the family fixes the smoke before any individual product does.
+**Direct answer:** The six shapes fall into three release families (burn, warm, wear) and the family fixes the smoke before any individual product does.
 
 Air quality is decided by this split, not by the stick-versus-cone argument. Anything lit glows → the charge chars and gives up its aromatic oils → a plume of smoke and fine particles follows it to the end. A heater keeps resin under the point where it would catch → oils rise as vapour, nothing chars → the air stays visibly clear. A bracelet does without heat altogether, releasing scent at body temperature.
 
@@ -105,7 +105,7 @@ Thirty seconds here prevents three bad buys: a backflow cone without its burner,
 
 ## How to Choose: Three Steps and a Situation Table
 
-**Direct answer:** Fix the session length, then the smoke budget, then whether you want something to watch — in that order — and the format mostly chooses itself.
+**Direct answer:** Fix the session length, then the smoke budget, then whether you want something to watch, in that order, and the format mostly chooses itself.
 
 1. **Run time.** A short sit → stick or cone; all-day scent → coil; a no-combustion preference → warmed resin or beads.
 2. **Smoke.** A sealed room or a sensitivity → warm or wear, not burn. Combustion always adds particles; ventilation is the mitigation — see [incense safety](/safety/).
@@ -144,7 +144,7 @@ Now the picture. Catalogues open with the falling smoke and the tidy spiral, and
 
 ## A regional quick reference
 
-**Direct answer:** The six shapes did not arrive together or for the same reason — some are old temple tools, some modern conveniences — and the lineage explains why each still exists.
+**Direct answer:** The six shapes did not arrive together or for the same reason (some are old temple tools, some modern conveniences) and the lineage explains why each still exists.
 
 - **Sticks and coils** answered the long-burn need of temples and ceremonies, where steady scent across hours beat a short one (*traditional belief* for the specific origins; the burn-time fact stands on its own).
 - **Powder and seal incense** (篆香) worked as a clock as much as a fragrance — a pressed powder pattern burned at a known rate could mark a span of time, a use that survives today mainly as a meditative craft.
@@ -189,7 +189,7 @@ Picture the ember as a radiator with a small output. More heat and more smoke ca
 
 ## Joss sticks, dhoop, and other names on the same shelf
 
-**Direct answer:** The six shapes reappear under different names across traditions — "joss stick" is a stick, "dhoop" a pressed or extruded mass, "agarbatti" the Indian stick — and the name marks a tradition and a binder, not a new geometry.
+**Direct answer:** The six shapes reappear under different names across traditions ("joss stick" is a stick, "dhoop" a pressed or extruded mass, "agarbatti" the Indian stick) and the name marks a tradition and a binder, not a new geometry.
 
 | Label | What it really is | Watch for |
 |---|---|---|
@@ -224,7 +224,7 @@ That is why the holder is not furniture. A stick laid flat on a dish has its und
 
 ## A Burn-Cost Ledger: What Each Format Spends Per Session
 
-**Direct answer:** Every format spends three things — material, air quality and attention — and a buyer who compares formats on scent alone is pricing only one column.
+**Direct answer:** Every format spends three things (material, air quality and attention) and a buyer who compares formats on scent alone is pricing only one column.
 
 Line by line: a stick spends a modest length of paste and a moderate plume → a holder and a watchful first minute, then it runs itself out. A backflow cone spends the same paste and a far larger plume → air cost rises, material cost stays put. A coil spends the most material of any single light and the longest continuous smoke → ventilation and supervision run all afternoon. A heated resin spends almost no smoke → the cost shifts to electricity and a dial to tend.
 
