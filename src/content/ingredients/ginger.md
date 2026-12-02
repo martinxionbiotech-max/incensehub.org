@@ -1,5 +1,5 @@
 ---
-title: "Dried Ginger (干姜) — Warming Spice"
+title: "Dried Ginger (干姜): Warming Spice"
 entity: ginger
 chinese: 干姜
 pinyin: gānjiāng
@@ -29,7 +29,7 @@ related: ["galangal", "sand-ginger", "cinnamon"]
 
 ## One species, two products
 
-> **Direct answer:** Dried ginger (干姜, gānjiāng) and fresh ginger (生姜, shēngjiāng) are the same *Zingiber officinale* rhizome handled two ways, and the drying step rewrites the chemistry — so the dried form runs hotter and more penetrating than the fresh one.
+> **Direct answer:** Dried ginger (干姜, gānjiāng) and fresh ginger (生姜, shēngjiāng) are the same *Zingiber officinale* rhizome handled two ways, and the drying step rewrites the chemistry; so the dried form runs hotter and more penetrating than the fresh one.
 
 Ginger is best read as **a single species that yields two products**. The fresh rhizome (生姜) and the dried rhizome (干姜) come from the identical plant; what separates them is the drying. That step changes the chemistry and therefore the character, making 干姜 hotter and sharper than its fresh counterpart, and it is that dry, aromatic heat that earns dried ginger its seat in 合香. The distinction is not two plants but two processing states of one plant, a point the naming section below makes precise.
 
@@ -60,7 +60,7 @@ The naming task splits in two:
 
 > **Direct answer:** *Zingiber officinale* is a tropical Asian plant of unknown native origin (Flora of China records it as cultivated, with the wild source unclear) now grown across China's warm provinces and around the world, and it rides the culinary-spice trade, one of the largest-volume spice commodities there is.
 
-*Zingiber officinale* is a tropical Asian plant whose original wild home is unrecorded; it is now cultivated worldwide. Flora of China lists it as grown across China's warm provinces, running from Guangdong, Guangxi, Hainan, and Yunnan up through Sichuan, Hubei, and Shandong. Ginger ranks among the highest-volume spices traded anywhere, so dried ginger lands in the incense market as a **commodity spice carrying an incense sideline** — priced and sorted like a spice rather than a specialty aromatic.
+*Zingiber officinale* is a tropical Asian plant whose original wild home is unrecorded; it is now cultivated worldwide. Flora of China lists it as grown across China's warm provinces, running from Guangdong, Guangxi, Hainan, and Yunnan up through Sichuan, Hubei, and Shandong. Ginger ranks among the highest-volume spices traded anywhere, so dried ginger lands in the incense market as a **commodity spice carrying an incense sideline**: priced and sorted like a spice rather than a specialty aromatic.
 
 ## Aroma profile
 
@@ -70,7 +70,7 @@ The profile is pungent with a spicy core: a warm, dry heat resting on a faintly 
 
 ## Why it enters incense
 
-> **Direct answer:** Dried ginger functions in incense as a warming spice accent inside 合香 blends, added in small quantities to supply a dry, penetrating heat that sharpens spice-forward formulas — a sparing supporting note, never a base and never a material burned alone.
+> **Direct answer:** Dried ginger functions in incense as a warming spice accent inside 合香 blends, added in small quantities to supply a dry, penetrating heat that sharpens spice-forward formulas: a sparing supporting note, never a base and never a material burned alone.
 
 Dried ginger's incense role is a **sparing spice accent**:
 
@@ -134,41 +134,41 @@ Dried ginger is a low-cost commodity spice, so fraud is not the same worry as wi
 
 ## What determines quality
 
-> **Direct answer:** Quality rests on a clean, firm, sharply aromatic rhizome whose pungency is intact — dried ginger should smell hot and bright when cut or warmed, never stale, soft, or fibrous, because a stale rhizome has already surrendered its heat. No standardized numerical grading exists.
+> **Direct answer:** Quality rests on a clean, firm, sharply aromatic rhizome whose pungency is intact: dried ginger should smell hot and bright when cut or warmed, never stale, soft, or fibrous, because a stale rhizome has already surrendered its heat. No standardized numerical grading exists.
 
 The practical quality factors, in rough order:
 
-1. **Scent and bite** — a clean, sharp, warm aroma; the leading indicator, since the heat compounds are volatile.
-2. **Density and firmness** — a firm, dense rhizome holds its aromatics better than a soft, spongy one.
-3. **Freedom from defects** — no mould, no soil, no foreign matter.
-4. **For powder** — even particle size and moisture, measured against the specific formula.
+1. **Scent and bite**: a clean, sharp, warm aroma; the leading indicator, since the heat compounds are volatile.
+2. **Density and firmness**: a firm, dense rhizome holds its aromatics better than a soft, spongy one.
+3. **Freedom from defects**: no mould, no soil, no foreign matter.
+4. **For powder**: even particle size and moisture, measured against the specific formula.
 
 Ginger carries no standardized numerical grading, which is itself a clue to its standing as a commodity spice rather than a specialty aromatic.
 
 ## A quality-control checklist
 
-> **Direct answer:** A working QC checklist for dried ginger runs identity, dried-versus-fresh, pungency, and physical condition — because the species, the processing state, and the intensity of the heat are what actually determine whether a lot is fit for a blend.
+> **Direct answer:** A working QC checklist for dried ginger runs identity, dried-versus-fresh, pungency, and physical condition; because the species, the processing state, and the intensity of the heat are what actually determine whether a lot is fit for a blend.
 
 For a purchaser building a repeatable specification, the checks are:
 
-1. **Identity** — *Zingiber officinale* (干姜), not galangal (高良姜) or sand ginger (山柰).
-2. **Processing state** — the dried form (干姜), since drying changes the heat chemistry.
-3. **Pungency** — hot and aromatic when cut or warmed; stale ginger has lost its heat.
-4. **Condition** — firm, dense, clean rhizome; consistent particle size for powder.
-5. **Moisture** — low enough to resist moulding in storage, checked against the formula.
+1. **Identity**: *Zingiber officinale* (干姜), not galangal (高良姜) or sand ginger (山柰).
+2. **Processing state**: the dried form (干姜), since drying changes the heat chemistry.
+3. **Pungency**: hot and aromatic when cut or warmed; stale ginger has lost its heat.
+4. **Condition**: firm, dense, clean rhizome; consistent particle size for powder.
+5. **Moisture**: low enough to resist moulding in storage, checked against the formula.
 
 ## A sensory-evaluation method
 
-> **Direct answer:** Evaluating dried ginger sensibly means cutting or warming a piece and scoring its pungency, warmth, and citrus lift against a known fresh-dried reference — because intensity, not appearance, is the quality signal.
+> **Direct answer:** Evaluating dried ginger sensibly means cutting or warming a piece and scoring its pungency, warmth, and citrus lift against a known fresh-dried reference; because intensity, not appearance, is the quality signal.
 
 A repeatable, low-cost protocol for one person:
 
-1. **Cut test** — a freshly cut surface should release a sharp, warm, slightly citrusy aroma at once.
-2. **Warm test** — gentle warmth should intensify the heat without turning bitter or acrid.
-3. **Pungency check** — the material should bite on the tongue or the nose; a flat, stale piece has already lost its gingerol.
+1. **Cut test**: a freshly cut surface should release a sharp, warm, slightly citrusy aroma at once.
+2. **Warm test**: gentle warmth should intensify the heat without turning bitter or acrid.
+3. **Pungency check**: the material should bite on the tongue or the nose; a flat, stale piece has already lost its gingerol.
 4. **Score on three axes** (pungency, warmth, and citrus lift) rather than a single overall judgment.
 
-This is a sensory practice, not a laboratory method, and it yields no published numbers — only a repeatable personal baseline.
+This is a sensory practice, not a laboratory method, and it yields no published numbers: only a repeatable personal baseline.
 
 ## A buying decision framework
 
@@ -176,16 +176,16 @@ This is a sensory practice, not a laboratory method, and it yields no published 
 
 The framework folds into four gates, applied in order:
 
-- **Gate 1 — Identity:** *Zingiber officinale*, not a galangal or sand-ginger stand-in.
-- **Gate 2 — Processing state:** dried (干姜), not fresh (生姜), since the chemistry differs.
-- **Gate 3 — Pungency:** hot and aromatic; reject stale, fibrous, or flat material.
-- **Gate 4 — Dose logic:** buy it as a small-dose accent, and judge value by intensity per unit, not by volume.
+- **Gate 1: Identity:** *Zingiber officinale*, not a galangal or sand-ginger stand-in.
+- **Gate 2: Processing state:** dried (干姜), not fresh (生姜), since the chemistry differs.
+- **Gate 3: Pungency:** hot and aromatic; reject stale, fibrous, or flat material.
+- **Gate 4: Dose logic:** buy it as a small-dose accent, and judge value by intensity per unit, not by volume.
 
 ## Storage and shelf life
 
-> **Direct answer:** Dried ginger keeps its heat longest when stored dry, cool, dark, and sealed, because its pungent compounds are volatile and degrade with moisture, warmth, light, and air — and a stale, faded rhizome is a rhizome whose whole point is gone.
+> **Direct answer:** Dried ginger keeps its heat longest when stored dry, cool, dark, and sealed, because its pungent compounds are volatile and degrade with moisture, warmth, light, and air, and a stale, faded rhizome is a rhizome whose whole point is gone.
 
-The pungent chemistry of ginger is fugitive: gingerol and shogaol are volatile and degrade over time, and moisture, warmth, light, and air exchange all speed the loss. The practical rules are dry, cool, dark, and sealed — low humidity to prevent mould, low temperature to slow degradation, darkness to limit oxidation, and an airtight container to hold the volatile oil. There is no published shelf-life figure for dried ginger [need-source]; the observable signal is the pungency itself, which fades long before the material looks spoiled.
+The pungent chemistry of ginger is fugitive: gingerol and shogaol are volatile and degrade over time, and moisture, warmth, light, and air exchange all speed the loss. The practical rules are dry, cool, dark, and sealed: low humidity to prevent mould, low temperature to slow degradation, darkness to limit oxidation, and an airtight container to hold the volatile oil. There is no published shelf-life figure for dried ginger [need-source]; the observable signal is the pungency itself, which fades long before the material looks spoiled.
 
 ## Supply chain and economics
 
@@ -225,7 +225,7 @@ Cardamom turns the family chemistry in a different direction. Green cardamom is 
 
 ## The global ginger trade
 
-> **Direct answer:** Ginger is grown and traded at enormous commodity scale, with India, China, and Nigeria among the largest producers, and the dried form flows through the same bulk-spice channels that supply food processors — which is why an incense buyer inherits spice-market pricing and grading.
+> **Direct answer:** Ginger is grown and traded at enormous commodity scale, with India, China, and Nigeria among the largest producers, and the dried form flows through the same bulk-spice channels that supply food processors, which is why an incense buyer inherits spice-market pricing and grading.
 
 The scale is what matters. Ginger is cultivated across the tropics and subtropics, with India, China, Nigeria, Nepal, Thailand, and Indonesia among the leading producers, and it moves in bulk through the same ports, graders, and brokers that handle pepper, turmeric, and cinnamon. Dried ginger is a standard commodity lot (cleaned, sized, and graded for the food trade) and the incense market taps that stream rather than maintaining a separate one. The consequence for a buyer is already stated but bears repeating: price, quality, and availability all track the spice harvest, the weather, and the food market's demand, not anything incense-specific.
 
@@ -237,13 +237,13 @@ The family map resolves the naming confusion. *Zingiber* holds the true gingers;
 
 ## Ginger essential oil, in detail
 
-> **Direct answer:** Ginger's essential oil is dominated by the sesquiterpene zingiberene with its companions ar-curcumene and β-sesquiphellandrene, plus a citrus note from citral — a profile that explains the warm, faintly citrusy base behind the pungent heat.
+> **Direct answer:** Ginger's essential oil is dominated by the sesquiterpene zingiberene with its companions ar-curcumene and β-sesquiphellandrene, plus a citrus note from citral: a profile that explains the warm, faintly citrusy base behind the pungent heat.
 
 Separate the heat from the smell and the oil comes into focus. Steam-distilled ginger oil is built on **zingiberene**, the principal sesquiterpene, backed by **ar-curcumene**, **β-sesquiphellandrene**, and **β-bisabolene**; a smaller but important share goes to **citral** (geranial and neral), which supplies the lemon-like lift, and to **camphene**, which adds a dry, slightly piney note. Notice what is absent: gingerol and shogaol, the pungent molecules, are not volatile enough to distill, so the oil carries the aroma but not the bite. That split (oil for scent, gingerol for heat) is why a whole rhizome reads both warm and hot, while an isolated oil reads only warm.
 
 ## Pungency as a sensation
 
-> **Direct answer:** Ginger's heat is a chemical irritant effect, not a temperature: gingerol and shogaol activate the TRPV1 receptor, the same heat-and-pain channel that capsaicin in chili pepper fires, though ginger compounds are far milder — which is why dried ginger reads hot but never scorching.
+> **Direct answer:** Ginger's heat is a chemical irritant effect, not a temperature: gingerol and shogaol activate the TRPV1 receptor, the same heat-and-pain channel that capsaicin in chili pepper fires, though ginger compounds are far milder, which is why dried ginger reads hot but never scorching.
 
 The sensation is receptor chemistry. **TRPV1** is a protein channel on sensory nerve endings that opens in response to heat or to certain molecules; capsaicin, the fiery compound in chili, binds it and produces the familiar burn. Gingerol and shogaol activate the same channel, but with much lower potency, so ginger reads as a warm, dry heat rather than a fire. This is also why dried ginger's pungency can sting the nose when overdosed in a burning blend: the same receptor sits in the nasal lining, and a concentrated plume of shogaol is an irritant, not a perfume. The dose lesson follows directly from the biology.
 
@@ -251,7 +251,7 @@ The sensation is receptor chemistry. **TRPV1** is a protein channel on sensory n
 
 > **Direct answer:** Ginger has moved along trade routes for millennia, recorded in the Mediterranean by classical writers and priced dearly in medieval Europe, and that long commercial history is why it arrived in China's warm provinces as a settled crop rather than a curiosity.
 
-Ginger's travel history predates the incense question entirely. Classical Mediterranean authors knew it, and by the medieval period it was a costly, much-sought spice carried westward from Asia along the same routes that moved pepper and cinnamon. That deep trade history explains the present: a plant of tropical Asian origin, native range unrecorded, now naturalized into cultivation across southern China and the tropics, grown for food at commodity scale. For this page the history matters for one reason only — it is why ginger is a cheap, abundant, well-documented spice, and why its incense use is a small sideline to a very old and very large food trade.
+Ginger's travel history predates the incense question entirely. Classical Mediterranean authors knew it, and by the medieval period it was a costly, much-sought spice carried westward from Asia along the same routes that moved pepper and cinnamon. That deep trade history explains the present: a plant of tropical Asian origin, native range unrecorded, now naturalized into cultivation across southern China and the tropics, grown for food at commodity scale. For this page the history matters for one reason only; it is why ginger is a cheap, abundant, well-documented spice, and why its incense use is a small sideline to a very old and very large food trade.
 
 ## The anatomy of a rhizome
 
@@ -261,7 +261,7 @@ The rhizome is a stem, not a root. It creeps horizontally beneath the soil, bear
 
 ## Drying and its economics
 
-> **Direct answer:** Drying ginger is a matter of removing enough water to stop spoilage and trigger the gingerol-to-shogaol shift, and the energy cost of that drying is a real part of the commodity price — which is why faster, hotter methods exist and why they change the flavor.
+> **Direct answer:** Drying ginger is a matter of removing enough water to stop spoilage and trigger the gingerol-to-shogaol shift, and the energy cost of that drying is a real part of the commodity price, which is why faster, hotter methods exist and why they change the flavor.
 
 The economics of drying follow the biology. A fresh rhizome is mostly water, and that water must come out, down to a **moisture content** low enough to halt microbial growth and enzymatic spoilage, before the material is stable enough to store and ship. The removal takes energy, and energy costs money, so producers face a trade-off: gentle sun or shade drying is cheap but slow and weather-dependent, while hot-air kilns are fast and predictable but cost fuel and push the gingerol-to-shogaol conversion further. The result is that "dried ginger" is not one product but a range, and the drying method is baked invisibly into the price and the pungency alike.
 
@@ -306,7 +306,7 @@ The nose runs two sensory channels. The **olfactory nerve** reads odor molecules
 
 ## Ginger in the 本草綱目 frame
 
-> **Direct answer:** In the classical Chinese materia medica, ginger sits in the 本草綱目's vegetable section (菜部), classified as a warming aromatic, and that classification is traditional language — not a clinical claim, and this page makes none.
+> **Direct answer:** In the classical Chinese materia medica, ginger sits in the 本草綱目's vegetable section (菜部), classified as a warming aromatic, and that classification is traditional language, not a clinical claim, and this page makes none.
 
 The classical record places ginger among the foodstuffs. 本草綱目, the great Ming-era materia medica, files ginger under 菜部, the vegetable section, and describes it in the language of warming and dispersing that traditional medicine used. That placement is historically documented and it anchors ginger's dual identity as both food and traditional remedy. For this page the record matters only as context: it explains why ginger carries a "warming" label in Chinese usage, and it is cited as traditional language rather than as modern clinical evidence, which this page does not claim.
 
@@ -320,13 +320,13 @@ Perfumery's terms transfer cleanly. The *top note* is the first, volatile impres
 
 > **Direct answer:** Ginger is dried much as its relatives are (sun, shade, kiln, or smoke) but the method that suits each rhizome differs, and the smoke-drying used for black cardamom shows how drying can be a flavor in its own right.
 
-The drying choice is a flavor choice across the whole spice family. Turmeric is often boiled or steamed first, then sun-dried to set its colour; galangal is sliced and sun- or kiln-dried like ginger; sand ginger is dried gently to preserve its delicate cinnamate aroma. Black cardamom is the instructive extreme: its pods are dried over an open fire, and the smoke becomes part of the spice's character — proof that drying is never neutral. For dried ginger, the lesson is that "dried" is an underspecified word: the method sets the pungency, the oil retention, and the price, and a buyer who knows the method knows more than one who knows only the name.
+The drying choice is a flavor choice across the whole spice family. Turmeric is often boiled or steamed first, then sun-dried to set its colour; galangal is sliced and sun- or kiln-dried like ginger; sand ginger is dried gently to preserve its delicate cinnamate aroma. Black cardamom is the instructive extreme: its pods are dried over an open fire, and the smoke becomes part of the spice's character: proof that drying is never neutral. For dried ginger, the lesson is that "dried" is an underspecified word: the method sets the pungency, the oil retention, and the price, and a buyer who knows the method knows more than one who knows only the name.
 
 ## What this material is not
 
-> **Direct answer:** Dried ginger is not a wood, not a resin, not a flower, and not a chili-level heat — four negatives that matter because each one corrects a misreading that would misplace it in a formula.
+> **Direct answer:** Dried ginger is not a wood, not a resin, not a flower, and not a chili-level heat: four negatives that matter because each one corrects a misreading that would misplace it in a formula.
 
-Four clarifications keep the material in proportion. It is not a wood or a resin; the useful part is a dried, fleshy underground stem. It is not a flower or a bark; there is nothing to harvest but the rhizome. It is not a fiery chili; its pungency is warm and dry, not scorching. And it is not a base material; it is a sparing accent whose whole value is a measured dose of heat. Each negative places the material where it belongs — as a supporting, warming spice in a blend, never the star.
+Four clarifications keep the material in proportion. It is not a wood or a resin; the useful part is a dried, fleshy underground stem. It is not a flower or a bark; there is nothing to harvest but the rhizome. It is not a fiery chili; its pungency is warm and dry, not scorching. And it is not a base material; it is a sparing accent whose whole value is a measured dose of heat. Each negative places the material where it belongs, as a supporting, warming spice in a blend, never the star.
 
 ## A formulation thought experiment
 
@@ -346,14 +346,14 @@ Strip away the detail and three questions remain. *What species?* The answer sho
 
 A working glossary for the material:
 
-- **Zingiberene** — the principal sesquiterpene, supplying the warm, slightly woody aroma base.
-- **ar-curcumene** and **β-sesquiphellandrene** — companion sesquiterpenes that round out the warm body.
-- **Citral** (geranial and neral) — the lemon-like top note.
-- **Camphene** — a dry, faintly piney monoterpene note.
-- **6-gingerol** — the main pungent compound of fresh ginger.
-- **6-shogaol** — the sharper, more stable pungent formed when gingerol dehydrates.
-- **Zingerone** — the sweeter, milder molecule formed when gingerol is cooked.
-- **Paradol** — a pungent relative formed by hydrogenating shogaol.
+- **Zingiberene**: the principal sesquiterpene, supplying the warm, slightly woody aroma base.
+- **ar-curcumene** and **β-sesquiphellandrene**: companion sesquiterpenes that round out the warm body.
+- **Citral** (geranial and neral): the lemon-like top note.
+- **Camphene**: a dry, faintly piney monoterpene note.
+- **6-gingerol**: the main pungent compound of fresh ginger.
+- **6-shogaol**: the sharper, more stable pungent formed when gingerol dehydrates.
+- **Zingerone**: the sweeter, milder molecule formed when gingerol is cooked.
+- **Paradol**: a pungent relative formed by hydrogenating shogaol.
 
 The glossary's value is diagnostic: a nose that can separate the citral lift from the zingiberene base is a nose that can tell a fresh-dried lot from a stale one.
 
@@ -361,13 +361,13 @@ The glossary's value is diagnostic: a nose that can separate the citral lift fro
 
 > **Direct answer:** Ginger travelled the Indian Ocean spice routes long before it was an incense ingredient, from the Malabar coast of India westward through the Red Sea and the Persian Gulf to Alexandria and Venice, and that seaborne history is why it became a settled crop across southern China rather than a local curiosity.
 
-The route shaped the crop. Indian Ocean trade ran on the monsoon winds, whose seasonal reversal let sailing ships shuttle between the Malabar coast, the Arabian ports, and the Red Sea, feeding ginger and its kin westward to Alexandria and Venice. Ginger was among the spices that made those routes profitable, and its value in Europe kept it moving for centuries. The consequence for this page is indirect but real: a plant whose native origin is unrecorded, distributed by a millennia-old spice trade, arrives in the incense market as a settled, abundant commodity — a history that explains its low price and its food-market grading better than any incense-specific story could.
+The route shaped the crop. Indian Ocean trade ran on the monsoon winds, whose seasonal reversal let sailing ships shuttle between the Malabar coast, the Arabian ports, and the Red Sea, feeding ginger and its kin westward to Alexandria and Venice. Ginger was among the spices that made those routes profitable, and its value in Europe kept it moving for centuries. The consequence for this page is indirect but real: a plant whose native origin is unrecorded, distributed by a millennia-old spice trade, arrives in the incense market as a settled, abundant commodity: a history that explains its low price and its food-market grading better than any incense-specific story could.
 
 ## Ginger in food versus in smoke
 
 > **Direct answer:** Ginger behaves differently in the kitchen and on the ember because heat transforms its chemistry in opposite directions (cooking drives gingerol toward the sweeter zingerone and builds browned flavors, while incense warming releases the intact volatile oil and the sharp shogaol) so the same plant reads warm-sweet in food and hot-dry in smoke.
 
-The two contexts pull ginger's chemistry apart. In cooking, sustained heat runs the retro-aldol cleavage that turns gingerol into **zingerone**, and the high temperatures of frying or roasting add **Maillard** browning and **caramelization**, so cooked ginger reads warm and sweet. In incense, the goal is the opposite: gentle warming vaporizes the intact essential oil and releases the sharp **shogaol** without burning the tissue, so the material reads hot and dry. The same rhizome thus lands on two different characters depending on whether it is stewed or warmed — which is exactly why a cook and an incense blender describe the same root in different words.
+The two contexts pull ginger's chemistry apart. In cooking, sustained heat runs the retro-aldol cleavage that turns gingerol into **zingerone**, and the high temperatures of frying or roasting add **Maillard** browning and **caramelization**, so cooked ginger reads warm and sweet. In incense, the goal is the opposite: gentle warming vaporizes the intact essential oil and releases the sharp **shogaol** without burning the tissue, so the material reads hot and dry. The same rhizome thus lands on two different characters depending on whether it is stewed or warmed, which is exactly why a cook and an incense blender describe the same root in different words.
 
 ## The botany of the ginger flower
 
@@ -401,7 +401,7 @@ The degradation is chemical, not merely cosmetic. The terpenes that carry the ar
 
 ## Crystallized and candied ginger, and why they differ
 
-> **Direct answer:** Crystallized ginger is a confection, not a spice: fresh rhizome cooked in sugar syrup until the sugar replaces much of the moisture, and it is the opposite of the dried 干姜 that incense uses — sweet, soft, and heat-muted, where 干姜 is dry, hard, and sharp.
+> **Direct answer:** Crystallized ginger is a confection, not a spice: fresh rhizome cooked in sugar syrup until the sugar replaces much of the moisture, and it is the opposite of the dried 干姜 that incense uses: sweet, soft, and heat-muted, where 干姜 is dry, hard, and sharp.
 
 The sugar step changes everything. Candied or crystallized ginger starts as fresh rhizome, is simmered in syrup, and is then rolled in sugar so that sucrose takes over where water was; the result is a sweet, chewy confection whose heat is blunted by the sugar and whose character is nothing like the hard, dry, sharply pungent 干姜 of the spice trade. The two share a name and a plant but are opposite products, and the distinction matters whenever a label or a supplier blurs them. For incense, only the dried, unsweetened rhizome is relevant.
 
@@ -409,19 +409,19 @@ The sugar step changes everything. Candied or crystallized ginger starts as fres
 
 > **Direct answer:** Ginger and galangal can be told apart by a focused smell (ginger runs warm and citrusy, galangal sharp and camphoraceous) but only against a known reference, because the family resemblance is strong enough to fool a cold nose.
 
-The discrimination is trainable. Ginger's signature is a warm, faintly lemon-tinted heat; galangal's is a sharper, cooler, camphor-and-pine character that sits higher and drier. Sand ginger is milder and more floral-sweet. The reliable way to learn the difference is comparison against known samples, side by side, until the citrus-warm versus camphor-sharp split becomes automatic — the same reference-training this page recommends for every identification task, because the nose needs a benchmark before any "this is ginger" judgment carries weight.
+The discrimination is trainable. Ginger's signature is a warm, faintly lemon-tinted heat; galangal's is a sharper, cooler, camphor-and-pine character that sits higher and drier. Sand ginger is milder and more floral-sweet. The reliable way to learn the difference is comparison against known samples, side by side, until the citrus-warm versus camphor-sharp split becomes automatic: the same reference-training this page recommends for every identification task, because the nose needs a benchmark before any "this is ginger" judgment carries weight.
 
 ## The etymology of "ginger"
 
 > **Direct answer:** The English word "ginger" descends a long chain, from Sanskrit śṛṅgavera through Greek zingiberis and Latin zingiber, and the scientific genus *Zingiber* preserves that ancient root, a reminder that the plant's name travelled the same routes as its rhizome.
 
-The name is a fossil of the trade. "Ginger" reaches English by way of Middle English and Old French, from Medieval Latin *gingiber*, which itself came from Latin *zingiberi* and Greek *zingiberis*; the trail ends at Sanskrit **śṛṅgavera**, traditionally glossed as "horn-shaped," a nod to the rhizome's knobby silhouette. The scientific genus *Zingiber* keeps that root in plain sight. The etymology matters only lightly here, but it is a tidy reminder that ginger's words, like its spice, moved along the old routes from South Asia westward — the same routes the trade section above describes.
+The name is a fossil of the trade. "Ginger" reaches English by way of Middle English and Old French, from Medieval Latin *gingiber*, which itself came from Latin *zingiberi* and Greek *zingiberis*; the trail ends at Sanskrit **śṛṅgavera**, traditionally glossed as "horn-shaped," a nod to the rhizome's knobby silhouette. The scientific genus *Zingiber* keeps that root in plain sight. The etymology matters only lightly here, but it is a tidy reminder that ginger's words, like its spice, moved along the old routes from South Asia westward: the same routes the trade section above describes.
 
 ## Galangal's chemistry, in detail
 
 > **Direct answer:** Galangal's sharpness rests on two quite different molecules, the pungent 1'-acetoxychavicol acetate and the flavonol galangin, neither of which is a gingerol, which is why galangal reads camphoraceous rather than warm like ginger.
 
-Galangal does not share ginger's heat chemistry. Its pungency comes largely from **1'-acetoxychavicol acetate** (ACA), a molecule absent from common ginger, and its bitter, aromatic depth from **galangin**, a flavonol of the flavonoid family. The result is a sharp, camphoraceous, slightly medicinal character that sits high and dry rather than warm and citrusy. The contrast with ginger is the practical point: two rhizomes in one family, with the genus *Alpinia* leaning on acetoxychavicol acetate and galangin while *Zingiber* leans on gingerol and shogaol — which is exactly why a lab report, not a common name, is the reliable way to tell them apart.
+Galangal does not share ginger's heat chemistry. Its pungency comes largely from **1'-acetoxychavicol acetate** (ACA), a molecule absent from common ginger, and its bitter, aromatic depth from **galangin**, a flavonol of the flavonoid family. The result is a sharp, camphoraceous, slightly medicinal character that sits high and dry rather than warm and citrusy. The contrast with ginger is the practical point: two rhizomes in one family, with the genus *Alpinia* leaning on acetoxychavicol acetate and galangin while *Zingiber* leans on gingerol and shogaol, which is exactly why a lab report, not a common name, is the reliable way to tell them apart.
 
 ## Sand ginger's cinnamates
 
@@ -445,7 +445,7 @@ The epithet is a badge, not a description. In botanical naming, *officinale* (or
 
 > **Direct answer:** Drying preserves ginger by lowering its water activity, the fraction of water actually available to microbes, below the threshold where mould and bacteria can grow, and that threshold, not dryness to the touch, is the real measure of shelf stability.
 
-Preservation is a question of *water activity* (written a<sub>w</sub>), not merely wetness. Even a material that feels dry can hold enough free water for microbes if its water activity is too high; the practical thresholds are that most bacteria need an a<sub>w</sub> above roughly 0.91, most yeasts above about 0.88, and most moulds above about 0.70. Drying a rhizome pushes its water activity down through those ranges, and below the mould threshold the material stops spoiling and becomes the shelf-stable 干姜 of the spice trade. The concept explains why drying is the defining step for ginger — it is not the removal of moisture for convenience but the removal of the free water that would otherwise let the rhizome rot.
+Preservation is a question of *water activity* (written a<sub>w</sub>), not merely wetness. Even a material that feels dry can hold enough free water for microbes if its water activity is too high; the practical thresholds are that most bacteria need an a<sub>w</sub> above roughly 0.91, most yeasts above about 0.88, and most moulds above about 0.70. Drying a rhizome pushes its water activity down through those ranges, and below the mould threshold the material stops spoiling and becomes the shelf-stable 干姜 of the spice trade. The concept explains why drying is the defining step for ginger; it is not the removal of moisture for convenience but the removal of the free water that would otherwise let the rhizome rot.
 
 ## The autoxidation problem in stored spices
 
@@ -455,9 +455,9 @@ Oxidation is the slow enemy. The terpenes and related oils in dried ginger carry
 
 ## In Chinese tradition
 
-- **Blended incense (合香):** 干姜 acts as a warming spice accent, dosed small to lend a dry, penetrating warmth to spice-forward blends. **Historical record** — documented formula use.
-- **Culinary staple:** ginger underpins a huge span of Chinese cooking, appearing fresh and dried across countless dishes. **Historical record** — documented culinary use.
-- **Materia medica:** 干姜 appears in traditional Chinese medicine (本草綱目, 菜部) with described uses. **Traditional use** — traditional materia-medica language, not modern clinical evidence.
+- **Blended incense (合香):** 干姜 acts as a warming spice accent, dosed small to lend a dry, penetrating warmth to spice-forward blends. **Historical record**: documented formula use.
+- **Culinary staple:** ginger underpins a huge span of Chinese cooking, appearing fresh and dried across countless dishes. **Historical record**: documented culinary use.
+- **Materia medica:** 干姜 appears in traditional Chinese medicine (本草綱目, 菜部) with described uses. **Traditional use**: traditional materia-medica language, not modern clinical evidence.
 
 ## Traditional use versus modern evidence
 
@@ -465,9 +465,9 @@ Oxidation is the slow enemy. The terpenes and related oils in dried ginger carry
 
 The evidence sorts into three buckets:
 
-- **Traditional use** — 干姜 as a warming spice accent and culinary staple, plus its traditional materia-medica applications.
-- **Historical record** — the 本草綱目 菜部 record of ginger and the documented formula use in 合香.
-- **Scientific evidence** — the botanical identity of *Zingiber officinale* (Zingiberaceae) and the gingerol-to-shogaol chemistry are documented; no clinical or medical efficacy claim is made.
+- **Traditional use**: 干姜 as a warming spice accent and culinary staple, plus its traditional materia-medica applications.
+- **Historical record**: the 本草綱目 菜部 record of ginger and the documented formula use in 合香.
+- **Scientific evidence**: the botanical identity of *Zingiber officinale* (Zingiberaceae) and the gingerol-to-shogaol chemistry are documented; no clinical or medical efficacy claim is made.
 
 ## Safety
 
@@ -475,11 +475,11 @@ Burning incense releases smoke and fine particulate matter. Use it in a well-ven
 
 ## What the author would flag
 
-> **Direct answer:** The misconception worth correcting is that dried ginger and fresh ginger are interchangeable — they are not, because drying rewrites the heat chemistry and shifts the whole character toward a hotter, more penetrating note.
+> **Direct answer:** The misconception worth correcting is that dried ginger and fresh ginger are interchangeable; they are not, because drying rewrites the heat chemistry and shifts the whole character toward a hotter, more penetrating note.
 
 Two editorial judgments stand out.
 
-*First, the dried-versus-fresh line is a chemistry line, not a convenience line.* 干姜 is not simply dried 生姜; it is a chemically different product, because drying converts gingerol into the sharper shogaol. The myth to correct is treating the two as the same spice in different moisture states — they are one plant but two characters. *The author's view, not a verified fact.*
+*First, the dried-versus-fresh line is a chemistry line, not a convenience line.* 干姜 is not simply dried 生姜; it is a chemically different product, because drying converts gingerol into the sharper shogaol. The myth to correct is treating the two as the same spice in different moisture states; they are one plant but two characters. *The author's view, not a verified fact.*
 
 *Second, the boundary is the 姜-family naming.* The 姜 element spans ginger, galangal, and sand ginger, which are distinct species. Unless the scientific name is pinned down, "姜" is a family label, not a material. *The author's view, not a verified fact.*
 
@@ -502,13 +502,13 @@ They are the same *Zingiber officinale* rhizome handled two ways. 生姜 (shēng
 They are related but distinct gingers. 干姜 is *Zingiber officinale*; galangal (高良姜) is *Alpinia officinarum*; sand ginger (山柰) is *Kaempferia galanga*. The three carry a warm, camphoraceous family character from the Zingiberaceae, yet each stands as its own material with a dedicated page in this encyclopedia.
 
 ### Q: What does dried ginger smell like?
-Spicy and pungent, with a warm, dry heat resting on a faintly citrusy, resinous base. The heat traces to gingerol, partly converted to the sharper shogaol on drying — which is why the dried form runs hotter than the fresh. In a blend it reads as a warming spice that supplies dry, aromatic heat without cinnamon's or clove's sweetness.
+Spicy and pungent, with a warm, dry heat resting on a faintly citrusy, resinous base. The heat traces to gingerol, partly converted to the sharper shogaol on drying, which is why the dried form runs hotter than the fresh. In a blend it reads as a warming spice that supplies dry, aromatic heat without cinnamon's or clove's sweetness.
 
 ### Q: Why is dried ginger hotter than fresh?
 Because drying partly converts gingerol, the chief heat compound of fresh ginger, into shogaol, a sharper, more penetrating molecule. The upshot is that 干姜 carries a more intense, dry heat than 生姜, even though both come from the same rhizome. That is why they are treated as distinct grades in traditional usage.
 
 ### Q: How much dried ginger should a blend use?
-Sparingly. Ginger is a warming accent whose pungency can sting the nose if burned heavily, so it is added in small quantities to sharpen a spice-forward formula rather than to lead it. It is a supporting note, not a base, and a little of its dry, penetrating heat goes a long way — the exact proportion is a formula decision, not a fixed number.
+Sparingly. Ginger is a warming accent whose pungency can sting the nose if burned heavily, so it is added in small quantities to sharpen a spice-forward formula rather than to lead it. It is a supporting note, not a base, and a little of its dry, penetrating heat goes a long way: the exact proportion is a formula decision, not a fixed number.
 
 ## Sources
 
@@ -519,14 +519,14 @@ These two references document the botanical identity and distribution of *Zingib
 
 ## Related Resources
 
-- [Galangal (高良姜)](/ingredients/galangal/) — the sharper, camphoraceous ginger-family relative.
-- [Sand ginger (山柰)](/ingredients/sand-ginger/) — the milder, more aromatic ginger-family relative.
-- [Cinnamon](/ingredients/cinnamon/) — the sweet spice ginger brightens against.
-- [Material comparison matrix](/blog/incense-material-comparison-matrix/) — the general logic for comparing aromatic materials.
-- [How incense is made](/blog/how-incense-is-made/) — where rhizome grinding sits in the wider process.
-- [Incense powder & resin](/blog/incense-powder-resin/) — the mechanics of rhizome powder in use.
-- [Scent guide](/blog/scent-guide/) — the full aromatic register this material sits within.
+- [Galangal (高良姜)](/ingredients/galangal/): the sharper, camphoraceous ginger-family relative.
+- [Sand ginger (山柰)](/ingredients/sand-ginger/): the milder, more aromatic ginger-family relative.
+- [Cinnamon](/ingredients/cinnamon/): the sweet spice ginger brightens against.
+- [Material comparison matrix](/blog/incense-material-comparison-matrix/): the general logic for comparing aromatic materials.
+- [How incense is made](/blog/how-incense-is-made/): where rhizome grinding sits in the wider process.
+- [Incense powder & resin](/blog/incense-powder-resin/): the mechanics of rhizome powder in use.
+- [Scent guide](/blog/scent-guide/): the full aromatic register this material sits within.
 
 ## Summary
 
-Dried ginger (干姜) is the dehydrated rhizome of *Zingiber officinale*, a Zingiberaceae perennial that Flora of China documents with pseudostems 50–100 cm and a yellowish-green bloom with a purple-striped labellum, grown worldwide. It is the same plant as fresh ginger (生姜), handled by drying — a step that converts gingerol into the sharper shogaol, so the dried form runs hotter. In Chinese tradition it is a culinary staple and a materia-medica warming aromatic, and in incense a sparing warming accent. Its chief identification risk is the 姜-family naming with galangal and sand ginger; in trade, correct identification and fresh, firm, pungent rhizome condition outweigh price.
+Dried ginger (干姜) is the dehydrated rhizome of *Zingiber officinale*, a Zingiberaceae perennial that Flora of China documents with pseudostems 50–100 cm and a yellowish-green bloom with a purple-striped labellum, grown worldwide. It is the same plant as fresh ginger (生姜), handled by drying: a step that converts gingerol into the sharper shogaol, so the dried form runs hotter. In Chinese tradition it is a culinary staple and a materia-medica warming aromatic, and in incense a sparing warming accent. Its chief identification risk is the 姜-family naming with galangal and sand ginger; in trade, correct identification and fresh, firm, pungent rhizome condition outweigh price.

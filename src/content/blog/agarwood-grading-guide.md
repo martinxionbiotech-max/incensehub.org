@@ -22,7 +22,7 @@ author: "IncenseHub Editorial Team"
 | Where did the resin form? | Living tree, dead tree, insect bore, break | 生结, 熟结, 虫漏, 脱落 |
 | Where did the tree grow? | Wild forest or plantation | Wild, cultivated, inoculated |
 
-沉香 means "sinking fragrance." The name records an old test, not a compliment. 奇楠 is a condition of the material, not a promotion within the same ranking. Once those two sentences are clear, most of the market's grade language becomes readable — and most of its marketing becomes visible.
+沉香 means "sinking fragrance." The name records an old test, not a compliment. 奇楠 is a condition of the material, not a promotion within the same ranking. Once those two sentences are clear, most of the market's grade language becomes readable, and most of its marketing becomes visible.
 
 ## Key Takeaways
 
@@ -55,9 +55,9 @@ A seller who gives you one word for both is either simplifying for a beginner or
 
 The physical logic is simple. Dry *Aquilaria* heartwood is light and porous. As resin fills the cells, density rises. A piece with enough resin can exceed the density of water and go down. The traditional bands are:
 
-- **沉水** — sinks.
-- **半沉半浮** — half-sinks or stays suspended.
-- **浮** — floats.
+- **沉水**: sinks.
+- **半沉半浮**: half-sinks or stays suspended.
+- **浮**: floats.
 
 The test has three limits. First, it measures average density, not aroma. A dense piece can be dense because of injected oil rather than natural resin. Second, it is sensitive to moisture and to the piece's shape; a dry, thin chip and a damp, thick block are not comparable. Third, it says nothing about species or legality. A sinking piece of the wrong species is still the wrong species.
 
@@ -79,7 +79,7 @@ The word's origin is unresolved. Sanskrit-derived theories include *kāla* ("bla
 
 ## The five colours and the argument about them
 
-**Direct answer:** The traditional 奇楠 scheme uses five colour names — white, green, purple, yellow, and black. The names describe appearance and aroma tendencies, but the hierarchy between them is not settled.
+**Direct answer:** The traditional 奇楠 scheme uses five colour names: white, green, purple, yellow, and black. The names describe appearance and aroma tendencies, but the hierarchy between them is not settled.
 
 The common sequence runs 白奇楠, 绿奇楠 (莺歌绿), 紫奇楠 (兰花结), 黄奇楠 (金丝结), 黑奇楠 (铁结). Each name bundles a colour impression with a scent description and, in some accounts, a distinct grade.
 
@@ -91,10 +91,10 @@ A defensible buying position is to treat the colour names as **descriptive vocab
 
 **Direct answer:** 生结, 熟结, 虫漏, and 脱落 describe the wound context. They are formation categories, not grades, and they interact with age and species rather than replacing them.
 
-- **生结** — resin in a living tree. Most plantation wood. The resin may be mature or immature; the word does not say.
-- **熟结** — resin in a dead or fallen tree. The wood has weathered, and the resin has concentrated. The category carries a wild-forest premium, and therefore a verification problem.
-- **虫漏** — resin around insect borings. Small, repeated wounds can produce concentrated pockets and unusual shapes.
-- **脱落** — resin at an external break or fallen branch.
+- **生结**: resin in a living tree. Most plantation wood. The resin may be mature or immature; the word does not say.
+- **熟结**: resin in a dead or fallen tree. The wood has weathered, and the resin has concentrated. The category carries a wild-forest premium, and therefore a verification problem.
+- **虫漏**: resin around insect borings. Small, repeated wounds can produce concentrated pockets and unusual shapes.
+- **脱落**: resin at an external break or fallen branch.
 
 These words are useful when they come with a provenance story. They are weak when they arrive alone. A "熟结" claim without a forest origin, harvest year, or chain of custody is a mood, not a fact.
 
@@ -117,7 +117,7 @@ Only the first and third are likely to be good value. The label alone does not s
 
 **Direct answer:** Most fakes are designed to beat one test. Oil loading beats the bowl, dye beats the eye, and a species substitute beats a nose that has not learned the range.
 
-**1. Oil loading.** The wood is boiled in or injected with oil under pressure. Weight rises, colour darkens, and the piece may sink. The tell is often in the cut: a dark shell around a pale core, or resin pooled in cracks rather than following the grain. Heating can also expose it — a sharp, perfumed note that collapses quickly is not the same as resin developing over minutes.
+**1. Oil loading.** The wood is boiled in or injected with oil under pressure. Weight rises, colour darkens, and the piece may sink. The tell is often in the cut: a dark shell around a pale core, or resin pooled in cracks rather than following the grain. Heating can also expose it: a sharp, perfumed note that collapses quickly is not the same as resin developing over minutes.
 
 **2. Dyeing.** Non-resinous or low-resin wood is stained to look dense. The tell is colour that sits on the surface, fills pores uniformly, or runs when the piece is wiped with a damp cloth. A genuine piece usually shows variation: darker resin around wounds, lighter wood elsewhere.
 
@@ -144,7 +144,7 @@ The sequence is not a laboratory method. It is a way to make claims testable bef
 
 On a heater, start low. The first wave is the most diagnostic because it shows what the material does without being pushed. A genuine high-resin piece may be quiet at first, then open. An oil-loaded piece often announces itself immediately and then flattens.
 
-Increase the heat gradually. The middle wave should add body rather than change the subject. The base note should smell like wood, resin, or a sweet-balsamic trace — not like a candle or a perfume counter.
+Increase the heat gradually. The middle wave should add body rather than change the subject. The base note should smell like wood, resin, or a sweet-balsamic trace, not like a candle or a perfume counter.
 
 Charcoal and direct flame are less informative because combustion adds its own chemistry. If you must burn, use the smallest sliver and treat the result as one data point, not a verdict.
 
@@ -171,7 +171,7 @@ A clean cut also releases aroma. Smell the fresh surface before and after warmin
 | Carving and beads | Density, colour, workability, soundness | Hidden cracks, soft pockets, laminated material |
 | Collection | Provenance, rarity, condition, documented chain | A "wild" story with no paperwork |
 
-A high-resin piece is not automatically the best carving piece: dense, brittle material can chip. A beautifully figured piece is not automatically the best burner: figure says nothing about resin chemistry. Grade words are a starting point; use decides the rest. If you are buying powder rather than chips, read [powder vs chips](/blog/agarwood-powder-vs-chips/) first — grinding removes the evidence this page relies on.
+A high-resin piece is not automatically the best carving piece: dense, brittle material can chip. A beautifully figured piece is not automatically the best burner: figure says nothing about resin chemistry. Grade words are a starting point; use decides the rest. If you are buying powder rather than chips, read [powder vs chips](/blog/agarwood-powder-vs-chips/) first: grinding removes the evidence this page relies on.
 
 ## Certificates and what they can say
 
@@ -205,7 +205,7 @@ None of these proves fraud. Together they describe a transaction where the buyer
 
 **Position:** I would rather buy a documented, mid-grade plantation piece than an undocumented "wild 奇楠" whose only evidence is a dark photograph and a confident sentence.
 
-**Reasoning:** First, the grade words are cheap to print and expensive to verify; the documents and the cut face are the opposite. Second, the market's most common failure is not a rare sophisticated fake — it is ordinary oil loading and dyeing sold at a premium, and both are exposed by basic inspection. Third, a mid-grade piece with a clear chain teaches you more: you can heat it, compare it, and build a reference library without betting the price of a used car on a story.
+**Reasoning:** First, the grade words are cheap to print and expensive to verify; the documents and the cut face are the opposite. Second, the market's most common failure is not a rare sophisticated fake; it is ordinary oil loading and dyeing sold at a premium, and both are exposed by basic inspection. Third, a mid-grade piece with a clear chain teaches you more: you can heat it, compare it, and build a reference library without betting the price of a used car on a story.
 
 **Disclosure:** This is an editorial judgment about buying strategy, not a laboratory finding or a legal opinion. Experienced collectors may reasonably pay for provenance and rarity in ways this page does not attempt to price.
 
@@ -230,7 +230,7 @@ The category is associated with wild, aged material, and plantation 奇楠 is di
 
 - 周嘉胄. 《香乘》. [Wikisource](https://zh.wikisource.org/wiki/香乘). The classical source for the sink grades and the 奇楠 colour names.
 - 李时珍. 《本草纲目》. [Wikisource](https://zh.wikisource.org/wiki/本草綱目). Read as historical materia medica, not clinical evidence.
-- Shivanand, P., et al. "Agarwood — The Fragrant Molecules of a Wounded Tree." *Molecules* 27, no. 11 (2022): 3386. [DOI](https://doi.org/10.3390/molecules27113386).
+- Shivanand, P., et al. "Agarwood: The Fragrant Molecules of a Wounded Tree." *Molecules* 27, no. 11 (2022): 3386. [DOI](https://doi.org/10.3390/molecules27113386).
 - Naziz, P. S., Das, R., and Sen, S. "The Scent of Stress: Evidence From the Unique Fragrance of Agarwood." *Frontiers in Plant Science* 10 (2019): 840. [DOI](https://doi.org/10.3389/fpls.2019.00840).
 - Kew Plants of the World Online. [*Aquilaria*](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30003372-2). Accessed November 2026.
 - CITES. [Appendices I, II and III](https://cites.org/eng/app/appendices.php). Accessed November 2026.
@@ -238,19 +238,19 @@ The category is associated with wild, aged material, and plantation 奇楠 is di
 
 ## Related Resources
 
-- [Agarwood and sandalwood: the pillar guide](/agarwood-sandalwood/) — species, price, legality, and the authentication ladder.
-- [How agarwood forms](/blog/agarwood-formation-and-species/) — wound, microbes, and the 21 species.
-- [Qinan buying and authentication](/blog/qinan-buying-authentication/) — the top-grade traps in detail.
-- [Qinan and kyara](/blog/qinan-kyara/) — the Chinese and Japanese names.
-- [Agarwood powder vs chips](/blog/agarwood-powder-vs-chips/) — what processing removes.
-- [Agarwood incense](/blog/agarwood-incense/) — wood-based versus oil-based sticks.
-- [How incense is made](/blog/how-incense-is-made/) — where grading decisions enter production.
-- [Woody aroma family](/blog/woody-aroma-family/) — where agarwood sits in a scent map.
-- [Agarwood vs sandalwood](/blog/agarwood-vs-sandalwood/) — the full comparison.
-- [Incense authentication database](/blog/incense-authentication-database/) — the collected checks.
-- [Incense material comparison matrix](/blog/incense-material-comparison-matrix/) — cross-material reference.
-- [Agarwood ingredient page](/ingredients/agarwood/) — the entity record.
-- [Sandalwood ingredient page](/ingredients/sandalwood/) — the neighbouring material.
+- [Agarwood and sandalwood: the pillar guide](/agarwood-sandalwood/): species, price, legality, and the authentication ladder.
+- [How agarwood forms](/blog/agarwood-formation-and-species/): wound, microbes, and the 21 species.
+- [Qinan buying and authentication](/blog/qinan-buying-authentication/): the top-grade traps in detail.
+- [Qinan and kyara](/blog/qinan-kyara/): the Chinese and Japanese names.
+- [Agarwood powder vs chips](/blog/agarwood-powder-vs-chips/): what processing removes.
+- [Agarwood incense](/blog/agarwood-incense/): wood-based versus oil-based sticks.
+- [How incense is made](/blog/how-incense-is-made/): where grading decisions enter production.
+- [Woody aroma family](/blog/woody-aroma-family/): where agarwood sits in a scent map.
+- [Agarwood vs sandalwood](/blog/agarwood-vs-sandalwood/): the full comparison.
+- [Incense authentication database](/blog/incense-authentication-database/): the collected checks.
+- [Incense material comparison matrix](/blog/incense-material-comparison-matrix/): cross-material reference.
+- [Agarwood ingredient page](/ingredients/agarwood/): the entity record.
+- [Sandalwood ingredient page](/ingredients/sandalwood/): the neighbouring material.
 
 ## Summary
 

@@ -44,11 +44,11 @@ This is the first thing a reader trained on food recipes gets wrong. In cooking,
 
 The five operations are worth naming plainly because most guides collapse them into "mixing":
 
-1. **Select** — species, plant part, grade, and lot consistency.
-2. **Process** — dry, roast, steam, soak, honey-cure, grind, sieve.
-3. **Compose** — assign roles and set ratios.
-4. **Form** — choose binder, water, and geometry.
-5. **Rest** — dry slowly, then seal and cure.
+1. **Select**: species, plant part, grade, and lot consistency.
+2. **Process**: dry, roast, steam, soak, honey-cure, grind, sieve.
+3. **Compose**: assign roles and set ratios.
+4. **Form**: choose binder, water, and geometry.
+5. **Rest**: dry slowly, then seal and cure.
 
 A failure at any step looks similar at the end: a stick that smells thin, burns hot, or goes out. That similarity is why diagnosis is hard. The symptom does not name the operation.
 
@@ -56,7 +56,7 @@ A failure at any step looks similar at the end: a stick that smells thin, burns 
 
 **Direct answer:** Raw aromatic material is a candidate, not a finished voice. 炮制 decides how much of it survives the burn.
 
-Take 柏子香, the scholar's cypress-seed incense. The classical entry gives no weight at all: seeds "in whatever count," still green, husk intact. The method is four actions — scald in boiling water, steep in wine, seal in honey for seven days, dry away from sun. There is no agarwood, no sandalwood, no musk. The entire fragrance is a tree seed plus process.
+Take 柏子香, the scholar's cypress-seed incense. The classical entry gives no weight at all: seeds "in whatever count," still green, husk intact. The method is four actions: scald in boiling water, steep in wine, seal in honey for seven days, dry away from sun. There is no agarwood, no sandalwood, no musk. The entire fragrance is a tree seed plus process.
 
 That example is useful because it removes the distraction of rarity. The seed is common. What makes the incense is the scald, which drives off the raw green edge; the wine, which carries aroma compounds into the kernel; the honey, which coats and holds volatiles; and the shade dry, which removes water without cooking the surface. Change the honey rest to two days and the result is sharper and shorter. Skip the scald and it smells like a hedge.
 
@@ -68,7 +68,7 @@ This is where the craft gets interesting and where most English-language guides 
 
 **Direct answer:** 君臣佐使 assigns each material a job in the arrangement: chief carries, minister supports, assistant signs, guide binds or fixes. The vocabulary comes from pharmacy, not perfumery.
 
-The formula is usually traced to the 神农本草经, which sets out a prescribing hierarchy: "药有君臣佐使，以相宣摄合和" — drugs have chief, minister, assistant, and guide, so that they promote and restrain one another into a harmonious whole. The same text proposes numeric schemes such as one chief, two ministers, three assistants, five guides. Those counts are a useful reminder that the doctrine was never a single fixed recipe for ratios.
+The formula is usually traced to the 神农本草经, which sets out a prescribing hierarchy: "药有君臣佐使，以相宣摄合和": drugs have chief, minister, assistant, and guide, so that they promote and restrain one another into a harmonious whole. The same text proposes numeric schemes such as one chief, two ministers, three assistants, five guides. Those counts are a useful reminder that the doctrine was never a single fixed recipe for ratios.
 
 In incense, the roles answer four different questions:
 
@@ -138,7 +138,7 @@ A dry blend has a particle-size distribution, a surface area, and a water demand
 
 Two consequences follow. First, a formula that specifies "add water" is not incomplete; it is telling you that the maker judges by feel. Second, a production batch needs the water measured as a process input even though it is not an ingredient in the final product. If the workshop records only the dry weights, it cannot reproduce the batch when the weather changes.
 
-Drying then removes most of that water. The target is not "bone dry" — a completely dry stick is brittle and burns hot. The target is a moisture band that keeps the stick strong, lights reliably, and does not mould in storage. That band is format-specific and should be measured, not guessed.
+Drying then removes most of that water. The target is not "bone dry": a completely dry stick is brittle and burns hot. The target is a moisture band that keeps the stick strong, lights reliably, and does not mould in storage. That band is format-specific and should be measured, not guessed.
 
 ## Form changes the formula
 
@@ -162,7 +162,7 @@ This is why a formula cannot be judged apart from its format. A blend that makes
 
 When a wet stick enters dry air, the surface loses water first. The surface shrinks; the core has not. If the gradient is steep enough, the skin cracks, the stick warps, or the core stays damp and moulds later. The fix is not a hotter room. It is a slower gradient: shade, air movement, and time.
 
-The classical instruction is usually 阴干 — dry in the shade, away from direct sun. That is not a superstition about sunlight. Direct sun heats the surface, steepens the gradient, and can volatilise the top notes. A shaded, ventilated space dries more evenly.
+The classical instruction is usually 阴干: dry in the shade, away from direct sun. That is not a superstition about sunlight. Direct sun heats the surface, steepens the gradient, and can volatilise the top notes. A shaded, ventilated space dries more evenly.
 
 The same logic applies after drying. A stick that feels dry on the surface can still be equilibrating inside. Resting it before packing lets the moisture redistribute. Packing too early traps the remaining water in a sealed bag, where it can migrate to the surface or feed mould.
 
@@ -261,49 +261,49 @@ None of these signals proves quality. They tell you whether the maker is thinkin
 
 **Position:** The most overrated variable in incense is the ingredient list; the most underrated is the process schedule. I would rather burn a common material handled well than a precious material handled carelessly.
 
-**Reasoning:** First, the same botanical can produce dramatically different smoke depending on roast, grind, binder, and cure, so the ingredient name tells you less than the process behind it. Second, most failures I see described as "bad material" are actually failures of drying, binding, or rest — the symptoms are similar and the material gets blamed by default. Third, the obsession with rare ingredients pushes makers to skip the unglamorous steps, which is exactly backwards: a modest formula with a disciplined schedule is more instructive, and often more pleasant, than a trophy formula with no process control.
+**Reasoning:** First, the same botanical can produce dramatically different smoke depending on roast, grind, binder, and cure, so the ingredient name tells you less than the process behind it. Second, most failures I see described as "bad material" are actually failures of drying, binding, or rest: the symptoms are similar and the material gets blamed by default. Third, the obsession with rare ingredients pushes makers to skip the unglamorous steps, which is exactly backwards: a modest formula with a disciplined schedule is more instructive, and often more pleasant, than a trophy formula with no process control.
 
 **Disclosure:** This is an editorial judgment about craft priorities, not a laboratory finding or a claim that material quality does not matter. A bad material cannot be rescued by good process. The argument is about where attention pays off first.
 
 ## Start here: the Craft & 合香 cluster
 
 **The system**
-- [The 合香 blending system](/blog/hexiang-blending-system/) — the four roles applied across the cluster.
-- [Chinese incense recipes](/blog/chinese-incense-recipes/) — the formula library and its conventions.
-- [Incense manuals (香谱)](/blog/xiangpu-incense-manuals/) — where the formulas come from.
-- [From 香方 to batch](/blog/scaling-incense-formulas-production/) — scaling, loss terms, and pilot batches.
+- [The 合香 blending system](/blog/hexiang-blending-system/): the four roles applied across the cluster.
+- [Chinese incense recipes](/blog/chinese-incense-recipes/): the formula library and its conventions.
+- [Incense manuals (香谱)](/blog/xiangpu-incense-manuals/): where the formulas come from.
+- [From 香方 to batch](/blog/scaling-incense-formulas-production/): scaling, loss terms, and pilot batches.
 
 **The recipes**
-- [柏子香](/blog/baizi-incense-recipe/) — the scholar's cypress-seed incense.
-- [二苏旧局](/blog/ersu-jiuju-recipe/) — a modern formula with a classical name.
-- [花蕊夫人衙香](/blog/huarui-furen-yamen-recipe/) — a court compound.
-- [江南李主帐中香](/blog/jiangnan-lizhu-bedchamber-recipe/) — the bedchamber formula.
-- [寿阳公主梅花香](/blog/shouyang-princess-plum-recipe/) — plum built without plum blossom.
-- [雪中春信](/blog/xuezhong-chunxin-recipe/) — Su Shi's attributed blend.
-- [莲香](/blog/lotus-incense-recipe/) — the lotus formula.
+- [柏子香](/blog/baizi-incense-recipe/): the scholar's cypress-seed incense.
+- [二苏旧局](/blog/ersu-jiuju-recipe/): a modern formula with a classical name.
+- [花蕊夫人衙香](/blog/huarui-furen-yamen-recipe/): a court compound.
+- [江南李主帐中香](/blog/jiangnan-lizhu-bedchamber-recipe/): the bedchamber formula.
+- [寿阳公主梅花香](/blog/shouyang-princess-plum-recipe/): plum built without plum blossom.
+- [雪中春信](/blog/xuezhong-chunxin-recipe/): Su Shi's attributed blend.
+- [莲香](/blog/lotus-incense-recipe/): the lotus formula.
 
 **Materials and method**
-- [Makko and natural binders](/blog/makko-natural-binders/) — the binder that is also fuel.
-- [How incense is made](/blog/how-incense-is-made/) — the workshop sequence.
-- [How incense powder is made](/blog/how-incense-powder-is-made/) — grinding and sieving.
-- [How incense is dried and cured](/blog/how-incense-is-dried-and-cured/) — the gradient problem.
-- [Hand-rolled vs machine-made](/blog/hand-rolled-vs-machine-made/) — process and failure modes.
-- [Incense materials, techniques, and forms](/blog/incense-materials-techniques-forms/) — the taxonomy.
+- [Makko and natural binders](/blog/makko-natural-binders/): the binder that is also fuel.
+- [How incense is made](/blog/how-incense-is-made/): the workshop sequence.
+- [How incense powder is made](/blog/how-incense-powder-is-made/): grinding and sieving.
+- [How incense is dried and cured](/blog/how-incense-is-dried-and-cured/): the gradient problem.
+- [Hand-rolled vs machine-made](/blog/hand-rolled-vs-machine-made/): process and failure modes.
+- [Incense materials, techniques, and forms](/blog/incense-materials-techniques-forms/): the taxonomy.
 
 **Formats**
-- [Which incense format](/blog/which-incense-format/) — a decision guide.
-- [Incense sticks](/blog/incense-sticks/) — the everyday rod.
-- [Incense coils](/blog/incense-coils/) — the long burn.
-- [Backflow cones](/blog/backflow-cones/) — the waterfall effect.
-- [Incense powder and resin](/blog/incense-powder-resin/) — the loose forms.
-- [Seal incense (香篆)](/blog/incense-seal-zhuanxiang/) — powder pressed into patterns.
-- [Burn-time format matrix](/blog/incense-burn-time-format-matrix/) — format against duration.
-- [Incense tools](/blog/incense-tools-utensils/) — the working kit.
+- [Which incense format](/blog/which-incense-format/): a decision guide.
+- [Incense sticks](/blog/incense-sticks/): the everyday rod.
+- [Incense coils](/blog/incense-coils/): the long burn.
+- [Backflow cones](/blog/backflow-cones/): the waterfall effect.
+- [Incense powder and resin](/blog/incense-powder-resin/): the loose forms.
+- [Seal incense (香篆)](/blog/incense-seal-zhuanxiang/): powder pressed into patterns.
+- [Burn-time format matrix](/blog/incense-burn-time-format-matrix/): format against duration.
+- [Incense tools](/blog/incense-tools-utensils/): the working kit.
 
 **Control and keeping**
-- [Incense quality control](/blog/incense-manufacturing-quality-control/) — repeatability.
-- [Spec sheets and COAs](/blog/incense-spec-sheet-coa/) — what paper can prove.
-- [Incense storage](/blog/incense-storage-longevity/) — moisture and time.
+- [Incense quality control](/blog/incense-manufacturing-quality-control/): repeatability.
+- [Spec sheets and COAs](/blog/incense-spec-sheet-coa/): what paper can prove.
+- [Incense storage](/blog/incense-storage-longevity/): moisture and time.
 
 ## FAQ
 
@@ -341,16 +341,16 @@ No. It can round a rough blend, but it cannot add a missing note or fix a bad fo
 - 蘇軾. 《十月十四日以病在告獨酌》. Cited for the 柏子香 line.
 - 陳雲君. 《燕居香語》. Contemporary work; the source of the modern 二苏旧局.
 - 丘光明. 《中國歷代度量衡考》. Beijing: Science Press, 1992. Used for the range of the historical 两.
-- Shivanand, P., et al. "Agarwood — The Fragrant Molecules of a Wounded Tree." *Molecules* 27, no. 11 (2022): 3386. [DOI](https://doi.org/10.3390/molecules27113386).
+- Shivanand, P., et al. "Agarwood: The Fragrant Molecules of a Wounded Tree." *Molecules* 27, no. 11 (2022): 3386. [DOI](https://doi.org/10.3390/molecules27113386).
 - Naziz, P. S., Das, R., and Sen, S. "The Scent of Stress: Evidence From the Unique Fragrance of Agarwood." *Frontiers in Plant Science* 10 (2019): 840. [DOI](https://doi.org/10.3389/fpls.2019.00840).
 
 ## Related Resources
 
-- [Chinese incense: history, types, and 香道](/chinese-incense/) — the cultural pillar.
-- [Incense materials and authentication](/incense-materials/) — the material pillar.
-- [Agarwood and sandalwood](/agarwood-sandalwood/) — the wood pillar.
-- [Incense ingredients](/ingredients/) — the entity encyclopedia.
-- [Incense safety](/safety/) — smoke, ventilation, and exposure.
+- [Chinese incense: history, types, and 香道](/chinese-incense/): the cultural pillar.
+- [Incense materials and authentication](/incense-materials/): the material pillar.
+- [Agarwood and sandalwood](/agarwood-sandalwood/): the wood pillar.
+- [Incense ingredients](/ingredients/): the entity encyclopedia.
+- [Incense safety](/safety/): smoke, ventilation, and exposure.
 
 ## Summary
 

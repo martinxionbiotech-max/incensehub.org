@@ -12,7 +12,7 @@ author: "IncenseHub Editorial Team"
 ---
 
 
-**Direct answer:** A "resinous" scent is the smell of hardened tree sap — gum that a tree bleeds from scored bark and that, when warmed, softens into vapor instead of catching fire like wood. The family's four named members are agarwood (沉香), frankincense (乳香), pine resin (松香), and sweetgum (枫香), and its nearest neighbors are the balsamic resins myrrh and benzoin.
+**Direct answer:** A "resinous" scent is the smell of hardened tree sap: gum that a tree bleeds from scored bark and that, when warmed, softens into vapor instead of catching fire like wood. The family's four named members are agarwood (沉香), frankincense (乳香), pine resin (松香), and sweetgum (枫香), and its nearest neighbors are the balsamic resins myrrh and benzoin.
 
 ## Key facts
 
@@ -32,7 +32,7 @@ The resinous family carries four canonical entries in `aroma.json`: agarwood, fr
 
 ## What the Word "Resinous" Points At
 
-**Direct answer:** The term flags a material's origin and behaviour — a scented sap that leaves the tree as a sticky gum and dries into tears or blocks, then gives up its scent by melting instead of burning.
+**Direct answer:** The term flags a material's origin and behaviour: a scented sap that leaves the tree as a sticky gum and dries into tears or blocks, then gives up its scent by melting instead of burning.
 
 Three traits set this family apart from the rest of the aroma map:
 
@@ -40,17 +40,17 @@ Three traits set this family apart from the rest of the aroma map:
 - **It softens under heat.** A resin releases its fragrance on a charcoal tab or an electric warmer, never by smouldering like a stick.
 - **It lands deep and clean.** Frankincense is bright and citrus-resinous, pine resin is sharp and conifer-like, sweetgum is sugary and warm.
 
-In a finished blend, the resinous family supplies the *depth* — the tacky, fragrant middle that welds a woody base to a bright top. Remove that middle and the two ends fall away from each other; that is the concrete job the family label describes.
+In a finished blend, the resinous family supplies the *depth*: the tacky, fragrant middle that welds a woody base to a bright top. Remove that middle and the two ends fall away from each other; that is the concrete job the family label describes.
 
 ---
 
 ## Where a resin comes from
 
-**Direct answer:** Every resin in this family starts as a tree's repair response — the bark is opened, the tree weeps a sticky gum to seal the wound, and the gum cures in the air into the solid lumps that carry the scent.
+**Direct answer:** Every resin in this family starts as a tree's repair response: the bark is opened, the tree weeps a sticky gum to seal the wound, and the gum cures in the air into the solid lumps that carry the scent.
 
-The sequence runs the same way for frankincense, pine resin, and sweetgum: bark is scored or split → the tree pushes out a viscous gum to close the wound → the exposed gum oxidizes and sheds moisture → it stiffens into a stable solid that will not rot. Agarwood follows a shifted version — the tree answers injury or infection by flooding its own heartwood with sap → the gum soaks between the wood fibres → wood and resin fuse, so no separate tear ever forms.
+The sequence runs the same way for frankincense, pine resin, and sweetgum: bark is scored or split → the tree pushes out a viscous gum to close the wound → the exposed gum oxidizes and sheds moisture → it stiffens into a stable solid that will not rot. Agarwood follows a shifted version: the tree answers injury or infection by flooding its own heartwood with sap → the gum soaks between the wood fibres → wood and resin fuse, so no separate tear ever forms.
 
-That origin story is the reason the whole family behaves as it does. A material that was born by drying in open air will always melt and volatilize under a gentle flame, because it was never wood to begin with — it is dried sap, waiting to be warmed back toward liquid. The "heat it, don't burn it" rule is a direct consequence of how the material came into being.
+That origin story is the reason the whole family behaves as it does. A material that was born by drying in open air will always melt and volatilize under a gentle flame, because it was never wood to begin with; it is dried sap, waiting to be warmed back toward liquid. The "heat it, don't burn it" rule is a direct consequence of how the material came into being.
 
 ---
 
@@ -68,7 +68,7 @@ The method split follows the same logic:
 | Electric warmer | Holds the resin below combustion | Cleanest, least smoke |
 | Open flame | Chars the sap on contact | Throws the appeal away |
 
-The message of the table is that a resin rewards a gentle, controlled heat source — and the family's own name is really a reminder about how to warm it. Treat a resin like a stick and light it directly, and its best qualities vanish in a flash of scorch.
+The message of the table is that a resin rewards a gentle, controlled heat source, and the family's own name is really a reminder about how to warm it. Treat a resin like a stick and light it directly, and its best qualities vanish in a flash of scorch.
 
 ---
 
@@ -78,20 +78,20 @@ The message of the table is that a resin rewards a gentle, controlled heat sourc
 
 Put a small piece on a low flame and watch. A clean, well-cured resin softens into a glossy puddle that spreads evenly and gives off thin, pale vapor; a damp or dusty piece sputters, darkens at the edges, and throws a thicker, acrid plume. The chain runs: gentle heat → the outer surface liquifies first → the pool spreads and the volatiles lift off in order → the leftover residue stays dry and pale if the resin was clean, dark and tacky if it was not. What the melt shows is the same information the colour check promised, only confirmed in real time.
 
-Smoke colour carries a second signal. Pale, wispy vapor that rises and vanishes is what a clean resin on a low flame should give; a yellowish or sooty smoke points to impurities, dust, or too much heat. Neither observation is a quality guarantee on its own — it is simply that a resin's physical history leaves marks on how it burns, and a patient eye can read them.
+Smoke colour carries a second signal. Pale, wispy vapor that rises and vanishes is what a clean resin on a low flame should give; a yellowish or sooty smoke points to impurities, dust, or too much heat. Neither observation is a quality guarantee on its own; it is simply that a resin's physical history leaves marks on how it burns, and a patient eye can read them.
 
 ---
 
 ## Chemistry, reported honestly
 
-**Direct answer:** Only one member of the family has named, published chemistry — frankincense, whose resin holds boswellic acids (chiefly AKBA), the target of lab work that this site reads as preliminary, not as clinical proof.
+**Direct answer:** Only one member of the family has named, published chemistry: frankincense, whose resin holds boswellic acids (chiefly AKBA), the target of lab work that this site reads as preliminary, not as clinical proof.
 
 The published record is patchy, and this page will not invent a molecule the corpus never names:
 
-- **Frankincense** — boswellic acids (AKBA), studied in the laboratory; the entity page labels medicinal claims as preliminary, not established fact.
-- **Pine resin** — resin acids joined to a volatile turpentine fraction; the refined solid known as rosin or colophony is what remains after the turpentine is boiled off.
-- **Agarwood** — sesquiterpenes and related compounds, shared with the woody family.
-- **Sweetgum** — recorded only as "balsamic chemistry," with no single molecule named.
+- **Frankincense**: boswellic acids (AKBA), studied in the laboratory; the entity page labels medicinal claims as preliminary, not established fact.
+- **Pine resin**: resin acids joined to a volatile turpentine fraction; the refined solid known as rosin or colophony is what remains after the turpentine is boiled off.
+- **Agarwood**: sesquiterpenes and related compounds, shared with the woody family.
+- **Sweetgum**: recorded only as "balsamic chemistry," with no single molecule named.
 
 The restraint is intentional. Aroma writing that invents a chemical name to sound authoritative is borrowing credibility it has not earned, and a description that is already honest does not need the garnish.
 
@@ -129,10 +129,10 @@ Agarwood is the case where resin and wood cannot be separated: the sap saturates
 
 **Direct answer:** The family's nearest relatives are the balsamic resins, myrrh (没药) and benzoin (安息香), which are the same physical class of material but tilt toward sweetness instead of the clean sap register.
 
-- **Myrrh** — bitter, earthy, balsamic resin, the traditional partner to frankincense. See [myrrh](/ingredients/myrrh/).
-- **Benzoin** — a sweet, vanilla-toned balsamic resin that works as a fixative. See [benzoin](/ingredients/benzoin/).
+- **Myrrh**: bitter, earthy, balsamic resin, the traditional partner to frankincense. See [myrrh](/ingredients/myrrh/).
+- **Benzoin**: a sweet, vanilla-toned balsamic resin that works as a fixative. See [benzoin](/ingredients/benzoin/).
 
-Both live in the balsamic family because their character foregrounds sweetness and vanilla over the dry, clean register — but they are the same stuff physically. A resin does not switch families by changing substance; it switches families by which register a writer decides to lead with.
+Both live in the balsamic family because their character foregrounds sweetness and vanilla over the dry, clean register, but they are the same stuff physically. A resin does not switch families by changing substance; it switches families by which register a writer decides to lead with.
 
 ---
 
@@ -170,7 +170,7 @@ The map makes plain that the family is not one flavor: a bright frankincense and
 
 ## A blender's decision table
 
-**Direct answer:** A second, action-shaped way to read the family is by function — which resin lifts, which anchors, and which one warms a blend without piling on smoke.
+**Direct answer:** A second, action-shaped way to read the family is by function, which resin lifts, which anchors, and which one warms a blend without piling on smoke.
 
 | What you want | Pick | Why |
 |---|---|---|
@@ -186,14 +186,14 @@ Read together, the two tables hand a blender the same information twice (once by
 
 ## Raw Gum vs Rosin: One Material, Two Behaviours
 
-**Direct answer:** Pine resin shows the family's widest internal gap — raw gum is a soft, smoky aromatic resin, while rosin (colophony) is the hard, high-melting solid left once the volatile turpentine is distilled away, and the two serve opposite jobs.
+**Direct answer:** Pine resin shows the family's widest internal gap: raw gum is a soft, smoky aromatic resin, while rosin (colophony) is the hard, high-melting solid left once the volatile turpentine is distilled away, and the two serve opposite jobs.
 
 | Stage | Form | Behaviour under heat | Typical use |
 |---|---|---|---|
 | Raw gum | Soft oleoresin leaking from bark | Melts and smokes like a resin | Aromatic, incense, traditional use |
 | Rosin (colophony) | Hard, glassy solid | High-melting, barely flows | Adhesive, bow rosin, industrial |
 
-The distinction matters because a shopper who sees "pine resin" and "rosin" on two labels may read them as unrelated products, when they are the front and back of one material. The gum is the aromatic stage — soft, sticky, and full of the volatile fraction that carries the scent; the rosin is what is left after those volatiles are gone, a hard solid that has traded its smell for adhesive strength. Burn rosin as incense and you get almost nothing; try to use raw gum as glue and you get a mess. The two are the same resin at opposite ends of one distillation chain.
+The distinction matters because a shopper who sees "pine resin" and "rosin" on two labels may read them as unrelated products, when they are the front and back of one material. The gum is the aromatic stage: soft, sticky, and full of the volatile fraction that carries the scent; the rosin is what is left after those volatiles are gone, a hard solid that has traded its smell for adhesive strength. Burn rosin as incense and you get almost nothing; try to use raw gum as glue and you get a mess. The two are the same resin at opposite ends of one distillation chain.
 
 ---
 
@@ -203,7 +203,7 @@ The distinction matters because a shopper who sees "pine resin" and "rosin" on t
 
 The pattern is striking in its consistency. Frankincense and myrrh anchor temple and church fumigation across the Mediterranean and the Middle East; agarwood grounds the incense ceremonies of East Asia; pine resin and sweetgum show up in folk and traditional use where a sticky, aromatic sap was the readiest material at hand. The common thread is not one culture borrowing from another, but one physical property being discovered independently: a resin gives off its scent through melting, so it produces a clean, low-wood-smoke aroma that suits enclosed sacred spaces. What differs is only which tree happened to grow nearby.
 
-That cross-cultural echo is worth naming because it guards against a common misconception — that the resinous family is "the church scent" or "the temple scent." It is neither; it is the material that many traditions reached for when they wanted a clean, long, low-smoke burn, and the family name describes the stuff, not any one ritual.
+That cross-cultural echo is worth naming because it guards against a common misconception; that the resinous family is "the church scent" or "the temple scent." It is neither; it is the material that many traditions reached for when they wanted a clean, long, low-smoke burn, and the family name describes the stuff, not any one ritual.
 
 ---
 
@@ -217,7 +217,7 @@ The reason is volatility. A bright, low-molecular aromatic evaporates within min
 
 ## Resins inside finished formats
 
-**Direct answer:** A resin rarely reaches a burner as a bare tear — in sticks and cones it is ground to powder, folded into a combustible binder, and shaped, which changes how the same material burns.
+**Direct answer:** A resin rarely reaches a burner as a bare tear: in sticks and cones it is ground to powder, folded into a combustible binder, and shaped, which changes how the same material burns.
 
 Grinding a resin into fine powder and kneading it with a binder does two things. First, it spreads the resin thinly through the dough → the heat reaches more surface area → the scent releases more evenly than a lump would. Second, it lets the resin ride a wooden or charcoal carrier → the stick smolders on its own → the resin's clean melt character gets folded into a steadier, smoke-laden burn. The trade is real: a bare tear on a warm plate is the purest expression of the family's bright register, while a resin inside a finished stick swaps some of that clarity for convenience and a longer, hands-off burn.
 
@@ -225,7 +225,7 @@ Grinding a resin into fine powder and kneading it with a binder does two things.
 
 ## Keeping resins fresh in storage
 
-**Direct answer:** Resins keep longest cool, dark, and dry in a sealed jar — heat, light, and open air are what slowly dull a tear and leave it sticky or crumbly over time.
+**Direct answer:** Resins keep longest cool, dark, and dry in a sealed jar: heat, light, and open air are what slowly dull a tear and leave it sticky or crumbly over time.
 
 The mechanism is the same oxidation chain that formed the resin, now running toward decay: exposure to warm air → the surface volatiles drift off → the remaining sap oxidizes → the piece darkens and its bright top note fades. A sealed glass jar in a cool cupboard slows that chain by cutting off the air and light that drive it; a paper bag on a sunny shelf speeds it up. The result is that an older piece still melts and still smells, but the bright, clean register, the very thing the family is named for, is the first casualty of careless storage.
 
@@ -233,7 +233,7 @@ The mechanism is the same oxidation chain that formed the resin, now running tow
 
 ## Reading a resin by eye
 
-**Direct answer:** Before any heat touches a resin, its surface already reports its age and cure — translucency, gloss, and how it snaps under a fingernail are three quiet signals a buyer can read at the counter.
+**Direct answer:** Before any heat touches a resin, its surface already reports its age and cure: translucency, gloss, and how it snaps under a fingernail are three quiet signals a buyer can read at the counter.
 
 A clean, well-cured piece tends to be translucent at the edge, with a faint gloss and a clean snap when pressed; an older or damp piece turns opaque, dull, and crumbly, and may leave a tacky smear on the fingers. The logic is the oxidation chain again, running backward: a fresh tear keeps its volatile surface intact → it reads glassy and glossy → it snaps cleanly; a neglected piece has shed those volatiles → the surface dulls and dries → it crumbles instead of snapping. These signs do not replace the melt test, but they cost nothing and filter out the worst stock before you spend anything.
 
@@ -257,9 +257,9 @@ The canonical list and the per-entity tags agree: the resinous tag shows up on t
 - A pine resin does not *know* it is resinous in one blend and balsamic in another; the writer assigns the label according to which register they want in front.
 - The split earns its keep because it predicts behaviour ("resinous" tells you to reach for gentle heat, "balsamic" tells you to expect sweetness) and that predictive use is the only one worth defending.
 
-**A sharper view:** the real trap in this family is not mixing up resinous with balsamic, but treating "resin" as a guarantee of quality. A resin is a physical class, not a grade — a dark, damp, badly cured frankincense is still a resin, just a poor one. My rule: read the family label for what it says about heat and register, and read the tear itself for what it says about quality. Those are two different questions, and the moment a buyer merges them, they end up paying premium prices for low-grade sap.
+**A sharper view:** the real trap in this family is not mixing up resinous with balsamic, but treating "resin" as a guarantee of quality. A resin is a physical class, not a grade: a dark, damp, badly cured frankincense is still a resin, just a poor one. My rule: read the family label for what it says about heat and register, and read the tear itself for what it says about quality. Those are two different questions, and the moment a buyer merges them, they end up paying premium prices for low-grade sap.
 
-*This is the author's editorial view and experience — not a verified fact.*
+*This is the author's editorial view and experience, not a verified fact.*
 
 ---
 
@@ -276,19 +276,19 @@ The canonical list and the per-entity tags agree: the resinous tag shows up on t
 ## FAQ
 
 ### Q: What counts as a resinous scent?
-The smell of hardened tree sap — gum that leaves the bark as a sticky gum, dries into tears or blocks, and gives up its scent by melting under heat. The four named members are agarwood, frankincense, pine-resin, and sweetgum, all listed in [aroma.json](https://data.incensehub.org/datasets/aroma.json).
+The smell of hardened tree sap: gum that leaves the bark as a sticky gum, dries into tears or blocks, and gives up its scent by melting under heat. The four named members are agarwood, frankincense, pine-resin, and sweetgum, all listed in [aroma.json](https://data.incensehub.org/datasets/aroma.json).
 
 ### Q: How is resinous different from balsamic?
 Both words point at the same gum-resin, but they stress opposite sides of it. "Resinous" names a dry, clean, aromatic register, with frankincense as the model; "balsamic" names a warm, vanilla-toned register, with benzoin and myrrh as the models. Pine resin and sweetgum sit in both camps, which is why the two families bleed into each other.
 
 ### Q: Is agarwood actually a resin?
-It is resin-soaked wood rather than a free-standing tear. When an *Aquilaria* tree is injured or infected, it floods its own heartwood with sap, and the gum soaks into the fibres so the two become inseparable. That makes agarwood resinous, woody, and sweet all at once — the deepest voice in the family.
+It is resin-soaked wood rather than a free-standing tear. When an *Aquilaria* tree is injured or infected, it floods its own heartwood with sap, and the gum soaks into the fibres so the two become inseparable. That makes agarwood resinous, woody, and sweet all at once: the deepest voice in the family.
 
 ### Q: Why heat a resin instead of burning it?
 Because its scent comes out through melting, and a flame skips that step. Warm a resin gently and the aromatics lift off as vapor; hold a flame to it and the surface chars before anything fragrant can escape. A charcoal tab is the old way, an electric warmer the cleanest. See the [frankincense incense guide](/blog/frankincense-incense/).
 
 ### Q: What is the flagship resin in Chinese incense?
-Frankincense (乳香) — bright and citrus-like, the classic heated ritual resin, paired with myrrh by long habit. See the [frankincense entity page](/ingredients/frankincense/).
+Frankincense (乳香): bright and citrus-like, the classic heated ritual resin, paired with myrrh by long habit. See the [frankincense entity page](/ingredients/frankincense/).
 
 ### Q: Does frankincense have health benefits?
 The entity page treats medicinal claims about frankincense as preliminary, not established clinical fact. Its boswellic acids are the subject of laboratory study, but burning the resin as incense is an aromatic and ritual practice, not a treatment. This page makes no health claims.
@@ -300,17 +300,17 @@ Plot it on depth and sweetness. A bright, low-sweetness resin like frankincense 
 They are two stages of one material. Raw pine gum is the soft oleoresin that leaks from cut bark and melts like a resin; rosin (colophony) is the hard, high-melting solid left after the volatile turpentine fraction is distilled off. The gum is for scent, the rosin for adhesives and industrial uses. See the [pine resin entity page](/ingredients/pine-resin/).
 
 ### Q: Does calling something a "resin" mean it is high quality?
-No. A resin is a physical class, not a grade — a dark, damp, badly cured frankincense is still a resin, just a poor one. The family label tells you about heat and register; quality comes from the tear itself, its colour and clarity and the care behind its harvest and drying. Those are two separate questions, and a label that leans on "resin" as a mark of quality is telling you less than it looks like.
+No. A resin is a physical class, not a grade: a dark, damp, badly cured frankincense is still a resin, just a poor one. The family label tells you about heat and register; quality comes from the tear itself, its colour and clarity and the care behind its harvest and drying. Those are two separate questions, and a label that leans on "resin" as a mark of quality is telling you less than it looks like.
 
 ### Q: Why do so many unrelated traditions use resins in their rituals?
-Because the material's melting behaviour fits the job. A resin gives off a clean, low-wood-smoke aroma through melting rather than smouldering, which suits enclosed sacred spaces and long ceremonies, so temple, church, and folk traditions reached for whichever resinous tree grew nearby — frankincense and myrrh in the Mediterranean, agarwood in East Asia, pine resin and sweetgum elsewhere. The family name describes the stuff, not any one ritual.
+Because the material's melting behaviour fits the job. A resin gives off a clean, low-wood-smoke aroma through melting rather than smouldering, which suits enclosed sacred spaces and long ceremonies, so temple, church, and folk traditions reached for whichever resinous tree grew nearby: frankincense and myrrh in the Mediterranean, agarwood in East Asia, pine resin and sweetgum elsewhere. The family name describes the stuff, not any one ritual.
 
 ---
 
 ## Sources
 
-- [aroma.json](https://data.incensehub.org/datasets/aroma.json) — the resinous `DefinedTerm` and its four member ingredients.
-- Entity pages: [frankincense](/ingredients/frankincense/), [pine resin](/ingredients/pine-resin/), [sweetgum](/ingredients/sweetgum/), [agarwood](/ingredients/agarwood/), [myrrh](/ingredients/myrrh/), [benzoin](/ingredients/benzoin/) — cross-checked for aroma character and the published chemistry statements.
+- [aroma.json](https://data.incensehub.org/datasets/aroma.json): the resinous `DefinedTerm` and its four member ingredients.
+- Entity pages: [frankincense](/ingredients/frankincense/), [pine resin](/ingredients/pine-resin/), [sweetgum](/ingredients/sweetgum/), [agarwood](/ingredients/agarwood/), [myrrh](/ingredients/myrrh/), [benzoin](/ingredients/benzoin/): cross-checked for aroma character and the published chemistry statements.
 
 ---
 
@@ -323,4 +323,4 @@ Because the material's melting behaviour fits the job. A resin gives off a clean
 - [Frankincense incense guide](/blog/frankincense-incense/)
 - [Incense Material Comparison Matrix](/blog/incense-material-comparison-matrix/)
 
-**Natural next step:** see how frankincense pairs with myrrh, or explore the sweet side of the family in the [balsamic neighbors](/ingredients/benzoin/) — or return to the full map on the [aroma families hub](/blog/incense-aroma-families/).
+**Natural next step:** see how frankincense pairs with myrrh, or explore the sweet side of the family in the [balsamic neighbors](/ingredients/benzoin/): or return to the full map on the [aroma families hub](/blog/incense-aroma-families/).

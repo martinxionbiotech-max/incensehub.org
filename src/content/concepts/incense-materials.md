@@ -8,7 +8,7 @@ status: published
 last_reviewed: "2026-11-24"
 ---
 
-**Direct answer:** An incense material is any substance that carries or releases scent when warmed or burned — wood, resin, root, leaf, flower, seed, animal secretion, or mineral. The useful question is never "is it natural?" It is "which material is this, in what form, at what grade, and what was done to it after harvest?" Those four answers can be checked. The word "natural" cannot.
+**Direct answer:** An incense material is any substance that carries or releases scent when warmed or burned: wood, resin, root, leaf, flower, seed, animal secretion, or mineral. The useful question is never "is it natural?" It is "which material is this, in what form, at what grade, and what was done to it after harvest?" Those four answers can be checked. The word "natural" cannot.
 
 ## Key facts
 
@@ -49,7 +49,7 @@ A resin, a wood, a root, and an oil can all smell of the same forest and behave 
 | Seed and fruit | cardamom, clove, star anise | species + volatile oil content | spent material, re-oiling |
 | Animal and mineral | ambergris, musk, realgar | origin + legal status | prohibition, synthetic stand-ins |
 
-This is the first page of the site's material layer: 150 ingredient records, each with a botanical name, a Chinese name, an aroma profile, and a related-materials list. The records are the atoms. This page is the grammar — how to read a claim about any one of them.
+This is the first page of the site's material layer: 150 ingredient records, each with a botanical name, a Chinese name, an aroma profile, and a related-materials list. The records are the atoms. This page is the grammar: how to read a claim about any one of them.
 
 ## The four questions, in order
 
@@ -110,7 +110,7 @@ The practical rule: whenever you see a grade word, ask which of the five it belo
 
 Two rules make the ladder useful. **First, the ladder is not a hierarchy of truth.** A document can be forged and a nose can be fooled, but both are cheap and both eliminate whole categories of fraud before you spend on a laboratory. **Second, stop at the first rung that settles your decision.** If a €40 bag of frankincense has bark in it, you do not need GC-MS; you need a sieve.
 
-The ladder also has a blind spot worth naming. Rungs 1–3 test the sample in front of you. They say nothing about the next bag. Only a retained sample, a batch record, and a supplier who will repeat the result give you consistency — and consistency is what a production buyer is actually purchasing.
+The ladder also has a blind spot worth naming. Rungs 1–3 test the sample in front of you. They say nothing about the next bag. Only a retained sample, a batch record, and a supplier who will repeat the result give you consistency, and consistency is what a production buyer is actually purchasing.
 
 ## What each method can and cannot prove
 
@@ -118,7 +118,7 @@ The ladder also has a blind spot worth naming. Rungs 1–3 test the sample in fr
 
 **Documents** establish that a shipment was declared and cleared. A CITES permit for *Aquilaria* proves the wood moved legally; it does not prove species, resin load, or that the permit refers to this piece. Permits attach to consignments, and consignments get split.
 
-**Sensory assessment** is stronger than it is usually given credit for, within limits. A trained nose can separate *Boswellia* species, detect kerosene or synthetic musks, and notice the flat, thin profile of re-oiled spent material. It cannot quantify adulteration at 5%, and it degrades with fatigue — which is why professional graders work in short sessions with reference samples.
+**Sensory assessment** is stronger than it is usually given credit for, within limits. A trained nose can separate *Boswellia* species, detect kerosene or synthetic musks, and notice the flat, thin profile of re-oiled spent material. It cannot quantify adulteration at 5%, and it degrades with fatigue, which is why professional graders work in short sessions with reference samples.
 
 **Water tests** measure average density. They are informative for agarwood and useless for powders, oils, and resins. They can be gamed by loading a light piece with dense oil, which is precisely the fraud the test is supposed to catch.
 
@@ -128,13 +128,13 @@ The ladder also has a blind spot worth naming. Rungs 1–3 test the sample in fr
 
 **DNA barcoding** answers species, and it has become practical for agarwood specifically: Tanaka and Ito used *trnL–trnF* and *matK* sequences to identify source species in commercial samples, and a follow-up study applied barcoding to Indonesian agarwood. The limitation is the material itself. Wood is dead tissue with degraded DNA, and processed powders and oils often contain none that is amplifiable. Barcoding works best on chips and unfinished wood; it is weakest exactly where fraud is easiest.
 
-**Raman spectroscopy with chemometrics** sits at the top of the ladder for oils. Huang and colleagues used it to authenticate agarwood essential oils and detect adulteration, which matters because agarwood oil is one of the most expensive and most stretched oils in the trade. The method is fast and non-destructive, but it needs a validated model — a Raman spectrum without a reference library is a picture of a spectrum, not an answer.
+**Raman spectroscopy with chemometrics** sits at the top of the ladder for oils. Huang and colleagues used it to authenticate agarwood essential oils and detect adulteration, which matters because agarwood oil is one of the most expensive and most stretched oils in the trade. The method is fast and non-destructive, but it needs a validated model: a Raman spectrum without a reference library is a picture of a spectrum, not an answer.
 
 ## Form changes the test
 
 **Direct answer:** The same material requires different verification depending on whether you buy it as chips, powder, resin, oil, or a finished stick.
 
-**Chips and pieces.** You can see grain, cut them, smell the fresh surface, and run a water test. This is the most verifiable form and the one where treatment fraud is most visible — oil loading leaves a sheen, dye pools in cracks, and the interior tells a different story from the exterior.
+**Chips and pieces.** You can see grain, cut them, smell the fresh surface, and run a water test. This is the most verifiable form and the one where treatment fraud is most visible: oil loading leaves a sheen, dye pools in cracks, and the interior tells a different story from the exterior.
 
 **Powder.** You lose anatomy and gain homogeneity. Powder is where species substitution and spent-material blending hide, because a fine powder looks like a fine powder. Sieve data, colour under magnification, and a solvent extract are the practical checks.
 
@@ -154,7 +154,7 @@ Concealed substitution has four recurring mechanisms:
 
 1. **Species substitution.** A cheaper species sold under a premium name. The classic cases are Indian versus Australian sandalwood, *Boswellia papyrifera* sold as *B. sacra*, and *Pterocarpus* sold as red sandalwood.
 2. **Part substitution.** Heartwood replaced by sapwood, rhizome replaced by root, flower replaced by leaf. The species may be correct and the part wrong, which is why "100% vetiver" can still be a bad buy.
-3. **Dilution.** A genuine material stretched with a neutral carrier — fractionated coconut oil in absolutes, propylene glycol in fragrance oils, water in "pure" hydrosols. Dilution is the dominant oil fraud because it is cheap, hard to see, and often technically legal if the label says "blend."
+3. **Dilution.** A genuine material stretched with a neutral carrier: fractionated coconut oil in absolutes, propylene glycol in fragrance oils, water in "pure" hydrosols. Dilution is the dominant oil fraud because it is cheap, hard to see, and often technically legal if the label says "blend."
 4. **Reconstitution.** Spent material re-oiled, or a synthetic accord built to mimic a natural profile and sold with a botanical name. This is the fastest-growing category, because modern flavour and fragrance chemistry can produce convincing reconstructions at a fraction of the natural cost.
 
 The disclosure test sorts them. Ask: if I analysed this, would the seller's description still be accurate? If the answer is no, the issue is not substitution. It is misdescription.
@@ -179,7 +179,7 @@ The disclosure test sorts them. Ask: if I analysed this, would the seller's desc
 
 **Direct answer:** Absolute price per kilogram is nearly meaningless across forms. Convert every quote to price per unit of aroma-bearing fraction, then compare.
 
-Consider two sandalwood offers. One is $120/kg for powder at 4% volatile oil; the other is $400/kg for powder at 2% volatile oil. Per kilogram, the first looks cheaper. Per kilogram of oil, the first costs $3,000 and the second $20,000 — the opposite conclusion. The denominator decides the answer, and sellers know most buyers never change it.
+Consider two sandalwood offers. One is $120/kg for powder at 4% volatile oil; the other is $400/kg for powder at 2% volatile oil. Per kilogram, the first looks cheaper. Per kilogram of oil, the first costs $3,000 and the second $20,000: the opposite conclusion. The denominator decides the answer, and sellers know most buyers never change it.
 
 Three price signals are worth watching:
 
@@ -230,7 +230,7 @@ The practical instrument is a batch record: retained sample, measurement date, m
 
 ## How to read a certificate of analysis
 
-**Direct answer:** A COA is a scope document. It tells you what was tested, on which sample, using which method — and it is silent on everything else.
+**Direct answer:** A COA is a scope document. It tells you what was tested, on which sample, using which method, and it is silent on everything else.
 
 Read it in this order:
 
@@ -244,7 +244,7 @@ The most common failure is scope mismatch: a genuine certificate for the wrong m
 
 ## Sourcing: three questions that predict the relationship
 
-**Direct answer:** Supplier quality shows up in how they answer questions about the boring parts — lots, storage, and failure.
+**Direct answer:** Supplier quality shows up in how they answer questions about the boring parts: lots, storage, and failure.
 
 Ask what happens when a batch fails your incoming check. A supplier with a real quality system will describe a return process, a credit, and a root-cause conversation. A trader will describe a discount. Ask for the last three lot numbers and their measured oil content. A supplier who cannot produce them is not tracking the variable that determines your product. Ask how the material was stored before it reached you. The answer predicts mould, pests, and scent loss more reliably than any grade word.
 
@@ -293,48 +293,48 @@ Ask for the botanical name and the plant part, then compare the price to the mar
 The pillar is the grammar; these pages are the vocabulary. Each cluster takes one layer of the four-question frame and works it through.
 
 **Identity and reference**
-- [Incense ingredients glossary](/blog/incense-ingredients-glossary/) — 150 materials, names, and plant parts.
-- [Incense terminology reference](/blog/incense-terminology-reference/) — the words the trade uses, and where they come from.
-- [Plant sources of incense scents](/blog/plant-sources-of-incense-scents/) — which plant families supply which aromas.
-- [Incense materials and techniques](/blog/incense-materials-techniques-forms/) — how form follows from material.
-- [Material comparison matrix](/blog/incense-material-comparison-matrix/) — seven classics in one table.
+- [Incense ingredients glossary](/blog/incense-ingredients-glossary/): 150 materials, names, and plant parts.
+- [Incense terminology reference](/blog/incense-terminology-reference/): the words the trade uses, and where they come from.
+- [Plant sources of incense scents](/blog/plant-sources-of-incense-scents/): which plant families supply which aromas.
+- [Incense materials and techniques](/blog/incense-materials-techniques-forms/): how form follows from material.
+- [Material comparison matrix](/blog/incense-material-comparison-matrix/): seven classics in one table.
 
 **Authentication and fraud**
-- [Material authentication methods](/blog/incense-material-authentication-methods/) — the five-rung ladder in practice.
-- [Substitution cross-reference](/blog/incense-substitution-cross-reference/) — what each label word can and cannot prove.
-- [Incense authentication database](/blog/incense-authentication-database/) — the evidence record behind the claims.
-- [Qinan buying and authentication](/blog/qinan-buying-authentication/) — the highest-risk agarwood grade.
-- [Natural vs synthetic incense](/blog/natural-vs-synthetic-incense/) — what the distinction can and cannot carry.
-- [What makes incense natural](/blog/what-makes-incense-natural/) — the definitional problem in full.
+- [Material authentication methods](/blog/incense-material-authentication-methods/): the five-rung ladder in practice.
+- [Substitution cross-reference](/blog/incense-substitution-cross-reference/): what each label word can and cannot prove.
+- [Incense authentication database](/blog/incense-authentication-database/): the evidence record behind the claims.
+- [Qinan buying and authentication](/blog/qinan-buying-authentication/): the highest-risk agarwood grade.
+- [Natural vs synthetic incense](/blog/natural-vs-synthetic-incense/): what the distinction can and cannot carry.
+- [What makes incense natural](/blog/what-makes-incense-natural/): the definitional problem in full.
 
 **Material families**
-- [Woody aroma family](/blog/woody-aroma-family/) — the structural base of most blends.
-- [Resinous aroma family](/blog/resinous-aroma-family/) — resins, balsams, and gums.
-- [Floral aroma family](/blog/floral-aroma-family/) — flowers, absolutes, and reconstructions.
-- [Borneol vs camphor](/blog/borneol-vs-camphor/) — a substitution pair that changes the blend.
-- [Essential oils in incense](/blog/essential-oils-in-incense/) — what an oil contributes and what it costs.
-- [Agarwood vs sandalwood](/blog/agarwood-vs-sandalwood/) — two woods, two failure modes.
-- [Sandalwood vs red sandalwood](/blog/sandalwood-vs-red-sandalwood/) — the species trap in one comparison.
+- [Woody aroma family](/blog/woody-aroma-family/): the structural base of most blends.
+- [Resinous aroma family](/blog/resinous-aroma-family/): resins, balsams, and gums.
+- [Floral aroma family](/blog/floral-aroma-family/): flowers, absolutes, and reconstructions.
+- [Borneol vs camphor](/blog/borneol-vs-camphor/): a substitution pair that changes the blend.
+- [Essential oils in incense](/blog/essential-oils-in-incense/): what an oil contributes and what it costs.
+- [Agarwood vs sandalwood](/blog/agarwood-vs-sandalwood/): two woods, two failure modes.
+- [Sandalwood vs red sandalwood](/blog/sandalwood-vs-red-sandalwood/): the species trap in one comparison.
 
 **Sourcing and production**
-- [Bulk ingredient sourcing](/blog/bulk-incense-ingredient-sourcing/) — lots, MOQs, and incoming checks.
-- [Incense spec sheet and COA](/blog/incense-spec-sheet-coa/) — how to write and read one.
-- [Incense manufacturing quality control](/blog/incense-manufacturing-quality-control/) — batch records and release criteria.
-- [How incense powder is made](/blog/how-incense-powder-is-made/) — milling, sieving, and what changes.
-- [Incense storage and longevity](/blog/incense-storage-longevity/) — shelf life by form.
+- [Bulk ingredient sourcing](/blog/bulk-incense-ingredient-sourcing/): lots, MOQs, and incoming checks.
+- [Incense spec sheet and COA](/blog/incense-spec-sheet-coa/): how to write and read one.
+- [Incense manufacturing quality control](/blog/incense-manufacturing-quality-control/): batch records and release criteria.
+- [How incense powder is made](/blog/how-incense-powder-is-made/): milling, sieving, and what changes.
+- [Incense storage and longevity](/blog/incense-storage-longevity/): shelf life by form.
 
 **Pillars and data**
-- [Agarwood and sandalwood](/agarwood-sandalwood/) — the two most counterfeited woods.
-- [Chinese incense history and culture](/chinese-incense/) — where the material vocabulary came from.
-- [Incense safety](/safety/) — smoke, ventilation, and exposure.
-- [Ingredient database](/ingredients/) — 150 entity records with botanical names.
+- [Agarwood and sandalwood](/agarwood-sandalwood/): the two most counterfeited woods.
+- [Chinese incense history and culture](/chinese-incense/): where the material vocabulary came from.
+- [Incense safety](/safety/): smoke, ventilation, and exposure.
+- [Ingredient database](/ingredients/): 150 entity records with botanical names.
 
 ## Sources
 
 - Tanaka, S., and Ito, M. "DNA barcoding for identification of agarwood source species using trnL-trnF and matK DNA sequences." *Journal of Natural Medicines* 74 (2020): 42–50. [DOI](https://doi.org/10.1007/s11418-019-01338-z).
 - Tanaka, S., et al. "Species identification of Indonesian agarwood using a DNA-barcoding method." *Journal of Natural Medicines* 74 (2020): 323–330. [DOI](https://doi.org/10.1007/s11418-019-01362-z).
 - Huang, X., et al. "An integrated approach utilizing Raman spectroscopy and chemometrics for authentication and detection of adulteration of agarwood essential oils." *Frontiers in Chemistry* 10 (2022): 1036082. [DOI](https://doi.org/10.3389/fchem.2022.1036082).
-- Shivanand, P., et al. "Agarwood — The Fragrant Molecules of a Wounded Tree." *Molecules* 27, no. 11 (2022): 3386. [DOI](https://doi.org/10.3390/molecules27113386).
+- Shivanand, P., et al. "Agarwood: The Fragrant Molecules of a Wounded Tree." *Molecules* 27, no. 11 (2022): 3386. [DOI](https://doi.org/10.3390/molecules27113386).
 - Fu, C. C., et al. "Deciphering the roles of bacterial and fungal communities in the formation and quality of agarwood." *Stress Biology* 4 (2024): 40. [DOI](https://doi.org/10.1007/s44154-024-00179-5).
 - Kew Plants of the World Online. [*Aquilaria*](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30003372-2) and [*Santalum*](https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30003372-2). Accessed November 2026.
 - CITES. [Appendices I, II and III](https://cites.org/eng/app/appendices.php). Accessed November 2026.
@@ -345,11 +345,11 @@ The pillar is the grammar; these pages are the vocabulary. Each cluster takes on
 
 ## Related Resources
 
-- [Agarwood and sandalwood](/agarwood-sandalwood/) — the wood pillar.
-- [Chinese incense](/chinese-incense/) — history, 香道, and classical manuals.
-- [Ingredient database](/ingredients/) — 150 material records.
-- [Incense safety](/safety/) — smoke and exposure.
-- [Data site](https://data.incensehub.org/) — terminology, relationships, and downloads.
+- [Agarwood and sandalwood](/agarwood-sandalwood/): the wood pillar.
+- [Chinese incense](/chinese-incense/): history, 香道, and classical manuals.
+- [Ingredient database](/ingredients/): 150 material records.
+- [Incense safety](/safety/): smoke and exposure.
+- [Data site](https://data.incensehub.org/): terminology, relationships, and downloads.
 
 ## Summary
 
