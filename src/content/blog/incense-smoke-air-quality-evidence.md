@@ -11,12 +11,12 @@ brand: "IncenseHub"
 author: "IncenseHub Editorial Team"
 ---
 
-**Direct answer:** A gram of incense puts about 45 milligrams of particles into the air; cigarette tobacco is reported at about 10 milligrams. The four-to-one gap measures emission, not risk — and "natural" says what the paste holds, not what the ember gives off.
+**Direct answer:** A gram of incense puts about 45 milligrams of particles into the air; cigarette tobacco is reported at about 10 milligrams. The four-to-one gap measures emission, not risk; and "natural" says what the paste holds, not what the ember gives off.
 
 ## Key facts
 
-- Emission: ~45 mg of particles per gram burned versus ~10 mg/g for cigarettes (ALA; JNMA, PMC7654492) — fine solids, aldehydes, volatile organics, carbon monoxide, and PAHs (PMC9058426).
-- Hanoi homes burning incense showed indoor PM2.5 about 120% higher — a room average near 201 µg/m³ and a one-minute peak near 825 µg/m³.
+- Emission: ~45 mg of particles per gram burned versus ~10 mg/g for cigarettes (ALA; JNMA, PMC7654492) : fine solids, aldehydes, volatile organics, carbon monoxide, and PAHs (PMC9058426).
+- Hanoi homes burning incense showed indoor PM2.5 about 120% higher: a room average near 201 µg/m³ and a one-minute peak near 825 µg/m³.
 - Taiwan childhood exposure was associated with lower lung function; a Singapore cohort linked 20+ years of daily burning to roughly 12% more cardiovascular deaths (PMC8548258). These are associations, not proof of cause in any one person.
 - Airflow is the strongest lever a household controls, and warming resin below ignition (隔火焚香) is the lowest-emission method in common use. No burning product is smoke-free, and none is claimed here to improve health.
 
@@ -24,11 +24,11 @@ author: "IncenseHub Editorial Team"
 
 ## Where the 45 mg/g Figure Comes From
 
-**Direct answer:** The figure measures emission — particle release per gram of incense set against particle release per gram of cigarette tobacco. Two independent sources publish the same pair. It is not a risk equivalence.
+**Direct answer:** The figure measures emission: particle release per gram of incense set against particle release per gram of cigarette tobacco. Two independent sources publish the same pair. It is not a risk equivalence.
 
-Start with the Lung Association's own note: some 45 milligrams of particles come off a gram of incense, which it calls four times a cigarette's yield. The JNMA review "Incense Stick: An Overlooked Source of Health Hazard" (PMC7654492) prints the identical pair of averages — 45 mg/g and 10 mg/g. PMC9058426 then widens the inventory to volatile organic compounds, aldehydes, carbon monoxide, and PAHs.
+Start with the Lung Association's own note: some 45 milligrams of particles come off a gram of incense, which it calls four times a cigarette's yield. The JNMA review "Incense Stick: An Overlooked Source of Health Hazard" (PMC7654492) prints the identical pair of averages: 45 mg/g and 10 mg/g. PMC9058426 then widens the inventory to volatile organic compounds, aldehydes, carbon monoxide, and PAHs.
 
-Read them as averages, not constants: product, binder, and laboratory all move the count. What survives is the ranking — gram for gram, incense emits heavily.
+Read them as averages, not constants: product, binder, and laboratory all move the count. What survives is the ranking: gram for gram, incense emits heavily.
 
 | What the comparison states | Incense | Cigarette | What the ratio cannot say |
 |---|---|---|---|
@@ -78,7 +78,7 @@ Which is why a heavily emitting stick in a cross-ventilated room can sit below a
 
 **Direct answer:** The record shows consistent, dose-shaped associations between heavy burning and respiratory or cardiovascular outcomes, and it cannot show that incense caused any individual case.
 
-- **Hanoi, Vietnam.** Homes that burned incense measured indoor PM2.5 about 120% higher — a room average near 201 µg/m³, a one-minute peak near 825 µg/m³.
+- **Hanoi, Vietnam.** Homes that burned incense measured indoor PM2.5 about 120% higher: a room average near 201 µg/m³, a one-minute peak near 825 µg/m³.
 - **Taiwan.** Children in households burning daily showed lower lung function in work the American Lung Association cites.
 - **Singapore.** A cohort that followed long-term daily home burning for 20+ years reported roughly 12% more cardiovascular deaths (PMC8548258).
 
@@ -106,7 +106,7 @@ The ladder is not a quality ranking. A charcoal session is a deliberate choice w
 
 ## Matching the mitigation to the pollutant
 
-**Direct answer:** No single step clears the whole plume, because solids and gases leave a room by different routes — a filter catches particles, while dilution or adsorption is the only answer to the gas fraction.
+**Direct answer:** No single step clears the whole plume, because solids and gases leave a room by different routes: a filter catches particles, while dilution or adsorption is the only answer to the gas fraction.
 
 | Step | Particles | Gases and VOCs | Mechanism |
 |---|---|---|---|
@@ -123,11 +123,11 @@ The HEPA row needs the caveat marketing omits. A mechanical filter is good at fi
 
 ## The Boundary: Lower Smoke Is Not Clean Air
 
-**Direct answer:** A thinner stick or a warmed resin lowers the amount you breathe, and a lower amount is still an amount — "less" is not "none", and this page will not blur the two.
+**Direct answer:** A thinner stick or a warmed resin lowers the amount you breathe, and a lower amount is still an amount; "less" is not "none", and this page will not blur the two.
 
 Reduction deserves credit without being renamed. Moving from a charcoal-heavy evening to a thin coreless stick twice a week is a real change in exposure; "harm-free" overstates the evidence, and "pointless" understates it. The honest word is directional: the load fell, and direction is what a household can act on.
 
-Equipment claims need the same discipline. A purifier lowers concentration after the fact without changing the fact of combustion; a "low-smoke" label records a manufacturing choice without certifying the air. Neither point argues against the product — both argue for keeping other levers in play. *The author's view, not a medical claim.*
+Equipment claims need the same discipline. A purifier lowers concentration after the fact without changing the fact of combustion; a "low-smoke" label records a manufacturing choice without certifying the air. Neither point argues against the product; both argue for keeping other levers in play. *The author's view, not a medical claim.*
 
 ---
 
@@ -148,11 +148,11 @@ The Hanoi pair shows why. 825 µg/m³ is a one-minute peak; 201 µg/m³ is the a
 
 ## The Shape of a Burn: Rising, Plateau, Decay
 
-**Direct answer:** A room's particle reading does not rise in a straight line — it climbs while material burns, flattens if the burn lasts long enough, and falls after the ember dies, with the worst minutes usually near the end.
+**Direct answer:** A room's particle reading does not rise in a straight line: it climbs while material burns, flattens if the burn lasts long enough, and falls after the ember dies, with the worst minutes usually near the end.
 
 Trace one stick: ignition starts adding solids → removal by leakage and airflow is still working on clean air, so the reading climbs → the climb slows as removal catches up → if the burn lasts, input and removal balance and the reading plateaus → the ember dies, input stops, the curve turns down. The decay half belongs to the room rather than the product, which is why one stick leaves two different afterlives in two different rooms.
 
-Timing has a use. People open a window at lighting and close it when the smell fades — roughly when the particle curve is still falling. Airflow through the decay phase does more than any act at ignition; an extractor left running twenty minutes after the ember dies outlasts a wide-open window for the first two.
+Timing has a use. People open a window at lighting and close it when the smell fades, roughly when the particle curve is still falling. Airflow through the decay phase does more than any act at ignition; an extractor left running twenty minutes after the ember dies outlasts a wide-open window for the first two.
 
 ---
 
@@ -185,7 +185,7 @@ A stick in an empty room adds particles to air nobody is using; beside a sleepin
 | Children or older adults present | Higher caution | Burn less, ventilate more, or move the burn outdoors |
 | Anyone with a respiratory condition | Highest caution | Skip the burn in the shared room; do not treat scent as therapy |
 
-Two boundaries hold the table. No medical claim is made about any group; one concentration lands on bodies of different size and airway sensitivity, which argues for caution rather than diagnosis. And "lowest concern" does not mean the room is clean afterwards — it means nobody was breathing while the air was worst. [The pets and sensitivities page](/blog/incense-pets-sensitivities/) applies the same logic to animals, whose airways and weight put them nearer the sensitive end than most owners expect.
+Two boundaries hold the table. No medical claim is made about any group; one concentration lands on bodies of different size and airway sensitivity, which argues for caution rather than diagnosis. And "lowest concern" does not mean the room is clean afterwards; it means nobody was breathing while the air was worst. [The pets and sensitivities page](/blog/incense-pets-sensitivities/) applies the same logic to animals, whose airways and weight put them nearer the sensitive end than most owners expect.
 
 ---
 
@@ -202,7 +202,7 @@ Two boundaries hold the table. No medical claim is made about any group; one con
 
 Divide rated airflow by room volume, multiply by sixty, and you have the fourth column. The arithmetic is rough (furniture, door gaps, and duct losses take a cut) but it ranks hardware honestly. A ducted hood beats every portable appliance because it removes the plume before it spreads, and it alone also expels carbon monoxide. Recirculating filters cannot, whatever their CADR figure says.
 
-Two questions sort a purifier quickly: how many grams of carbon media does it hold, and is that media impregnated for polar gases. A thin carbon fleece saturates in weeks and then releases what it captured — worse than no carbon stage at all. *The author's view, not a verified fact.*
+Two questions sort a purifier quickly: how many grams of carbon media does it hold, and is that media impregnated for polar gases. A thin carbon fleece saturates in weeks and then releases what it captured; worse than no carbon stage at all. *The author's view, not a verified fact.*
 
 ---
 
@@ -239,7 +239,7 @@ Vocabulary also solves a buying problem. Ask for a 电熏炉 and you will see a 
 
 ### Q: Is burning incense bad for you?
 
-It adds measurable pollution to indoor air, and whether that becomes harm depends on the dose. Per gram the output is heavy — roughly four times a cigarette's, plus a gas fraction. Per session, most people breathe a dilute version across a room rather than a direct draw. Frequency and airflow decide where a household lands.
+It adds measurable pollution to indoor air, and whether that becomes harm depends on the dose. Per gram the output is heavy: roughly four times a cigarette's, plus a gas fraction. Per session, most people breathe a dilute version across a room rather than a direct draw. Frequency and airflow decide where a household lands.
 
 ### Q: Is "natural" incense cleaner to burn?
 
@@ -255,26 +255,26 @@ No. The evidence supports management rather than abstinence: keep air moving dur
 
 ### Q: How can I tell whether my room is actually clearing?
 
-Watch the air, not the clock. If the haze thins within minutes and the room stops smelling of smoke soon after the ember dies, turnover is working. If the smell sits for hours, or returns when a door opens, the room has little exchange and needs an outlet — a far-side window, an exhaust fan, or a door left ajar.
+Watch the air, not the clock. If the haze thins within minutes and the room stops smelling of smoke soon after the ember dies, turnover is working. If the smell sits for hours, or returns when a door opens, the room has little exchange and needs an outlet: a far-side window, an exhaust fan, or a door left ajar.
 
 ## Sources
 
-- American Lung Association, [incense hazard page](https://www.lung.org/blog/incense-burning-dangers) — origin of the per-gram comparison.
-- [JNMA paper on incense sticks as a hazard source](https://pmc.ncbi.nlm.nih.gov/articles/PMC7654492/) (PMC7654492, PMID 34504363) — the 45 mg and 10 mg averages.
-- [Review of incense smoke risks](https://pmc.ncbi.nlm.nih.gov/articles/PMC9058426/) (PMC9058426) — the pollutant inventory used above.
-- [Cohort study of incense smoke and health](https://pmc.ncbi.nlm.nih.gov/articles/PMC8548258/) (PMC8548258) — the Singapore cardiovascular figure.
-- Bootdee et al. (2016) — temple and household particulate measurements.
-- Tran et al. and Hien et al. — Vietnam and Taiwan measurements.
-- [Incense burning and indoor PM10 (Indoor Air study, DOI)](https://doi.org/10.1034/j.1600-0668.2003.00197.x) — peer-reviewed particulate measurement.
-- [Fine particulate emissions from incense burning (IJESD, DOI)](https://doi.org/10.7763/ijesd.2014.v5.483) — emission factors for the fine fraction.
-- [EPA Burn Wise](https://www.epa.gov/burnwise) — combustion particulate and burn practice.
+- American Lung Association, [incense hazard page](https://www.lung.org/blog/incense-burning-dangers): origin of the per-gram comparison.
+- [JNMA paper on incense sticks as a hazard source](https://pmc.ncbi.nlm.nih.gov/articles/PMC7654492/) (PMC7654492, PMID 34504363): the 45 mg and 10 mg averages.
+- [Review of incense smoke risks](https://pmc.ncbi.nlm.nih.gov/articles/PMC9058426/) (PMC9058426): the pollutant inventory used above.
+- [Cohort study of incense smoke and health](https://pmc.ncbi.nlm.nih.gov/articles/PMC8548258/) (PMC8548258): the Singapore cardiovascular figure.
+- Bootdee et al. (2016): temple and household particulate measurements.
+- Tran et al. and Hien et al.: Vietnam and Taiwan measurements.
+- [Incense burning and indoor PM10 (Indoor Air study, DOI)](https://doi.org/10.1034/j.1600-0668.2003.00197.x): peer-reviewed particulate measurement.
+- [Fine particulate emissions from incense burning (IJESD, DOI)](https://doi.org/10.7763/ijesd.2014.v5.483): emission factors for the fine fraction.
+- [EPA Burn Wise](https://www.epa.gov/burnwise): combustion particulate and burn practice.
 
 ## Related Resources
 
-- [Incense, Ventilation & Indoor Air](/blog/incense-ventilation-indoor-air/) — air-change rates and room setup.
-- [Incense Safety Guide](/blog/incense-safety-guide/) — the broader household checklist.
-- [Incense, Pets & Sensitivities](/blog/incense-pets-sensitivities/) — why body size and airway anatomy change the calculation.
-- [Chinese Incense Burners & Tools](/blog/incense-burners-tools/) — heaters, dishes, and the hardware behind the low-emission end.
+- [Incense, Ventilation & Indoor Air](/blog/incense-ventilation-indoor-air/): air-change rates and room setup.
+- [Incense Safety Guide](/blog/incense-safety-guide/): the broader household checklist.
+- [Incense, Pets & Sensitivities](/blog/incense-pets-sensitivities/): why body size and airway anatomy change the calculation.
+- [Chinese Incense Burners & Tools](/blog/incense-burners-tools/): heaters, dishes, and the hardware behind the low-emission end.
 
 **The lowest-smoke method** is set out step by step in [the 隔火焚香 setup guide](/blog/gehuo-fenxiang-setup/).
 
