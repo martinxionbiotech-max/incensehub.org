@@ -47,7 +47,7 @@ Claims about early incense rest on four kinds of evidence, and each answers a na
 | Technical texts | 香谱 manuals, 香乘 | A vocabulary for mixing, and a theory behind it | Whether practice matched the page |
 | Living transmission | Temple and studio use into the 1900s | The craft outlived the rupture | Continuity of any single formula |
 
-Mixing rungs is the commonest way a long history overstates itself. A Ming compiler describing a Song method tells you what a Ming reader was taught; it does not put you inside a Song workshop. That gap does not make the manuals unreliable. It makes them arguments about best practice, written by people with a stake in the answer — closer to a style guide than to a laboratory notebook.
+Mixing rungs is the commonest way a long history overstates itself. A Ming compiler describing a Song method tells you what a Ming reader was taught; it does not put you inside a Song workshop. That gap does not make the manuals unreliable. It makes them arguments about best practice, written by people with a stake in the answer: closer to a style guide than to a laboratory notebook.
 
 Survival is not random either. Bronze, stone and printed paper last; wood, powder, cloth and the inside of a workshop do not. The archive over-represents what was expensive enough to bury or collect and under-represents what was cheap enough to use up. Any sentence beginning "the Chinese have always" should be read against that bias.
 
@@ -55,7 +55,7 @@ Survival is not random either. Bronze, stone and printed paper last; wood, powde
 
 In the earliest layer, fire is the transfer mechanism. Aromatic plant matter goes onto embers, smoke lifts, and the offering is understood to travel upward. The idea that smoke carries an offering is a traditional belief, recorded in ritual usage rather than demonstrated in any text we can cite. What can be said with more confidence is the social consequence: the sequence runs from material placed on fire → smoke rising → contact with the unseen → a specialist who controls the fire → aromatic material acquiring a value separate from its smell. Once the value sits in the material, trade in that material becomes worth organising.
 
-The Han adds a second shift, and it is visible in bronze. The 博山炉 is a mountain-shaped censer, its silhouette a small landscape rather than a plain bowl. A vessel shaped like terrain is doing more than holding embers; it is staging the burn, giving the smoke a miniature mountain to drift across. That is the moment incense becomes interior design as well as ritual — something placed in a room and looked at while it works. The [dedicated Boshan censer page](/blog/boshan-censer/) follows the object's later influence.
+The Han adds a second shift, and it is visible in bronze. The 博山炉 is a mountain-shaped censer, its silhouette a small landscape rather than a plain bowl. A vessel shaped like terrain is doing more than holding embers; it is staging the burn, giving the smoke a miniature mountain to drift across. That is the moment incense becomes interior design as well as ritual: something placed in a room and looked at while it works. The [dedicated Boshan censer page](/blog/boshan-censer/) follows the object's later influence.
 
 One boundary is worth holding. A censer recovered from a tomb proves the object mattered enough to bury; it does not prove the owner burned incense every day. Funerary goods are claims about status and belief, and reading them as a diary of habits is where archaeological caution usually gets lost.
 
@@ -67,7 +67,7 @@ The chain is straightforward: new material reaches the ports → the shelf holds
 
 Buddhism arrives along the same routes and adds both substances and occasions. A religion with regular offering practice creates steady demand; steady demand supports long-distance trade; long-distance trade is what puts agarwood in front of a Chinese blender in the first place.
 
-A port list is not a price list. The appearance of a resin in a trade record says it moved, not that it was common, and the imported woods stayed luxury goods for most of the tradition. The blends that survive in the manuals lean on them precisely because they were scarce — a formula that used a little agarwood to lift a cheaper base was solving an economic problem as much as an aesthetic one.
+A port list is not a price list. The appearance of a resin in a trade record says it moved, not that it was common, and the imported woods stayed luxury goods for most of the tradition. The blends that survive in the manuals lean on them precisely because they were scarce: a formula that used a little agarwood to lift a cheaper base was solving an economic problem as much as an aesthetic one.
 
 ## The Song settlement: heat without flame
 
@@ -75,13 +75,13 @@ The Song is called the peak because three things arrived together and reinforced
 
 **Indirect heating (隔火焚香).** An ember was buried in ash, a thin plate of mica or silver bridged the gap, and the aromatic chip lay on that plate. Nothing ignites. Heat crosses the gap and drives aroma out of the wood. The mechanism explains the prestige: gentle heat → aromatic compounds release in order of volatility → the smoker smells a progression instead of one blast of combustion → attention shifts from "is it burning" to "what is it doing" → appreciation becomes a skill. The [step-by-step setup](/blog/gehuo-fenxiang-setup/) covers the practical details.
 
-**Seal incense (篆香).** Powder is packed into a carved die, lifted out as one ribbon, and lit at its tip, so the fire has only one path to travel. Because the powder burns at a roughly known rate, the trail marks intervals. The boundary: this is a clock only under stable conditions. Loose powder, a draught or damp air all change the rate, which is why the practice belongs to a closed room rather than a busy workshop. It marked time the way a candle marks an evening — usefully, not precisely. The [seal incense guide](/blog/incense-seal-zhuanxiang/) explains the patterns and the technique.
+**Seal incense (篆香).** Powder is packed into a carved die, lifted out as one ribbon, and lit at its tip, so the fire has only one path to travel. Because the powder burns at a roughly known rate, the trail marks intervals. The boundary: this is a clock only under stable conditions. Loose powder, a draught or damp air all change the rate, which is why the practice belongs to a closed room rather than a busy workshop. It marked time the way a candle marks an evening: usefully, not precisely. The [seal incense guide](/blog/incense-seal-zhuanxiang/) explains the patterns and the technique.
 
 **The manuals (香谱).** The genre rests on a body of Song-era works that survive mainly through later quotation. Zhou Jiazhu's 香乘, drafted in 1618 and printed in 1641, names four families of Song manuals (Hong, Yan, Shen and Ye) and complains that each was thin and that they repeated one another. He also records that the Song bibliographer Chen Zhensun catalogued a ten-juan work called 香嚴三昧, now lost. The canon of "three great manuals" is a later construction; the [guide to 香谱](/blog/xiangpu-incense-manuals/) maps what actually survives.
 
 The market behind this literature was state-sized. In 971 the court set up a maritime trade office at Guangzhou, with Hangzhou and Mingzhou following. The [Song History's trade chapter](https://zh.wikisource.org/wiki/宋史/卷186) lists aromatics at the head of the official import basket and records that frankincense was reserved as a state monopoly in the early Song. In the Huangyou era (1049–1054) the annual intake of aromatics and other luxury goods was counted at 530,000 and more; by Zhiping (1064–1067) it had risen by another 100,000. The units are mixed and the basket is broad, so the figure is a ledger line, not an incense budget. It still shows that scent was large enough to govern.
 
-The social frame is recorded in 夢粱錄, Wu Zimu's memoir of Southern Song Lin'an: 燒香點茶，掛畫插花，四般閒事，不宜累家 — burning incense, whisking tea, hanging paintings, arranging flowers: four idle pursuits, not to be allowed to burden the household. The list is usually quoted; the caution is the more revealing half. These were amateur arts, and the writer is warning that leisure can become an obligation.
+The social frame is recorded in 夢粱錄, Wu Zimu's memoir of Southern Song Lin'an: 燒香點茶，掛畫插花，四般閒事，不宜累家: burning incense, whisking tea, hanging paintings, arranging flowers: four idle pursuits, not to be allowed to burden the household. The list is usually quoted; the caution is the more revealing half. These were amateur arts, and the writer is warning that leisure can become an obligation.
 
 The [full treatment of Song incense culture](/blog/song-dynasty-incense-culture/) follows the market, the manuals and the technique together. For this chronology, the Song's durable contribution is the method: a small chip, gently warmed, yields more information than a large bundle burned badly.
 
@@ -115,11 +115,11 @@ A reader does not need to become a Sinologist to spot a weak history. Five quest
 
 **Does it notice the format?** Pills, seal trails, sticks and cones are different products with different economics. A history that treats "incense" as one thing will misdate the stick.
 
-**Does it admit the gaps?** The untranslated manuals, the thin archaeological record for household use, the lost Song texts — these are part of the history, not footnotes to be edited out.
+**Does it admit the gaps?** The untranslated manuals, the thin archaeological record for household use, the lost Song texts: these are part of the history, not footnotes to be edited out.
 
 ## The author's take
 
-**Position:** I would rather a reader learn one technique properly than memorise a dynasty list — the history of Chinese incense is most useful when it explains why a small chip on a warm plate beat a bonfire, and least useful when it is reduced to a contest over which era smelled best.
+**Position:** I would rather a reader learn one technique properly than memorise a dynasty list: the history of Chinese incense is most useful when it explains why a small chip on a warm plate beat a bonfire, and least useful when it is reduced to a contest over which era smelled best.
 
 **Reasoning:** First, the technical record is the part that can be tested: indirect heating leaves instructions, and instructions can be followed or failed. Second, the economic record explains the aesthetics: scarce imported wood rewarded restraint, so the preference for a quiet, layered burn was not arbitrary good taste but a response to material constraints. Third, the documentary record is uneven enough that a dynasty-by-dynasty narrative flatters the sources that survived (court, monastery and manual) and silences the household practice that did not.
 
@@ -133,7 +133,7 @@ Court appetite ran larger under the Tang; the Song is where technique hardened i
 
 ### Q: Is Japanese incense a descendant of the Chinese tradition?
 
-A common root, then separate paths. Japanese kōdō descends from the Song-dynasty indirect-heating method, carried over alongside tea and Buddhism, and it developed into a formal art with its own games and vocabulary. Chinese incense stayed one strand of a broader leisure culture rather than a standalone discipline. Shared origin, separate development — the distinction matters because collapsing it erases the Chinese source without adding anything to Japan's achievement. The [Japanese incense guide](/blog/japanese-incense-kodo/) follows the branch.
+A common root, then separate paths. Japanese kōdō descends from the Song-dynasty indirect-heating method, carried over alongside tea and Buddhism, and it developed into a formal art with its own games and vocabulary. Chinese incense stayed one strand of a broader leisure culture rather than a standalone discipline. Shared origin, separate development: the distinction matters because collapsing it erases the Chinese source without adding anything to Japan's achievement. The [Japanese incense guide](/blog/japanese-incense-kodo/) follows the branch.
 
 ### Q: What caused the decline?
 
@@ -149,38 +149,38 @@ The safe answer is that the extruded stick becomes a mass format in the Ming and
 
 ## Sources
 
-- [《宋史》卷一八六·食貨志下八](https://zh.wikisource.org/wiki/宋史/卷186) — maritime trade, aromatic imports, monopolies, convoy logistics.
-- [《香乘》周嘉胄 (1641)](https://zh.wikisource.org/wiki/香乘) — manual genealogy, material grades, heating instructions.
-- [《東京夢華錄》孟元老](https://zh.wikisource.org/wiki/東京夢華錄) — Northern Song Bianjing memoir.
-- [《武林舊事》周密](https://zh.wikisource.org/wiki/武林舊事) — Southern Song Lin'an memoir.
-- 《夢粱錄》吴自牧, juan 19 — the four leisure arts passage (book reference; no stable public full-text edition verified).
-- 張擇端《清明上河圖》, Palace Museum, Beijing — handscroll; shopboard reading 劉家上色沉檀揀香 (object reference).
-- [《齊東野語》周密](https://zh.wikisource.org/wiki/齊東野語) — Song-Yuan miscellany.
-- [《本草綱目》李時珍, ctext edition](https://ctext.org/wiki.pl?if=gb&res=8) — materia medica background.
-- [Wikipedia: Incense in China](https://en.wikipedia.org/wiki/Incense_in_China) — background only.
-- [Wikipedia: Song dynasty](https://en.wikipedia.org/wiki/Song_dynasty) — chronology and economic background only.
+- [《宋史》卷一八六·食貨志下八](https://zh.wikisource.org/wiki/宋史/卷186): maritime trade, aromatic imports, monopolies, convoy logistics.
+- [《香乘》周嘉胄 (1641)](https://zh.wikisource.org/wiki/香乘): manual genealogy, material grades, heating instructions.
+- [《東京夢華錄》孟元老](https://zh.wikisource.org/wiki/東京夢華錄): Northern Song Bianjing memoir.
+- [《武林舊事》周密](https://zh.wikisource.org/wiki/武林舊事): Southern Song Lin'an memoir.
+- 《夢粱錄》吴自牧, juan 19: the four leisure arts passage (book reference; no stable public full-text edition verified).
+- 張擇端《清明上河圖》, Palace Museum, Beijing: handscroll; shopboard reading 劉家上色沉檀揀香 (object reference).
+- [《齊東野語》周密](https://zh.wikisource.org/wiki/齊東野語): Song-Yuan miscellany.
+- [《本草綱目》李時珍, ctext edition](https://ctext.org/wiki.pl?if=gb&res=8): materia medica background.
+- [Wikipedia: Incense in China](https://en.wikipedia.org/wiki/Incense_in_China): background only.
+- [Wikipedia: Song dynasty](https://en.wikipedia.org/wiki/Song_dynasty): chronology and economic background only.
 
 *Source note: the numerical claims are reported from the 宋史 passage with its unit ambiguity intact. The interpretation of the Song as a technical rather than a volumetric peak is editorial.*
 
 ## Related Resources
 
-- [What Is Chinese Incense?](/chinese-incense/) — the pillar page.
-- [Song Dynasty Incense Culture](/blog/song-dynasty-incense-culture/) — the period in detail.
-- [The Four Leisure Arts](/blog/four-leisure-arts/) — incense beside tea, painting and flowers.
-- [香谱: Chinese Incense Manuals](/blog/xiangpu-incense-manuals/) — the recipe literature.
-- [The Boshan Censer](/blog/boshan-censer/) — the Han mountain-form vessel.
-- [The Xuande Censer](/blog/xuande-censer/) — the Ming bronze and its attribution problem.
-- [Indirect Fire: 隔火焚香 Setup](/blog/gehuo-fenxiang-setup/) — the technique in practice.
-- [Seal Incense: 篆香](/blog/incense-seal-zhuanxiang/) — powder trails and timekeeping.
-- [Japanese Incense and Kōdō](/blog/japanese-incense-kodo/) — the descendant tradition.
-- [Chinese vs Japanese Incense](/blog/chinese-vs-japanese-incense/) — shared root, different paths.
-- [The 合香 Blending System](/blog/hexiang-blending-system/) — chief, minister, assistant, guide.
-- [Incense in Daily Ritual](/blog/incense-in-daily-ritual/) — from temple to room.
-- [Incense Sticks](/blog/incense-sticks/) — the Ming format and how it is made.
-- [How Incense Is Made](/blog/how-incense-is-made/) — binders, extrusion and drying.
-- [Agarwood Incense](/blog/agarwood-incense/) — the prestige wood.
-- [Sandalwood Incense](/blog/sandalwood-incense/) — the everyday wood.
-- [Incense Safety Guide](/blog/incense-safety-guide/) — smoke and ventilation.
-- [Incense Smoke and Air Quality](/blog/incense-smoke-air-quality-evidence/) — what measurement shows.
+- [What Is Chinese Incense?](/chinese-incense/): the pillar page.
+- [Song Dynasty Incense Culture](/blog/song-dynasty-incense-culture/): the period in detail.
+- [The Four Leisure Arts](/blog/four-leisure-arts/): incense beside tea, painting and flowers.
+- [香谱: Chinese Incense Manuals](/blog/xiangpu-incense-manuals/): the recipe literature.
+- [The Boshan Censer](/blog/boshan-censer/): the Han mountain-form vessel.
+- [The Xuande Censer](/blog/xuande-censer/): the Ming bronze and its attribution problem.
+- [Indirect Fire: 隔火焚香 Setup](/blog/gehuo-fenxiang-setup/): the technique in practice.
+- [Seal Incense: 篆香](/blog/incense-seal-zhuanxiang/): powder trails and timekeeping.
+- [Japanese Incense and Kōdō](/blog/japanese-incense-kodo/): the descendant tradition.
+- [Chinese vs Japanese Incense](/blog/chinese-vs-japanese-incense/): shared root, different paths.
+- [The 合香 Blending System](/blog/hexiang-blending-system/): chief, minister, assistant, guide.
+- [Incense in Daily Ritual](/blog/incense-in-daily-ritual/): from temple to room.
+- [Incense Sticks](/blog/incense-sticks/): the Ming format and how it is made.
+- [How Incense Is Made](/blog/how-incense-is-made/): binders, extrusion and drying.
+- [Agarwood Incense](/blog/agarwood-incense/): the prestige wood.
+- [Sandalwood Incense](/blog/sandalwood-incense/): the everyday wood.
+- [Incense Safety Guide](/blog/incense-safety-guide/): smoke and ventilation.
+- [Incense Smoke and Air Quality](/blog/incense-smoke-air-quality-evidence/): what measurement shows.
 
 **Natural next step:** the chronology explains why materials matter; the [pillar page](/chinese-incense/) connects that history to practice, and the [Song cluster](/blog/song-dynasty-incense-culture/) shows the technique in its own period.
